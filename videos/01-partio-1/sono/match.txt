@@ -1,0 +1,89 @@
+[0.1] 0 preno(j)  ← MANKAS
+[0.2] 1 preno(j)
+     k01   1.5– 34.7 s  kovro 100%  CER(tuta) 28.3%  CER(parto) 28.3%  fido 0.96
+[0.3] 2 preno(j)
+     k01  36.0– 44.5 s  kovro 100%  CER(tuta) 1.2%  CER(parto) 1.2%  fido 0.97
+     k07   5.0–  5.5 s  kovro 4%  CER(tuta) 95.1%  CER(parto) 33.3%  fido 0.47
+[1.1] 1 preno(j)
+     k02   1.0– 25.8 s  kovro 100%  CER(tuta) 3.5%  CER(parto) 3.5%  fido 0.96
+[1.2] 1 preno(j)
+     k03   0.0– 42.1 s  kovro 100%  CER(tuta) 14.2%  CER(parto) 14.2%  fido 0.97
+[1.3] 3 preno(j)
+     k03  43.6– 48.5 s  kovro 17%  CER(tuta) 83.5%  CER(parto) 1.8%  fido 0.98
+     k04   2.6–  2.9 s  kovro 1%  CER(tuta) 98.5%  CER(parto) 66.7%  fido 0.39
+     k04   4.4– 37.7 s  kovro 100%  CER(tuta) 2.1%  CER(parto) 2.1%  fido 0.97
+[1.4] 2 preno(j)
+     k04  39.6– 55.4 s  kovro 43%  CER(tuta) 57.8%  CER(parto) 2.0%  fido 0.96
+     k05   2.3– 21.5 s  kovro 57%  CER(tuta) 46.8%  CER(parto) 6.2%  fido 0.96
+[1.5] 2 preno(j)
+     k06   1.6– 14.4 s  kovro 46%  CER(tuta) 56.9%  CER(parto) 5.4%  fido 0.95
+     k07  10.5– 25.9 s  kovro 54%  CER(tuta) 47.1%  CER(parto) 2.3%  fido 0.98
+[1.6] 1 preno(j)
+     k07  27.4– 37.8 s  kovro 59%  CER(tuta) 40.7%  CER(parto) 0.0%  fido 0.97
+[1.7] 1 preno(j)
+     k08   2.8– 40.3 s  kovro 100%  CER(tuta) 23.2%  CER(parto) 23.2%  fido 0.96
+[1.8] 1 preno(j)
+     k09   0.7– 20.2 s  kovro 100%  CER(tuta) 4.5%  CER(parto) 4.5%  fido 0.96
+[2.1] 2 preno(j)
+     k09  22.5– 28.3 s  kovro 30%  CER(tuta) 71.9%  CER(parto) 6.3%  fido 0.96
+     k10   1.7– 17.6 s  kovro 70%  CER(tuta) 34.8%  CER(parto) 6.2%  fido 0.98
+[2.2] 2 preno(j)
+     k11   1.3– 14.4 s  kovro 75%  CER(tuta) 50.9%  CER(parto) 34.5%  fido 0.96
+     k11  15.8– 27.5 s  kovro 54%  CER(tuta) 48.3%  CER(parto) 4.0%  fido 0.96
+[2.3] 2 preno(j)
+     k12   1.7– 24.4 s  kovro 99%  CER(tuta) 3.2%  CER(parto) 2.3%  fido 0.97
+     k17   5.2–  6.1 s  kovro 23%  CER(tuta) 93.6%  CER(parto) 72.0%  fido 0.96
+[2.4] 1 preno(j)
+     k13   1.3– 36.4 s  kovro 100%  CER(tuta) 5.6%  CER(parto) 5.3%  fido 0.90
+[2.5] 3 preno(j)
+     k07   0.4–  1.0 s  kovro 78%  CER(tuta) 94.1%  CER(parto) 92.5%  fido 0.35
+     k13  39.0– 40.9 s  kovro 16%  CER(tuta) 83.8%  CER(parto) 0.0%  fido 0.99
+     k14   1.1– 11.9 s  kovro 81%  CER(tuta) 36.0%  CER(parto) 22.7%  fido 0.97
+[2.6] 1 preno(j)
+     k14  13.4– 33.0 s  kovro 100%  CER(tuta) 4.6%  CER(parto) 4.6%  fido 0.97
+[2.7] 1 preno(j)
+     k15   1.4– 20.2 s  kovro 100%  CER(tuta) 1.7%  CER(parto) 1.7%  fido 0.97
+[3.1] 1 preno(j)
+     k16   1.5– 27.2 s  kovro 100%  CER(tuta) 3.0%  CER(parto) 3.0%  fido 0.94
+[3.2] 2 preno(j)
+     k17   1.6–  3.8 s  kovro 10%  CER(tuta) 90.0%  CER(parto) 0.0%  fido 0.96
+     k17   7.8– 35.0 s  kovro 85%  CER(tuta) 19.6%  CER(parto) 5.1%  fido 0.96
+[3.3] 1 preno(j)
+     k18   1.4– 27.3 s  kovro 100%  CER(tuta) 6.3%  CER(parto) 6.3%  fido 0.97
+[3.4] 1 preno(j)
+     k18  29.0– 49.9 s  kovro 100%  CER(tuta) 4.1%  CER(parto) 4.1%  fido 0.96
+[3.5] 1 preno(j)
+     k18  52.0– 69.1 s  kovro 100%  CER(tuta) 7.0%  CER(parto) 7.0%  fido 0.97
+[3.6] 1 preno(j)
+     k19   1.0– 15.2 s  kovro 100%  CER(tuta) 2.0%  CER(parto) 2.0%  fido 0.98
+[3.7] 1 preno(j)
+     k20   0.7– 19.8 s  kovro 100%  CER(tuta) 1.7%  CER(parto) 1.7%  fido 0.97
+[3.8] 2 preno(j)
+     k20  21.3– 25.8 s  kovro 28%  CER(tuta) 69.6%  CER(parto) 10.5%  fido 0.99
+     k21   2.5–  9.0 s  kovro 42%  CER(tuta) 58.0%  CER(parto) 0.0%  fido 0.99
+[4.1] 1 preno(j)
+     k21  12.4– 27.2 s  kovro 99%  CER(tuta) 4.9%  CER(parto) 4.1%  fido 0.97
+[4.2] 1 preno(j)
+     k22   1.7– 21.6 s  kovro 100%  CER(tuta) 3.7%  CER(parto) 3.7%  fido 0.96
+[4.3] 2 preno(j)
+     k22  23.5– 28.4 s  kovro 31%  CER(tuta) 69.7%  CER(parto) 11.4%  fido 0.95
+     k23   0.8– 10.0 s  kovro 67%  CER(tuta) 34.5%  CER(parto) 2.1%  fido 0.98
+[4.4] 1 preno(j)
+     k23  11.9– 32.5 s  kovro 98%  CER(tuta) 4.7%  CER(parto) 5.9%  fido 0.97
+[4.5] 1 preno(j)
+     k23  34.8– 60.8 s  kovro 100%  CER(tuta) 3.4%  CER(parto) 3.4%  fido 0.96
+[4.6] 2 preno(j)
+     k24   0.7– 18.0 s  kovro 85%  CER(tuta) 18.5%  CER(parto) 4.6%  fido 0.96
+     k25   2.3–  4.2 s  kovro 14%  CER(tuta) 86.0%  CER(parto) 0.0%  fido 0.98
+[4.7] 2 preno(j)
+     k25   6.0– 30.1 s  kovro 68%  CER(tuta) 35.1%  CER(parto) 4.4%  fido 0.97
+     k26   3.8–  7.1 s  kovro 11%  CER(tuta) 88.9%  CER(parto) 2.7%  fido 0.99
+[4.8] 1 preno(j)
+     k26   8.4– 28.3 s  kovro 99%  CER(tuta) 49.7%  CER(parto) 49.3%  fido 0.97
+[4.9] 1 preno(j)
+     k27   2.2– 12.7 s  kovro 69%  CER(tuta) 36.3%  CER(parto) 7.9%  fido 0.95
+[4.10] 1 preno(j)
+     k28   1.3– 16.1 s  kovro 100%  CER(tuta) 50.0%  CER(parto) 50.0%  fido 0.95
+[5.1] 1 preno(j)
+     k29   1.2– 31.1 s  kovro 100%  CER(tuta) 3.0%  CER(parto) 3.0%  fido 0.96
+ne kongruis: [('k21 0.9–1.32', 'e', 0.0)]

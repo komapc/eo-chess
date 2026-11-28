@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="eo">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gukesh – Sindarov 2026: poentaro kaj partioj esperante · World Chess Championship in Esperanto</title>
+<meta name="description" content="Matĉo por la mondĉampioneco pri ŝako 2026 en Ĝenevo: poentaro, kalendaro laŭ via loka horo, komentitaj partioj kaj ŝaka glosaro. World Chess Championship 2026, Gukesh vs Sindarov: live score, chess analysis and commentary in Esperanto.">
+<link rel="canonical" href="https://eo.chess.lipu.dev/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#101613">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="eo_EO">
+<meta property="og:site_name" content="ŝakludo · lipu.dev">
+<meta property="og:url" content="https://eo.chess.lipu.dev/">
+<meta property="og:title" content="Gukesh – Sindarov 2026 esperante">
+<meta property="og:description" content="Poentaro, kalendaro laŭ via horo, rekta tabulo kaj ŝaka glosaro — la matĉo por la mondĉampioneco 2026 esperante.">
+<meta property="og:image" content="https://eo.chess.lipu.dev/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Matĉo por la mondĉampioneco 2026: Gukesh – Sindarov. Ŝaktabulo kaj la vortoj Poentaro, Kalendaro, Rekta tabulo, Glosaro.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css?v=20261126a">
+<script defer src="app.js?v=20261125c"></script>
+<script defer src="https://geo.lipu.dev/consent.js" data-ga="G-5YPG95DL5B" data-accent="var(--accent)"></script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <nav class="nav" aria-label="Paĝoj"><a href="/" aria-current="page">Matĉo</a><a href="/partioj/">Partioj</a><a href="/tekstoj/">Tekstoj</a><a href="/glosaro/">Glosaro</a></nav>
+  <p class="kicker"><a href="https://www.youtube.com/@%C5%9Dakludo">ŝakludo</a> · ŝako esperante</p>
+  <h1>Matĉo por la mondĉampioneco 2026</h1>
+  <p class="sub">Ĝenevo · 24 nov. – 11 dec. · tajbreko la 12-an de decembro, se necese</p>
+  <p class="sub en" lang="en">World Chess Championship 2026 in Esperanto: live score, annotated games and chess analysis.</p>
+</header>
+
+<section class="score" aria-label="Poentaro">
+  <div class="player" id="p0">
+    <p class="name">Gukesh</p>
+    <p class="meta">Barato · mondĉampiono</p>
+    <p class="elo">Elo 2710 · 26-a en la mondo</p>
+  </div>
+  <p class="nums" aria-live="polite"><span id="s0">0</span><span class="colon">:</span><span id="s1">0</span></p>
+  <div class="player right" id="p1">
+    <p class="name">Sindarov</p>
+    <p class="meta">Uzbekio · defianto</p>
+    <p class="elo">Elo 2782 · 4-a en la mondo</p>
+  </div>
+  <p class="status" id="status" aria-live="polite">Ŝargante la datumojn de Lichess…</p>
+  <div class="cd" id="cd" role="timer" hidden>
+    <p class="cd-label" id="cd-label"></p>
+    <p class="cd-units"><span class="cd-u" id="cd-dbox"><b id="cd-d">0</b><small id="cd-dl">tagoj</small></span><span class="cd-u"><b id="cd-h">00</b><small id="cd-hl">horoj</small></span><span class="cd-u"><b id="cd-m">00</b><small id="cd-ml">minutoj</small></span><span class="cd-u"><b id="cd-s">00</b><small id="cd-sl">sekundoj</small></span></p>
+  </div>
+  <p class="rule">Venkas, kiu unua atingas 7½ poentojn el 14 partioj. Ĉe 7 : 7 — tajbreko. <span class="muted">Elo: listo de FIDE, novembro 2026.</span></p>
+</section>
+
+<div class="grid pre" id="grid">
+  <section class="board" id="board" aria-labelledby="board-title" hidden>
+    <h2 id="board-title">Tabulo</h2>
+    <div class="embed"><iframe id="embed" title="Ŝaktabulo de Lichess" allowtransparency="true"></iframe></div>
+    <p class="note">Tabulo kaj analizilo de <a href="https://lichess.org/broadcast/fide-world-chess-championship-2026/qfkdt8mn">lichess.org</a>; ĝia interfaco estas angla.</p>
+  </section>
+
+  <section class="games" aria-labelledby="games-title">
+    <h2 id="games-title">Kalendaro</h2>
+    <p class="note pick-hint">Alklaku partion por montri ĝin sur la tabulo.</p>
+    <table>
+      <thead><tr><th scope="col">Nr.</th><th scope="col">Dato</th><th scope="col">Horo</th><th scope="col">Partio</th><th scope="col" id="res-head" hidden>Rezulto</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <p class="note" id="tz-note">Dato kaj horo laŭ via horzono.</p>
+  </section>
+</div>
+
+<section class="format" aria-labelledby="format-title">
+  <h2 id="format-title">Kiel funkcias la matĉo</h2>
+  <ul>
+    <li>Ĝis 14 partioj kun klasika tempokontrolo: 120 minutoj por 40 movoj, poste 30 minutoj ĝis la fino; ekde la 41-a movo aldoniĝas 30 sekundoj post ĉiu movo.</li>
+    <li>Remison oni ne rajtas proponi antaŭ la 40-a movo de la ludanto kun la nigraj pecoj. Pli frua remiso eblas nur per ripetiĝo de pozicio aŭ pato, konstatitaj de la arbitracianto.</li>
+    <li>Ĉe 7 : 7 sekvas tajbreko la 12-an de decembro: kvar rapidaj partioj (15 min + 10 s), poste du (10 min + 5 s), poste du fulmaj (3 min + 2 s), kaj poste fulmaj partioj ĝis la unua venko.</li>
+    <li>Premia fonduso: 2,5 milionoj da usonaj dolaroj. Por ĉiu venkita partio la ludanto ricevas 200 000; la reston ili dividas duone.</li>
+    <li>Loko: Fondation Martin Bodmer en Cologny, apud Ĝenevo.</li>
+  </ul>
+  <div class="figs">
+    <figure>
+      <a href="bildoj/kalendaro.png"><img src="bildoj/kalendaro.webp" width="1280" height="720" loading="lazy" alt="Kalendaro de la matĉo. Partioj 1–3: la 24-an, 25-an kaj 26-an de novembro; ripozo la 27-an; partioj 4–6: la 28-an, 29-an kaj 30-an. Ripozo la 1-an de decembro; partioj 7–9: la 2-an, 3-an kaj 4-an; ripozo la 5-an; partioj 10–12: la 6-an, 7-an kaj 8-an; ripozo la 9-an; partioj 13–14: la 10-an kaj 11-an; tajbreko la 12-an de decembro. Ĉiuj partioj komenciĝas je 15:00 laŭ ĝeneva tempo."></a>
+      <figcaption>Kalendaro</figcaption>
+    </figure>
+    <figure>
+      <a href="bildoj/tempokontrolo.png"><img src="bildoj/tempokontrolo.webp" width="1280" height="720" loading="lazy" alt="Ŝakhorloĝo kun 2:00:00 por ĉiu ludanto. Klasika tempokontrolo: 120 minutoj por la unuaj 40 movoj; post la 40-a movo plus 30 minutoj ĝis la fino de la partio; ekde la 41-a movo plus 30 sekundoj post ĉiu movo."></a>
+      <figcaption>Tempokontrolo · pli: <a href="https://eo.wikipedia.org/wiki/%C5%9Cakhorlo%C4%9Do">Ŝakhorloĝo</a> en Vikipedio</figcaption>
+    </figure>
+    <figure>
+      <a href="bildoj/remiso.png"><img src="bildoj/remiso.webp" width="1280" height="720" loading="lazy" alt="Movoj 1–40: neniu propono de remiso; post la 40-a movo de nigro oni rajtas proponi remison. Pli frue remiso eblas nur per ripetiĝo de pozicio aŭ pato, konstatitaj de la arbitracianto."></a>
+      <figcaption>Remiso · pli milda formo de la t.n. reguloj de Sofio, laŭ kiuj oni tute ne rajtas interkonsenti pri remiso (<a href="https://en.wikipedia.org/wiki/Sofia_rules" hreflang="en">Vikipedio, angle</a>)</figcaption>
+    </figure>
+    <figure>
+      <a href="bildoj/tajbreko.png"><img src="bildoj/tajbreko.webp" width="1280" height="720" loading="lazy" alt="Tajbreko ĉe 7 : 7, la 12-an de decembro: 1. kvar rapidaj partioj, 15 minutoj plus 10 sekundoj; 2. du rapidaj partioj, 10 minutoj plus 5 sekundoj; 3. du fulmaj partioj, 3 minutoj plus 2 sekundoj; 4. fulmaj partioj, 3 minutoj plus 2 sekundoj, ĝis la unua venko. Ĉiu sekva paŝo nur se la poentaro ankoraŭ estas egala."></a>
+      <figcaption>Tajbreko</figcaption>
+    </figure>
+  </div>
+  <p class="note">Alklaku bildon por la plena grandeco (1920×1080).</p>
+  <p class="note">Legu pli en Vikipedio: <a href="https://eo.wikipedia.org/wiki/Monda_%C5%9Caka_%C4%88ampionumo_2024">la matĉo 2024 (Ding Liren – Gukesh)</a> · <a href="https://eo.wikipedia.org/wiki/Elo-nombro">Elo-nombro</a> · <a href="https://eo.wikipedia.org/wiki/Cologny">Cologny</a>.</p>
+  <p class="note">Fonto: <a href="https://www.fide.com/salesforce-fide-world-championship-match-2026-schedule-format-and-prize-fund-confirmed/">FIDE</a>.</p>
+</section>
+
+<section class="videos" aria-labelledby="videos-title">
+  <h2 id="videos-title">Videoj</h2>
+  <p>Analizoj de la partioj esperante aperas en la kanalo <a href="https://www.youtube.com/@%C5%9Dakludo">ŝakludo</a> ĉe YouTube.</p>
+</section>
+
+<footer>
+  <p>Neoficiala retejo de la kanalo <a href="https://www.youtube.com/@%C5%9Dakludo">ŝakludo</a>. La datumoj venas el la rekta elsendo ĉe <a href="https://lichess.org/broadcast/fide-world-chess-championship-2026/qfkdt8mn">Lichess</a>. Parto de <a href="https://lipu.dev/">lipu.dev</a>.</p>
+  <p lang="en" class="muted">Unofficial Esperanto page for the 2026 World Chess Championship match (Gukesh vs Sindarov): live score, schedule in your time zone, Lichess board, annotated games with chess analysis and video commentary in Esperanto, and an Esperanto–English–Russian chess glossary.</p>
+  <p class="muted"><a href="#" data-lipu-consent-open>Agordoj pri kuketoj</a></p>
+</footer>
+
+</div>
+</body>
+</html>

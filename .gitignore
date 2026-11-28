@@ -1,0 +1,18 @@
+# Recordings, audio projects, renders and video cards stay on this computer only.
+*.aup3
+*.aup4
+*.wav
+*.mp4
+*.log
+videos/**/*.png
+videos/**/*.jpg
+videos/**/*.html
+videos/**/eligo/
+videos/**/.kasxmemoro/
+
+# Local tooling
+.venv*/
+__pycache__/
+site/.wrangler/
+node_modules/
+.claude/

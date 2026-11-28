@@ -1,0 +1,62 @@
+Pecoj por registrado — video 0. Dosiernomo: <peco>-<preno>.wav, ekz. 1.3-a.wav, 1.3-b.wav
+
+
+0. ENKONDUKO
+[0.1]  ~4 s
+Saluton, karaj ŝakemaj esperantistoj, kaj bonvenon al Ŝakludo!
+[0.2]  ~21 s
+Do, jam baldaŭ! La dudek-kvaran de novembro du mil dudek ses, en Ĝenevo, komenciĝas la matĉo por la titolo de mondĉampiono pri ŝako. Unu flanke de la tabulo — Gukesh el Barato, la nuna mondĉampiono. Kontraŭ li — la defianto, Javokhir Sindarov el Uzbekio.
+[0.3]  ~8 s
+Hodiaŭ: kiel funkcias la matĉo, kiuj estas la ludantoj, kaj kiel ili venis ĝis ĉi tie. Ek!
+
+1. LA MATĈO: KIE, KIAM, KIEL
+[1.1]  ~15 s
+Unue — kie kaj kiel. La matĉo okazas en Cologny, tuj apud Ĝenevo, en Svislando. Ili ludos maksimume dek kvar partiojn, kaj venkas tiu, kiu unua kolektas sep poentojn kaj duonon.
+[1.2]  ~13 s
+La tempokontrolo estas klasika: cent dudek minutoj por la unuaj kvardek movoj, poste ankoraŭ tridek minutoj, kaj ekde la kvardek-unua movo — plus tridek sekundoj post ĉiu movo.
+[1.3]  ~23 s
+Kaj jen interesa regulo: antaŭ la kvardeka movo de nigro oni ne rajtas proponi remison. Do ne eblas simple manpremi post kelkaj movoj kaj iri hejmen. Tio estas pli milda formo de la tiel nomataj reguloj de Sofio — tie oni tute ne rajtas interkonsenti pri remiso.
+[1.4]  ~12 s
+La partioj komenciĝas je la tria posttagmeze laŭ ĝeneva tempo: la unua — la dudek-kvaran de novembro, la lasta — la dek-unuan de decembro.
+[1.5]  ~17 s
+Kaj se post dek kvar partioj estos egale, la dek-duan de decembro venos tajbreko: unue kvar rapidaj partioj, poste du pli rapidaj, poste du fulmaj — kaj se ankoraŭ egale, fulmaj partioj ĝis la unua venko.
+
+2. LA MONDĈAMPIONO: GUKESH
+[2.1]  ~13 s
+Nun pri la ludantoj. Unue la mondĉampiono: Gukesh Dommaraju. Li naskiĝis en du mil ses en Ĉenajo, en la sudo de Barato, kaj grandmajstro li fariĝis jam dekdujara.
+[2.2]  ~19 s
+En du mil dudek kvar li gajnis la Turniron de Kandidatoj — neniu antaŭ li gajnis ĝin tiel juna. Kaj fine de la sama jaro, en Singapuro, li ludis la matĉon por la mondĉampioneco kontraŭ Ding Liren el Ĉinio.
+[2.3]  ~30 s
+La fino estis vere drama. Antaŭ la lasta, dek-kvara partio estis egale. En la finludo Ding movis la turon al f2 — kaj tiel proponis ŝanĝon de turoj. Gukesh akceptis. Poste ankaŭ la kurieroj forlasis la tabulon, kaj restis peona finludo — perdita por Ding. Post la kvindek-oka movo li rezignis. Tiel Gukesh, dek-ok-jara, iĝis la plej juna nedisputata mondĉampiono en la historio.
+[2.4]  ~20 s
+Sed poste ne ĉio iris glate. Eĉ FIDE skribas, ke liaj lastaj rezultoj estis sub la atendoj. En la novembra listo lia Elo-nombro estas du mil sepcent dek — nur la dudek-sesa loko en la mondo. La mondĉampiono — kaj dudek-sesa!
+
+3. LA DEFIANTO: SINDAROV
+[3.1]  ~12 s
+Nun la defianto. Javokhir Sindarov naskiĝis en du mil kvin en Taŝkento, la ĉefurbo de Uzbekio. Kaj same kiel Gukesh, li fariĝis grandmajstro dekdujara.
+[3.2]  ~13 s
+La granda sukceso venis en du mil dudek kvin: li gajnis la Mondan Pokalon de FIDE en Goa, en Barato — kiel la plej juna venkinto iam ajn.
+[3.3]  ~19 s
+Kaj printempe de du mil dudek ses, ĉe la Turniro de Kandidatoj en Kipro, li simple ne perdis. Eĉ ne unu partion! Dek poentoj el dek kvar — kaj la unuan lokon li certigis jam unu rondon antaŭ la fino.
+[3.4]  ~18 s
+Nun lia Elo-nombro estas du mil sepcent okdek du — la plej alta en lia kariero, kaj la kvara loko en la mondo. Laŭ FIDE, li estas la unua ludanto el Uzbekio en klasika matĉo por la mondĉampioneco.
+
+4. ILI DU
+[4.1]  ~22 s
+Kaj nun ili ambaŭ. Ĉe la unua partio ambaŭ havos dudek jarojn — neniam antaŭe matĉo por la mondĉampioneco estis tiel juna! Amuza detalo: dudek-unu-jara Sindarov fariĝos la okan de decembro — ĝuste en la tago de la dek-dua partio, se la matĉo ankoraŭ daŭros.
+[4.2]  ~16 s
+En klasikaj partioj ili renkontiĝis trifoje. Dufoje venkis Sindarov — en du mil dek ok kaj en du mil dudek du. La tria partio, en januaro ĉi-jare en Wijk aan Zee, finiĝis per remiso.
+[4.3]  ~9 s
+Sed laŭ FIDE, tie Sindarov savis jam perditan pozicion. Do Gukesh ankoraŭ neniam gajnis klasikan partion kontraŭ Sindarov.
+
+5. KIU ESTAS LA FAVORATO?
+[5.1]  ~21 s
+Do, kiu estas la favorato? Laŭ FIDE, multaj opinias, ke Sindarov. Kaj la prognozaj merkatoj samopinias: tie Sindarov havas ĉirkaŭ tri ŝancojn el kvar. Tio ja aspektas logika: la Turniro de Kandidatoj sen eĉ unu malvenko, kaj Elo-nombro je sepdek du poentoj pli alta.
+[5.2]  ~9 s
+Sed matĉo ne estas turniro. Kaj Gukesh jam scias, kiel oni gajnas tian matĉon. Sindarov — ankoraŭ ne.
+[5.3]  ~8 s
+Kaj vi — kion vi pensas? Kiu gajnos? Skribu en la komentoj — prefere en Esperanto!
+
+6. FINO
+[6.1]  ~16 s
+Ni sekvos la matĉon ĉi tie, ĉe Ŝakludo: mi intencas analizi ĉiujn partiojn — aŭ almenaŭ la plej interesajn. Do abonu, por ke vi ne maltrafu ilin. Ĝis revido — kaj bonan ŝakludon!

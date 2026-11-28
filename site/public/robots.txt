@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eo.chess.lipu.dev/sitemap.xml

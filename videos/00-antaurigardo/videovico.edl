@@ -1,0 +1,64 @@
+# Monta listo de video 0: ankro → bildo. Legas tools/videovico.py.
+# Ankroj: 0 = komenco · "frazo" = komenco de frazo (frazoj.json), +N = N sekundojn poste ·
+#         @vorto>T = la unua vorto post T sekundoj (laŭ la tempoj de ASR). Bildo ŝanĝiĝas 0,3 s antaŭ la ankro.
+0                                   bildoj/01-titolo.png
+"Unu flanke de la tabulo"           bildoj/video/gukesh-0.png
+"Kontraŭ li — la defianto"          bildoj/video/sindarov-0.png
+"Hodiaŭ: kiel funkcias"             bildoj/video/enhavo.png
+"Unue — kie kaj kiel"               bildoj/02-formato.png
+"La matĉo okazas en Cologny"       bildoj/video/mapo-cologny.png
+"Ili ludos maksimume"               bildoj/02-formato.png
+"La tempokontrolo"                  ../../site/public/bildoj/tempokontrolo.png
+"Kaj jen interesa regulo"           ../../site/public/bildoj/remiso.png
+"La partioj komenciĝas"             bildoj/03-kalendaro.png
+@unua>119                           bildoj/video/03-unua.png
+@lasta>123                          bildoj/video/03-lasta.png
+@dekduan>132                        bildoj/video/03-tajbreko.png
+@tajbreko>134                       bildoj/video/tajbreko-0.png
+@kvar>136                           bildoj/video/tajbreko-1.png
+@pli>141                            bildoj/video/tajbreko-2.png
+@fulmaj>144                         bildoj/video/tajbreko-3.png
+@fulmaj>147                         bildoj/video/tajbreko-4.png
+"Nun pri la ludantoj"               bildoj/video/gukesh-0t.png
+"Li naskiĝis en du mil ses"         bildoj/video/mapo-cenajo.png
+@grandmajstro>160                   bildoj/video/gukesh-2.png
+"En du mil dudek kvar li gajnis"    bildoj/video/gukesh-3.png
+"Kaj fine de la sama jaro"          bildoj/video/mapo-singapuro.png
+@ding>181                           bildoj/video/ding.png
+"Antaŭ la lasta"               bildoj/video/p14-a.png
+"En la finludo Ding movis"          bildoj/video/p14-b.png
+"Gukesh akceptis"                   bildoj/video/p14-c.png
+@restis>211                         bildoj/video/p14-d.png
+"Post la kvindek-oka movo"          bildoj/video/p14-e.png
+"Tiel Gukesh, dek-ok-jara"          bildoj/video/gukesh-4h.png
+"Sed poste ne ĉio iris glate"       bildoj/video/gukesh-4.png
+"En la novembra listo"              bildoj/video/fide30-gukesh.png
+"Nun la defianto"                   bildoj/video/sindarov-0.png
+"Javokhir Sindarov naskiĝis"        bildoj/video/mapo-taskento.png
+"Kaj same kiel Gukesh"              bildoj/video/sindarov-2.png
+"La granda sukceso"                 bildoj/video/sindarov-3.png
+@goa>276                            bildoj/video/mapo-goa.png
+"Kaj printempe de du mil"           bildoj/video/mapo-kipro.png
+@perdis>296                         bildoj/video/kandidatoj-a.png
+"Dek poentoj el dek kvar"           bildoj/video/kandidatoj-b.png
+"Nun lia Elo-nombro"                bildoj/video/fide30-sindarov.png
+"Laŭ FIDE, li estas la unua"        bildoj/video/sindarov-6.png
+"Kaj nun ili ambaŭ"                 bildoj/video/komparo-aĝo.png
+"Amuza detalo"                      bildoj/video/kalendaro-812.png
+"En klasikaj partioj"               bildoj/video/komparo-venkoj.png
+"La tria partio, en januaro"        bildoj/video/mapo-wijk.png
+@finiĝis>371                        bildoj/video/wijk-a.png
+"Sed laŭ FIDE, tie Sindarov"        bildoj/video/wijk-b.png
+"Do Gukesh ankoraŭ neniam"          bildoj/video/komparo-0.png
+"Do, kiu estas la favorato"         bildoj/video/favorato-a.png
+"Laŭ FIDE, multaj opinias"          bildoj/video/favorato-b.png
+"Kaj la prognozaj merkatoj"         bildoj/video/prognozoj-a.png
+"Kaj la prognozaj merkatoj"+4.5     bildoj/video/prognozoj-b.png
+"Tio ja aspektas logika"            bildoj/video/komparo-elo.png
+"Sed matĉo ne estas turniro"        bildoj/video/sperto-a.png
+"Kaj Gukesh jam scias"              bildoj/video/sperto-b.png
+"Sindarov — ankoraŭ ne"             bildoj/video/sperto-c.png
+"Kaj vi — kion vi pensas"           bildoj/video/skribu-a.png
+"Kiu gajnos?"                       bildoj/video/skribu-b.png
+"Skribu en la komentoj"             bildoj/video/skribu-c.png
+"Ni sekvos la matĉon"               bildoj/video/fino.png

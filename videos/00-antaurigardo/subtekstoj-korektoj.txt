@@ -1,0 +1,2 @@
+# Где сказанное отличается от сценария: «как в pecoj.txt => как в субтитрах». Используется tools/subtekstoj.py.
+en du mil dek ok kaj en du mil dudek du => en du mil dek ok kaj du mil dudek du

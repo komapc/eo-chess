@@ -1,0 +1,77 @@
+Pecoj por registrado — sitelen tawa 0 (toki pona). Dosiernomo: <peco>-<preno>.wav, ekz. 1.3-a.wav, 1.3-b.wav
+✂ = можно не записывать (сокращение).
+
+
+0. OPEN
+[0.1]  ~2 s
+toki a, jan pona ale!
+[0.2]  ~6 s
+tenpo suno kama la, utala suli lon musi pi jan lawa moli li open.
+[0.3]  ~8 s
+jan tu li utala. jan wan li jan nanpa wan pi ma ale. jan ante li wile kama jan nanpa wan.
+[0.4]  ~9 s
+mi toki e ni: utala li lon seme? jan tu ni li jan seme? jan seme li ken anpa e jan ante?
+
+1. UTALA
+[1.1]  ~4 s
+utala li lon ma tomo Senewa, lon ma Suwisi.
+[1.2]  ~4 s
+jan tu li musi e musi luka luka tu tu.
+[1.3]  ~12 s
+jan li anpa e jan ante lon musi wan la, ona li kama jo e nanpa wan. musi li pini sama la, jan tu li kama jo e kipisi.
+[1.4]  ~8 s
+jan li kama jo e nanpa luka tu e kipisi la, ona li jan nanpa wan pi ma ale.
+[1.5]  ~4 s ✂
+musi wan li ken awen lon tenpo suli mute.
+[1.6]  ~8 s
+tawa nanpa mute mute li pini ala la, jan li ken ala toki e ni: «mi wile pini sama».
+[1.7]  ~10 s ✂
+musi luka luka tu tu li pini la, nanpa pi jan tu li sama la, ona tu li musi e musi pi tenpo lili.
+
+2. JAN KUKESI
+[2.1]  ~6 s
+jan nanpa wan pi ma ale li jan Kukesi. ona li tan ma Palata.
+[2.2]  ~6 s
+toki mama ona li toki Teluku. lon toki ni la, nimi ona li sama ni.
+[2.3]  ~6 s
+tenpo sike tu pini la, ona li utala e jan Tin tan ma Sonko.
+[2.4]  ~4 s
+lon musi pini la, jan Tin li pakala. ona li anpa.
+[2.5]  ~9 s
+jan Kukesi li kama jan nanpa wan pi ma ale. ona li jo e tenpo sike luka luka luka tu wan taso!
+[2.6]  ~8 s
+taso tenpo poka la, musi ona li pona ala mute. lipu FIDE la, ona li lon nanpa mute luka wan taso.
+
+3. JAN SINTALO
+[3.1]  ~4 s
+jan ante li jan Sintalo. ona li tan ma Usupekisan.
+[3.2]  ~6 s
+tenpo sike pini la, ona li sewi lon utala pi jan mute pi kulupu FIDE.
+[3.3]  ~8 s
+tenpo sike ni la, ona li sewi lon utala pi jan wile. ona li anpa ala lon musi wan kin!
+[3.4]  ~4 s
+lipu FIDE la, ona li lon nanpa tu tu.
+
+4. JAN TU
+[4.1]  ~9 s
+jan tu ni li jo e tenpo sike mute taso. tenpo pini ale la, jan pi utala ni li sin ni ala.
+[4.2]  ~5 s
+tenpo pini la, ona tu li musi e musi suli tu wan.
+[4.3]  ~7 s
+jan Sintalo li anpa e jan Kukesi lon tenpo tu. musi nanpa tu wan li pini sama.
+[4.4]  ~6 s
+lon musi suli la, jan Kukesi li anpa e jan Sintalo lon tenpo ala!
+[4.5]  ~5 s
+jan mute li pilin e ni: jan Sintalo li anpa e jan Kukesi.
+[4.6]  ~5 s
+taso utala pi jan tu li sama ala utala pi jan mute.
+[4.7]  ~9 s ✂
+jan Kukesi li sona e utala ni: ona li anpa e jan Tin lon utala sama. jan Sintalo li sona ala e ni.
+
+5. PINI
+[5.1]  ~6 s
+sina pilin e seme? jan seme li anpa e jan ante? o sitelen lon anpa!
+[5.2]  ~6 s
+tenpo suno kama la, musi nanpa wan li open. mi lukin e ona. o lukin kin!
+[5.3]  ~2 s
+mi tawa. o awen pona!

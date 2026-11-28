@@ -1,0 +1,13 @@
+# eo-chess
+
+Esperanto coverage of the World Chess Championship 2026 (Gukesh – Sindarov): the site
+https://eo.chess.lipu.dev/ and the helpers for the YouTube channel ŝakludo.
+
+- `site/`: the static site (`site/public/`), deployed as the Cloudflare Worker `chess-eo`
+  with `cd site && npx wrangler deploy`. Details and local checks: `site/README.md`.
+- `tools/`: generators for the site pages (`partioj_site.py`, `tekstoj_site.py`, …), the
+  per-game helper `partio.py`, cards and the audio chain (`tools/sono/README.md`).
+- `data/`: PGNs from Lichess broadcasts, Natural Earth maps, Commons photos (`data/fotoj/FONTOJ.txt`).
+- `videos/`: scripts, YouTube texts and subtitles per video. Audio, video and images are not
+  in git (see `.gitignore`).
+- `glosaro.md`: the chess terms used in the videos.

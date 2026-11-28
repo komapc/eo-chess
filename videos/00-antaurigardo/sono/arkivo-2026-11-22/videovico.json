@@ -1,0 +1,373 @@
+[
+ {
+  "de": 0.0,
+  "bildo": "bildoj/01-titolo.png",
+  "ankro": "komenco",
+  "ĝis": 21.66,
+  "grupo": "01"
+ },
+ {
+  "de": 21.66,
+  "bildo": "bildoj/video/gukesh-0.png",
+  "ankro": "Unu flanke de la tabulo",
+  "ĝis": 27.62,
+  "grupo": "gukesh"
+ },
+ {
+  "de": 27.62,
+  "bildo": "bildoj/video/sindarov-0.png",
+  "ankro": "Kontraŭ li — la defianto",
+  "ĝis": 33.37,
+  "grupo": "sindarov"
+ },
+ {
+  "de": 33.37,
+  "bildo": "bildoj/video/enhavo.png",
+  "ankro": "Hodiaŭ: kiel funkcias",
+  "ĝis": 44.75,
+  "grupo": "enhavo"
+ },
+ {
+  "de": 44.75,
+  "bildo": "bildoj/02-formato.png",
+  "ankro": "Unue — kie kaj kiel",
+  "ĝis": 47.89,
+  "grupo": "02"
+ },
+ {
+  "de": 47.89,
+  "bildo": "bildoj/video/mapo-cologny.png",
+  "ankro": "La matĉo okazas en Cologny",
+  "ĝis": 53.67,
+  "grupo": "mapo"
+ },
+ {
+  "de": 53.67,
+  "bildo": "bildoj/02-formato.png",
+  "ankro": "Ili ludos maksimume",
+  "ĝis": 65.72,
+  "grupo": "02"
+ },
+ {
+  "de": 65.72,
+  "bildo": "../../site/public/bildoj/tempokontrolo.png",
+  "ankro": "La tempokontrolo",
+  "ĝis": 83.35,
+  "grupo": "tempokontrolo"
+ },
+ {
+  "de": 83.35,
+  "bildo": "../../site/public/bildoj/remiso.png",
+  "ankro": "Kaj jen interesa regulo",
+  "ĝis": 112.3,
+  "grupo": "remiso"
+ },
+ {
+  "de": 112.3,
+  "bildo": "bildoj/03-kalendaro.png",
+  "ankro": "La partioj komenciĝas",
+  "ĝis": 127.69,
+  "grupo": "03"
+ },
+ {
+  "de": 127.69,
+  "bildo": "../../site/public/bildoj/tajbreko.png",
+  "ankro": "Kaj se post dek kvar",
+  "ĝis": 153.07,
+  "grupo": "tajbreko"
+ },
+ {
+  "de": 153.07,
+  "bildo": "bildoj/video/gukesh-0.png",
+  "ankro": "Nun pri la ludantoj",
+  "ĝis": 160.19,
+  "grupo": "gukesh"
+ },
+ {
+  "de": 160.19,
+  "bildo": "bildoj/video/mapo-cenajo.png",
+  "ankro": "Li naskiĝis en du mil ses",
+  "ĝis": 167.12,
+  "grupo": "mapo"
+ },
+ {
+  "de": 167.12,
+  "bildo": "bildoj/video/gukesh-2.png",
+  "ankro": "@grandmajstro",
+  "ĝis": 171.46,
+  "grupo": "gukesh"
+ },
+ {
+  "de": 171.46,
+  "bildo": "bildoj/video/gukesh-3.png",
+  "ankro": "En du mil dudek kvar li gajnis",
+  "ĝis": 180.52,
+  "grupo": "gukesh"
+ },
+ {
+  "de": 180.52,
+  "bildo": "bildoj/video/mapo-singapuro.png",
+  "ankro": "Kaj fine de la sama jaro",
+  "ĝis": 189.75,
+  "grupo": "mapo"
+ },
+ {
+  "de": 189.75,
+  "bildo": "bildoj/video/gukesh-4.png",
+  "ankro": "@ding",
+  "ĝis": 193.45,
+  "grupo": "gukesh"
+ },
+ {
+  "de": 193.45,
+  "bildo": "bildoj/video/p14-a.png",
+  "ankro": "La fino estis vere drama",
+  "ĝis": 202.23,
+  "grupo": "p14"
+ },
+ {
+  "de": 202.23,
+  "bildo": "bildoj/video/p14-b.png",
+  "ankro": "En la finludo Ding movis",
+  "ĝis": 212.27,
+  "grupo": "p14"
+ },
+ {
+  "de": 212.27,
+  "bildo": "bildoj/video/p14-c.png",
+  "ankro": "Gukesh akceptis",
+  "ĝis": 219.16,
+  "grupo": "p14"
+ },
+ {
+  "de": 219.16,
+  "bildo": "bildoj/video/p14-d.png",
+  "ankro": "@restis",
+  "ĝis": 223.59,
+  "grupo": "p14"
+ },
+ {
+  "de": 223.59,
+  "bildo": "bildoj/video/p14-e.png",
+  "ankro": "Post la kvindek-oka movo",
+  "ĝis": 226.89,
+  "grupo": "p14"
+ },
+ {
+  "de": 226.89,
+  "bildo": "bildoj/video/gukesh-4h.png",
+  "ankro": "Tiel Gukesh, dek-ok-jara",
+  "ĝis": 237.08,
+  "grupo": "gukesh"
+ },
+ {
+  "de": 237.08,
+  "bildo": "bildoj/video/gukesh-4.png",
+  "ankro": "Sed poste ne ĉio iris glate",
+  "ĝis": 247.28,
+  "grupo": "gukesh"
+ },
+ {
+  "de": 247.28,
+  "bildo": "bildoj/video/gukesh-5.png",
+  "ankro": "En la novembra listo",
+  "ĝis": 262.84,
+  "grupo": "gukesh"
+ },
+ {
+  "de": 262.84,
+  "bildo": "bildoj/video/sindarov-0.png",
+  "ankro": "Nun la defianto",
+  "ĝis": 264.42,
+  "grupo": "sindarov"
+ },
+ {
+  "de": 264.42,
+  "bildo": "bildoj/video/mapo-taskento.png",
+  "ankro": "Javokhir Sindarov naskiĝis",
+  "ĝis": 273.16,
+  "grupo": "mapo"
+ },
+ {
+  "de": 273.16,
+  "bildo": "bildoj/video/sindarov-2.png",
+  "ankro": "Kaj same kiel Gukesh",
+  "ĝis": 279.09,
+  "grupo": "sindarov"
+ },
+ {
+  "de": 279.09,
+  "bildo": "bildoj/video/sindarov-3.png",
+  "ankro": "La granda sukceso",
+  "ĝis": 286.66,
+  "grupo": "sindarov"
+ },
+ {
+  "de": 286.66,
+  "bildo": "bildoj/video/mapo-goa.png",
+  "ankro": "@goa",
+  "ĝis": 293.5,
+  "grupo": "mapo"
+ },
+ {
+  "de": 293.5,
+  "bildo": "bildoj/video/mapo-kipro.png",
+  "ankro": "Kaj printempe de du mil",
+  "ĝis": 303.96,
+  "grupo": "mapo"
+ },
+ {
+  "de": 303.96,
+  "bildo": "bildoj/video/sindarov-4.png",
+  "ankro": "Eĉ ne unu partion",
+  "ĝis": 315.35,
+  "grupo": "sindarov"
+ },
+ {
+  "de": 315.35,
+  "bildo": "bildoj/video/sindarov-5.png",
+  "ankro": "Nun lia Elo-nombro",
+  "ĝis": 325.95,
+  "grupo": "sindarov"
+ },
+ {
+  "de": 325.95,
+  "bildo": "bildoj/video/sindarov-6.png",
+  "ankro": "Laŭ FIDE, li estas la unua",
+  "ĝis": 338.23,
+  "grupo": "sindarov"
+ },
+ {
+  "de": 338.23,
+  "bildo": "bildoj/video/komparo-aĝo.png",
+  "ankro": "Kaj nun ili ambaŭ",
+  "ĝis": 351.67,
+  "grupo": "komparo"
+ },
+ {
+  "de": 351.67,
+  "bildo": "bildoj/video/kalendaro-812.png",
+  "ankro": "Amuza detalo",
+  "ĝis": 363.52,
+  "grupo": "kalendaro"
+ },
+ {
+  "de": 363.52,
+  "bildo": "bildoj/video/komparo-venkoj.png",
+  "ankro": "En klasikaj partioj",
+  "ĝis": 375.24,
+  "grupo": "komparo"
+ },
+ {
+  "de": 375.24,
+  "bildo": "bildoj/video/mapo-wijk.png",
+  "ankro": "La tria partio, en januaro",
+  "ĝis": 381.59,
+  "grupo": "mapo"
+ },
+ {
+  "de": 381.59,
+  "bildo": "bildoj/video/wijk-a.png",
+  "ankro": "@finiĝis",
+  "ĝis": 385.13,
+  "grupo": "wijk"
+ },
+ {
+  "de": 385.13,
+  "bildo": "bildoj/video/wijk-b.png",
+  "ankro": "Sed laŭ FIDE, tie Sindarov",
+  "ĝis": 391.63,
+  "grupo": "wijk"
+ },
+ {
+  "de": 391.63,
+  "bildo": "bildoj/video/komparo-0.png",
+  "ankro": "Do Gukesh ankoraŭ neniam",
+  "ĝis": 399.03,
+  "grupo": "komparo"
+ },
+ {
+  "de": 399.03,
+  "bildo": "bildoj/video/favorato-a.png",
+  "ankro": "Do, kiu estas la favorato",
+  "ĝis": 402.03,
+  "grupo": "favorato"
+ },
+ {
+  "de": 402.03,
+  "bildo": "bildoj/video/favorato-b.png",
+  "ankro": "Laŭ FIDE, multaj opinias",
+  "ĝis": 405.73,
+  "grupo": "favorato"
+ },
+ {
+  "de": 405.73,
+  "bildo": "bildoj/video/prognozoj-a.png",
+  "ankro": "Kaj la prognozaj merkatoj",
+  "ĝis": 410.23,
+  "grupo": "prognozoj"
+ },
+ {
+  "de": 410.23,
+  "bildo": "bildoj/video/prognozoj-b.png",
+  "ankro": "Kaj la prognozaj merkatoj +4.5",
+  "ĝis": 415.37,
+  "grupo": "prognozoj"
+ },
+ {
+  "de": 415.37,
+  "bildo": "bildoj/video/komparo-elo.png",
+  "ankro": "Tio ja aspektas logika",
+  "ĝis": 427.18,
+  "grupo": "komparo"
+ },
+ {
+  "de": 427.18,
+  "bildo": "bildoj/video/sperto-a.png",
+  "ankro": "Sed matĉo ne estas turniro",
+  "ĝis": 430.1,
+  "grupo": "sperto"
+ },
+ {
+  "de": 430.1,
+  "bildo": "bildoj/video/sperto-b.png",
+  "ankro": "Kaj Gukesh jam scias",
+  "ĝis": 434.14,
+  "grupo": "sperto"
+ },
+ {
+  "de": 434.14,
+  "bildo": "bildoj/video/sperto-c.png",
+  "ankro": "Sindarov — ankoraŭ ne",
+  "ĝis": 438.11,
+  "grupo": "sperto"
+ },
+ {
+  "de": 438.11,
+  "bildo": "bildoj/video/skribu-a.png",
+  "ankro": "Kaj vi — kion vi pensas",
+  "ĝis": 440.77,
+  "grupo": "skribu"
+ },
+ {
+  "de": 440.77,
+  "bildo": "bildoj/video/skribu-b.png",
+  "ankro": "Kiu gajnos?",
+  "ĝis": 442.31,
+  "grupo": "skribu"
+ },
+ {
+  "de": 442.31,
+  "bildo": "bildoj/video/skribu-c.png",
+  "ankro": "Skribu en la komentoj",
+  "ĝis": 447.73,
+  "grupo": "skribu"
+ },
+ {
+  "de": 447.73,
+  "bildo": "bildoj/video/fino.png",
+  "ankro": "Ni sekvos la matĉon",
+  "ĝis": 467.8,
+  "grupo": "fino"
+ }
+]

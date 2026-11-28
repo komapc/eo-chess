@@ -1,0 +1,113 @@
+{
+  "_noto": "La angla titolo/priskribo ankoraŭ ne estis en Studio (26.11) — nun aldonita ĉi tie. Sen uzbeka kaj sen etikedo «shaxmat» (decido de la aŭtoro, 26.11). hi ne kontrolis denaska parolanto.",
+  "titoloj": {
+    "en": "Gukesh – Sindarov, game 2: the London System | World Chess Championship 2026 (in Esperanto)",
+    "es": "Gukesh – Sindarov, partida 2: el Sistema Londres | Mundial de Ajedrez 2026 (en esperanto)",
+    "pt": "Gukesh – Sindarov, partida 2: o Sistema Londres | Mundial de Xadrez 2026 (em esperanto)",
+    "fr": "Gukesh – Sindarov, partie 2 : le système de Londres | Mondial d'échecs 2026 (en espéranto)",
+    "de": "Gukesh – Sindarov, Partie 2: das London-System | Schach-WM 2026 (auf Esperanto)",
+    "ru": "Гукеш – Синдаров, партия 2: Лондонская система | Матч за звание чемпиона мира 2026 (на эсперанто)",
+    "hi": "गुकेश – सिंदारोव, बाज़ी 2: लंदन सिस्टम | विश्व शतरंज चैंपियनशिप 2026 (एस्पेरांतो में)"
+  },
+  "enkonduko": {
+    "en": "The second game of the 2026 World Chess Championship match in Geneva: world champion Gukesh (India) with White against challenger Javokhir Sindarov (Uzbekistan). The London System — what it is, London 1922 and the World Championship matches of 2023 and 2024; Black's plan; half an hour for one move. On screen: the board, Stockfish evaluations and the clocks.",
+    "es": "La segunda partida del match por el título mundial de ajedrez 2026 en Ginebra: el campeón del mundo Gukesh (India) con blancas contra el aspirante Javokhir Sindarov (Uzbekistán). El Sistema Londres: qué es, Londres 1922 y los matches por el título de 2023 y 2024; el plan de las negras; media hora para una sola jugada. En pantalla: el tablero, las evaluaciones de Stockfish y los relojes.",
+    "pt": "A segunda partida do match pelo título mundial de xadrez 2026 em Genebra: o campeão mundial Gukesh (Índia) de brancas contra o desafiante Javokhir Sindarov (Uzbequistão). O Sistema Londres: o que é, Londres 1922 e os matches pelo título de 2023 e 2024; o plano das pretas; meia hora para um único lance. Na tela: o tabuleiro, as avaliações do Stockfish e os relógios.",
+    "fr": "La deuxième partie du match pour le titre mondial d'échecs 2026 à Genève : le champion du monde Gukesh (Inde) avec les Blancs contre le challenger Javokhir Sindarov (Ouzbékistan). Le système de Londres : ce que c'est, Londres 1922 et les matchs pour le titre de 2023 et 2024 ; le plan des Noirs ; une demi-heure pour un seul coup. À l'écran : l'échiquier, les évaluations de Stockfish et les pendules.",
+    "de": "Die zweite Partie des WM-Kampfs 2026 in Genf: Weltmeister Gukesh (Indien) mit Weiß gegen Herausforderer Javokhir Sindarov (Usbekistan). Das London-System – was es ist, London 1922 und die WM-Kämpfe 2023 und 2024; der Plan von Schwarz; eine halbe Stunde für einen Zug. Auf dem Bildschirm: das Brett, die Stockfish-Bewertungen und die Uhren.",
+    "ru": "Вторая партия матча за звание чемпиона мира по шахматам 2026 в Женеве: чемпион мира Гукеш (Индия) белыми против претендента Джавохира Синдарова (Узбекистан). Лондонская система — что это такое, Лондон 1922 года и матчи за звание чемпиона мира 2023 и 2024 годов; план чёрных; полчаса на один ход. На экране: доска, оценки Stockfish и часы.",
+    "hi": "जिनेवा में विश्व शतरंज चैंपियनशिप मैच 2026 की दूसरी बाज़ी: विश्व चैंपियन गुकेश (भारत) सफ़ेद मोहरों से, चैलेंजर जावोखिर सिंदारोव (उज़्बेकिस्तान) के ख़िलाफ़। लंदन सिस्टम — यह क्या है, लंदन 1922 और 2023 व 2024 के विश्व चैंपियनशिप मैच; काले मोहरों की योजना; एक चाल के लिए आधा घंटा। स्क्रीन पर: बोर्ड, Stockfish के आकलन और घड़ियाँ।"
+  },
+  "capitroj": {
+    "en": [
+      "Introduction",
+      "The London System",
+      "Black's plan",
+      "Half an hour for one move",
+      "The last moves",
+      "Ending"
+    ],
+    "es": [
+      "Introducción",
+      "El Sistema Londres",
+      "El plan de las negras",
+      "Media hora para una jugada",
+      "Las últimas jugadas",
+      "Cierre"
+    ],
+    "pt": [
+      "Introdução",
+      "O Sistema Londres",
+      "O plano das pretas",
+      "Meia hora para um lance",
+      "Os últimos lances",
+      "Encerramento"
+    ],
+    "fr": [
+      "Introduction",
+      "Le système de Londres",
+      "Le plan des Noirs",
+      "Une demi-heure pour un coup",
+      "Les derniers coups",
+      "Fin"
+    ],
+    "de": [
+      "Einleitung",
+      "Das London-System",
+      "Der Plan von Schwarz",
+      "Eine halbe Stunde für einen Zug",
+      "Die letzten Züge",
+      "Schluss"
+    ],
+    "ru": [
+      "Вступление",
+      "Лондонская система",
+      "План чёрных",
+      "Полчаса на один ход",
+      "Последние ходы",
+      "Заключение"
+    ],
+    "hi": [
+      "परिचय",
+      "लंदन सिस्टम",
+      "काले मोहरों की योजना",
+      "एक चाल के लिए आधा घंटा",
+      "आख़िरी चालें",
+      "समापन"
+    ]
+  },
+  "fontoj": "chessbase.in, espn.com, lichess.org, chess.com, en.chessbase.com, chessgames.com, Wikipedia",
+  "stockfish": true,
+  "etikedoj": [
+    "ŝako",
+    "Esperanto",
+    "ŝakludo",
+    "mondĉampioneco",
+    "Gukesh",
+    "Gukeŝ",
+    "Sindarov",
+    "Gukesh Sindarov",
+    "Gukesh vs Sindarov",
+    "D Gukesh",
+    "Javokhir Sindarov",
+    "World Chess Championship 2026",
+    "WCC 2026",
+    "game 2",
+    "partio 2",
+    "Gukesh Sindarov game 2",
+    "Londona sistemo",
+    "London System",
+    "London System chess",
+    "chess",
+    "esperanto chess",
+    "шахматы",
+    "Гукеш",
+    "Синдаров",
+    "ajedrez",
+    "xadrez",
+    "échecs",
+    "Schach",
+    "शतरंज"
+  ],
+  "kradvortoj": "#Esperanto #ŝako #Gukesh #Sindarov #mondĉampioneco"
+}
