@@ -22,8 +22,13 @@ partioj el 582, kaj 5. Be2 aperas nur unufoje (2020).}
 {Sindarov pensis ĉi tie 18 minutojn. Post ĉi tiu movo la pozicio estas nova:
 en la majstra datumbazo mankas partioj.}
 6. O-O a6
-{Surprizo por la ekspertoj (Championat.com). Sindarov volis malhelpi la
-planon kun c4 kaj gardi la kampon b5; kontraŭ c4 li havis ...Be6.}
+{Surprizo ne nur por Gukesh, sed ankaŭ por la ekspertoj (Championat.com).
+Nun nek blanka kuriero, nek blanka ĉevalo povas veni al b5: Sindarov volis
+gardi ĝuste tiun kampon, kaj kontraŭ c4 li havis ...Be6 (ChessBase India).
+Laŭ FIDE, ankaŭ li volis eviti la preparon de la kontraŭulo. La komputilo
+preferas 6... Bc5 aŭ 6... Be7, sed la diferenco estas malgranda (Stockfish:
++0,03 post 6... Bc5, +0,39 post 6... a6). Poste ĝuste la peono a6 iĝos la
+celo de blanko.}
 7. Nc3 Be6 8. Be3 Be7 9. Qb1
 {Hejma preparo: Gukesh ludis ĝin en 7 sekundoj. „Ĝi estis simple tro bela.“
 Unuavide la reĝino atakas nenion: antaŭ ĝi staras la propraj peonoj b2 kaj c2.
@@ -44,8 +49,10 @@ sed ne trovis bonan respondon al 11... Nxe5.}
 12. h3 O-O 13. Re1 f6
 {Sindarov pensis preskaŭ 14 minutojn. Li volis ludi ...f6 tuj, antaŭ ol
 blanko metos siajn figurojn tiel, ke tio ne plu eblos.}
-14. exf6 Bxf6 15. Nd4 Nxd4 16. Bxd4 Qd7 17. a5 b5 18. Qb4
-{Judit Polgár taksis la pozicion de blanko „tre agrabla“ (Chess.com). Gukesh
+14. exf6 Bxf6 15. Nd4 Nxd4 16. Bxd4 Qd7 17. a5 b5
+{Nun la peono a6 restis malantaŭe: neniu nigra peono plu povas defendi ĝin.}
+18. Qb4
+{Judit Polgár taksis la pozicion de blanko tre agrabla (Chess.com). Gukesh
 celis la malfortan peonon a6 kaj la kampon c5.}
 18... Bf5
 {Preciza respondo, laŭ Gukesh mem.}
@@ -68,7 +75,8 @@ celis la malfortan peonon a6 kaj la kampon c5.}
 Gukesh ne serioze pripensis ĝin, kaj Sindarov intencis respondi per ...Ke8.})
 27... Qxe4 28. Qxc7 Qxd4
 {Reĝina finludo. Nigro havas la liberan peonon b5, blanko atakas la peonon
-a6, sed ne trovas sekuran vojon al ĝi (Championat.com).}
+a6 — la saman, kiun Sindarov ludis en la sesa movo — sed ne trovas sekuran
+vojon al ĝi (Championat.com).}
 29. g3 Qf6 30. Qc8+ Kf7 31. Qb7+ Kf8 32. Qc8+ Kf7 33. Qb7+ Kf8 34. Qc8+
 {Trifoja ripetado: Gukesh alvokis la arbitracianton (Chess.com). Kvara remiso
 sinsekve, 2:2 en la matĉo. Laŭ Stockfish, la pozicio restis preskaŭ
