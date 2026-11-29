@@ -1,0 +1,75 @@
+[White "Gukesh D"]
+[Black "Sindarov, Javokhir"]
+[Round "4"]
+[Date "2026.11.28"]
+[Site "Cologny (Ĝenevo), Svislando"]
+[Result "1/2-1/2"]
+[Annotator "Ŝakludo (eo.chess.lipu.dev)"]
+
+{Partio 4 de la matĉo por la mondĉampioneco 2026 (Ĝenevo, 28.11.2026).
+Blanke ludas la mondĉampiono Gukesh, nigre la defianto Sindarov.
+Komentoj: laŭ Chess.com, FIDE, ChessBase India (gazetara konferenco) kaj
+Championat.com. Tempoj: laŭ la elsendo de Lichess; malnovaj partioj: laŭ la
+majstra datumbazo de Lichess.}
+1. e4 e5 2. Nf3 Nf6
+{La rusa defendo (Petrov). Sindarov mem ludas 1. e4 kaj ofte renkontis ĝin
+kun blanko; lia sekundanto Nikita Vitjugov ludas ĝin delonge (Chess.com).}
+3. d4 Nxe4 4. dxe5 d5 5. Be2
+{Tre malofta movo, por eliri el la preparo de la kontraŭulo. Ĉi tie oni
+kutime ludas 5. Nbd2: en la majstra datumbazo de Lichess estas 530 tiaj
+partioj el 582, kaj 5. Be2 aperas nur unufoje (2020).}
+5... Nc6
+{Sindarov pensis ĉi tie 18 minutojn. Post ĉi tiu movo la pozicio estas nova:
+en la majstra datumbazo mankas partioj.}
+6. O-O a6
+{Surprizo por la ekspertoj (Championat.com). Sindarov volis malhelpi la
+planon kun c4 kaj gardi la kampon b5; kontraŭ c4 li havis ...Be6.}
+7. Nc3 Be6 8. Be3 Be7 9. Qb1
+{Hejma preparo: Gukesh ludis ĝin en 7 sekundoj. „Ĝi estis simple tro bela.“
+La reĝino atakas b7, kaj laŭ la diagonalo b1–e4 ankaŭ la ĉevalon e4.}
+9... Nxc3
+(9... O-O $2 10. Nxd5 $1 Bxd5 11. c4
+{kaj blanko regajnas la figuron kun avantaĝo: la kuriero d5 kaj la ĉevalo e4
+estas samtempe atakataj (Chess.com).})
+{Sindarov pensis preskaŭ 8 minutojn. Laŭ li, tio estis verŝajne la sola
+movo, kaj 9. Qb1 estis „granda surprizo“.}
+10. bxc3 Qc8 11. a4
+{La plej longa pripenso de la partio: 25 minutoj. Gukesh pripensis 11. Nd4,
+sed ne trovis bonan respondon al 11... Nxe5.}
+(11. Nd4 Nxe5)
+11... b6
+{Sindarov pripensis ankaŭ 11... O-O kaj 11... a5.}
+12. h3 O-O 13. Re1 f6
+{Sindarov pensis preskaŭ 14 minutojn. Li volis ludi ...f6 tuj, antaŭ ol
+blanko metos siajn figurojn tiel, ke tio ne plu eblos.}
+14. exf6 Bxf6 15. Nd4 Nxd4 16. Bxd4 Qd7 17. a5 b5 18. Qb4
+{Judit Polgár taksis la pozicion de blanko „tre agrabla“ (Chess.com). Gukesh
+celis la malfortan peonon a6 kaj la kampon c5.}
+18... Bf5
+{Preciza respondo, laŭ Gukesh mem.}
+19. Bf3
+(19. Qb3
+{Gukesh pripensis ĉi tiun movon kontraŭ ...Be4, sed ne trovis ĝin bona.})
+19... Bxd4 20. cxd4 Rae8
+{Sindarov ludis ĉi tion en 12 sekundoj; nun li havis pli da tempo ol Gukesh.}
+21. Rxe8
+{Gukesh pensis preskaŭ 15 minutojn.}
+21... Rxe8 22. Re1 Rxe1+ 23. Qxe1 Bxc2
+{La kuriero prenas peonon. Laŭ la komputilo tio estas la plej bona movo
+(Championat.com).}
+24. Bxd5+
+{Denove 14,5 minutoj. Gukesh elektis ĉi tiun finludon, kvankam li „ne certis,
+ĉu ĝi gajnas“. Post ĉi tiu movo al li restis 12 minutoj por 16 movoj.}
+24... Kf8 25. Qb4+ Qe7 26. Qc3 Be4 27. Bxe4
+(27. Ba2 Ke8
+{Ĵurnalisto demandis pri la retiro Ba2, sen interŝanĝo de la kurieroj.
+Gukesh ne serioze pripensis ĝin, kaj Sindarov intencis respondi per ...Ke8.})
+27... Qxe4 28. Qxc7 Qxd4
+{Reĝina finludo. Nigro havas la liberan peonon b5, blanko atakas la peonon
+a6, sed ne trovas sekuran vojon al ĝi (Championat.com).}
+29. g3 Qf6 30. Qc8+ Kf7 31. Qb7+ Kf8 32. Qc8+ Kf7 33. Qb7+ Kf8 34. Qc8+
+{Trifoja ripetado: Gukesh alvokis la arbitracianton (Chess.com). Kvara remiso
+sinsekve, 2:2 en la matĉo. Laŭ Stockfish, la pozicio restis preskaŭ
+egala dum la tuta partio. Sindarov: „Ŝako estas egala ludo: se ambaŭ ludas
+bone, ĉiam estos remiso.“}
+1/2-1/2
