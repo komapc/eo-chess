@@ -182,6 +182,14 @@ def static_moves(game):
     return "".join(out)
 
 
+def datumoj(game):
+    """Данные для vidilo.js: на странице партии — внутри HTML, для главной — partioj/N/datumoj.json."""
+    h = game.headers
+    return {"w": NAMES.get(h["White"], h["White"]), "b": NAMES.get(h["Black"], h["Black"]),
+            "result": h["Result"].replace("1/2", "½"), "nodes": nodes_of(game),
+            "pieces": list(chess.svg.PIECES.values())}
+
+
 def game_page(n, game, pgn_name, v=None):
     h = game.headers
     w, b = NAMES.get(h["White"], h["White"]), NAMES.get(h["Black"], h["Black"])
@@ -199,8 +207,7 @@ def game_page(n, game, pgn_name, v=None):
     en = (f"World Chess Championship 2026, game {n}: {ew} vs {eb}. Annotated game with chess analysis in Esperanto"
           + (" and a video commentary (English subtitles)." if vid else "."))
     url = f"{BASE}/partioj/{n}/"
-    data = {"nodes": nodes_of(game), "result": res, "pieces": list(chess.svg.PIECES.values())}
-    blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    blob = json.dumps(datumoj(game), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     fontoj = "".join(f'<li><a href="{u}">{html.escape(t)}</a></li>' for t, u in FONTOJ.get(n, []))
     video = "" if not vid else f'''
 <section class="video" aria-labelledby="video-title">
@@ -288,6 +295,8 @@ def main():
         v = video_meta(src)
         vid = v["id"] if v else None
         (d / "index.html").write_text(game_page(n, game, src.name, v), encoding="utf-8")
+        (d / "datumoj.json").write_text(json.dumps(datumoj(game), ensure_ascii=False, separators=(",", ":")),
+                                        encoding="utf-8")  # для главной: доска с комментариями вместо Lichess
         h = game.headers
         items.append((n, NAMES.get(h["White"], h["White"]), NAMES.get(h["Black"], h["Black"]),
                       h["Result"].replace("1/2", "½"), date_eo(h["Date"]), vid))

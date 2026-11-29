@@ -30,6 +30,8 @@
   let selected = null; // { roundId, gameId }
   let KOM = null;      // numeroj de komentitaj partioj (/partioj/listo.json)
   let VID = {};        // partio → YouTube-id de la video-analizo (/partioj/videoj.json)
+  let unmount = null;  // vidilo.js: komentita partio anstataŭ la tabulo de Lichess
+  let seq = 0;
   let timer = 0;
   let lastFetch = 0;
 
@@ -320,10 +322,34 @@
     if (selected && selected.roundId === row.r.id && selected.gameId === gameId) return;
     selected = { roundId: row.r.id, gameId };
     const t = model.tour;
-    $('embed').src = `https://lichess.org/embed/broadcast/${t.slug}/${row.r.slug}/${row.r.id}${gameId ? `/${gameId}` : ''}`;
+    const path = `broadcast/${t.slug}/${row.r.slug}/${row.r.id}${gameId ? `/${gameId}` : ''}`;
+    const my = ++seq;
+    // se ni jam komentis la partion — nia tabulo kun komentoj; alie (ankaŭ dum la partio) — Lichess
+    if (IS_DEFAULT && row.num && KOM && KOM.has(row.num) && window.Vidilo) {
+      fetch(`/partioj/${row.num}/datumoj.json`).then((r) => (r.ok ? r.json() : Promise.reject(r.status))).then((D) => {
+        if (my !== seq) return;
+        if (unmount) unmount();
+        $('embed').src = 'about:blank';
+        $('embed-box').hidden = true; $('note-li').hidden = true;
+        $('kom').hidden = false; $('note-kom').hidden = false;
+        $('kom-link').href = `/partioj/${row.num}/`;
+        $('li-link').href = `https://lichess.org/${path}`;
+        unmount = window.Vidilo(D, { hash: false });
+      }).catch(() => { if (my === seq) showLichess(path); });
+    } else {
+      showLichess(path);
+    }
     $('board-title').textContent = row.num ? `Tabulo · ${row.num}-a partio` : 'Tabulo · tajbreko';
     markSelected();
     if (fromUser) history.replaceState(null, '', `${location.search}#${row.num ? `p${row.num}` : row.r.id}`);
+  }
+
+  function showLichess(path) {
+    if (unmount) { unmount(); unmount = null; }
+    $('kom').hidden = true; $('note-kom').hidden = true;
+    $('embed-box').hidden = false; $('note-li').hidden = false;
+    const src = `https://lichess.org/embed/${path}`;
+    if ($('embed').src !== src) $('embed').src = src;
   }
 
   function autoRow(m) {

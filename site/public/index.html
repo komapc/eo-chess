@@ -21,8 +21,9 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Matĉo por la mondĉampioneco 2026: Gukesh – Sindarov. Ŝaktabulo kaj la vortoj Poentaro, Kalendaro, Rekta tabulo, Glosaro.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="style.css?v=20261126a">
-<script defer src="app.js?v=20261125c"></script>
+<link rel="stylesheet" href="style.css?v=20261129a">
+<script defer src="/partioj/vidilo.js?v=20261129a"></script>
+<script defer src="app.js?v=20261129a"></script>
 <script defer src="https://geo.lipu.dev/consent.js" data-ga="G-5YPG95DL5B" data-accent="var(--accent)"></script>
 </head>
 <body>
@@ -59,8 +60,28 @@
 <div class="grid pre" id="grid">
   <section class="board" id="board" aria-labelledby="board-title" hidden>
     <h2 id="board-title">Tabulo</h2>
-    <div class="embed"><iframe id="embed" title="Ŝaktabulo de Lichess" allowtransparency="true"></iframe></div>
-    <p class="note">Tabulo kaj analizilo de <a href="https://lichess.org/broadcast/fide-world-chess-championship-2026/qfkdt8mn">lichess.org</a>; ĝia interfaco estas angla.</p>
+    <div class="embed" id="embed-box"><iframe id="embed" title="Ŝaktabulo de Lichess" allowtransparency="true"></iframe></div>
+    <p class="note" id="note-li">Tabulo kaj analizilo de <a href="https://lichess.org/broadcast/fide-world-chess-championship-2026/qfkdt8mn">lichess.org</a>; ĝia interfaco estas angla.</p>
+    <div class="vidilo hejme" id="kom" role="region" aria-label="Komentita partio" hidden>
+      <div class="v-tabulo" id="vt">
+        <p class="v-ludanto" id="pb"><span id="nb"></span> <span class="hor" id="hb">–</span></p>
+        <svg id="tabulo" class="tabulo" viewBox="0 0 360 360" role="img" aria-label="Ŝaktabulo"></svg>
+        <p class="v-ludanto" id="pw"><span id="nw"></span> <span class="hor" id="hw">–</span></p>
+        <div class="v-btn" role="group" aria-label="Movoj">
+          <button type="button" id="b-komenco" title="Al la komenco" aria-label="Al la komenco">⏮</button>
+          <button type="button" id="b-antaua" title="Antaŭa movo (←)" aria-label="Antaŭa movo">◀</button>
+          <button type="button" id="b-sekva" title="Sekva movo (→)" aria-label="Sekva movo">▶</button>
+          <button type="button" id="b-fino" title="Al la fino" aria-label="Al la fino">⏭</button>
+          <button type="button" id="b-turni" title="Turni la tabulon" aria-label="Turni la tabulon">⇅</button>
+        </div>
+        <div class="v-stato">
+          <p><b id="nuna">Komenca pozicio</b> <span class="muted" id="pensis"></span></p>
+          <p class="km-nuna" id="komento" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="v-movoj" id="movoj"></div>
+    </div>
+    <p class="note" id="note-kom" hidden>Komentoj esperante. <a id="kom-link" href="/partioj/">Plena paĝo de la partio</a> (fontoj, PGN) · <a id="li-link" href="https://lichess.org/broadcast/fide-world-chess-championship-2026/qfkdt8mn">la partio ĉe lichess.org</a></p>
   </section>
 
   <section class="games" aria-labelledby="games-title">
