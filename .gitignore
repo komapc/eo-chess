@@ -14,5 +14,6 @@ videos/**/.kasxmemoro/
 .venv*/
 __pycache__/
 site/.wrangler/
+site-tp/.wrangler/
 node_modules/
 .claude/
