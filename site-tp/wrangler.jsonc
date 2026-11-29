@@ -1,12 +1,18 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "chess-tp",
+  "main": "src/index.js",
   "compatibility_date": "2026-11-01",
   "workers_dev": false,
   "routes": [
+    { "pattern": "tp.chess.lipu.dev", "custom_domain": true },
+    // старый адрес: src/index.js отвечает 301 на tp.chess.lipu.dev
     { "pattern": "tp-chess.lipu.dev", "custom_domain": true }
   ],
   "assets": {
-    "directory": "./public"
+    "directory": "./public",
+    "binding": "ASSETS",
+    // воркер видит каждый запрос, иначе статика старого адреса отдавалась бы без редиректа
+    "run_worker_first": true
   }
 }

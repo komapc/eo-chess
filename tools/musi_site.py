@@ -1,4 +1,4 @@
-"""tp-chess.lipu.dev: musi kepeken toki pona (site-tp/public/musi/).
+"""tp.chess.lipu.dev: musi kepeken toki pona (site-tp/public/musi/).
 
 Запуск (из корня проекта, после tools/analizo.py и правки videos/*/tp.txt):
     .venv/bin/python -I tools/musi_site.py
@@ -25,7 +25,7 @@ import partioj_site as P  # noqa: E402
 
 ROOT = P.ROOT
 PUBLIC = ROOT / "site-tp" / "public"
-BASE = "https://tp-chess.lipu.dev"
+BASE = "https://tp.chess.lipu.dev"
 NAMES = {"Sindarov, Javokhir": "jan Sintalo", "Gukesh D": "jan Kukesi"}
 TAG = re.compile(r"\[%[^\]]*\]")
 VIDILO_TP = [("'Komenca pozicio'", "'open musi'"),
@@ -98,7 +98,10 @@ def head(title, desc, url):
 <meta property="og:url" content="{url}">
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(desc)}">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="{BASE}/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/style.css?v=20261129d">
 <script defer src="/wiki.js?v=20261129a"></script>
 <script defer src="https://geo.lipu.dev/consent.js" data-ga="G-FJK1YTK2XB" data-accent="var(--accent)" data-msg="lipu ni li kepeken ilo Google Analytics (kuki) la, mi sona e nanpa pi jan lukin."></script>
@@ -108,7 +111,8 @@ def head(title, desc, url):
 '''
 
 
-NAV = '<nav class="nav" aria-label="lipu"><a href="/">utala</a><a href="/musi/"{cur}>musi</a></nav>'
+NAV = ('<nav class="nav" aria-label="lipu"><a href="/">utala</a><a href="/musi/"{cur}>musi</a>'
+       '<a href="https://eo.chess.lipu.dev/" hreflang="eo" lang="eo">esperante</a></nav>')
 FOOT = '''
 <footer>
   <p>lipu ni li lipu lawa ala. lipu ni li lon <a href="https://lipu.dev/">lipu.dev</a>.</p>
@@ -211,7 +215,7 @@ def main():
         with open(src, encoding="utf-8") as f:
             game = chess.pgn.read_game(f)
         apply_tp(game, tp)
-        game.headers["Annotator"] = "musi pi jan lawa moli (tp-chess.lipu.dev)"
+        game.headers["Annotator"] = "musi pi jan lawa moli (tp.chess.lipu.dev)"
         game.headers["Site"] = "Cologny, ma tomo Sene, ma Suwasi"
         d = PUBLIC / "musi" / str(n)
         d.mkdir(parents=True, exist_ok=True)

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tp-chess.lipu.dev/sitemap.xml
+Sitemap: https://tp.chess.lipu.dev/sitemap.xml
