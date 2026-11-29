@@ -1,12 +1,12 @@
 # toki pona tawa musi nanpa 4 — tools/musi_site.py
 0 | musi nanpa 4. jan Kukesi li walo. jan Sintalo li pimeja.
 2... Nf6 | open «Petrov».
-5. Be2 | tawa ni li lili mute. jan Kukesi li wile weka tan sona pi jan Sintalo.
+5. Be2 | tawa ni li lili mute. ken la jan Kukesi li wile weka tan sona pi jan Sintalo.
 5... Nc6 | jan Sintalo li toki insa lon tenpo suli: 18 min. musi li sin.
 9. Qb1 | jan Kukesi li sona e ni tan tomo: ona li tawa lon 7 s.
 9... O-O | ni la, li ike: jan walo li kama jo e pona.
 11. a4 | jan Kukesi li toki insa lon tenpo suli: 25 min.
 18... Bf5 | pona! jan Kukesi kin li toki e ni.
-23... Bxc2 | moku! ilo nanpa la, tawa ni li pona nanpa wan.
+23... Bxc2 | moku! ilo nanpa la, tawa ni li pona.
 24. Bxd5+ | moku. jan Kukesi li jo e tenpo lili: 12 min tawa tawa 16.
 34. Qc8+ | supa sama, tenpo 3. pini sama nanpa 4. 2 : 2.
