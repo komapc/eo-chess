@@ -1,0 +1,14 @@
+# toki pona tawa musi nanpa 1 — tools/musi_site.py. «tawa | toki». sona li tan analizo.pgn (toki Epelanto).
+0 | musi nanpa 1. jan Sintalo li walo. jan Kukesi li pimeja.
+3... Nf6 | open «Berlin». nasin ni li awen.
+8... Kxd8 | ijo wawa tu li weka lon tawa nanpa 8.
+13. Ne4 | tawa ni li lili mute. jan Sintalo li sona e ona tan tomo.
+13... Bd7 | tawa sin!
+17... Bb4 | jan Kukesi li toki insa lon tenpo suli: 36 min.
+18... h6 | pona! jan Kukesi li awen e leko g5.
+22. Ne1 | jan walo li pana e ijo lili e5 tawa utala.
+24... g6 | pona! ni li nasin awen.
+27. Nxf5+ | moku! 27... Bxf5 la, li ike: 28. Bg5+.
+27... Kf6 | pona mute! ijo lawa li awen lon f6.
+36... Kg8 | supa sama li kama lon tenpo nanpa 3.
+38... Kg8 | pini sama. ½ : ½.

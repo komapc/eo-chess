@@ -205,7 +205,15 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
 .video-kadro { aspect-ratio: 16 / 9; width: 100%; max-width: 960px; }
 .video-kadro iframe { width: 100%; height: 100%; border: 0; border-radius: 8px; }
 
-/* telefono: la tabelo ne estu pli larĝa ol la ekrano */
+/* Hejmpaĝo: komentita partio anstataŭ la tabulo de Lichess (app.js + partioj/vidilo.js) */
+.vidilo.hejme { grid-template-columns: minmax(0, 4fr) minmax(0, 3fr); gap: 12px; margin: 0 0 8px; }
+.vidilo.hejme .v-tabulo { position: static; }
+.vidilo.hejme .v-movoj { max-height: 640px; }
+@media (max-width: 760px) {
+  .vidilo.hejme { grid-template-columns: 1fr; }
+  .vidilo.hejme .v-movoj { max-height: 50vh; }
+}
+/* telefono: «komentoj →» kaj «▶ video» sub la rezulto, por ke la tabelo ne estu pli larĝa ol la ekrano */
 @media (max-width: 560px) { .games td:nth-child(5) { white-space: normal; } }
 
 /* Tabulo: ŝildo antaŭ la komenco de la partio (Lichess ankoraŭ ne montras ĝin: 403) */
