@@ -13,7 +13,7 @@
   // Per FIDE-identigilo, ne per nomo: la fontoj skribas la nomojn malsame.
   const KNOWN = {
     '46616543': { short: 'jan Kukesi', match: 'gukesh', land: 'ma Palata' },
-    '14205483': { short: 'jan Sintalo', match: 'sindarov', land: 'ma Usupekisan' },
+    '14205483': { short: 'jan Sintalo', match: 'sindarov', land: 'ma Opeki' },
     '8603677': { short: 'jan Tin', match: 'ding', land: 'ma Sonko' },
   };
   const DEFAULT_ORDER = ['46616543', '14205483'];
@@ -48,7 +48,7 @@
   function whenText(ms) {
     const local = parts(ms), gva = parts(ms, GENEVA);
     let s = `${shortDate(local)} ${local.hm}`;
-    if (local.hm !== gva.hm || dayNo(local) !== dayNo(gva)) s += ` pi ma sina (lon ma tomo Senewa: ${gva.hm})`;
+    if (local.hm !== gva.hm || dayNo(local) !== dayNo(gva)) s += ` pi ma sina (lon ma tomo Sene: ${gva.hm})`;
     return s;
   }
 
@@ -285,7 +285,7 @@
     const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
     $('tz-note').textContent = (pre ? '' : 'nimi nanpa wan li jan walo. ') + 'tenpo li tenpo pi ma sina'
       + (tz ? ` (${tz})` : '') + '.'
-      + (gvaTimes.size === 1 ? ` lon ma tomo Senewa la, musi ale li open lon ${[...gvaTimes][0]}.` : '');
+      + (gvaTimes.size === 1 ? ` lon ma tomo Sene la, musi ale li open lon ${[...gvaTimes][0]}.` : '');
     markSelected();
   }
 
