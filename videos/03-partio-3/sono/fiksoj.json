@@ -1,0 +1,27 @@
+{
+ "_noto": "3.9 (antaŭe 3.10, ĝis la preterpasa peco estis forigita): «Sed ĉi tie estis kaptilo» — el k35 (k33 misparolita, k34 «kapcilo»); edl_auto ne trovis ĝin.",
+ "pecoj": {
+  "3.9": [
+   [
+    35,
+    1.5,
+    4.6
+   ],
+   [
+    36,
+    1.58,
+    15.93
+   ],
+   [
+    37,
+    2.2,
+    6.97
+   ],
+   [
+    38,
+    2.1,
+    7.6
+   ]
+  ]
+ }
+}

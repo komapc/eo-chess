@@ -291,3 +291,5 @@ Ding Liren — Stefan64, CC BY-SA 3.0: https://commons.wikimedia.org/wiki/File:D
 #Esperanto #शतरंज #Gukesh #Sindarov
 ```
 <!-- /tradukoj -->
+
+Miniaturo (29.11.2026): `bildoj/miniaturo.png`, alŝutita en Studio (antaŭe aŭtomata kadro).

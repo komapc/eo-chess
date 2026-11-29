@@ -1,0 +1,37 @@
+0:00.60	0.1
+0:07.44	0.2
+0:29.04	0.3
+0:45.46	1.1
+1:05.51	1.2
+1:25.60	1.3
+1:51.32	1.4
+2:15.69	1.5
+2:30.87	2.1
+3:05.36	2.2
+3:16.65	2.3
+3:30.84	2.4
+3:39.90	3.1
+3:59.32	3.2
+4:17.63	3.3
+4:48.13	3.4
+5:09.70	3.5
+5:24.35	3.6
+5:37.78	3.7
+5:45.17	3.8
+5:51.92	3.9
+6:22.00	3.10
+6:36.69	3.11
+6:58.34	3.12
+7:14.27	4.1
+1:38.13	1.3 (gluo inter du prenoj)
+2:50.41	2.1 (gluo inter du prenoj)
+3:46.23	3.1 (gluo inter du prenoj)
+4:27.20	3.3 (gluo inter du prenoj)
+4:54.46	3.4 (gluo inter du prenoj)
+5:07.17	3.4 (gluo inter du prenoj)
+5:55.81	3.9 (gluo inter du prenoj)
+6:09.85	3.9 (gluo inter du prenoj)
+6:15.41	3.9 (gluo inter du prenoj)
+6:52.11	3.11 (gluo inter du prenoj)
+7:04.47	3.12 (gluo inter du prenoj)
+7:20.96	4.1 (gluo inter du prenoj)

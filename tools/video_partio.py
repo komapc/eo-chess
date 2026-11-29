@@ -31,10 +31,12 @@ import chess.svg
 from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from cards_00 import ACCENT, ACCENT2, BG, MUTED, PANEL, TEXT, W, canvas, font, header  # noqa: E402
+from cards_00 import ACCENT, ACCENT2, BG, MUTED, PANEL, TEXT, W, canvas, font, header, wrap  # noqa: E402
 from partioj_site import nodes_of  # noqa: E402
 
 L = "a-zĉĝĥĵŝŭ"
+MAXPASS = 8                                # больше полуходов по пути — прыжок к позиции за MAXPASS до цели
+STEP = 0.5                                 # ровный темп непроизнесённых ходов, с
 FILES = dict(zip("abcdefgh", ["a", "bo", "co", "do", "e", "fo", "go", "ho"]))
 RANKS = dict(zip("12345678", ["unu", "du", "tri", "kvar", "kvin", "ses", "sep", "ok"]))
 PIECEW = {"reĝo", "damo", "turo", "kuriero", "ĉevalo", "peono", "prenas", "prenis", "ŝako"}
@@ -63,7 +65,7 @@ def eval_txt(e):
         return ""
     if e["mate"] is not None:
         return f"M{abs(e['mate'])}"
-    return f"{e['cp'] / 100:+.1f}".replace("-", "−")
+    return f"{round(e['cp'] / 100, 1) + 0.0:+.1f}"     # без −0.0; знака «−» (U+2212) нет в шрифте
 
 
 def white_share(e):
@@ -92,6 +94,7 @@ class Video:
         self.wav = d / wav
         (d / "video" / "kadroj").mkdir(parents=True, exist_ok=True)
         self.clk = self._clocks()
+        self.skips = {}
         self.src = hashlib.sha1(Path(__file__).read_bytes()).hexdigest()[:8]   # правка дизайна → новые кадры
 
     def _clocks(self):
@@ -143,6 +146,11 @@ class Video:
         common = next(a for a in anc_w if a in anc_cur)
         steps = [("jump", common)] if common != cur else []
         down = list(reversed(anc_w[:anc_w.index(common)]))
+        if len(down) > MAXPASS + 4:            # далеко вперёд (не ради 1–4 полуходов): прыжок, потом последние MAXPASS ходов в ровном темпе
+            j = down[-MAXPASS - 1]
+            self.skips[j] = len(down) - MAXPASS
+            steps.append(("jump", j))
+            down = down[-MAXPASS:]
         return steps + [("move", i) for i in down]
 
     # ---------- текст и время ----------
@@ -318,13 +326,23 @@ class Video:
                 if not steps or tl[0] > ts + 0.05:
                     ev.append({"t": ts, "k": "tabulo", "n": start_node, "s": []})
                 for (kind, i), t in zip(steps, tl):
-                    ev.append({"t": t, "k": "tabulo", "n": i, "s": []})
+                    sk = {"skip": self.skips[i]} if kind == "jump" and i in self.skips else {}
+                    ev.append({"t": t, "k": "tabulo", "n": i, "s": [], **sk})
+                m = re.search(r"ĉe\s*„([^“”\"]+)", cue)   # «kampoj: d2 d1 ĉe „du kampojn“» — поля подсвечиваются на этом слове
+                if m and fills:
+                    q = norm(m.group(1)).split()
+                    hit = next((i for i in range(a, z + 1) if ws[i:i + len(q)] == q), None)
+                    if hit is None:
+                        print(f"  ⚠ {pid}: «{m.group(1)}» ne troviĝis — la kampoj ĉe la fino de la indiko")
+                    else:
+                        ev.append({"t": self.T[hit], "k": "marko", "sq": fills})
+                        fills = []
                 ev[-1] = dict(ev[-1], s=arrows, f=fills, c=caption)
             for k in range(a, z + 1):                          # названные поля, вертикали, «atakas la turon»
                 if k in used:
                     continue
                 w, nx = ws[k], ws[k + 1] if k < z else ""
-                if w in SQW[0] and k > a and ws[k - 1].startswith("vertikal"):
+                if w in SQW[0] and (k > a and ws[k - 1].startswith("vertikal") or nx.startswith("vertikal")):   # «vertikalo co» и «co-vertikalo»
                     ev.append({"t": self.T[k], "k": "marko", "sq": [SQW[0][w] + r for r in "12345678"]})
                 elif w in SQW[0] and nx in SQW[1]:
                     ev.append({"t": self.T[k], "k": "marko", "sq": [SQW[0][w] + SQW[1][nx]]})
@@ -353,12 +371,12 @@ class Video:
             lo = out[i - 1] if i else ts
             if j < n:
                 hi = out[j]
-                step = min(0.9, (hi - lo) / (j - i + 1))
+                step = min(STEP, (hi - lo) / (j - i + 1))
                 for q in range(i, j):
                     out[q] = hi - step * (j - q)
             else:
-                step = 0.9
-                start = max(lo + 0.7, te - step * (j - i))
+                step = STEP
+                start = lo + (1.0 if i and times[i - 1][0] == "j" else 0.7)
                 for q in range(i, j):
                     out[q] = start + step * (q - i)
             i = j
@@ -422,9 +440,19 @@ class Video:
             d.text((rx, 440), label, font=font(96, True), fill=TEXT if main else ACCENT2)
         if txt:
             d.text((rx, 580), f"Stockfish: {txt}", font=font(40), fill=MUTED)
-        if e.get("c"):
-            d.rounded_rectangle([rx - 10, 660, W - 70, 760], radius=14, fill=PANEL)
-            d.text((rx + 14, 684), e["c"], font=font(40), fill=ACCENT)
+        if e.get("skip"):                     # после прыжка: сколько ходов пропущено
+            n = (e["skip"] + 1) // 2
+            d.text((rx, 370), f"… {n} {'movo' if n == 1 else 'movoj'} poste", font=font(40), fill=ACCENT2)
+        if e.get("c"):                       # подпись: перенос строк по ширине плашки; знаков ≈ и − нет в шрифте
+            cap = e["c"].replace("≈", "~").replace("−", "-")
+            for size in (40, 34, 30):
+                lines = wrap(d, cap, font(size), W - 70 - rx - 28)
+                if len(lines) <= 3:
+                    break
+            lh = size + 12
+            d.rounded_rectangle([rx - 10, 660, W - 70, 660 + 48 + lh * len(lines)], radius=14, fill=PANEL)
+            for j, ln in enumerate(lines):
+                d.text((rx + 14, 684 + j * lh), ln, font=font(size), fill=ACCENT)
         img.save(p)
         return p
 
