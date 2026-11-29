@@ -366,3 +366,5 @@ Tower Bridge — Colin, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:To
 #Esperanto #शतरंज #Gukesh #Sindarov
 ```
 <!-- /tradukoj -->
+
+Miniaturo (29.11.2026): `bildoj/miniaturo.png` (`tools/miniaturoj.py`), alŝutita en Studio.

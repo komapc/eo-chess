@@ -1,0 +1,83 @@
+"""Превью (миниатюры) 1280×720 для роликов о партиях — без результата партии.
+
+Запуск:  .venv/bin/python -I tools/miniaturoj.py        → videos/0N-partio-N/bildoj/miniaturo.png
+Фото — videos/03-partio-3/bildoj/fotoj (авторы и лицензии — fotoj.json; они указаны в описаниях роликов 1–3).
+"""
+import sys
+from pathlib import Path
+
+import chess.pgn
+from PIL import Image, ImageDraw
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from cards_00 import ACCENT, ACCENT2, BG, TEXT, board_png, canvas, font  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+RED = (214, 64, 52)
+
+# n: (белые, чёрные, зацепка, полуход позиции на доске, значок на доске)
+VIDEOS = {
+    1: ("sindarov", "gukesh", "BERLINA MURO", 16, None),        # после 8…Kxd8
+    2: ("gukesh", "sindarov", "LONDONA SISTEMO", 5, None),      # после 3.Bf4
+    3: ("sindarov", "gukesh", "8 SEKUNDOJ!", 77, "0:08"),       # после 39-го хода белых
+}
+
+
+def photo(img, path, x, y, w, h, top=0.12):
+    ph = Image.open(path).convert("RGB")
+    s = max(w / ph.width, h / ph.height)
+    ph = ph.resize((round(ph.width * s), round(ph.height * s)), Image.LANCZOS)
+    cx, cy = (ph.width - w) // 2, round((ph.height - h) * top)
+    ph = ph.crop((cx, cy, cx + w, cy + h))
+    mask = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, w - 1, h - 1], radius=18, fill=255)
+    img.paste(ph, (x, y), mask)
+
+
+def fit(d, text, size, max_w):
+    while d.textlength(text, font=font(size, True)) > max_w:
+        size -= 2
+    return font(size, True)
+
+
+def thumb(n):
+    white, black, hook, ply, badge = VIDEOS[n]
+    vdir = ROOT / f"videos/0{n}-partio-{n}"
+    g = chess.pgn.read_game(open(vdir / f"partio-{n}.pgn", encoding="utf-8"))
+    b = g.board()
+    moves = list(g.mainline_moves())[:ply]
+    for m in moves:
+        b.push(m)
+
+    img, d = canvas((1280, 720))
+    d.rectangle([0, 0, 1280, 10], fill=ACCENT)
+    bp = board_png(b, 600, lastmove=moves[-1])
+    img.paste(bp, (650, 70), bp)
+    if badge:
+        bx, by = 650 + 600 - 250, 70 + 6
+        d.rounded_rectangle([bx, by, bx + 220, by + 76], radius=16, fill=RED, outline=TEXT, width=4)
+        f = font(62, True)
+        d.text((bx + 110, by + 38), badge, font=f, fill=TEXT, anchor="mm")
+
+    d.text((40, 28), "ŜAKA MONDĈAMPIONECO 2026", font=font(32, True), fill=ACCENT)
+    for i, key in enumerate((white, black)):
+        x = 40 + i * 295
+        photo(img, ROOT / "videos/03-partio-3/bildoj/fotoj" / f"{key}.jpg", x, 82, 275, 320)
+        dot = TEXT if i == 0 else (0, 0, 0)
+        d.ellipse([x, 422, x + 30, 452], fill=dot, outline=TEXT, width=3)
+        d.text((x + 42, 437), key.upper(), font=fit(d, key.upper(), 40, 230), fill=TEXT, anchor="lm")
+
+    d.text((36, 470), f"PARTIO {n}", font=font(118, True), fill=TEXT, stroke_width=3, stroke_fill=BG)
+    f = fit(d, hook, 60, 560)
+    w = d.textlength(hook, font=f)
+    d.rounded_rectangle([40, 615, 40 + w + 52, 700], radius=16, fill=ACCENT2)
+    d.text((66, 657), hook, font=f, fill=BG, anchor="lm")
+
+    out = vdir / "bildoj/miniaturo.png"
+    img.save(out)
+    print(out, f"{out.stat().st_size // 1024} KB")
+
+
+if __name__ == "__main__":
+    for n in VIDEOS:
+        thumb(n)

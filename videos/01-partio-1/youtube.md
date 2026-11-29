@@ -24,7 +24,10 @@ La komentita partio (atentu: kun la rezulto): https://eo.chess.lipu.dev/partioj/
 
 Fontoj: chess.com (raporto kaj komentoj de GM Dejan Bojkov), fide.com (raporto kaj gazetara konferenco), espn.com (precizeco laŭ Chess.com), Lichess (partio kun horloĝoj; majstra datumbazo, 25.11.2026), Vikipedio (Berlin Defence; mondĉampionecoj 2000, 2013, 2014). Taksoj: Stockfish.
 
-Foto (Kasparov kaj Kramnik, 2001): Owen Williams, The Kasparov Agency, CC BY-SA 3.0: https://commons.wikimedia.org/wiki/File:Kasparov-11.jpg
+Fotoj (Wikimedia Commons):
+Kasparov kaj Kramnik, 2001 — Owen Williams, The Kasparov Agency, CC BY-SA 3.0: https://commons.wikimedia.org/wiki/File:Kasparov-11.jpg
+Gukesh — Frans Peeters, CC BY-SA 2.0: https://commons.wikimedia.org/wiki/File:Gukesh_in_2025_(cropped).jpg
+Sindarov — TheBoburshokh, CC BY 4.0: https://commons.wikimedia.org/wiki/File:Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_(2).jpg
 
 #ŝako #Esperanto #mondĉampioneco #Gukesh #Sindarov
 
@@ -236,3 +239,5 @@ Photo (Kasparov and Kramnik, 2001): Owen Williams, The Kasparov Agency, CC BY-SA
 #Esperanto #शतरंज #Gukesh #Sindarov
 ```
 <!-- /tradukoj -->
+
+Miniaturo (29.11.2026): `bildoj/miniaturo.png` (`tools/miniaturoj.py`), alŝutita en Studio.

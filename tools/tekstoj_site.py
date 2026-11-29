@@ -114,6 +114,27 @@ VIDEOS = [
                               "10 movoj.",
         },
     },
+    {
+        "id": "v3",
+        "dir": "videos/03-partio-3",
+        "title": "Partio 3: Sindarov – Gukesh",
+        "youtube": "https://www.youtube.com/watch?v=6N_9BGvNRbo",
+        "sources": "Chess.com, ChessBase, ChessBase India, FIDE, Lichess, Stockfish",
+        "alt": {
+            "01-ludantoj": "Partio 3. Blanke: Sindarov, Uzbekio, defianto, Elo 2782. Nigre: Gukesh, Barato, "
+                           "mondĉampiono, Elo 2710. Cologny (Ĝenevo), la tria el 14 partioj, poentaro 1 : 1.",
+            "02-ljubojevic-spaskij": "Ljubojević – Spaskij, 1988: la sama partio ĝis 13… Qb8. 1988: 14. Be3; "
+                                     "2026: 14. a3 — nova movo. Lichess (majstraj partioj): post 13… Qb8 "
+                                     "ekzistis nur ĉi tiu partio.",
+            "03-gazetara": "En la gazetara konferenco. Sindarov: „Mi ĝojas, ke mi tre bone defendis min.“ "
+                           "Gukeŝ: „Oni multe pensas kaj multe provas esti pli ruza ol la alia.“",
+            "04-partioj-1-2": "Ĝis nun: du remisoj. Partio 1, 24.11.2026, Sindarov – Gukesh, la berlina defendo, "
+                              "38 movoj, ½ – ½. Partio 2, 25.11.2026, Gukesh – Sindarov, la Londona sistemo, "
+                              "20 movoj, ½ – ½. Poentaro: 1 : 1.",
+            "05-partio-1-kaj-3": "La sama malfermo — alia movo: en la partio 1 nigro ludis 5… Nd6, "
+                                 "en la partio 3 — 5… Be7.",
+        },
+    },
 ]
 
 NAV = ('<nav class="nav" aria-label="Paĝoj"><a href="/">Matĉo</a><a href="/partioj/">Partioj</a>'

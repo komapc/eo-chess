@@ -14,7 +14,11 @@
 
 Saluton, karaj ŝakemaj esperantistoj, kaj bonvenon al la kanalo Ŝakludo!
 
+[EKRANO: bildoj/04-partioj-1-2.png]
+
 Ĝis nun en la matĉo por la mondĉampioneco estis du partioj, kaj ambaŭ finiĝis per remiso: la unua — en la berlina defendo, post tridek ok movoj, la dua — en la Londona sistemo, post nur dudek movoj. Do la poentaro estas unu kontraŭ unu.
+
+[EKRANO: bildoj/01-ludantoj.png]
 
 En la tria partio blanke ludis la defianto, Javokhir Sindarov el Uzbekio, kaj nigre — la mondĉampiono, Gukeŝ el Barato. Kaj ĉi-foje la partio estis multe pli vigla.
 
@@ -27,11 +31,11 @@ En la tria partio blanke ludis la defianto, Javokhir Sindarov el Uzbekio, kaj ni
 
 Sindarov denove komencis per peono e kvar, kaj Gukeŝ denove elektis la berlinan defendon. Post la aroko de blanko la nigra ĉevalo prenis la peonon sur e kvar, kaj blanko ludis do kvar — ĝuste kiel en la unua partio.
 
-[EKRANO: tabulo #10 — 5… Be7; surskribo: „1-a partio: 5… Nd6“]
+[EKRANO: bildoj/05-partio-1-kaj-3.png]
 
 En la unua partio Gukeŝ ĉi tie ludis ĉevalon al do ses. Nun li elektis alian movon: kuriero e sep. Sindarov poste konfesis, ke lia teamo kontrolis ĉi tiun movon, sed ne tre profunde — kaj ke li estis surprizita.
 
-[EKRANO: tabulo #13 → #14 → #16 — 7. Bxc6 bxc6, 8… Nf5; surskribo: „8… Nb7 ≈ 90 % de la partioj (ChessBase)“]
+[EKRANO: tabulo #13 → #14 → #16 — 7. Bxc6 bxc6, 8… Nf5; surskribo: „8… Nb7: ĉ. 90 % de la partioj“ (ChessBase)]
 
 Blanko prenis la ĉevalon sur co ses, kaj nigro reprenis per la peono — do nun nigro havas du peonojn sur la co-vertikalo. Poste la nigra ĉevalo iris al fo kvin. Tio estas malofta movo: en ĉirkaŭ naŭdek procentoj de la partioj nigro ĉi tie ludas ĉevalon al bo sep.
 
@@ -66,7 +70,7 @@ Ankaŭ Gukeŝ pensis longe en la mezludo, sed li diris, ke li ĉiam havis sufiĉ
 ---
 
 ## 3. La partio  (~2:30)
-*RU: 15…Qc4 + размен ферзей («некрасивая структура» — Гукеш); 21…Kd7 (Полгар); 22.Nc5+ → разноцветные слоны; 29.f4 — Гукеш пропустил, думал 16 мин; Синдаров: f4 был не нужен, лучше 29.h3; проходная d3; 42…f5+ 43.exf6 — взятие на проходе; 47…Rxe1 48.f5+ → слоновый эндшпиль, у чёрных лишняя пешка; ловушка 49.f7??; ничья на 60-м ходу. Здесь впервые — результат.*
+*RU: 15…Qc4 + размен ферзей («некрасивая структура» — Гукеш); 21…Kd7 (Полгар); 22.Nc5+ → разноцветные слоны; 29.f4 — Гукеш пропустил, думал 16 мин; Синдаров: f4 был не нужен, лучше 29.h3; проходная d3; 47…Rxe1 48.f5+ → слоновый эндшпиль, у чёрных лишняя пешка; ловушка 49.f7??; ничья на 60-м ходу. Здесь впервые — результат.*
 
 ### 3.1 Ŝanĝo de damoj
 
@@ -96,7 +100,7 @@ Interese: post la partio Sindarov diris, ke fo kvar ne estis necesa, kaj ke ho t
 
 ### 3.4 La libera peono
 
-[EKRANO: tabulo #66 → #68 → #72 — 33… c5, 34. Bxc5 d4, 36… d3]
+[EKRANO: tabulo #66 → #68 → #72 — 33… c5, 34. Bxc5 d4, 36… d3; kampoj: d2 d1 ĉe „du kampojn“]
 
 Nigro oferis la peonon sur co kvin, kaj la alia nigra peono kuris antaŭen: do kvar, do tri. Nun nigro havis liberan peonon, nur du kampojn for de la lasta vico.
 
@@ -104,23 +108,17 @@ Nigro oferis la peonon sur co kvin, kaj la alia nigra peono kuris antaŭen: do k
 
 Unu paro da turoj ŝanĝiĝis, kaj la nigra kuriero prenis la peonon sur bo kvin.
 
-### 3.5 Preterpase  ✂
-
-[EKRANO: tabulo #84 → #85 — 42… f5+ 43. exf6; sagoj: e5f6]
-
-✂ Kaj jen bela detalo: nigro ludis peonon fo kvin kun ŝako, kaj la blanka peono prenis ĝin preterpase — de e kvin al fo ses.
-
-### 3.6 La fino
+### 3.5 La fino
 
 [EKRANO: tabulo #94 → #96 — 47… Rxe1 48. f5+ Kxf5]
 
 Nigro prenis la lastan blankan turon, kaj blanko ŝakis per la peono.
 
-[EKRANO: tabulo #96 — sago f6f7 (ruĝa); surskribo: „49. f7?? Re3+ 50. Kh2 Re8 −+ (Chess.com; Lichess: −10)“]
+[EKRANO: tabulo #96 — sago f6f7 (ruĝa); surskribo: „49. f7?? Re3+ 50. Kh2 Re8 -+“ (Chess.com; Lichess: -10)]
 
 Sed ĉi tie estis kaptilo. Se blanko ne reprenus la turon kaj irus antaŭen per peono fo sep, nigro ŝakus per la turo kaj poste haltigus la peonon — kaj venkus. Sindarov poste konfesis, ke li preskaŭ ludis ĝuste tion: „Mi pensis, ke estas tute remiso, kaj mi simple malstreĉiĝis!“
 
-[EKRANO: tabulo #97 → #98 — 49. Bxe1 Kxf6]
+[EKRANO: tabulo #97 → #98 — 49. Bxe1 Kxf6; kampoj: d3 c5 h5 a3 h3 ĉe „tri peonojn“]
 
 Sed Sindarov reprenis la turon, kaj restis finludo kun malsamkoloraj kurieroj. Nigro havas tri peonojn kontraŭ du, sed la blanka kuriero kaj la blanka reĝo facile haltigas ilin.
 
@@ -130,16 +128,16 @@ Post tio la reĝoj kaj la kurieroj nur promenis tien kaj reen, kaj post la sesde
 
 [EKRANO: bildoj/03-gazetara.png]
 
-Sindarov diris, ke li ĝojas, ĉar li tre bone defendis sin. Kaj Gukeŝ priskribis la partion tiel: oni multe pensas kaj multe provas superruzi la alian.
+Sindarov diris, ke li ĝojas, ĉar li tre bone defendis sin. Kaj Gukeŝ priskribis la partion tiel: oni multe pensas kaj multe provas esti pli ruza ol la alia.
 
 ---
 
 ## 4. La venonta partio  (~0:20)
-*RU: 4-я партия в субботу 28.11, Гукеш белыми (⚠ без «morgaŭ» — дата публикации неясна); вопрос зрителям; сайт.*
+*RU: 4-я партия (28.11), Гукеш белыми — без даты, т. к. ролик выходит в день партии; вопрос зрителям; сайт.*
 
 [EKRANO: retejo eo.chess.lipu.dev/partioj/ aŭ fina ekrano de YouTube]
 
-La kvara partio estos sabate, la dudek okan de novembro, kaj blanke ludos Gukeŝ. Kion vi pensas — ĉu iu fine venkos? Skribu en la komentoj — prefere en Esperanto! Abonu la kanalon, kaj ĝis la venonta partio — kaj bonan ŝakludon!
+En la kvara partio blanke ludas Gukeŝ — pri ĝi en la venonta video. Kion vi pensas — ĉu iu fine venkos? Skribu en la komentoj — prefere en Esperanto! Abonu la kanalon, kaj ĝis la venonta partio — kaj bonan ŝakludon!
 
 ---
 
