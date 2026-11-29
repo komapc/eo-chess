@@ -137,7 +137,7 @@ def game_page(n, game, pgn_name):
     data.update(w=w, b=b)
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     title = f"musi nanpa {n}: {w} – {b} · Game {n} in Toki Pona"
-    desc = (f"musi nanpa {n} pi utala suli 2026: {w} – {b}, {res}. toki pona lon tawa. "
+    desc = (f"musi nanpa {n} lon utala pi jan nanpa wan 2026: {w} – {b}, {res}. toki pona lon tawa. "
             f"World Chess Championship 2026, game {n}: annotated in Toki Pona.")
     return head(title, desc, url) + f'''
 <header class="top">
@@ -179,14 +179,14 @@ def game_page(n, game, pgn_name):
 def index_page(items):
     lis = "".join(f'<li><a href="/musi/{n}/">musi nanpa {n}: {w} – {b}</a> '
                   f'<span class="muted">· {res} · {d}</span></li>' for n, w, b, res, d in items)
-    return head("musi pi utala suli 2026 · Games in Toki Pona",
-                "musi ale pi utala suli 2026 (jan Kukesi – jan Sintalo) kepeken toki pona. "
+    return head("musi ale: jan Kukesi – jan Sintalo 2026 · Games in Toki Pona",
+                "musi ale lon utala pi jan nanpa wan 2026 (jan Kukesi – jan Sintalo) kepeken toki pona. "
                 "World Chess Championship 2026, Gukesh vs Sindarov: annotated games in Toki Pona.",
                 f"{BASE}/musi/") + f'''
 <header class="top">
   {NAV.format(cur=' aria-current="page"')}
   <p class="kicker"><a href="https://www.youtube.com/@musi-pi-jan-lawa-moli">musi pi jan lawa moli</a> · <a href="{WIKI}toki_pona">toki pona</a></p>
-  <h1>musi pi utala suli</h1>
+  <h1>musi ale</h1>
   <p class="sub">musi ale pi jan Kukesi en jan Sintalo, kepeken toki pona lili lon tawa.</p>
   <p class="sub en" lang="en">World Chess Championship 2026, Gukesh vs Sindarov: every game with short comments in Toki Pona.</p>
 </header>
