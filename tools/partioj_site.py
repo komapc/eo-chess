@@ -96,7 +96,11 @@ def date_eo(d):
     return f"{int(dd)}-a de {MONATOJ[int(m) - 1]} {y}"
 
 
+MAX_TITLE = 61   # предел lipu-hub sites-check; Google всё равно обрезает длиннее ~60 знаков
+
+
 def head(title, desc, url, extra=""):
+    assert len(title) <= MAX_TITLE, f"<title> {len(title)} > {MAX_TITLE}: {title}"
     return f'''<!doctype html>
 <html lang="eo">
 <head>
@@ -200,7 +204,8 @@ def game_page(n, game, pgn_name, v=None):
     ew, eb = EN_NAMES.get(h["White"], w), EN_NAMES.get(h["Black"], b)
     # без результата: ссылка идёт из описания ролика. Английский хвост — для запросов «esperanto chess analysis»,
     # «world chess championship esperanto», «Gukesh vs Sindarov game N».
-    title = f"Partio {n}: {sw} – {sb} · Mondĉampioneco 2026 · Game {n} analysis in Esperanto"
+    # как на tp-сайте («musi nanpa N: … · Game N in Toki Pona»): «Mondĉampioneco 2026» и «analysis» — в description
+    title = f"Partio {n}: {sw} – {sb} · Game {n} in Esperanto"
     desc = (f"Partio {n} de la matĉo por la mondĉampioneco pri ŝako 2026, {sw} – {sb}, komentita esperante: "
             + ("video-analizo, " if vid else "") + "tabulo, variantoj, horloĝoj. "
             + f"World Chess Championship 2026, game {n}: {ew} vs {eb} — chess analysis "
@@ -265,7 +270,7 @@ def index_page(items):
                   f'<span class="muted">· {d}</span>'
                   + (f' · <a href="https://youtu.be/{v}">▶ video</a>' if v else "") + '</li>'
                   for n, w, b, res, d, v in items)
-    return head("Komentitaj partioj: Gukeŝ (Gukesh) – Sindarov 2026 · Annotated games in Esperanto",
+    return head("Partioj: Gukeŝ (Gukesh) – Sindarov 2026 · Games in Esperanto",   # как «musi ale: …» на tp-сайте
                 "Komentitaj partioj de la matĉo por la mondĉampioneco pri ŝako 2026 (Gukesh – Sindarov), esperante, "
                 "kun video-analizoj. World Chess Championship 2026, Gukesh vs Sindarov: annotated games, "
                 "chess analysis and video commentary in Esperanto.",
