@@ -42,7 +42,7 @@ Kaj tio sukcesis: Sindarov pensis dek ok minutojn kaj ludis ĉevalon co ses. Pos
 
 [EKRANO: tabulo #12 — 6… a6; kampoj: b5]
 
-Post la aroko de blanko Sindarov ludis etan, sed interesan movon: peono a ses. Ĝi surprizis ne nur Gukeŝ, sed ankaŭ la ekspertojn. Kial a ses? Nun nek blanka kuriero, nek blanka ĉevalo povas veni al bo kvin — Sindarov diris, ke li volis gardi ĝuste tiun kampon. Kaj kontraŭ peono co kvar li havis pretan respondon: kurieron al e ses. Krome, laŭ FIDE, ankaŭ Sindarov volis eviti la preparon de sia kontraŭulo.
+Post la aroko de blanko Sindarov ludis etan, sed interesan movon: peono a ses. Ĝi surprizis ne nur Gukeŝ, sed ankaŭ la ekspertojn. Kial a ses? Nun nek blanka kuriero, nek blanka ĉevalo povas veni al bo kvin — Sindarov diris, ke li volis gardi ĝuste tiun kampon. Kaj kontraŭ peono co kvar li havis pretan respondon: kurieron al e ses. Krome, laŭ Chess.com, per ĉi tiu movo Sindarov iom elirigis Gukeŝ el lia preparo.
 
 [EKRANO: tabulo #12; surskribo: „6… Bc5 0,00 · 6… Be7 +0,03 · 6… a6 +0,10“ (Lichess)]
 
@@ -77,7 +77,7 @@ Nun pensis Gukeŝ — dudek kvin minutojn, la plej longe en la tuta partio. Li v
 
 [EKRANO: tabulo #26 — 13… f6; surskribo: „Sindarov: 14 min“]
 
-En la mezludo nigro ludis peonon fo ses. Sindarov pensis preskaŭ dek kvar minutojn; li volis ludi ĝin tuj — antaŭ ol blanko metos siajn figurojn tiel, ke tio ne plu eblos.
+En la mezludo nigro ludis peonon fo ses. Sindarov pensis preskaŭ dek kvar minutojn; li volis ludi ĝin kiel eble plej frue — antaŭ ol blanko aranĝos siajn figurojn tiel, ke tio ne plu eblos.
 
 [EKRANO: tabulo #27 → #32 — 14. exf6 Bxf6 … 16… Qd7]
 
@@ -101,7 +101,7 @@ Post kuriero fo tri la nigra kuriero prenis la blankan sur do kvar, kaj blanko r
 
 [EKRANO: tabulo #40 → #41 — 20… Rae8 21. Rxe8; surskribo: „Sindarov 0:12 · Gukeŝ 14:38“ (Lichess)]
 
-La nigra turo iris al e ok — Sindarov ludis tion en dek du sekundoj. Gukeŝ, male, pensis preskaŭ dek kvin minutojn antaŭ ol ŝanĝi la turojn. De nun Sindarov havis pli da tempo sur la horloĝo.
+La nigra turo de a ok iris al e ok — Sindarov ludis tion en dek du sekundoj. Gukeŝ, male, pensis preskaŭ dek kvin minutojn antaŭ ol ŝanĝi la turojn. De nun Sindarov havis pli da tempo sur la horloĝo.
 
 ---
 
@@ -154,35 +154,3 @@ La tutan partion kun komentoj kaj variantoj vi trovos en mia retejo — la ligil
 - Championat.com: rekta raporto (6… a6, la finludo kun damoj) — https://www.championat.com/other/article-6717506-shahmaty-match-za-zvanie-chempiona-mira-2026-gukesh-dommaradzhu-zhavohir-sindarov-chetvyortaya-partiya-onlajn-translyaciya-28-noya.html
 - Lichess: la partio kun la horloĝoj kaj la takso de la motoro (cloud-eval) — https://lichess.org/broadcast/fide-world-chess-championship-2026/game-4/wIwJtPqz/IriXvwPw
 - Lichess, majstraj partioj: 5. Nbd2 — 530 el 582 partioj, 5. Be2 — 1 (2020); post 5… Nc6 — neniu partio
-
-### ⚠ Kontrolendaj punktoj
-*Ĉio rekontrolita 29.11.2026 (paĝoj, Lichess, motoro); restas nur la elektoj por vi: la akcento de Vitjugov kaj ✂ 27. Ba2.*
-- **Sen spoileroj en la priskribo:** la URL-oj de FIDE („…without-a-breakthrough“) kaj eble Chess.com montras la rezulton — en la YouTube-priskribo nur la domajnoj, kiel ĉe video 1.
-- **„rusa defendo“ / „defendo Petrov“** ✓ — la Esperanta Vikipedio: artikolo „Defendo Petrov“, „Rusa defendo“ alidirektas al ĝi (https://eo.wikipedia.org/wiki/Defendo_Petrov). En la teksto ambaŭ nomoj (decido de Mark, 29.11).
-- **Vitjugov** ✓ (Nikita Vitiugov) — ru.wikipedia: «Витюго́в», la akcento sur la lasta silabo; laŭ la Esperanta regulo Vi-TJU-gov — elektu vi. Chess.com: la rusa defendo estas „more familiar as Black to his second, GM Nikita Vitiugov“ → „li mem ludas ĝin kun nigro“ (antaŭe „jam delonge“ — ne en la fontoj).
-- **„li mem ofte ludas e4 kaj kun blanko ofte renkontis ĝin“** ✓ — Sindarov (Chess.com): „I played all my life 1.e4, I played many, many times against the Petroff, so it's not a new position for me.“
-- **5. Be2: 530 / 582 / 1 (2020)** — Lichess-majstraj, 28.11.2026; „preskaŭ sescent“ = 582.
-- **5… Nc6 — 18 min** — Lichess %clk: 17:58 (Championat: „ĉirkaŭ 20 minutoj“).
-- **6… a6 surprizis la ekspertojn** ✓ — Championat (Ĉesalin): «ход 6...a6 удивил не только чемпиона мира, но и всех шахматных экспертов». La kialoj — Sindarov (ChessBase India) ✓: „I was protecting b5“; kontraŭ c4 — … Be6; li ne ŝatis la planon Qc2, Bd3, Nc5, Bb2 kaj c4. „Eviti la preparon“ — opinio de Chess.com kaj FIDE, ne de Sindarov (en la teksto: „Verŝajne…“ ĉe 5. Be2). „nek kuriero nek ĉevalo al b5“ — mia klarigo, ne citaĵo.
-- **Motoro post 6. O-O** ✓ — Lichess cloud-eval (profundo 34, 29.11.2026): 6… Bc5 0,00; Be7 +0,03; h6 +0,05; a6 +0,10 (4-a); Be6 +0,20. La loka Stockfish (profundo 20–22) donas malstabilajn nombrojn (a6 +0,31…+0,39), tial sur la ekrano nun Lichess.
-- **„neniu nigra peono plu povas defendi a6“** — post 17… b5 la bo-peono estas antaŭ a6; ✓ per la tabulo. La peono a6 restas ĝis la fina pozicio ✓ (FEN: p sur a6).
-- **Rektaj citaĵoj** ✓ — rekontrolitaj sur la paĝoj 29.11.2026:
-  - Gukesh pri 9. Qb1 (ChessBase India): „It was just too beautiful. I was hoping that I would get to play this, and I was just too happy to play it on the board.“ Post la partio (Chess.com): „Qb1 is so beautiful I just had to play it!“ La karto 05 („Ĝi estis simple tro bela.“) ✓.
-  - Sindarov (ChessBase India): „…but Qb1 is a big surprise.“; „I understand that Nxc3 is probably the only move here“ ✓.
-  - Gukesh (ChessBase India): „I was also thinking Qd6. I'm not sure if it's winning…“ — pri ideo en ĉi tiu finludo, ne pri 24. Bxd5+ mem. Tial la teksto nun: „serĉis gajnon, sed ne certis, ĉu ĝi ekzistas“.
-  - Sindarov (Chess.com): „In general chess is an equal game — if both sides play well it always will be a draw.“ ✓
-- **9. Qb1 en 7 sekundoj** ✓ — Lichess %clk: 1:45:26 → 1:45:19. La nombron donas nur Lichess; Chess.com: „blitzed out 9.Qb1!“, Championat: «буквально за секунды». **La damo nun atakas nenion** (b2, c2 — propraj peonoj); b7 — post 10. bxc3, e4 — post c2–c4.
-- **9… O-O? 10. Nxd5!! Bxd5 11. c4!** ✓ — Chess.com; Lichess cloud-eval: +0,95 (profundo 32).
-- **9… Nxc3 — 7:44** — Lichess %clk (1:23:17 → 1:15:33) → „preskaŭ ok minutoj“ ✓.
-- **11. a4 — 25:19** ✓ (Lichess); 11. Nd4 Nxe5 — cloud-eval +0,18 (profundo 30), do vere nenio speciala por blanko.
-- **13… f6 — 13:45** (Lichess); la kialo — Sindarov en la gazetara konferenco.
-- **Polgár** ✓ — Chess.com (afiŝo en la raporto): post 18. Qb4 Judit diras, ke Gukesh havas „an extremely pleasant position!“ → en la teksto „ege agrablan pozicion“.
-- **18… Bf5 preciza** ✓ — Gukesh (ChessBase India): „I think he solved it very concretely with 18...Bf5!“, „very precise“. Pri Qb3 kontraŭ … Be4: „I did not really think it was good“ (en la retejo, ne en la video).
-- **20… Rae8 en 12 sekundoj** (28:45 → 28:33) **, 21. Rxe8 — 14:38** — Lichess. Post 21. Rxe8: Gukeŝ 27:20, Sindarov 28:33 (Lichess) — „pli da tempo“ ✓.
-- **23… Bxc2** ✓ — Lichess cloud-eval (profundo 40): Bxc2, h6 kaj c6 — ĉiuj 0,00. Do „bona movo“, ne „la plej bona“; Championat ne nomas ĉi tiun movon. La teksto korektita.
-- **24. Bxd5+ — 14:35; post ĝi 12:25 por 16 movoj** (Lichess; ĝis la 40-a movo).
-- **27. Ba2 Ke8 — NE en la parolata teksto** (nur en la retejo; ✂ se vi volas aldoni: „Ĵurnalisto demandis pri la retiro de la kuriero al a du; Gukeŝ ne serioze pripensis ĝin.“). ChessBase India: la demando mencias „26th move“ (la interŝanĝo de la kurieroj sur e4); Gukesh: „I didn't even consider it, actually.“ ✓. La alternativo estis 27. Ba2 anstataŭ 27. Bxe4. Cloud-eval: 0,00 (profundo 34).
-- **Gukeŝ alvokis la arbitracianton** ✓ — Chess.com: „Gukesh calls over the arbiter to claim a draw by 3-fold repetition“; la 34-a movo (FIDE: „perpetual check… on move 34“). *arbitracianto*, *trifoja ripetado* ✓ Gütter.
-- **„kvara remiso sinsekve, 2 : 2“** ✓. **„Laŭ Stockfish preskaŭ egala“** ✓ — Lichess %eval de la ĉefa linio: 0,00 … +0,38 (iom pli bone por blanko, neniam pli ol duona peono); evals.json enhavas ankaŭ la variantojn.
-- **La kvina partio** — Sindarov blanke (la kalendaro en la retejo).
-- **Bildoj por `tools/cards_04.py`:** 01-ludantoj (Gukeŝ blanke, Sindarov nigre, „?“ por la 4-a), 02-partioj-1-3 (tri remisoj: berlina, Londona, berlina; 1½ : 1½), 03-be2 (5. Nbd2 530 · 5. Be2 1 · el 582), 04-poentaro (2 : 2), 05-gazetara.

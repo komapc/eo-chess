@@ -1,0 +1,68 @@
+Pecoj por registrado — 04-partio-4. Dosiernomo: <peco>-<preno>.wav, ekz. 1.3-a.wav, 1.3-b.wav
+
+
+0. ENKONDUKO
+[0.1]  ~6 s
+Saluton, karaj ŝakemaj geesperantistoj, kaj bonvenon al la kanalo Ŝakludo!
+[0.2]  ~16 s
+Ĝis nun en la matĉo por la mondĉampioneco estis tri partioj, kaj ĉiuj tri finiĝis per remiso. Do la poentaro estas unu kaj duono kontraŭ unu kaj duono.
+[0.3]  ~15 s
+En la kvara partio blanke ludis la mondĉampiono, Gukeŝ el Barato, kaj nigre — la defianto, Javokhir Sindarov el Uzbekio. Kaj ĉi-foje Gukeŝ alportis kelkajn surprizojn.
+
+1. LA MALFERMO
+[1.1]  ~33 s
+Gukeŝ komencis per peono e kvar, kaj Sindarov elektis defendon, kiun oni nomas diverse: ie „rusa defendo“, aliloke „defendo Petrov“. Ĝi ne estas nova por Sindarov: li mem ofte ludas peonon e kvar, kaj kun blanko li ofte renkontis ĝin. Krome lia sekundanto, Nikita Vitjugov, bone konas la rusan defendon: li mem ludas ĝin kun nigro.
+[1.2]  ~32 s
+Post kelkaj konataj movoj Gukeŝ ludis kurieron e du. Tio estas tre malofta movo. En la majstra datumbazo de Lichess estas preskaŭ sescent partioj kun ĉi tiu pozicio; en kvincent tridek el ili blanko ludis ĉevalon do du, kaj kuriero e du aperas nur unufoje. Verŝajne Gukeŝ volis eliri el la preparo de sia kontraŭulo.
+[1.3]  ~17 s
+Kaj tio sukcesis: Sindarov pensis dek ok minutojn kaj ludis ĉevalon co ses. Post ĉi tiu movo la pozicio estis tute nova — en la majstra datumbazo mankas partioj.
+[1.4]  ~44 s
+Post la aroko de blanko Sindarov ludis etan, sed interesan movon: peono a ses. Ĝi surprizis ne nur Gukeŝ, sed ankaŭ la ekspertojn. Kial a ses? Nun nek blanka kuriero, nek blanka ĉevalo povas veni al bo kvin — Sindarov diris, ke li volis gardi ĝuste tiun kampon. Kaj kontraŭ peono co kvar li havis pretan respondon: kurieron al e ses. Krome, laŭ Chess.com, per ĉi tiu movo Sindarov iom elirigis Gukeŝ el lia preparo.
+[1.5]  ~27 s
+La komputilo preferas aliajn movojn, ekzemple kurieron co kvin, sed la diferenco estas malgranda — la pozicio restis preskaŭ egala. Tamen memoru ĉi tiun peonon: ĝi ankoraŭ ludos rolon en la partio. Kaj Gukeŝ estis preta ankaŭ por a ses — tion montris lia naŭa movo.
+
+2. LA DAMO SUR BO UNU
+[2.1]  ~48 s
+Kaj jen la plej bela movo de la partio: damo bo unu. Gukeŝ ludis ĝin en sep sekundoj — tio estis hejma preparo. Unuavide la damo atakas nenion: antaŭ ĝi staras la propraj peonoj sur bo du kaj co du. Sed sufiĉas, ke unu el ili ekmovu, kaj la damo atakos la peonon sur bo sep aŭ la nigran ĉevalon sur e kvar. Post la partio Gukeŝ diris: „Ĝi estis simple tro bela — mi esperis, ke mi povos ludi ĝin.“
+[2.2]  ~34 s
+Ĉi tie nigro devis esti atenta. Ekzemple, se nigro simple arokus, blanko prenus la peonon sur do kvin per la ĉevalo, kaj post la repreno — peono co kvar. Nun la diagonalo de la damo estas libera: la kuriero sur do kvin kaj la ĉevalo sur e kvar estas samtempe atakataj, kaj blanko regajnas la figuron kun avantaĝo.
+[2.3]  ~33 s
+Sindarov pensis preskaŭ ok minutojn. Li nomis damon bo unu „granda surprizo“ kaj diris, ke lia respondo estis verŝajne la sola movo: la ĉevalo prenis sur co tri. Blanko reprenis per la peono — kaj nun la bo-vertikalo estas malfermita. Tial la nigra damo tuj iris al co ok, por defendi la peonon sur bo sep.
+[2.4]  ~23 s
+Nun pensis Gukeŝ — dudek kvin minutojn, la plej longe en la tuta partio. Li volis ludi ĉevalon do kvar, sed ne trovis bonan respondon, se nigro prenas la peonon sur e kvin. Fine li ludis peonon a kvar.
+
+3. LA MEZLUDO
+[3.1]  ~21 s
+En la mezludo nigro ludis peonon fo ses. Sindarov pensis preskaŭ dek kvar minutojn; li volis ludi ĝin kiel eble plej frue — antaŭ ol blanko aranĝos siajn figurojn tiel, ke tio ne plu eblos.
+[3.2]  ~9 s
+Sekvis kelkaj ŝanĝoj: la blanka peono e kvin malaperis, kaj paro da ĉevaloj forlasis la tabulon.
+[3.3]  ~20 s
+Kaj jen denove la peono a ses. Blanko ludis peonon a kvin, nigro respondis per bo kvin — kaj nun la peono sur a ses restis malantaŭe: neniu nigra peono plu povas defendi ĝin.
+[3.4]  ~20 s
+Gukeŝ tuj celis ĝin: damo bo kvar. Lia celo estis la malforta peono sur a ses kaj la kampo co kvin. Judit Polgár, kiu komentis la partion, diris, ke blanko havas „ege agrablan pozicion“.
+[3.5]  ~10 s
+Sed Sindarov trovis precizan respondon — tion diris Gukeŝ mem: la nigra kuriero iris al fo kvin.
+[3.6]  ~11 s
+Post kuriero fo tri la nigra kuriero prenis la blankan sur do kvar, kaj blanko reprenis per la peono.
+[3.7]  ~24 s
+La nigra turo de a ok iris al e ok — Sindarov ludis tion en dek du sekundoj. Gukeŝ, male, pensis preskaŭ dek kvin minutojn antaŭ ol ŝanĝi la turojn. De nun Sindarov havis pli da tempo sur la horloĝo.
+
+4. LA FINLUDO
+[4.1]  ~15 s
+Ankaŭ la lastaj turoj ŝanĝiĝis, kaj la nigra kuriero prenis peonon sur co du. Laŭ la komputilo, tio estis bona movo: la pozicio restis egala.
+[4.2]  ~28 s
+Blanko respondis per kuriero, kiu prenis sur do kvin kun ŝako. Denove Gukeŝ pensis preskaŭ dek kvin minutojn. Li elektis ĉi tiun finludon kaj serĉis gajnon, sed, laŭ siaj vortoj, ne certis, ĉu ĝi ekzistas. Kaj nun li havis nur dek du minutojn por dek ses movoj.
+[4.3]  ~6 s
+La nigra kuriero iris al e kvar, kaj la kurieroj ŝanĝiĝis.
+[4.4]  ~22 s
+Restis finludo kun damoj. Nigro havas liberan peonon sur bo kvin; blanko atakas la peonon sur a ses — ĝuste tiun, kiun Sindarov ludis jam en la sesa movo — sed ne trovas sekuran vojon al ĝi.
+[4.5]  ~19 s
+Kaj tiam la blanka damo komencis ŝaki: co ok, bo sep, co ok, bo sep, co ok. Kiam la sama pozicio aperis la trian fojon, Gukeŝ alvokis la arbitracianton. Trifoja ripetado — remiso!
+[4.6]  ~18 s
+La peono a ses travivis la tutan partion. Jam la kvara remiso sinsekve, kaj la poentaro estas du kontraŭ du. Laŭ Stockfish, la pozicio restis preskaŭ egala dum la tuta partio.
+[4.7]  ~9 s
+Kaj Sindarov resumis tiel: „Ĝenerale ŝako estas egala ludo: se ambaŭ ludas bone, ĉiam estos remiso.“
+
+5. LA VENONTA PARTIO
+[5.1]  ~36 s
+La tutan partion kun komentoj kaj variantoj vi trovos en mia retejo — la ligilo estas en la priskribo. En la kvina partio blanke ludas Sindarov — pri ĝi en la venonta video. Kion vi pensas, geamikoj: ĉu iu fine venkos? Skribu en la komentoj — prefere en Esperanto! Abonu la kanalon, kaj ĝis la venonta partio — kaj bonan ŝakludon!

@@ -7,7 +7,7 @@ En la kvara partio blanke ludis la mondĉampiono, Gukeŝ el Barato, kaj nigre �
 Gukeŝ komencis per peono e kvar, kaj Sindarov elektis defendon, kiun oni nomas diverse: ie „rusa defendo“, aliloke „defendo Petrov“. Ĝi ne estas nova por Sindarov: li mem ofte ludas peonon e kvar, kaj kun blanko li ofte renkontis ĝin. Krome lia sekundanto, Nikita Vitjugov, bone konas la rusan defendon: li mem ludas ĝin kun nigro.
 Post kelkaj konataj movoj Gukeŝ ludis kurieron e du. Tio estas tre malofta movo. En la majstra datumbazo de Lichess estas preskaŭ sescent partioj kun ĉi tiu pozicio; en kvincent tridek el ili blanko ludis ĉevalon do du, kaj kuriero e du aperas nur unufoje. Verŝajne Gukeŝ volis eliri el la preparo de sia kontraŭulo.
 Kaj tio sukcesis: Sindarov pensis dek ok minutojn kaj ludis ĉevalon co ses. Post ĉi tiu movo la pozicio estis tute nova — en la majstra datumbazo mankas partioj.
-Post la aroko de blanko Sindarov ludis etan, sed interesan movon: peono a ses. Ĝi surprizis ne nur Gukeŝ, sed ankaŭ la ekspertojn. Kial a ses? Nun nek blanka kuriero, nek blanka ĉevalo povas veni al bo kvin — Sindarov diris, ke li volis gardi ĝuste tiun kampon. Kaj kontraŭ peono co kvar li havis pretan respondon: kurieron al e ses. Krome, laŭ FIDE, ankaŭ Sindarov volis eviti la preparon de sia kontraŭulo.
+Post la aroko de blanko Sindarov ludis etan, sed interesan movon: peono a ses. Ĝi surprizis ne nur Gukeŝ, sed ankaŭ la ekspertojn. Kial a ses? Nun nek blanka kuriero, nek blanka ĉevalo povas veni al bo kvin — Sindarov diris, ke li volis gardi ĝuste tiun kampon. Kaj kontraŭ peono co kvar li havis pretan respondon: kurieron al e ses. Krome, laŭ Chess.com, per ĉi tiu movo Sindarov iom elirigis Gukeŝ el lia preparo.
 La komputilo preferas aliajn movojn, ekzemple kurieron co kvin, sed la diferenco estas malgranda — la pozicio restis preskaŭ egala. Tamen memoru ĉi tiun peonon: ĝi ankoraŭ ludos rolon en la partio. Kaj Gukeŝ estis preta ankaŭ por a ses — tion montris lia naŭa movo.
 
 2. LA DAMO SUR BO UNU
@@ -17,13 +17,13 @@ Sindarov pensis preskaŭ ok minutojn. Li nomis damon bo unu „granda surprizo�
 Nun pensis Gukeŝ — dudek kvin minutojn, la plej longe en la tuta partio. Li volis ludi ĉevalon do kvar, sed ne trovis bonan respondon, se nigro prenas la peonon sur e kvin. Fine li ludis peonon a kvar.
 
 3. LA MEZLUDO
-En la mezludo nigro ludis peonon fo ses. Sindarov pensis preskaŭ dek kvar minutojn; li volis ludi ĝin tuj — antaŭ ol blanko metos siajn figurojn tiel, ke tio ne plu eblos.
+En la mezludo nigro ludis peonon fo ses. Sindarov pensis preskaŭ dek kvar minutojn; li volis ludi ĝin kiel eble plej frue — antaŭ ol blanko aranĝos siajn figurojn tiel, ke tio ne plu eblos.
 Sekvis kelkaj ŝanĝoj: la blanka peono e kvin malaperis, kaj paro da ĉevaloj forlasis la tabulon.
 Kaj jen denove la peono a ses. Blanko ludis peonon a kvin, nigro respondis per bo kvin — kaj nun la peono sur a ses restis malantaŭe: neniu nigra peono plu povas defendi ĝin.
 Gukeŝ tuj celis ĝin: damo bo kvar. Lia celo estis la malforta peono sur a ses kaj la kampo co kvin. Judit Polgár, kiu komentis la partion, diris, ke blanko havas „ege agrablan pozicion“.
 Sed Sindarov trovis precizan respondon — tion diris Gukeŝ mem: la nigra kuriero iris al fo kvin.
 Post kuriero fo tri la nigra kuriero prenis la blankan sur do kvar, kaj blanko reprenis per la peono.
-La nigra turo iris al e ok — Sindarov ludis tion en dek du sekundoj. Gukeŝ, male, pensis preskaŭ dek kvin minutojn antaŭ ol ŝanĝi la turojn. De nun Sindarov havis pli da tempo sur la horloĝo.
+La nigra turo de a ok iris al e ok — Sindarov ludis tion en dek du sekundoj. Gukeŝ, male, pensis preskaŭ dek kvin minutojn antaŭ ol ŝanĝi la turojn. De nun Sindarov havis pli da tempo sur la horloĝo.
 
 4. LA FINLUDO
 Ankaŭ la lastaj turoj ŝanĝiĝis, kaj la nigra kuriero prenis peonon sur co du. Laŭ la komputilo, tio estis bona movo: la pozicio restis egala.
