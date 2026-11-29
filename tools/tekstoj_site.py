@@ -138,7 +138,8 @@ VIDEOS = [
 ]
 
 NAV = ('<nav class="nav" aria-label="Paĝoj"><a href="/">Matĉo</a><a href="/partioj/">Partioj</a>'
-       '<a href="/tekstoj/" aria-current="page">Tekstoj</a><a href="/glosaro/">Glosaro</a></nav>')
+       '<a href="/tekstoj/" aria-current="page">Tekstoj</a><a href="/glosaro/">Glosaro</a>'
+       '<a href="https://tp.chess.lipu.dev/" hreflang="tok" lang="tok">toki pona</a></nav>')
 
 
 def sections(video_dir):

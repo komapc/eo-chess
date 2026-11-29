@@ -50,7 +50,8 @@ FONTOJ = {
 }
 
 NAV = ('<nav class="nav" aria-label="Paĝoj"><a href="/">Matĉo</a><a href="/partioj/"{cur}>Partioj</a>'
-       '<a href="/tekstoj/">Tekstoj</a><a href="/glosaro/">Glosaro</a></nav>')
+       '<a href="/tekstoj/">Tekstoj</a><a href="/glosaro/">Glosaro</a>'
+       '<a href="https://tp.chess.lipu.dev/" hreflang="tok" lang="tok">toki pona</a></nav>')
 
 
 def clean(comment):
@@ -195,6 +196,14 @@ def datumoj(game):
             "pieces": list(chess.svg.PIECES.values())}
 
 
+def tp_ligilo(n):
+    """La sama partio ĉe tp.chess.lipu.dev (tools/musi_site.py), se ĝi jam ekzistas."""
+    if not (ROOT / "site-tp" / "public" / "musi" / str(n) / "index.html").exists():
+        return ""
+    return (f'\n<p class="note">La sama partio kun mallongaj komentoj en tokipono: '
+            f'<a href="https://tp.chess.lipu.dev/musi/{n}/" hreflang="tok" lang="tok">musi nanpa {n}</a>.</p>')
+
+
 def game_page(n, game, pgn_name, v=None):
     h = game.headers
     w, b = NAMES.get(h["White"], h["White"]), NAMES.get(h["Black"], h["Black"])
@@ -252,7 +261,7 @@ def game_page(n, game, pgn_name, v=None):
   <div class="v-movoj" id="movoj">{static_moves(game)}</div>
 </section>
 <p class="note">Horloĝoj: la restanta tempo post la movo, laŭ la rekta elsendo ĉe Lichess; en variantoj — la horloĝoj de la partio (grize). Klavoj: ← → Home End.</p>
-<p class="note"><a href="{pgn_name}" download>Elŝuti la PGN</a> (por Lichess, ChessBase k. a.)</p>
+<p class="note"><a href="{pgn_name}" download>Elŝuti la PGN</a> (por Lichess, ChessBase k. a.)</p>{tp_ligilo(n)}
 
 <section class="fontoj" aria-labelledby="fontoj-title">
   <h2 id="fontoj-title">Fontoj</h2>
