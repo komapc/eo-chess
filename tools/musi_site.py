@@ -89,7 +89,6 @@ def head(title, desc, url):
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
-<meta name="robots" content="noindex">
 <link rel="canonical" href="{url}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#101613">
@@ -178,7 +177,7 @@ def game_page(n, game, pgn_name):
 
 def index_page(items):
     lis = "".join(f'<li><a href="/musi/{n}/">musi nanpa {n}: {w} – {b}</a> '
-                  f'<span class="muted">· {res} · {d}</span></li>' for n, w, b, res, d in items)
+                  f'<span class="muted">· {res} · {d}</span></li>' for n, w, b, res, d, _ in items)
     return head("musi ale: jan Kukesi – jan Sintalo 2026 · Games in Toki Pona",
                 "musi ale lon utala pi jan nanpa wan 2026 (jan Kukesi – jan Sintalo) kepeken toki pona. "
                 "World Chess Championship 2026, Gukesh vs Sindarov: annotated games in Toki Pona.",
@@ -195,6 +194,11 @@ def index_page(items):
   <ul class="p-listo">{lis}</ul>
 </section>
 ''' + FOOT
+
+
+def day_of(*paths):
+    import datetime
+    return max(datetime.date.fromtimestamp(p.stat().st_mtime) for p in paths).isoformat()
 
 
 def main():
@@ -216,7 +220,7 @@ def main():
         (d / "index.html").write_text(game_page(n, game, name), encoding="utf-8")
         h = game.headers
         items.append((n, NAMES.get(h["White"], h["White"]), NAMES.get(h["Black"], h["Black"]),
-                      h["Result"].replace("1/2", "½"), date_tp(h["Date"])))
+                      h["Result"].replace("1/2", "½"), date_tp(h["Date"]), day_of(tp, src)))
         print(f"pona: {d / 'index.html'}")
     (PUBLIC / "musi" / "index.html").write_text(index_page(items), encoding="utf-8")
     (PUBLIC / "musi" / "listo.json").write_text(json.dumps(sorted(i[0] for i in items)), encoding="utf-8")
@@ -226,7 +230,16 @@ def main():
             sys.exit(f"vidilo.js: «{a}» mankas")
         js = js.replace(a, b)
     (PUBLIC / "musi" / "vidilo.js").write_text(js, encoding="utf-8")
-    print(f"pona: {PUBLIC / 'musi' / 'index.html'} ({len(items)})")
+    # sitemap.xml: / kaj /musi/ (lastmod = la plej nova musi), /musi/N/ (lastmod = dato de la PGN-dosiero)
+    import datetime
+    day = lambda p: datetime.date.fromtimestamp(p.stat().st_mtime).isoformat()
+    urls = [(f"{BASE}/", day(PUBLIC / "index.html")), (f"{BASE}/musi/", max(i[5] for i in items))]
+    urls += [(f"{BASE}/musi/{i[0]}/", i[5]) for i in items]
+    (PUBLIC / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "".join(f"  <url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n",
+        encoding="utf-8")
+    print(f"pona: {PUBLIC / 'musi' / 'index.html'} ({len(items)}), sitemap.xml ({len(urls)})")
 
 
 if __name__ == "__main__":
