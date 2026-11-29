@@ -273,7 +273,7 @@
         if (row.off) res.title = 'wile ala';
         if (row.num && KOM && KOM.has(row.num)) {
           const a = document.createElement('a');
-          a.href = `/musi/${row.num}/`; a.className = 'kom'; a.textContent = 'toki →';
+          a.href = `/musi/${row.num}/`; a.className = 'kom'; a.textContent = 'lipu →';
           res.append(' ', a);
         }
         tr.append(res);
