@@ -24,6 +24,7 @@
   let model = null;
   let userPicked = false;
   let selected = null; // { roundId, gameId }
+  let KOM = null;     // musi pi toki pona (/musi/listo.json)
   let timer = 0;
   let lastFetch = 0;
 
@@ -270,6 +271,11 @@
         tr.append(game);
         const res = cell(row.live ? 'tenpo ni' : row.off ? '—' : fmtRes(row.res), row.live ? 'res live' : 'res');
         if (row.off) res.title = 'wile ala';
+        if (row.num && KOM && KOM.has(row.num)) {
+          const a = document.createElement('a');
+          a.href = `/musi/${row.num}/`; a.className = 'kom'; a.textContent = 'toki →';
+          res.append(' ', a);
+        }
         tr.append(res);
       }
       body.append(tr);
@@ -326,6 +332,7 @@
     try {
       const info = await get(API + TOUR, 'application/json');
       const pgn = await get(`${API}${TOUR}.pgn`, 'application/x-chess-pgn');
+      if (!KOM) KOM = new Set(await fetch('/musi/listo.json').then((r) => (r.ok ? r.json() : [])).catch(() => []));
       model = build(info.tour, info.rounds || [], parsePgn(pgn));
       renderScore(model);
       renderCountdown(model);

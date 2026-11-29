@@ -1,0 +1,13 @@
+# toki pona tawa musi nanpa 3 — tools/musi_site.py
+0 | musi nanpa 3. jan Sintalo li walo. jan Kukesi li pimeja.
+5... Be7 | open «Berlin», sama musi wan. taso lon musi wan la, jan Kukesi li tawa e 5... Nd6.
+8... Nf5 | tawa ni li lili. jan mute li tawa e 8... Nb7.
+13... Qb8 | musi ni li sama musi pi tenpo sike 1988.
+14. a3 | tawa sin!
+23. Bxc5 | moku. ijo sewi tu li lon leko pi kule ante.
+29. f4 | jan Kukesi li lukin ala e tawa ni.
+39. Bb4 | jan Sintalo li jo e tenpo lili: 8 s!
+43. exf6 | moku «en passant».
+49. f7 | ike mute! 49... Re8 la, jan pimeja li anpa e jan walo.
+49... Kxf6 | jan pimeja li jo e ijo lili namako, taso ona li ken ala anpa.
+60... Kf3 | jan tu li wile pini sama. ½ : ½.
