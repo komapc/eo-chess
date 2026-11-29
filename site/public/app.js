@@ -319,19 +319,20 @@
 
   function select(row, fromUser) {
     const gameId = row.g ? row.g.gameId : null;
-    if (selected && selected.roundId === row.r.id && selected.gameId === gameId) return;
-    selected = { roundId: row.r.id, gameId };
+    // ankoraŭ ne komencita (aŭ ne plu necesa) partio — ŝildo; Lichess ne montras ĝin
+    const mode = row.off || (!row.live && row.res === '*' && row.r.startsAt > Date.now()) ? 'atendo' : IS_DEFAULT && row.num && KOM && KOM.has(row.num) && window.Vidilo ? 'kom' : 'li';
+    if (selected && selected.roundId === row.r.id && selected.gameId === gameId && selected.mode === mode) return;
+    selected = { roundId: row.r.id, gameId, mode };
     const t = model.tour;
     const path = `broadcast/${t.slug}/${row.r.slug}/${row.r.id}${gameId ? `/${gameId}` : ''}`;
     const my = ++seq;
     // se ni jam komentis la partion — nia tabulo kun komentoj; alie (ankaŭ dum la partio) — Lichess
-    if (IS_DEFAULT && row.num && KOM && KOM.has(row.num) && window.Vidilo) {
+    if (mode === 'atendo') {
+      showWait(row);
+    } else if (mode === 'kom') {
       fetch(`/partioj/${row.num}/datumoj.json`).then((r) => (r.ok ? r.json() : Promise.reject(r.status))).then((D) => {
         if (my !== seq) return;
-        if (unmount) unmount();
-        $('embed').src = 'about:blank';
-        $('embed-box').hidden = true; $('note-li').hidden = true;
-        $('kom').hidden = false; $('note-kom').hidden = false;
+        show('kom');
         $('kom-link').href = `/partioj/${row.num}/`;
         $('li-link').href = `https://lichess.org/${path}`;
         unmount = window.Vidilo(D, { hash: false });
@@ -344,10 +345,33 @@
     if (fromUser) history.replaceState(null, '', `${location.search}#${row.num ? `p${row.num}` : row.r.id}`);
   }
 
-  function showLichess(path) {
+  // sub la titolo «Tabulo»: 'li' — Lichess, 'kom' — nia komentita partio, 'atendo' — ŝildo
+  function show(which) {
     if (unmount) { unmount(); unmount = null; }
-    $('kom').hidden = true; $('note-kom').hidden = true;
-    $('embed-box').hidden = false; $('note-li').hidden = false;
+    if (which !== 'li' && $('embed').getAttribute('src')) $('embed').src = 'about:blank';
+    $('embed-box').hidden = $('note-li').hidden = which !== 'li';
+    $('kom').hidden = $('note-kom').hidden = which !== 'kom';
+    $('atendo').hidden = which !== 'atendo';
+  }
+
+  function showWait(row) {
+    show('atendo');
+    const name = row.num ? `La ${row.num}-a partio` : 'La tajbreko';
+    $('atendo-t').textContent = row.g && row.g.white
+      ? `${shortName(row.g.wId, row.g.white)} – ${shortName(row.g.bId, row.g.black)}` : name;
+    $('atendo-s').textContent = row.off ? `${name} ne plu necesas: la matĉo jam estas decidita.`
+      : `${name} komenciĝos ${whenText(row.r.startsAt)}.`;
+    const n = $('atendo-n');
+    n.textContent = row.off ? '' : 'La tabulo aperos ĉi tie, kiam la partio komenciĝos.';
+    if (!row.off && IS_DEFAULT && KOM && KOM.size) {
+      const a = document.createElement('a');
+      a.href = '/partioj/'; a.textContent = 'la komentitajn partiojn';
+      n.append(' Dume legu ', a, '.');
+    }
+  }
+
+  function showLichess(path) {
+    show('li');
     const src = `https://lichess.org/embed/${path}`;
     if ($('embed').src !== src) $('embed').src = src;
   }

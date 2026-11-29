@@ -100,7 +100,7 @@ def head(title, desc, url):
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="/style.css?v=20261129b">
+<link rel="stylesheet" href="/style.css?v=20261129d">
 <script defer src="/wiki.js?v=20261129a"></script>
 <script defer src="https://geo.lipu.dev/consent.js" data-ga="G-FJK1YTK2XB" data-accent="var(--accent)" data-msg="lipu ni li kepeken ilo Google Analytics (kuki) la, mi sona e nanpa pi jan lukin."></script>
 </head>

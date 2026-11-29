@@ -303,13 +303,37 @@
 
   function select(row, fromUser) {
     const gameId = row.g ? row.g.gameId : null;
-    if (selected && selected.roundId === row.r.id && selected.gameId === gameId) return;
-    selected = { roundId: row.r.id, gameId };
+    // ankoraŭ ne komencita (aŭ ne plu necesa) partio — ŝildo; Lichess ne montras ĝin
+    const mode = row.off || (!row.live && row.res === '*' && row.r.startsAt > Date.now()) ? 'atendo' : 'li';
+    if (selected && selected.roundId === row.r.id && selected.gameId === gameId && selected.mode === mode) return;
+    selected = { roundId: row.r.id, gameId, mode };
     const t = model.tour;
-    $('embed').src = `https://lichess.org/embed/broadcast/${t.slug}/${row.r.slug}/${row.r.id}${gameId ? `/${gameId}` : ''}`;
+    if (mode === 'atendo') showWait(row);
+    else showLichess(`https://lichess.org/embed/broadcast/${t.slug}/${row.r.slug}/${row.r.id}${gameId ? `/${gameId}` : ''}`);
     $('board-title').textContent = `supa musi · ${gameName(row.num)}`;
     markSelected();
     if (fromUser) history.replaceState(null, '', `${location.search}#${row.num ? `p${row.num}` : row.r.id}`);
+  }
+
+  // anpa pi nimi «supa musi»: 'li' — Lichess, 'atendo' — musi li open ala
+  function show(which) {
+    if (which !== 'li' && $('embed').getAttribute('src')) $('embed').src = 'about:blank';
+    $('embed-box').hidden = $('note-li').hidden = which !== 'li';
+    $('atendo').hidden = which !== 'atendo';
+  }
+
+  function showWait(row) {
+    show('atendo');
+    $('atendo-t').textContent = row.g && row.g.white
+      ? `${shortName(row.g.wId, row.g.white)} – ${shortName(row.g.bId, row.g.black)}` : gameName(row.num);
+    $('atendo-s').textContent = row.off ? `${gameName(row.num)} li wile ala: utala li pini.`
+      : `${gameName(row.num)} li open lon ${whenText(row.r.startsAt)}.`;
+    $('atendo-n').textContent = row.off ? '' : 'musi li open la, supa musi li kama lon ni.';
+  }
+
+  function showLichess(src) {
+    show('li');
+    if ($('embed').src !== src) $('embed').src = src;
   }
 
   function autoRow(m) {
