@@ -119,6 +119,7 @@ def head(title, desc, url, extra=""):
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">{extra}
 <link rel="stylesheet" href="/style.css">
+<script defer src="/wiki.js?v=20261129a"></script>
 <script defer src="https://geo.lipu.dev/consent.js" data-ga="G-5YPG95DL5B" data-accent="var(--accent)"></script>
 </head>
 <body>
