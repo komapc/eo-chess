@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "chess-tp",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "tp-chess.lipu.dev", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": "./public"
+  }
+}
