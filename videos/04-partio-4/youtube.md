@@ -53,11 +53,16 @@ Esperanto chess: World Chess Championship 2026 – Gukesh vs Sindarov
 - Aŭtomataj subtekstoj en alia lingvo (ekz. «Romanian — Automatic») → ⋮ → Unpublish.
 - Informkartoj (i): 0:11 → video de la 3-a partio (dum „tri partioj“).
 - Fina ekrano: v4 → «Most recent upload»; v3 → ŝanĝi al la specifa video v4.
+- Angla traduko (Lingvoj → English): titolo angla; priskribo = la unua esperanta alineo + la angla priskribo.
 
 ## Angla titolo
 Gukesh – Sindarov, game 4: Qb1 in 7 seconds | World Chess Championship 2026 (Esperanto)
 
 ## Angla priskribo
+> La angla priskribo en YouTube komenciĝas per la unua alineo de la esperanta priskribo, por ke anglalingvaj spektantoj (ili vidas la anglan tradukon) unue legu esperanton. La angla titolo restas angla — por serĉado.
+
+La kvara partio de la matĉo por la titolo de mondĉampiono pri ŝako 2026 en Ĝenevo: la mondĉampiono Gukeŝ (Gukesh, Barato) blanke kontraŭ la defianto Javokhir Sindarov (Uzbekio). La rusa defendo kaj tre malofta movo de Gukeŝ; la peono a ses, kiu ludas rolon ĝis la fino; damo bo unu — hejma preparo, ludita en sep sekundoj; mato sur la lasta horizontalo, kiun nigro devis eviti; kaj finludo kun damoj kaj malmulte da tempo. Sur la ekrano: la tabulo, la taksoj de Stockfish kaj la horloĝoj.
+
 Game 4 of the 2026 World Chess Championship match in Geneva, commented in Esperanto: world champion Gukesh (India) with White against challenger Javokhir Sindarov (Uzbekistan). The Russian (Petrov) Defence and a very rare move by Gukesh; the a6 pawn that matters until the very end; Qb1 — home preparation played in seven seconds; a back-rank mate Black had to avoid; and a queen endgame with little time on the clock. On screen: the board, Stockfish evaluations and the clocks.
 
 Chapters:

@@ -61,6 +61,7 @@ Studio → Subtekstoj → Aldoni lingvon → kolumno «Titolo kaj priskribo». L
 > hi ne kontrolis denaska parolanto. Sen uzbeka kaj sen etikedo «shaxmat» (decido de la aŭtoro, 26.11).
 
 ### en — English
+> Ekde 30.11.2026 la angla priskribo en YouTube komenciĝas per la unua alineo de la esperanta priskribo, por ke anglalingvaj spektantoj (ili vidas la anglan tradukon) unue legu esperanton. La angla titolo restas angla — por serĉado.
 Titolo:
 ```
 Gukesh – Sindarov: World Chess Championship 2026 match preview (in Esperanto)
