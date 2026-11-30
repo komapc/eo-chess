@@ -84,6 +84,8 @@ FOTOJ_EN = [
     ("Nepomnjaŝĉij", "Nepomniachtchi"),
     ("Petrosjan", "Petrosian"),
     ("Aljeĥin", "Alekhine"),
+    ("Ekrankopioj de Vikipedio en Esperanto", "Screenshots of the Esperanto Wikipedia"),
+    ("Kadro el elsendo de Hikaru Nakamura", "Frame from Hikaru Nakamura's stream"),
 ]
 SPOILER = re.compile(r"draw|remis|remiz|ничь|empat|nulle|unentschieden|ड्रॉ|durang|"
                      r"победи|venkis|ganó|gagn|gewann|venceu|yutdi", re.I)

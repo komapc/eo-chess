@@ -1,0 +1,629 @@
+1
+00:00:00,642 --> 00:00:05,692
+Hello, dear chess-loving Esperantists,
+and welcome to the Ŝakludo channel!
+
+2
+00:00:06,050 --> 00:00:09,667
+Four games of the match
+for the world championship are already over,
+
+3
+00:00:09,733 --> 00:00:12,283
+and all four ended in a draw.
+
+4
+00:00:12,483 --> 00:00:16,200
+So the score is two to two.
+
+5
+00:00:16,975 --> 00:00:21,808
+In the fifth game the challenger, Javokhir
+Sindarov from Uzbekistan, had White,
+
+6
+00:00:21,875 --> 00:00:25,408
+and the world champion,
+Gukesh from India, had Black.
+
+7
+00:00:26,258 --> 00:00:28,975
+The game began
+with a small ceremony:
+
+8
+00:00:29,042 --> 00:00:33,542
+the first move was made by the Dutch
+grandmaster Anish Giri.
+
+9
+00:00:33,708 --> 00:00:39,692
+He pushed the pawn to e4 —
+like Sindarov in his two previous games with White.
+
+10
+00:00:39,992 --> 00:00:44,675
+But Sindarov took the pawn back
+and played a different move:
+
+11
+00:00:44,742 --> 00:00:46,942
+the knight to f3.
+
+12
+00:00:47,383 --> 00:00:51,333
+He had not yet started
+that way in this match.
+
+13
+00:00:51,400 --> 00:00:56,525
+And before that he played it very
+rarely too: only twice in recent years
+
+14
+00:00:56,592 --> 00:00:59,283
+— and he won both times.
+
+15
+00:00:59,400 --> 00:01:04,583
+After the game he said: “Today I
+wasn't aiming to press from the opening —
+
+16
+00:01:04,650 --> 00:01:10,167
+I just wanted a fight.” And Gukesh
+thought for almost 10 minutes already on his second
+
+17
+00:01:10,233 --> 00:01:11,133
+move.
+
+18
+00:01:11,525 --> 00:01:17,408
+This opening has different names:
+in some places the “King's Indian Attack”,
+
+19
+00:01:17,492 --> 00:01:19,675
+elsewhere the “Réti Opening”.
+
+20
+00:01:19,842 --> 00:01:25,425
+The idea is simple: White sets up
+his pieces like Black in the King's Indian
+
+21
+00:01:25,492 --> 00:01:28,492
+Defence, but with an extra move.
+
+22
+00:01:29,150 --> 00:01:32,467
+After move 10 both players thought for a long time.
+
+23
+00:01:32,567 --> 00:01:38,833
+Gukesh thought for almost 26 minutes
+before putting the rook on d8,
+
+24
+00:01:38,900 --> 00:01:44,333
+and Sindarov thought just as long
+about his reply: the knight to c4.
+
+25
+00:01:44,792 --> 00:01:47,825
+And then Gukesh played the pawn to b5.
+
+26
+00:01:48,092 --> 00:01:54,375
+In the Lichess masters database there are
+only four games with this position,
+
+27
+00:01:54,442 --> 00:01:57,375
+and in none of them did Black play this.
+
+28
+00:01:57,675 --> 00:02:03,175
+The pawn attacks the knight, but according
+to the computer it is not the strongest move.
+
+29
+00:02:03,633 --> 00:02:06,700
+Sindarov did not retreat his knight.
+
+30
+00:02:06,917 --> 00:02:12,317
+He developed the bishop to f4,
+and then pushed the pawn to e5 —
+
+31
+00:02:12,383 --> 00:02:13,550
+a new move.
+
+32
+00:02:13,917 --> 00:02:19,133
+Now both knights are under attack:
+the white one on c4
+
+33
+00:02:19,200 --> 00:02:21,500
+and the black one on f6.
+
+34
+00:02:21,842 --> 00:02:24,842
+Gukesh thought for almost 33 minutes —
+
+35
+00:02:24,908 --> 00:02:28,675
+longer than at any other point in this game —
+
+36
+00:02:28,742 --> 00:02:31,925
+and retreated his knight to d5.
+
+37
+00:02:32,167 --> 00:02:35,583
+The computer preferred simply
+taking the white knight.
+
+38
+00:02:35,692 --> 00:02:40,758
+After move 14 Gukesh
+had 42 minutes left, Sindarov —
+
+39
+00:02:40,825 --> 00:02:42,708
+an hour and 20 minutes.
+
+40
+00:02:42,892 --> 00:02:47,442
+Gukesh said later:
+“From the start it was a bit unpleasant.”
+
+41
+00:02:48,425 --> 00:02:52,742
+Here Sindarov had a good chance:
+the pawn to h4.
+
+42
+00:02:52,992 --> 00:02:58,025
+He played a different move, the rook to d1,
+and later regretted it himself:
+
+43
+00:02:58,208 --> 00:03:02,158
+“If I play h4,
+the position is very difficult for Black.
+
+44
+00:03:02,342 --> 00:03:04,558
+I only understood that later.”
+
+45
+00:03:05,017 --> 00:03:10,133
+After the exchange on f4
+Gukesh played a very good move:
+
+46
+00:03:10,200 --> 00:03:11,850
+the bishop to h6!
+
+47
+00:03:12,100 --> 00:03:15,050
+According to the computer, it was the best.
+
+48
+00:03:16,083 --> 00:03:19,183
+The bishop attacks the pawn on f4.
+
+49
+00:03:19,542 --> 00:03:24,408
+Sindarov thought for 21 minutes
+and played the knight to g5.
+
+50
+00:03:24,592 --> 00:03:29,442
+That move does two things:
+it blocks the black bishop's path,
+
+51
+00:03:29,508 --> 00:03:34,775
+and it opens the long diagonal
+for the white bishop on g2.
+
+52
+00:03:34,875 --> 00:03:38,375
+Now the black knight
+on c6 is pinned:
+
+53
+00:03:38,558 --> 00:03:41,325
+the black queen stands behind it.
+
+54
+00:03:41,750 --> 00:03:44,850
+Black exchanged the bishop
+for the knight,
+
+55
+00:03:44,917 --> 00:03:51,067
+and a white pawn arrived on g5 —
+remember it, it will still play an important role.
+
+56
+00:03:51,958 --> 00:03:54,925
+The queen moved away, but the pin remained:
+
+57
+00:03:55,142 --> 00:03:59,042
+now behind the knight
+stands the rook on a8.
+
+58
+00:03:59,158 --> 00:04:02,475
+That is why Black cannot take
+the pawn on e5.
+
+59
+00:04:02,767 --> 00:04:06,883
+If the knight took it,
+the white bishop would take the rook.
+
+60
+00:04:07,000 --> 00:04:10,367
+That pin bothered Black until move 23.
+
+61
+00:04:11,108 --> 00:04:15,808
+Then White tried again:
+the knight jumped to d5.
+
+62
+00:04:16,142 --> 00:04:20,792
+Now Black had only one good reply —
+taking it with the bishop.
+
+63
+00:04:20,925 --> 00:04:23,925
+Gukesh thought for six minutes and found it.
+
+64
+00:04:24,400 --> 00:04:29,167
+From then on, according to the computer,
+the position was equal.
+
+65
+00:04:29,483 --> 00:04:35,050
+Still, White had something left:
+the pawn on h6 was driven in like a wedge
+
+66
+00:04:35,117 --> 00:04:40,517
+into the black camp,
+together with the pawns on g5 and e5.
+
+67
+00:04:40,992 --> 00:04:45,675
+After move 31 each side
+had a queen and a rook left,
+
+68
+00:04:45,842 --> 00:04:47,658
+and the position was equal.
+
+69
+00:04:47,725 --> 00:04:53,808
+But the clock was not equal: Gukesh
+had ten and a half minutes for 10 moves
+
+70
+00:04:53,875 --> 00:04:58,371
+until move 40,
+Sindarov — 21 minutes.
+
+71
+00:04:58,588 --> 00:05:02,188
+Sindarov said: “The position
+became equal, and I thought
+
+72
+00:05:02,254 --> 00:05:05,904
+my only chance was
+to press on his clock.”
+
+73
+00:05:07,204 --> 00:05:09,204
+And then came the decisive moment.
+
+74
+00:05:09,271 --> 00:05:14,571
+Gukesh thought for two and a half
+minutes and played the queen to d2 —
+
+75
+00:05:14,638 --> 00:05:17,004
+he offered to exchange queens.
+
+76
+00:05:17,121 --> 00:05:21,054
+It looked calm,
+but it was a serious mistake.
+
+77
+00:05:21,521 --> 00:05:24,454
+With the queens on, Black held without problems.
+
+78
+00:05:24,788 --> 00:05:28,838
+He could simply wait,
+for example with the rook to d7:
+
+79
+00:05:28,954 --> 00:05:35,121
+the black queen in the centre guards
+all the entry squares, including a8.
+
+80
+00:05:36,862 --> 00:05:40,463
+Peter Svidler,
+who commented on the broadcast, said:
+
+81
+00:05:40,579 --> 00:05:45,046
+“You can just pass
+forever.” And Judit Polgar:
+
+82
+00:05:45,112 --> 00:05:47,146
+“What an unnecessary mistake!”
+
+83
+00:05:47,671 --> 00:05:51,221
+Sindarov thought for less than
+two minutes and took.
+
+84
+00:05:51,354 --> 00:05:56,621
+Later he said: “I was
+100 percent sure that it wins,
+
+85
+00:05:56,688 --> 00:05:58,604
+because I had calculated everything.”
+
+86
+00:05:59,079 --> 00:06:03,213
+Many called Gukesh's move
+a shameful blunder.
+
+87
+00:06:03,429 --> 00:06:09,396
+But the win is not simple at all: White
+had to find several precise moves.
+
+88
+00:06:09,546 --> 00:06:10,979
+I'll show them.
+
+89
+00:06:11,788 --> 00:06:18,004
+First, White had to take on b5
+to open the a-file.
+
+90
+00:06:18,862 --> 00:06:23,979
+For example, after the king to f4 Black
+takes the pawn on b2,
+
+91
+00:06:24,046 --> 00:06:26,262
+and the position is equal.
+
+92
+00:06:26,479 --> 00:06:29,096
+Second — the rook to a8, check!
+
+93
+00:06:30,621 --> 00:06:33,388
+That too was the only winning move.
+
+94
+00:06:33,504 --> 00:06:35,738
+The check gains important time.
+
+95
+00:06:35,921 --> 00:06:41,688
+Sindarov found both moves
+in 35 and in six seconds.
+
+96
+00:06:41,996 --> 00:06:45,513
+The most stubborn reply was the rook to d8.
+
+97
+00:06:45,646 --> 00:06:49,062
+And here a trap is hidden for White.
+
+98
+00:06:49,479 --> 00:06:55,029
+If White exchanges the rooks,
+the pawn endgame is a draw.
+
+99
+00:06:55,488 --> 00:06:59,788
+But White keeps the rook:
+the rook to a5,
+
+100
+00:06:59,938 --> 00:07:03,371
+and after the rook to d5 — the king to f4.
+
+101
+00:07:03,554 --> 00:07:07,571
+Now the black pieces are completely tied up.
+
+102
+00:07:07,721 --> 00:07:11,088
+The rook has to guard the pawn on b5,
+
+103
+00:07:11,271 --> 00:07:16,971
+and soon the white rook will reach the back
+rank and take the pawn
+
+104
+00:07:17,038 --> 00:07:18,521
+on h7.
+
+105
+00:07:18,879 --> 00:07:22,788
+It was exactly this position, according to reports,
+
+106
+00:07:22,854 --> 00:07:28,988
+that Gukesh misjudged: he thought
+the rook endgame was fine for him.
+
+107
+00:07:29,171 --> 00:07:32,537
+And remember: when he decided
+to exchange queens,
+
+108
+00:07:32,604 --> 00:07:35,654
+he had only 10 minutes for 10 moves left.
+
+109
+00:07:35,904 --> 00:07:42,221
+More stubborn was the pawn to b4, but even
+then White has a big advantage.
+
+110
+00:07:42,629 --> 00:07:47,679
+In the game Gukesh thought for almost four
+minutes and chose another path:
+
+111
+00:07:47,829 --> 00:07:49,329
+the king to e7.
+
+112
+00:07:49,396 --> 00:07:55,446
+He gave up the pawn on h7, and now
+the white pawns on g5 and h6
+
+113
+00:07:55,513 --> 00:07:57,096
+became very dangerous.
+
+114
+00:07:58,229 --> 00:08:04,563
+Meanwhile Gukesh's time was almost gone:
+less than a minute for three moves.
+
+115
+00:08:04,838 --> 00:08:07,871
+And Sindarov broke through: the pawn to f5!
+
+116
+00:08:07,938 --> 00:08:12,821
+Black took, but then came
+the pawn to g6 — the very pawn
+
+117
+00:08:12,888 --> 00:08:16,704
+that appeared on g5
+after the bishop to h6.
+
+118
+00:08:16,821 --> 00:08:20,288
+After the capture the white
+rook took on g6.
+
+119
+00:08:20,354 --> 00:08:25,021
+Sindarov thought for eight minutes
+about this move — according to the commentators,
+
+120
+00:08:25,088 --> 00:08:27,371
+only three moves won here.
+
+121
+00:08:27,696 --> 00:08:31,196
+The rook also took the pawn on e6,
+
+122
+00:08:31,262 --> 00:08:34,979
+and the white e-pawn started marching.
+
+123
+00:08:35,046 --> 00:08:37,946
+After the pawn to e7 Gukesh resigned.
+
+124
+00:08:38,779 --> 00:08:43,362
+This is the first win of the match:
+Sindarov leads three to two.
+
+125
+00:08:43,621 --> 00:08:46,104
+And this win is worth a lot of money:
+
+126
+00:08:46,171 --> 00:08:51,771
+for every win in a classical game
+the player receives 200,000 US
+
+127
+00:08:51,838 --> 00:08:52,804
+dollars.
+
+128
+00:08:52,871 --> 00:08:57,971
+The total prize fund of the match
+is two and a half million.
+
+129
+00:08:58,154 --> 00:09:00,204
+Gukesh stayed calm.
+
+130
+00:09:00,304 --> 00:09:05,754
+“Of course it's unpleasant to lose a game,
+but that's part of the game,” he said.
+
+131
+00:09:05,821 --> 00:09:11,104
+And also: “There are still nine games left,
+so this is not a crisis.”
+
+132
+00:09:11,363 --> 00:09:17,246
+You will find the whole game with comments
+and variations on my website
+
+133
+00:09:17,312 --> 00:09:20,279
+— the link is in the description.
+
+134
+00:09:20,346 --> 00:09:25,662
+In the sixth game Gukesh has White —
+more on it in the next video.
+
+135
+00:09:25,971 --> 00:09:29,104
+What do you think, friends:
+will Gukesh come back?
+
+136
+00:09:29,171 --> 00:09:30,854
+Write in the comments —
+preferably in Esperanto!
+
+137
+00:09:30,921 --> 00:09:35,738
+Subscribe to the channel, and see you at the next
+game — and enjoy your chess!

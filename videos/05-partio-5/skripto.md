@@ -29,7 +29,7 @@ En la kvina partio blanke ludis la defianto, Javokhir Sindarov el Uzbekio, kaj n
 *RU: церемониальный ход Гири 1.e4 — Синдаров вернул пешку и сыграл 1.Nf3, впервые в матче (Chess.com, FIDE); «просто хотел борьбы» (Chess.com); Гукеш ~10 мин уже на 2-м ходу; дебют — два названия (Lichess / Championat); 10…Rd8 и 11.Nc4 — по ~26 мин; 11…b5 — в базе мастеров 4 партии с 11.Nc4, ни одной с 11…b5; 13.e5 — новинка (ChessBase, Championat); 13…Nd5 — 33 мин, движок за 13…bxc4 (FIDE); «с самого начала было неприятно» (Chess.com); ⚠ Рети у Синдарова за последние годы — всего 2 раза, обе победы (слова Марка; нужен источник для экрана: какая база, только классика?, какие годы).*
 
 [EKRANO: tabulo #0]
-[EKRANO: reago giri ĉe „Aniŝ Giri“ dum 4]
+[EKRANO: reago giri ĉe „Aniŝ Giri“ dum 4.8]
 
 La partio komenciĝis per malgranda ceremonio: la unuan movon faris la nederlanda ĉefmajstro Aniŝ Giri. Li ŝovis la peonon al e kvar — kiel Sindarov en siaj du antaŭaj blankaj partioj. Sed Sindarov reprenis la peonon kaj ludis alian movon: ĉevalon fo tri.
 
@@ -114,13 +114,13 @@ Post la tridek-unua movo sur la tabulo restis po damo kaj turo, kaj la pozicio e
 *RU: 31…Qd2?? за 2,5 мин — предложил размен ферзей; с ферзями чёрные держали почти любым ходом: 31…bxa4, 31…a5, просто 31…Rd7 (облако Lichess 0,00, d46–48); Свидлер (вслед за Леко): «перекрываешь все входы… можешь просто ждать вечно» (Chess.com); Полгар: «какая ненужная ошибка» (Chess.com); Гукеш: «мог сыграть что-то другое, но не был уверен» (Chess.com). 32.Qxd2 < 2 мин, «на сто процентов уверен» (Chess.com, ChessBase). «Все говорят: позор, зевок» — но выигрыш не тривиальный: 33.axb5! и 34.Ra8+! — единственные выигрывающие (35 и 6 с); 33.Kf4? Rxb2 (SF) и 34.Kf4? Rxb2 (облако) — ничья; 34…Rd8 упорнее: 35.Rxd8+? Kxd8 — пешечный эндшпиль ничья (облако d95); 35.Ra5! Rd5 36.Kf4 — фигуры чёрных связаны (FIDE); где Гукеш просчитался: по FIDE, недооценил именно эту позицию; по Chess.com, считал ладейный эндшпиль нормальным; у него было 7:57 на 9 ходов. 35…b4 — упорнее всего, но у белых большой перевес (SF). В партии 34…Ke7 ~4 мин, отдал h7.*
 
 [EKRANO: tabulo #62 — 31… Qd2; sagoj: d2d2 e3e3 ĉe „interŝanĝi la damojn“]
-[EKRANO: reago nakamura ĉe „grava eraro“ dum 2]
+[EKRANO: reago nakamura ĉe „grava eraro“ dum 2.4]
 
 Kaj tiam venis la decida momento. Gukeŝ pensis du minutojn kaj duonon kaj ludis damon do du — li proponis interŝanĝi la damojn. Tio aspektis trankvile, sed estis grava eraro.
 
 [EKRANO: tabulo #110 — 31… Rd7; sagoj: d5a8 ĉe „la kampon a ok“; surskribo: „0,00“ (Lichess)]
-[EKRANO: reago svidler „Vi povas simple atendi senfine.“ ĉe „Peter Svidler“ dum 3]
-[EKRANO: reago polgar „Kia nenecesa eraro!“ ĉe „Judit Polgar“ dum 3]
+[EKRANO: reago svidler „Vi povas simple atendi senfine.“ ĉe „Peter Svidler“ dum 3.6]
+[EKRANO: reago polgar „Kia nenecesa eraro!“ ĉe „Judit Polgar“ dum 3.6]
 
 Kun la damoj nigro tenis sen problemoj. Li povis simple atendi, ekzemple per turo do sep: la nigra damo en la centro gardas ĉiujn enirejojn, ankaŭ la kampon a ok. Peter Svidler, kiu komentis la elsendon, diris: „Vi povas simple atendi senfine.“ Kaj Judit Polgar: „Kia nenecesa eraro!“
 

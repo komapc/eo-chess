@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://eo.chess.lipu.dev/</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://eo.chess.lipu.dev/partioj/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://eo.chess.lipu.dev/partioj/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://eo.chess.lipu.dev/partioj/1/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://eo.chess.lipu.dev/partioj/2/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://eo.chess.lipu.dev/partioj/3/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://eo.chess.lipu.dev/partioj/4/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://eo.chess.lipu.dev/partioj/5/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://eo.chess.lipu.dev/tekstoj/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://eo.chess.lipu.dev/glosaro/</loc><lastmod>2026-11-26</lastmod></url>
 </urlset>
