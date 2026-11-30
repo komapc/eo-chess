@@ -1,24 +1,21 @@
 """Вытаскивает клипы из .aup3 в отдельные WAV и делит их на фразы по паузам."""
-import array, json, math, sqlite3, sys, wave
+import json, sqlite3, sys, wave
+import numpy as np
 db, st, outdir = sys.argv[1], sys.argv[2], sys.argv[3]
 tracks = json.load(open(st)); con = sqlite3.connect(db); rate = 44100
 import os; os.makedirs(outdir, exist_ok=True)
 F = int(0.02 * rate)
 allfr, clips = [], []
 for ci, c in enumerate([c for t in tracks for c in t["clips"]], 1):   # все дорожки: дубли бывают на Audio 2
-    x = array.array("f")
-    for _, bid in c["blocks"]:
-        (blob,) = con.execute("select samples from sampleblocks where blockid=?", (bid,)).fetchone()
-        a = array.array("f"); a.frombytes(blob); x.extend(a)
+    blobs = [con.execute("select samples from sampleblocks where blockid=?", (bid,)).fetchone()[0] for _, bid in c["blocks"]]
+    x = np.frombuffer(b"".join(blobs), dtype="<f4").astype(np.float64)
     assert len(x) == c["n"], (ci, len(x), c["n"])
     with wave.open(f"{outdir}/k{ci:02d}.wav", "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(rate)
-        w.writeframes(array.array("h", (max(-32768, min(32767, int(v * 32767))) for v in x)).tobytes())
-    fr = []
-    for i in range(0, len(x) - F, F):
-        s = 0.0
-        for v in x[i:i + F]: s += v * v
-        fr.append(10 * math.log10(s / F) if s > 0 else -120.0)
+        w.writeframes(np.clip(np.trunc(x * 32767), -32768, 32767).astype("<i2").tobytes())
+    m = len(range(0, len(x) - F, F))                                   # целые кадры по 20 мс, как раньше
+    s = (x[:m * F].reshape(m, F) ** 2).sum(axis=1)
+    fr = np.where(s > 0, 10 * np.log10(np.maximum(s, 1e-300) / F), -120.0).tolist()
     clips.append((ci, c["offset"], fr)); allfr += fr
 srt = sorted(allfr); noise = srt[int(0.1 * len(srt))]; thr = noise + 12
 print(f"bruo {noise:.1f} dBFS, sojlo {thr:.1f}")

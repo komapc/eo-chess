@@ -1,0 +1,509 @@
+1
+00:00:00,770 --> 00:00:06,550
+Saluton, karaj ŝakemaj geesperantistoj,
+kaj bonvenon al la kanalo Ŝakludo!
+
+2
+00:00:07,360 --> 00:00:12,520
+Ĝis nun en la matĉo
+por la mondĉampioneco estis tri partioj,
+
+3
+00:00:12,600 --> 00:00:15,420
+kaj ĉiuj tri finiĝis per remiso.
+
+4
+00:00:15,500 --> 00:00:20,640
+Do la poentaro estas unu kaj duono
+kontraŭ unu kaj duono.
+
+5
+00:00:20,970 --> 00:00:27,530
+En la kvara partio blanke ludis
+la mondĉampiono, Gukeŝ el Barato,
+
+6
+00:00:27,610 --> 00:00:32,490
+kaj nigre — la defianto,
+Javokhir Sindarov el Uzbekio.
+
+7
+00:00:32,570 --> 00:00:37,590
+Kaj ĉi-foje Gukeŝ alportis
+kelkajn surprizojn.
+
+8
+00:00:38,950 --> 00:00:43,790
+Gukeŝ komencis per peono e kvar,
+kaj Sindarov elektis defendon,
+
+9
+00:00:43,870 --> 00:00:51,450
+kiun oni nomas diverse: ie „rusa defendo“,
+aliloke „defendo Petrov“.
+
+10
+00:00:51,530 --> 00:00:56,170
+Ĝi ne estas nova por Sindarov:
+li mem ofte ludas peonon e kvar,
+
+11
+00:00:56,250 --> 00:01:00,250
+kaj kun blanko li ofte renkontis ĝin.
+
+12
+00:01:00,410 --> 00:01:05,070
+Krome lia sekundanto, Nikita Vitjugov,
+
+13
+00:01:05,150 --> 00:01:10,470
+bone konas la rusan defendon:
+li mem ludas ĝin kun nigro.
+
+14
+00:01:10,780 --> 00:01:15,740
+Post kelkaj konataj movoj
+Gukeŝ ludis kurieron e du.
+
+15
+00:01:15,820 --> 00:01:18,320
+Tio estas tre malofta movo.
+
+16
+00:01:18,500 --> 00:01:25,760
+En la majstra datumbazo de Lichess estas
+preskaŭ 600 partioj kun ĉi tiu pozicio;
+
+17
+00:01:26,080 --> 00:01:31,260
+en 530 el ili blanko ludis ĉevalon do du,
+
+18
+00:01:31,340 --> 00:01:35,480
+kaj kuriero e du aperas nur unufoje.
+
+19
+00:01:35,660 --> 00:01:41,960
+Verŝajne Gukeŝ volis eliri
+el la preparo de sia kontraŭulo.
+
+20
+00:01:42,890 --> 00:01:50,470
+Kaj tio sukcesis: Sindarov pensis
+18 minutojn kaj ludis ĉevalon co ses.
+
+21
+00:01:50,550 --> 00:01:54,830
+Post ĉi tiu movo la pozicio
+estis tute nova —
+
+22
+00:01:54,910 --> 00:01:58,410
+en la majstra datumbazo mankas partioj.
+
+23
+00:01:59,420 --> 00:02:06,780
+Post la aroko de blanko Sindarov ludis
+etan, sed interesan movon: peono a ses.
+
+24
+00:02:06,910 --> 00:02:12,090
+Ĝi surprizis ne nur Gukeŝ,
+sed ankaŭ la ekspertojn.
+
+25
+00:02:12,170 --> 00:02:13,670
+Kial a ses?
+
+26
+00:02:13,750 --> 00:02:20,170
+Nun nek blanka kuriero, nek blanka ĉevalo
+povas veni al bo kvin — Sindarov diris,
+
+27
+00:02:20,250 --> 00:02:24,070
+ke li volis gardi ĝuste tiun kampon.
+
+28
+00:02:24,170 --> 00:02:28,370
+Kaj kontraŭ peono co kvar
+li havis pretan respondon:
+
+29
+00:02:28,450 --> 00:02:32,130
+kurieron al e ses.
+
+30
+00:02:32,660 --> 00:02:40,280
+Krome, laŭ Chess.com, per ĉi tiu movo
+Sindarov iom elirigis Gukeŝ el lia preparo.
+
+31
+00:02:40,790 --> 00:02:46,430
+La komputilo preferas aliajn movojn,
+ekzemple kurieron co kvin,
+
+32
+00:02:46,770 --> 00:02:51,890
+sed la diferenco estas malgranda —
+la pozicio restis preskaŭ egala.
+
+33
+00:02:51,970 --> 00:02:58,390
+Tamen memoru ĉi tiun peonon:
+ĝi ankoraŭ ludos rolon en la partio.
+
+34
+00:02:58,530 --> 00:03:05,950
+Kaj Gukeŝ estis preta ankaŭ por a ses —
+tion montris lia naŭa movo.
+
+35
+00:03:07,030 --> 00:03:12,490
+Kaj jen la plej bela movo
+de la partio: damo bo unu.
+
+36
+00:03:12,690 --> 00:03:18,970
+Gukeŝ ludis ĝin en sep sekundoj —
+tio estis hejma preparo.
+
+37
+00:03:19,130 --> 00:03:25,570
+Unuavide la damo atakas nenion:
+antaŭ ĝi staras la propraj peonoj
+
+38
+00:03:25,650 --> 00:03:28,330
+sur bo du kaj co du.
+
+39
+00:03:28,810 --> 00:03:32,610
+Sed sufiĉas, ke unu el ili ekmovu,
+
+40
+00:03:32,690 --> 00:03:38,870
+kaj la damo atakos la peonon
+sur bo sep aŭ la nigran ĉevalon
+
+41
+00:03:38,950 --> 00:03:40,410
+sur e kvar.
+
+42
+00:03:40,490 --> 00:03:46,750
+Post la partio Gukeŝ diris:
+„Ĝi estis simple tro bela — mi esperis,
+
+43
+00:03:46,830 --> 00:03:49,190
+ke mi povos ludi ĝin.“
+
+44
+00:03:49,540 --> 00:03:52,860
+Ĉi tie nigro devis esti atenta.
+
+45
+00:03:53,020 --> 00:03:59,580
+Ekzemple, se nigro simple arokus,
+blanko prenus la peonon sur do kvin
+
+46
+00:03:59,660 --> 00:04:04,860
+per la ĉevalo, kaj post la repreno —
+peono co kvar.
+
+47
+00:04:04,940 --> 00:04:08,380
+Nun la diagonalo de la damo estas libera:
+
+48
+00:04:08,480 --> 00:04:14,780
+la kuriero sur do kvin kaj la ĉevalo
+sur e kvar estas samtempe atakataj,
+
+49
+00:04:14,860 --> 00:04:18,480
+kaj blanko regajnas
+la figuron kun avantaĝo.
+
+50
+00:04:18,850 --> 00:04:22,570
+Sindarov pensis preskaŭ ok minutojn.
+
+51
+00:04:22,650 --> 00:04:27,190
+Li nomis damon bo unu „granda
+surprizo“ kaj diris,
+
+52
+00:04:27,270 --> 00:04:34,790
+ke lia respondo estis verŝajne la sola
+movo: la ĉevalo prenis sur co tri.
+
+53
+00:04:34,870 --> 00:04:40,850
+Blanko reprenis per la peono —
+kaj nun la bo-vertikalo estas malfermita.
+
+54
+00:04:40,930 --> 00:04:48,390
+Tial la nigra damo tuj iris al co ok,
+por defendi la peonon sur bo sep.
+
+55
+00:04:48,760 --> 00:04:55,780
+Nun pensis Gukeŝ — 25 minutojn,
+la plej longe en la tuta partio.
+
+56
+00:04:55,860 --> 00:05:02,220
+Li volis ludi ĉevalon do kvar,
+sed ne trovis bonan respondon,
+
+57
+00:05:02,300 --> 00:05:05,940
+se nigro prenas la peonon sur e kvin.
+
+58
+00:05:06,020 --> 00:05:09,580
+Fine li ludis peonon a kvar.
+
+59
+00:05:10,560 --> 00:05:15,320
+En la mezludo nigro ludis peonon fo ses.
+
+60
+00:05:15,400 --> 00:05:19,520
+Sindarov pensis preskaŭ 14 minutojn;
+
+61
+00:05:19,680 --> 00:05:23,060
+li volis ludi ĝin kiel eble plej frue —
+
+62
+00:05:23,140 --> 00:05:30,560
+antaŭ ol blanko aranĝos siajn
+figurojn tiel, ke tio ne plu eblos.
+
+63
+00:05:31,270 --> 00:05:36,970
+Sekvis kelkaj ŝanĝoj:
+la blanka peono e kvin malaperis,
+
+64
+00:05:37,050 --> 00:05:41,710
+kaj paro da ĉevaloj forlasis la tabulon.
+
+65
+00:05:42,340 --> 00:05:46,540
+Kaj jen denove la peono a ses.
+
+66
+00:05:46,620 --> 00:05:52,260
+Blanko ludis peonon a kvin,
+nigro respondis per bo kvin —
+
+67
+00:05:52,340 --> 00:05:57,560
+kaj nun la peono sur a ses
+restis malantaŭe:
+
+68
+00:05:57,640 --> 00:06:01,860
+neniu nigra peono plu povas defendi ĝin.
+
+69
+00:06:02,250 --> 00:06:06,330
+Gukeŝ tuj celis ĝin: damo bo kvar.
+
+70
+00:06:06,570 --> 00:06:13,210
+Lia celo estis la malforta peono
+sur a ses kaj la kampo co kvin.
+
+71
+00:06:13,290 --> 00:06:16,690
+Judit Polgár,
+kiu komentis la partion, diris,
+
+72
+00:06:16,770 --> 00:06:20,490
+ke blanko havas „ege agrablan pozicion“.
+
+73
+00:06:21,360 --> 00:06:27,640
+Sed Sindarov trovis precizan respondon —
+tion diris Gukeŝ mem:
+
+74
+00:06:27,720 --> 00:06:30,980
+la nigra kuriero iris al fo kvin.
+
+75
+00:06:31,330 --> 00:06:37,770
+Post kuriero fo tri la nigra kuriero
+prenis la blankan sur do kvar,
+
+76
+00:06:37,870 --> 00:06:40,790
+kaj blanko reprenis per la peono.
+
+77
+00:06:42,040 --> 00:06:47,160
+La nigra turo de a ok iris al e ok —
+
+78
+00:06:47,240 --> 00:06:50,900
+Sindarov ludis tion en 12 sekundoj.
+
+79
+00:06:50,980 --> 00:06:57,700
+Gukeŝ, male, pensis preskaŭ
+15 minutojn antaŭ ol ŝanĝi la turojn.
+
+80
+00:06:57,880 --> 00:07:02,240
+De nun Sindarov havis
+pli da tempo sur la horloĝo.
+
+81
+00:07:03,160 --> 00:07:10,040
+Ankaŭ la lastaj turoj ŝanĝiĝis, kaj la
+nigra kuriero prenis peonon sur co du.
+
+82
+00:07:10,140 --> 00:07:16,280
+Laŭ la komputilo, tio estis bona movo:
+la pozicio restis egala.
+
+83
+00:07:16,710 --> 00:07:22,090
+Blanko respondis per kuriero,
+kiu prenis sur do kvin kun ŝako.
+
+84
+00:07:22,210 --> 00:07:26,530
+Nigro ne povis repreni
+la kurieron per la damo:
+
+85
+00:07:26,690 --> 00:07:33,890
+tiam la blanka damo irus al e ok,
+kaj estus mato sur la lasta horizontalo.
+
+86
+00:07:33,970 --> 00:07:37,030
+Denove Gukeŝ pensis preskaŭ 15 minutojn.
+
+87
+00:07:37,110 --> 00:07:43,830
+Li elektis ĉi tiun finludon kaj serĉis
+gajnon, sed, laŭ siaj vortoj,
+
+88
+00:07:43,910 --> 00:07:47,510
+ne certis, ĉu ĝi ekzistas.
+
+89
+00:07:47,590 --> 00:07:52,110
+Kaj nun li havis
+nur 12 minutojn por 16 movoj.
+
+90
+00:07:53,140 --> 00:07:59,740
+La nigra kuriero iris al e kvar,
+kaj la kurieroj ŝanĝiĝis.
+
+91
+00:08:00,950 --> 00:08:03,630
+Restis finludo kun damoj.
+
+92
+00:08:03,850 --> 00:08:10,460
+Nigro havas liberan peonon sur bo kvin;
+blanko atakas la peonon sur a ses
+
+93
+00:08:10,540 --> 00:08:15,730
+— ĝuste tiun, kiun Sindarov
+ludis jam en la sesa movo —
+
+94
+00:08:15,810 --> 00:08:19,510
+sed ne trovas sekuran vojon al ĝi.
+
+95
+00:08:20,120 --> 00:08:26,540
+Kaj tiam la blanka damo komencis ŝaki:
+co ok, bo sep, co ok,
+
+96
+00:08:26,620 --> 00:08:28,600
+bo sep, co ok.
+
+97
+00:08:28,690 --> 00:08:32,130
+Kiam la sama pozicio
+aperis la trian fojon,
+
+98
+00:08:32,210 --> 00:08:36,950
+Gukeŝ alvokis la arbitracianton.
+
+99
+00:08:37,030 --> 00:08:39,710
+Trifoja ripetado — remiso!
+
+100
+00:08:40,360 --> 00:08:43,840
+La peono a ses travivis la tutan partion.
+
+101
+00:08:43,920 --> 00:08:51,380
+Jam la kvara remiso sinsekve,
+kaj la poentaro estas du kontraŭ du.
+
+102
+00:08:51,500 --> 00:08:57,280
+Laŭ Stockfish, la pozicio restis
+preskaŭ egala dum la tuta partio.
+
+103
+00:08:58,110 --> 00:09:05,170
+Kaj Sindarov resumis tiel:
+„Ĝenerale ŝako estas egala ludo:
+
+104
+00:09:05,410 --> 00:09:10,010
+se ambaŭ ludas bone, ĉiam estos remiso.“
+
+105
+00:09:11,650 --> 00:09:18,310
+La tutan partion kun komentoj
+kaj variantoj vi trovos en mia retejo —
+
+106
+00:09:18,390 --> 00:09:22,410
+la ligilo estas en la priskribo.
+
+107
+00:09:22,830 --> 00:09:30,410
+En la kvina partio blanke ludas Sindarov —
+pri ĝi en la venonta video.
+
+108
+00:09:30,610 --> 00:09:35,270
+Kion vi pensas, geamikoj:
+ĉu iu fine venkos?
+
+109
+00:09:35,430 --> 00:09:37,480
+Skribu en la komentoj —
+prefere en Esperanto!
+
+110
+00:09:37,560 --> 00:09:44,260
+Abonu la kanalon, kaj ĝis la venonta
+partio — kaj bonan ŝakludon!
+

@@ -18,7 +18,7 @@ from cards_02 import Fotoj  # noqa: E402
 from cards_03 import game  # noqa: E402
 
 HDR = "ŜAKLUDO · PARTIO 4 · 28.11.2026"
-VIDEOS = {1: "youtu.be/GRgvkIzwz24", 2: "youtu.be/OSfVvtXZ79w", 3: "youtu.be/6N_9BGvNRbo"}
+VIDEOS = {1: "youtu.be/GRgvkIzwz24", 2: "youtu.be/OSfVvtXZ79w", 3: "youtu.be/6N_9BGvNRbo", 4: "youtu.be/XrhuFo64zpA"}
 PREV = [(1, "24.11.2026", "Sindarov – Gukesh", "la berlina defendo"),
         (2, "25.11.2026", "Gukesh – Sindarov", "la Londona sistemo"),
         (3, "26.11.2026", "Sindarov – Gukesh", "la berlina defendo")]

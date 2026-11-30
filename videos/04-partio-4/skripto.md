@@ -32,7 +32,9 @@ En la kvara partio blanke ludis la mondĉampiono, Gukeŝ el Barato, kaj nigre �
 Gukeŝ komencis per peono e kvar, kaj Sindarov elektis defendon, kiun oni nomas diverse: ie „rusa defendo“, aliloke „defendo Petrov“. Ĝi ne estas nova por Sindarov: li mem ofte ludas peonon e kvar, kaj kun blanko li ofte renkontis ĝin. Krome lia sekundanto, Nikita Vitjugov, bone konas la rusan defendon: li mem ludas ĝin kun nigro.
 
 [EKRANO: tabulo #8 → #9 — 4… d5 5. Be2]
-[EKRANO: bildoj/03-be2.png ĉe „kvincent tridek“]
+[EKRANO: bildoj/03-be2.png ĉe „preskaŭ sescent“]
+[EKRANO: tabulo #8 — 4… d5; sagoj: b1d2 ekde „ĉevalon do du“]
+[EKRANO: tabulo #9 — 5. Be2 ekde „kuriero e du“]
 
 Post kelkaj konataj movoj Gukeŝ ludis kurieron e du. Tio estas tre malofta movo. En la majstra datumbazo de Lichess estas preskaŭ sescent partioj kun ĉi tiu pozicio; en kvincent tridek el ili blanko ludis ĉevalon do du, kaj kuriero e du aperas nur unufoje. Verŝajne Gukeŝ volis eliri el la preparo de sia kontraŭulo.
 
@@ -45,6 +47,7 @@ Kaj tio sukcesis: Sindarov pensis dek ok minutojn kaj ludis ĉevalon co ses. Pos
 Post la aroko de blanko Sindarov ludis etan, sed interesan movon: peono a ses. Ĝi surprizis ne nur Gukeŝ, sed ankaŭ la ekspertojn. Kial a ses? Nun nek blanka kuriero, nek blanka ĉevalo povas veni al bo kvin — Sindarov diris, ke li volis gardi ĝuste tiun kampon. Kaj kontraŭ peono co kvar li havis pretan respondon: kurieron al e ses. Krome, laŭ Chess.com, per ĉi tiu movo Sindarov iom elirigis Gukeŝ el lia preparo.
 
 [EKRANO: tabulo #12; surskribo: „6… Bc5 0,00 · 6… Be7 +0,03 · 6… a6 +0,10“ (Lichess)]
+[EKRANO: tabulo #12; sagoj: a6a6 ĉe „memoru ĉi tiun peonon“]
 
 La komputilo preferas aliajn movojn, ekzemple kurieron co kvin, sed la diferenco estas malgranda — la pozicio restis preskaŭ egala. Tamen memoru ĉi tiun peonon: ĝi ankoraŭ ludos rolon en la partio. Kaj Gukeŝ estis preta ankaŭ por a ses — tion montris lia naŭa movo.
 
@@ -53,7 +56,7 @@ La komputilo preferas aliajn movojn, ekzemple kurieron co kvin, sed la diferenco
 ## 2. La damo sur bo unu  (~1:30)
 *RU: 9.Qb1 за 7 секунд — домашняя заготовка, «слишком красиво»; сейчас ферзь ничего не бьёт (свои пешки b2, c2), но если они сдвинутся — b7 и конь e4; ловушка 9…O-O? 10.Nxd5! Bxd5 11.c4 (Chess.com; облако Lichess +0,95); Синдаров думал ~8 мин: «большой сюрприз», 9…Nxc3 — вероятно, единственный ход; 11.a4 — 25 минут, самое долгое раздумье партии; Гукеш хотел 11.Nd4, но не нашёл ответа на 11…Nxe5.*
 
-[EKRANO: tabulo #17 — 9. Qb1; kampoj: b2 c2]
+[EKRANO: tabulo #17 — 9. Qb1; sagoj: b1b7 b1e4 ĉe „la damo atakos“]
 
 Kaj jen la plej bela movo de la partio: damo bo unu. Gukeŝ ludis ĝin en sep sekundoj — tio estis hejma preparo. Unuavide la damo atakas nenion: antaŭ ĝi staras la propraj peonoj sur bo du kaj co du. Sed sufiĉas, ke unu el ili ekmovu, kaj la damo atakos la peonon sur bo sep aŭ la nigran ĉevalon sur e kvar. Post la partio Gukeŝ diris: „Ĝi estis simple tro bela — mi esperis, ke mi povos ludi ĝin.“
 
@@ -112,9 +115,10 @@ La nigra turo de a ok iris al e ok — Sindarov ludis tion en dek du sekundoj. G
 
 Ankaŭ la lastaj turoj ŝanĝiĝis, kaj la nigra kuriero prenis peonon sur co du. Laŭ la komputilo, tio estis bona movo: la pozicio restis egala.
 
-[EKRANO: tabulo #47 — 24. Bxd5+; surskribo: „Gukeŝ: 12 min por 16 movoj“ (Lichess)]
+[EKRANO: tabulo #47 — 24. Bxd5+; sagoj: d7d5 e1e8; surskribo: „24… Qxd5?? 25. Qe8# — mato“]
+[EKRANO: tabulo #47; surskribo: „Gukeŝ: 12 min por 16 movoj“ (Lichess) ekde „denove gukeŝ“]
 
-Blanko respondis per kuriero, kiu prenis sur do kvin kun ŝako. Denove Gukeŝ pensis preskaŭ dek kvin minutojn. Li elektis ĉi tiun finludon kaj serĉis gajnon, sed, laŭ siaj vortoj, ne certis, ĉu ĝi ekzistas. Kaj nun li havis nur dek du minutojn por dek ses movoj.
+Blanko respondis per kuriero, kiu prenis sur do kvin kun ŝako. Nigro ne povis repreni la kurieron per la damo: tiam la blanka damo irus al e ok, kaj estus mato sur la lasta horizontalo. Denove Gukeŝ pensis preskaŭ dek kvin minutojn. Li elektis ĉi tiun finludon kaj serĉis gajnon, sed, laŭ siaj vortoj, ne certis, ĉu ĝi ekzistas. Kaj nun li havis nur dek du minutojn por dek ses movoj.
 
 [EKRANO: tabulo #52 → #54 — 26… Be4 27. Bxe4 Qxe4]
 

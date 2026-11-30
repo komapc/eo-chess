@@ -38,10 +38,24 @@ PAD_IN, PAD_OUT = 0.12, 0.22
 GAP_SPLICE, GAP_PIECE, GAP_SECTION = 0.45, 0.75, 1.3
 MAX_PAUSE, SET_PAUSE = 0.9, 0.7
 clips = {}
+def _raw(k):
+    w = wave.open(f"{kdir}/k{k:02d}.wav")
+    return np.frombuffer(w.readframes(w.getnframes()), dtype="<i2").astype(np.float64) / 32768
+def _speech_db(x):                                       # уровень речи дубля: медиана 50-мс кадров на 20 дБ выше фона
+    F = int(0.05 * SR); m = len(x) // F
+    db = 10 * np.log10(np.mean(x[:m * F].reshape(m, F) ** 2, axis=1) + 1e-12)
+    sp = db[db > np.percentile(db, 10) + 20]
+    return float(np.median(sp)) if len(sp) > 20 else None
+# дубль, записанный заметно тише или громче остальных (другая чувствительность микрофона), выравниваем по медиане
+# всех дублей ДО обработки: иначе порог шумового гейта (thr) режет его тихие слоги и громкость «плавает»
+_LEV = {k: _speech_db(_raw(k)) for k in sorted({c[0] for _, cs in EDL for c in cs} | {TONE[0]})}
+_REF = float(np.median([v for v in _LEV.values() if v is not None]))
+GAIN_DB = {k: _REF - v for k, v in _LEV.items() if v is not None and abs(_REF - v) > 3}
+for _k, _g in GAIN_DB.items():
+    print(f"k{_k:02d}: nivelo {_LEV[_k]:.1f} dB, la aliaj {_REF:.1f} dB → {_g:+.1f} dB", file=sys.stderr)
 def clip(k):
     if k not in clips:
-        w = wave.open(f"{kdir}/k{k:02d}.wav")
-        clips[k] = np.frombuffer(w.readframes(w.getnframes()), dtype="<i2").astype(np.float64) / 32768
+        clips[k] = _raw(k) * 10 ** (GAIN_DB.get(k, 0.0) / 20)
     return clips[k]
 def fade(x, ms=12):
     n = min(len(x) // 2, int(ms / 1000 * SR)); r = np.linspace(0, 1, n)
@@ -192,9 +206,11 @@ else:
         idx = np.arange(N)[None, :] + H * np.arange(m)[:, None]
         return np.fft.rfft(pad[idx] * win, axis=1), len(x)
     def istft(X, n):
-        m = X.shape[0]; out = np.zeros(m * H + N); wsum = np.zeros_like(out); fr = np.fft.irfft(X, N, axis=1) * win
-        for i in range(m):
-            out[i * H:i * H + N] += fr[i]; wsum[i * H:i * H + N] += win ** 2
+        m = X.shape[0]; R = N // H; fr = (np.fft.irfft(X, N, axis=1) * win).reshape(m, R, H)
+        out = np.zeros((m + R - 1, H)); wsum = np.zeros_like(out); w2 = (win ** 2).reshape(R, H)
+        for k in range(R - 1, -1, -1):         # сложение с перекрытием блоками по H (порядок сложения как у кадров по очереди)
+            out[k:k + m] += fr[:, k]; wsum[k:k + m] += w2[k]
+        out = out.ravel(); wsum = wsum.ravel()
         out /= np.maximum(wsum, 1e-8); return out[N:N + n]
     noise_prof = np.mean(np.abs(stft(fft_filter(tone, hp))[0]), axis=0)
     X, n = stft(y); mag = np.abs(X)
@@ -221,14 +237,14 @@ NF = float(np.percentile(le, 10))
 target = np.where(le > NF + 10, 0.0, -np.minimum(14.0, (NF + 10 - le) * 2.0))
 hold = int(0.06 / 0.005); ge = np.zeros(me); since = hold
 target = np.maximum.reduce([np.roll(target, -k) for k in range(2)])   # 10 мс упреждения открытия
-cur = target[0]
-for i in range(me):
-    t = target[i]
+cur = float(target[0]); _ge = []
+for t in target.tolist():                                                # списки, а не numpy-скаляры: в разы быстрее
     if t > cur: cur = t; since = 0                                       # открыться сразу
     else:
         since += 1
         if since > hold: cur = max(t, cur - 14 * 0.005 / 0.1)            # −14 дБ за 100 мс
-    ge[i] = cur
+    _ge.append(cur)
+ge = np.array(_ge)
 y = y * 10 ** (np.interp(np.arange(len(y)), np.arange(me) * Be + Be / 2, ge) / 20)
 # быстрый компрессор верхов (> 3.5 кГц): взрывы t/p/k и шипящие. Атака ~1 мс, спад 20 мс, 4:1 выше p95 уровня речи
 lp35 = lambda f: 1 / np.sqrt(1 + (np.maximum(f, 1e-3) / 3500) ** 8)
@@ -240,10 +256,10 @@ act = pkh > np.percentile(pkh, 10) + 15
 HTHR = float(np.percentile(pkh[act], 95))
 grh = np.where(pkh > HTHR, (pkh - HTHR) * (1 - 1 / 4), 0.0)
 grh = np.maximum.reduce([np.roll(grh, -k) for k in range(2)])      # 1 мс упреждения
-smh = np.zeros_like(grh); relh = np.exp(-1 / 20)
-for i in range(mh):
-    prev = smh[i - 1] if i else 0.0
-    smh[i] = grh[i] if grh[i] > prev else prev * relh
+relh = float(np.exp(-1 / 20)); prev = 0.0; _s = []
+for g_ in grh.tolist():
+    prev = g_ if g_ > prev else prev * relh; _s.append(prev)
+smh = np.array(_s)
 gh = 10 ** (-np.interp(np.arange(len(hi)), np.arange(mh) * Bh + Bh / 2, smh) / 20)
 y = lo + hi * gh
 HF_TIME = np.mean(smh > 1)
@@ -252,10 +268,10 @@ B = int(0.01 * SR); m = len(y) // B
 lev = 10 * np.log10(np.mean(y[:m * B].reshape(m, B) ** 2, axis=1) + 1e-12)
 CTHR = float(np.median(lev[lev > np.percentile(lev, 10) + 15]))
 gr = np.where(lev > CTHR, (lev - CTHR) * (1 - 1 / 3), 0.0)
-sm = np.zeros_like(gr)
-for i in range(m):
-    prev = sm[i - 1] if i else 0.0
-    sm[i] = prev + (gr[i] - prev) * (0.6 if gr[i] > prev else 0.08)
+prev = 0.0; _s = []
+for g_ in gr.tolist():
+    prev = prev + (g_ - prev) * (0.6 if g_ > prev else 0.08); _s.append(prev)
+sm = np.array(_s)
 gain = 10 ** (-np.interp(np.arange(len(y)), np.arange(m) * B + B / 2, sm) / 20)
 y = y * gain
 tick("kompresoro")
@@ -273,15 +289,17 @@ def limit(z, ceil_db=-1.5, rel_ms=25):
     pk = np.max(np.abs(zp.reshape(m, B)), axis=1); ceil = 10 ** (ceil_db / 20)
     need = np.minimum(1, ceil / np.maximum(pk, 1e-9))
     look = np.minimum.reduce([np.roll(need, -k) for k in range(4)])
-    env = np.empty(m); cur = 1.0; rel = np.exp(-B / (rel_ms / 1000 * SR))
-    for i in range(m):
-        cur = look[i] if look[i] < cur else min(1.0, look[i], 1 - (1 - cur) * rel); env[i] = cur
+    cur = 1.0; rel = float(np.exp(-B / (rel_ms / 1000 * SR))); _e = []
+    for v in look.tolist():
+        cur = v if v < cur else min(1.0, v, 1 - (1 - cur) * rel); _e.append(cur)
+    env = np.array(_e)
     out = zp * np.interp(np.arange(len(zp)), np.arange(m) * B + B / 2, env)
     return np.clip(out[:len(z)], -ceil, ceil), env
 L0 = lufs(y); gdb = TARGET - L0
 for _ in range(4):                       # подбираем усиление так, чтобы ПОСЛЕ лимитера было −16 LUFS
     out, env = limit(y * 10 ** (gdb / 20), rel_ms=REL_MS)
-    gdb += TARGET - lufs(out)
+    d_ = TARGET - lufs(out); gdb += d_
+    if abs(d_) < 0.005: break            # уже точно: лишние проходы — по 8 с
 y = out
 tick("limigilo")
 lim_time = np.mean(env < 10 ** (-1 / 20)); lim3 = np.mean(env < 10 ** (-3 / 20)); clipped = int(np.sum(np.abs(out) >= 10 ** (-1.5 / 20) * 0.9999))
