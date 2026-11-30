@@ -1,7 +1,7 @@
 # YouTube — video 5
 
-Ankoraŭ ne publikigita.
-Dosieroj: `video/v5-rapida.mp4` (1,2× rapidigita, tools/rapidigi.py; NE `video/v5.mp4`), subtekstoj `video/v5-rapida.eo.srt` kaj `video/v5-rapida.en.srt`, miniaturo `bildoj/miniaturo.png` (`tools/miniaturoj.py`).
+Publikigita la 30-an de novembro 2026: https://youtu.be/JOZsKVyJYiw (9:37).
+Dosieroj: `video/v5-rapida.mp4` (1,2× rapidigita, tools/rapidigi.py; NE `video/v5.mp4`), subtekstoj `video/v5-rapida.eo.srt` kaj `video/v5-rapida.en.srt` (ambaŭ alŝutitaj; tradukoj en/es/pt/fr/de/ru publikigitaj, hi — ne; fina ekrano de v4 → v5), miniaturo `bildoj/miniaturo.png` (`tools/miniaturoj.py`).
 **Sen rezulto** en la titolo, priskribo, ĉapitroj kaj miniaturo (nek „venko“, nek „eraro“, nek „??“). Ligiloj al fontoj — nur domajnoj.
 
 ## Titolo (≤100 signoj)

@@ -157,6 +157,33 @@ VIDEOS = [
                            "ŝako estas egala ludo: se ambaŭ ludas bone, ĉiam estos remiso.“",
         },
     },
+    {
+        "id": "v5",
+        "dir": "videos/05-partio-5",
+        "title": "Partio 5: Sindarov – Gukesh",
+        "youtube": "https://www.youtube.com/watch?v=JOZsKVyJYiw",
+        "sources": "Chess.com, ChessBase, ChessBase India, FIDE, Championat.com, Lichess, Stockfish, Vikipedio",
+        "alt": {
+            "01-ludantoj": "Partio 5. Blanke: Sindarov, Uzbekio, defianto, Elo 2782. Nigre: Gukesh, Barato, "
+                           "mondĉampiono, Elo 2710. Cologny (Ĝenevo), la kvina el 14 partioj, poentaro 2 : 2.",
+            "02-partioj-1-4": "Ĝis nun: kvar remisoj. Partio 1, 24.11.2026, 38 movoj; partio 2, 25.11.2026, 20 movoj; "
+                              "partio 3, 26.11.2026, 60 movoj; partio 4, 28.11.2026, 34 movoj; ĉiuj ½ – ½. "
+                              "Poentaro: 2 : 2.",
+            "07-du-du": "2 : 2 post kvar remisoj: Sindarov kaj Gukeŝ.",
+            "08-vikipedio-hra": "Vikipedio en Esperanto, artikolo „Hinda reĝa atako“: emfazitaj estas la movoj "
+                                "1. Ĉf3 … 7. e4 — ĝuste la movoj de Sindarov. eo.wikipedia.org, CC BY-SA 4.0.",
+            "09-vikipedio-reti": "Vikipedio en Esperanto, artikolo „Malfermo Reti“. eo.wikipedia.org, CC BY-SA 4.0.",
+            "03-datumbazo": "Post 11. Nc4 — Lichess: nur 4 majstraj partioj. 11… e5 — 3 partioj, 11… Ng4 — 1 partio, "
+                            "11… b5 — neniu. En ĉi tiu pozicio neniu majstro ludis 11… b5. "
+                            "Fonto: Lichess, majstraj partioj.",
+            "04-horlogxo": "La horloĝo post 31. f3: Gukeŝ — 10:32 minutoj, Sindarov — 21:28 minutoj. "
+                           "Ĝis la 40-a movo restis 10 movoj. Fonto: oficiala PGN de FIDE.",
+            "05-poentaro": "La unua venko: partioj 1–4 ½ – ½, partio 5 1 – 0 (47 movoj). Sindarov 3 : 2 Gukeŝ. "
+                           "Restas naŭ partioj; la 6-a partio: 30.11.2026, Gukeŝ blanke.",
+            "06-premio": "Kiom valoras venko? 200 000 $ por ĉiu venko en klasika partio. "
+                         "La tuta premifonduso: 2,5 milionoj $. Fonto: Chess.com.",
+        },
+    },
 ]
 
 NAV = ('<nav class="nav" aria-label="Paĝoj"><a href="/">Matĉo</a><a href="/partioj/">Partioj</a>'
