@@ -519,22 +519,37 @@ class Video:
         return out
 
     # ---------- кадры ----------
+    def fino(self, p):
+        """Последний кадр (адрес сайта). Свой ключ кэша: правка здесь не перерисовывает остальные кадры."""
+        img, d = canvas()
+        header(d, self.hdr)
+        x = 800                               # левые ~40% пусты: там встают элементы конечной заставки YouTube
+        d.text((x, 330), "La tuta partio kun komentoj:", font=font(56), fill=TEXT)
+        d.text((x, 420), f"eo.chess.lipu.dev/partioj/{self.hdr.split()[3]}/", font=font(64, True), fill=ACCENT)
+        d.text((x, 620), "Abonu la kanalon Ŝakludo!", font=font(56, True), fill=ACCENT2)
+        img.save(p)
+
     def frame(self, e):
-        key = hashlib.sha1((self.src + json.dumps({k: v for k, v in e.items() if k != "t"}, sort_keys=True)).encode()).hexdigest()[:12]
+        # Ключ кэша зависит только от того, что рисует этот вид кадра:
+        #   bildo — содержимое файла карточки; fino — код fino(); доска — self.src (код рисования доски).
+        if e["k"] == "bildo":
+            src = hashlib.sha1((self.d / e["f"]).read_bytes()).hexdigest() + repr(W)
+        elif e["k"] == "fino":
+            src = "".join(inspect.getsource(x) for x in (canvas, header, font, Video.fino)) + self.hdr
+        else:
+            src = self.src
+        key = hashlib.sha1((src + json.dumps({k: v for k, v in e.items() if k != "t"}, sort_keys=True)).encode()).hexdigest()[:12]
         p = self.d / "video" / "kadroj" / f"{key}.png"
         if p.exists():
             return p
         if e["k"] == "bildo":
             Image.open(self.d / e["f"]).convert("RGB").resize((W, 1080)).save(p)
             return p
+        if e["k"] == "fino":
+            self.fino(p)
+            return p
         img, d = canvas()
         header(d, self.hdr)
-        if e["k"] == "fino":
-            d.text((96, 330), "La tuta partio kun komentoj:", font=font(64), fill=TEXT)
-            d.text((96, 430), f"eo.chess.lipu.dev/partioj/{self.hdr.split()[3]}/", font=font(80, True), fill=ACCENT)
-            d.text((96, 640), "Abonu la kanalon Ŝakludo!", font=font(64, True), fill=ACCENT2)
-            img.save(p)
-            return p
         i = e["n"]
         g = self.gnodes[i]
         b = g.board()

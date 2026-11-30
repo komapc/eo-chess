@@ -26,3 +26,6 @@ node_modules/
 
 # kadro el elsendo de Nakamura (ne libera permesilo) — nur loke, por video 5
 data/fotoj/nakamura-reago.png
+# kaŝmemoroj de la video: segmentoj kaj ekrankopioj de Vikipedio (kun profilo de Chrome)
+videos/**/video/segmentoj/
+videos/**/bildoj/vikipedio/
