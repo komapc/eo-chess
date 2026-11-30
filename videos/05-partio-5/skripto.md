@@ -112,6 +112,8 @@ Post la tridek-unua movo sur la tabulo restis po damo kaj turo, kaj la pozicio e
 Kaj tiam venis la decida momento. Gukeŝ pensis du minutojn kaj duonon kaj ludis damon do du — li proponis interŝanĝi la damojn. Tio aspektis trankvile, sed estis grava eraro.
 
 [EKRANO: tabulo #110 — 31… Rd7; sagoj: d5a8 ĉe „la kampon a ok“; surskribo: „0,00“ (Lichess)]
+[EKRANO: reago svidler „Vi povas simple atendi senfine.“ ĉe „Peter Svidler“]
+[EKRANO: reago polgar „Kia nenecesa eraro!“ ĉe „Judit Polgar“]
 
 Kun la damoj nigro tenis sen problemoj. Li povis simple atendi, ekzemple per turo do sep: la nigra damo en la centro gardas ĉiujn enirejojn, ankaŭ la kampon a ok. Peter Svidler, kiu komentis la elsendon, diris: „Vi povas simple atendi senfine.“ Kaj Judit Polgar: „Kia nenecesa eraro!“
 

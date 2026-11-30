@@ -15,6 +15,9 @@
   … ekde „ĉevalon do du“         эта доска — с этого слова (а не с начала абзаца): например, вернуться к доске после картинки
   … surskribo: „текст“ (автор)    подпись справа
   [EKRANO: bildoj/02-….png]       карточка;   [EKRANO: retejo …] — финальный кадр с адресом сайта
+  [EKRANO: reago svidler „Vi povas simple atendi senfine.“ ĉe „Peter Svidler“ dum 0.5]
+                                  фото, имя и реплика поверх правой панели на dum с (по умолчанию 0,5) с этого слова;
+                                  люди (файл, кадрирование, автор фото) — data/fotoj/homoj.json
   [EKRANO: bildoj/03-b.png ĉe „Botvinnik“]  карточка с этого слова абзаца (несколько подсказок подряд — смена внутри абзаца)
 Выход: video/<nomo>.mp4, video/plano.json (что и когда на экране), video/kadroj/*.png.
 Правка: поменять подсказку в skripto.md или звук — и запустить снова (кадры кэшируются).
@@ -51,6 +54,8 @@ BOARD, BX, BY = 880, 180, 150
 FPS = 25                                     # кадров в секунду (анимация ходов)
 ANIM = 0.3                                   # сколько секунд фигура едет к своему полю
 MARK = 2.5                                   # сколько секунд подсвечено названное поле
+REAGO = 0.5                                  # реакция (reago): сколько секунд по умолчанию
+HOMOJ = Path(__file__).resolve().parents[1] / "data/fotoj"
 BLINK = 0.3                                  # связка (ligo): полупериод мигания; после 6 полупериодов — горит
 SQW = {v: k for k, v in FILES.items()}, {v: k for k, v in RANKS.items()}
 ATAK = {"atakas", "atakos", "atakis", "atakante", "minacas", "minacos", "minacis"}
@@ -350,6 +355,23 @@ class Video:
                             t = max(ts, self.T[hit] - 0.2)
                     ev.append({"t": t, "k": "bildo", "f": cue.split()[0]})
                     continue
+                if cue.startswith("reago"):            # «reago svidler „реплика“ ĉe „Peter Svidler“ dum 0.5»
+                    who = cue.split()[1]
+                    qs = re.findall(r"„([^“”\"]+)", cue)
+                    m = re.search(r"ĉe\s*„([^“”\"]+)", cue)
+                    t = ts
+                    if m:
+                        q = norm(m.group(1)).split()
+                        hit = next((i for i in range(a, z + 1) if ws[i:i + len(q)] == q), None)
+                        if hit is None:
+                            print(f"  ⚠ {pid}: «{m.group(1)}» ne troviĝis — la reago ekde la komenco")
+                        else:
+                            t = self.T[hit]
+                    md = re.search(r"dum\s*([\d.]+)", cue)
+                    h = json.loads((HOMOJ / "homoj.json").read_text(encoding="utf-8"))[who]
+                    ev.append({"t": t, "k": "marko", "dum": float(md.group(1)) if md else REAGO,
+                               "reago": dict(h, cit=qs[0] if qs and not (m and qs[0] == m.group(1)) else "")})
+                    continue
                 if cue.startswith("retejo"):
                     ev.append({"t": ts, "k": "fino"})
                     continue
@@ -567,6 +589,18 @@ class Video:
             d.rounded_rectangle([rx - 10, 660, W - 70, 660 + 48 + lh * len(lines)], radius=14, fill=PANEL)
             for j, ln in enumerate(lines):
                 d.text((rx + 14, 684 + j * lh), ln, font=font(size), fill=ACCENT)
+        if e.get("r"):                       # реакция: фото, имя, реплика поверх правой панели
+            r = e["r"]
+            d.rounded_rectangle([rx - 30, 130, W - 50, 1010], radius=24, fill=PANEL, outline=ACCENT2, width=4)
+            ph = Image.open(HOMOJ / r["dosiero"]).convert("RGB").crop(tuple(r["skatolo"])).resize((320, 400), Image.LANCZOS)
+            img.paste(ph, (rx, 160))
+            d.text((rx, 568), r["foto"], font=font(20), fill=MUTED)
+            for j, ln in enumerate(wrap(d, r["nomo"], font(52, True), W - 80 - (rx + 350))):
+                d.text((rx + 350, 170 + j * 64), ln, font=font(52, True), fill=TEXT)
+            if r.get("cit"):
+                lines = wrap(d, f"„{r['cit']}“", font(56, True), W - 90 - rx)
+                for j, ln in enumerate(lines[:5]):
+                    d.text((rx, 640 + j * 70), ln, font=font(56, True), fill=ACCENT2)
         img.save(p, compress_level=1)
         return p
 
@@ -625,7 +659,7 @@ class Video:
         ev = self.plan()
         marks = [e for e in ev if e["k"] == "marko"]
         base = [e for e in ev if e["k"] != "marko"]
-        pts = sorted({e["t"] for e in base} | {m["t"] for m in marks} | {m["t"] + MARK for m in marks}
+        pts = sorted({e["t"] for e in base} | {m["t"] for m in marks} | {m["t"] + m.get("dum", MARK) for m in marks}
                      | {m["t"] + k * BLINK for m in marks if "ligo" in m for k in range(1, 7)})
         out, bi, cur = [], 0, None
         for t in pts:
@@ -642,7 +676,10 @@ class Video:
                 b, lm = g.board(), g.move
                 sq, sa, sg, sl = set(), set(), set(), set()
                 for m in marks:
-                    if not (cur["t"] - 1e-6 <= m["t"] <= t + 1e-6 < m["t"] + MARK):
+                    if not (cur["t"] - 1e-6 <= m["t"] <= t + 1e-6 < m["t"] + m.get("dum", MARK)):
+                        continue
+                    if "reago" in m:
+                        e["r"] = m["reago"]
                         continue
                     if "ligo" in m:                    # луч, фигура за связанной — оранжевая, связанная — мигает красным
                         pa, pp, pr = m["ligo"]

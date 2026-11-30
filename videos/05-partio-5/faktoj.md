@@ -49,3 +49,7 @@
 Позиции для карточек (перед каждой ошибкой со стрелкой хода, и конец):
 
 `… bildoj <pgn> 5 <папка> 31+ 33...+ 34+ 47`
+
+## Fotoj en la video (por la priskribo en YouTube)
+- Peter Svidler — Stefan64, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:PeterSvidler19.jpg
+- Judit Polgar — Tibor Erdősi, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Judit_Polgar_opens_the_festival_in_2019.jpg
