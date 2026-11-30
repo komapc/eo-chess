@@ -39,9 +39,9 @@ Sindarov — TheBoburshokh, CC BY 4.0: https://commons.wikimedia.org/wiki/File:J
 > Tempoj el `sono/v4-pecoj-tempoj.txt` (30.11.2026). Se la sono ŝanĝiĝos — kopii denove.
 
 ## Etikedoj (tags)
-ŝako, Esperanto, ŝakludo, mondĉampioneco, Gukesh, Gukeŝ, Sindarov, Gukesh Sindarov, Sindarov Gukesh, D Gukesh, Javokhir Sindarov, World Chess Championship 2026, WCC 2026, game 4, partio 4, Gukesh Sindarov game 4, rusa defendo, Petrov Defence, Russian Defence, Petroff, chess, esperanto chess, шахматы, Гукеш, Синдаров, ajedrez, xadrez, échecs, Schach, शतरंज
+ŝako, Esperanto, ŝakludo, mondĉampioneco, Gukesh, Gukeŝ, Sindarov, Gukesh Sindarov, Sindarov Gukesh, D Gukesh, Javokhir Sindarov, World Chess Championship 2026, WCC 2026, game 4, partio 4, Gukesh Sindarov game 4, rusa defendo, Petrov Defence, Russian Defence, Petroff, chess, esperanto chess, шахматы, Гукеш, Синдаров, ajedrez, xadrez, échecs, Schach, शतरंज, Gukesh vs Sindarov, FIDE World Championship 2026, chess analysis, Petrov Defense, Русская партия, Geneva, Ĝenevo, Gukesh game 4
 
-> Etendita la 30.11.2026 (tools/yt_tradukoj.py, el tradukoj.json) — apliki en Studio: Detaloj → Montri pli → Etikedoj. Longo laŭ YouTube: 354/500.
+> Etendita la 30.11.2026 (tools/yt_tradukoj.py, el tradukoj.json) — apliki en Studio: Detaloj → Montri pli → Etikedoj. Longo laŭ YouTube: 487/500.
 > Kradvortoj — propono por la fino de la esperanta priskribo (la unuaj 3 aperas super la titolo): #Esperanto #ŝako #Gukesh #Sindarov #mondĉampioneco
 
 ## Ludlisto
