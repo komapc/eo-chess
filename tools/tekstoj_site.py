@@ -11,6 +11,7 @@
 вставляются перед абзацем, к которому относятся (остальные подсказки — Lichess, скриншоты — пропускаются,
 повторы тоже). Картинки ролика копируются в site/public/tekstoj/<id>/ (PNG 1920×1080 + WebP 1280×720),
 картинки сайта берутся из site/public/bildoj/ вместе с alt из index.html. Для картинок ролика alt — в «alt».
+Поля в тексте («bo kvin») пишутся нотацией («b5»): kampoj().
 Нужен Pillow (есть и в системном python3, и в .venv).
 """
 import html
@@ -26,6 +27,15 @@ ROOT = Path(__file__).resolve().parent.parent
 PUBLIC = ROOT / "site" / "public"
 SKIP = ("#", "[", "*", ">", "---", "-")  # те же правила, что в tools/legado.py
 EKRANO_IMG = re.compile(r"^\[EKRANO: ((?:site/public/)?bildoj/[\w.-]+\.png)\b")
+KAMPO = re.compile(r"\b(a|bo|co|do|e|fo|go|ho)[ -](unu|du|tri|kvar|kvin|ses|sep|ok)\b", re.IGNORECASE)
+LITEROJ = dict(a="a", bo="b", co="c", do="d", e="e", fo="f", go="g", ho="h")
+NUMEROJ = dict(unu=1, du=2, tri=3, kvar=4, kvin=5, ses=6, sep=7, ok=8)
+
+
+def kampoj(text):
+    """«bo kvin» → «b5»: на сайте поля пишутся как в нотации (сценарий для чтения — словами)."""
+    return KAMPO.sub(lambda m: f"{LITEROJ[m.group(1).lower()]}{NUMEROJ[m.group(2).lower()]}", text)
+
 
 VIDEOS = [
     {
@@ -293,7 +303,7 @@ def article(v):
         watch = f'<p class="vid-link"><a href="{e(v["youtube"])}">Spekti en YouTube</a></p>'
     else:
         watch = '<p class="vid-link muted">La video aperos baldaŭ en la kanalo.</p>'
-    toc = "".join(f'<li><a href="#{v["id"]}-{s["no"]}">{e(s["title"])}</a></li>' for s in secs)
+    toc = "".join(f'<li><a href="#{v["id"]}-{s["no"]}">{e(kampoj(s["title"]))}</a></li>' for s in secs)
     body, nfig = [], 0
     for s in secs:
         items = []
@@ -301,12 +311,12 @@ def article(v):
             for path in shots.get((s["no"], i), []):
                 items.append(figure(*publish_image(v, path, alts), first=nfig == 0))
                 nfig += 1
-            items.append(f"    <p>{e(ciferoj(p))}</p>")
+            items.append(f"    <p>{e(ciferoj(kampoj(p)))}</p>")
         paras = "\n".join(items)
-        body.append(f'  <section id="{v["id"]}-{s["no"]}">\n    <h3>{e(s["title"])}</h3>\n{paras}\n  </section>')
+        body.append(f'  <section id="{v["id"]}-{s["no"]}">\n    <h3>{e(kampoj(s["title"]))}</h3>\n{paras}\n  </section>')
     pics = " Kun la bildoj el la video; alklaku bildon por la plena grandeco." if nfig else ""
     return f'''<article class="script" id="{v["id"]}">
-  <h2><span class="vid-no">{v["id"][1:]}</span> {e(v["title"])}</h2>
+  <h2><span class="vid-no">{v["id"][1:]}</span> {e(kampoj(v["title"]))}</h2>
   {watch}
   <p class="note">Ĉirkaŭ {words // 10 * 10} vortoj · ĉ. {round(words / 125)} minutoj. Fontoj: {e(v["sources"])}.{pics}</p>
   <ol class="toc">{toc}</ol>
