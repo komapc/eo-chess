@@ -63,7 +63,8 @@ English subtitles: ⚙ → Subtitles.
 <!-- tradukoj: el tradukoj.json per tools/yt_tradukoj.py; ne redaktu mane -->
 ## Tradukoj
 Studio → Subtekstoj → Aldoni lingvon → kolumno «Titolo kaj priskribo». La lingvo de la video restas esperanto. Fotoj: angle en ĉiu traduko.
-> La angla jam estas en YouTube (25.11.2026), do ĝi mankas ĉi tie. hi ne kontrolis denaska parolanto. Sen uzbeka kaj sen etikedo «shaxmat» (decido de la aŭtoro, 26.11).
+> La angla jam estas en YouTube (25.11.2026), do ĝi mankas ĉi tie.
+> Ekde 30.11.2026 la angla priskribo en YouTube komenciĝas per la unua alineo de la esperanta priskribo, por ke anglalingvaj spektantoj (ili vidas la anglan tradukon) unue legu esperanton. La angla titolo restas angla — por serĉado. hi ne kontrolis denaska parolanto. Sen uzbeka kaj sen etikedo «shaxmat» (decido de la aŭtoro, 26.11).
 
 ### es — Español
 Titolo:

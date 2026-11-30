@@ -57,6 +57,7 @@ Matĉo por la mondĉampioneco 2026 — Gukesh – Sindarov
 - Angla priskribo: traduki la supran (sen rezulto); anglaj subtekstoj `video/v2.en.srt` (farita).
 
 ## Angla priskribo
+> Ekde 30.11.2026 la angla priskribo en YouTube komenciĝas per la unua alineo de la esperanta priskribo, por ke anglalingvaj spektantoj (ili vidas la anglan tradukon) unue legu esperanton. La angla titolo restas angla — por serĉado.
 Game 2 of the 2026 World Chess Championship match in Geneva, commented in Esperanto: world champion Gukesh (India) with White against challenger Javokhir Sindarov (Uzbekistan). The London System — what it is, London 1922, and the World Championship matches of 2023 and 2024; Black's plan; half an hour for one move. On screen: the board, Stockfish evaluations and the clocks. Subtitles: Esperanto and English.
 
 Chapters:

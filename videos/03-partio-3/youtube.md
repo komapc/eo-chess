@@ -55,6 +55,7 @@ Esperanto chess: World Chess Championship 2026 – Gukesh vs Sindarov
 Sindarov – Gukesh, game 3: Berlin Defence and 8 seconds | World Chess Championship 2026 (Esperanto)
 
 ## Angla priskribo
+> Ekde 30.11.2026 la angla priskribo en YouTube komenciĝas per la unua alineo de la esperanta priskribo, por ke anglalingvaj spektantoj (ili vidas la anglan tradukon) unue legu esperanton. La angla titolo restas angla — por serĉado.
 Game 3 of the 2026 World Chess Championship match in Geneva, commented in Esperanto: challenger Javokhir Sindarov (Uzbekistan) with White against world champion Gukesh (India). The Berlin Defence again, but with a different move; an old Spassky game and Sindarov's new move; almost an hour's difference on the clock and eight seconds before move 40; the king in the centre, the f4 break and a trap in the endgame. On screen: the board, Stockfish evaluations and the clocks.
 
 Chapters:
