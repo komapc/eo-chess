@@ -53,3 +53,4 @@
 ## Fotoj en la video (por la priskribo en YouTube)
 - Peter Svidler — Stefan64, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:PeterSvidler19.jpg
 - Judit Polgar — Tibor Erdősi, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Judit_Polgar_opens_the_festival_in_2019.jpg
+- Aniŝ Giri — Frans Peeters, CC BY-SA 2.0: https://commons.wikimedia.org/wiki/File:Anish_Giri_in_2025.jpg

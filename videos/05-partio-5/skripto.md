@@ -15,6 +15,7 @@
 Saluton, karaj ŝakemaj geesperantistoj, kaj bonvenon al la kanalo Ŝakludo!
 
 [EKRANO: bildoj/02-partioj-1-4.png]
+[EKRANO: bildoj/07-du-du.png ĉe „du kontraŭ du“]
 
 Kvar partioj de la matĉo por la mondĉampioneco jam pasis, kaj ĉiuj kvar finiĝis per remiso. Do la poentaro estas du kontraŭ du.
 
@@ -28,6 +29,7 @@ En la kvina partio blanke ludis la defianto, Javokhir Sindarov el Uzbekio, kaj n
 *RU: церемониальный ход Гири 1.e4 — Синдаров вернул пешку и сыграл 1.Nf3, впервые в матче (Chess.com, FIDE); «просто хотел борьбы» (Chess.com); Гукеш ~10 мин уже на 2-м ходу; дебют — два названия (Lichess / Championat); 10…Rd8 и 11.Nc4 — по ~26 мин; 11…b5 — в базе мастеров 4 партии с 11.Nc4, ни одной с 11…b5; 13.e5 — новинка (ChessBase, Championat); 13…Nd5 — 33 мин, движок за 13…bxc4 (FIDE); «с самого начала было неприятно» (Chess.com); ⚠ Рети у Синдарова за последние годы — всего 2 раза, обе победы (слова Марка; нужен источник для экрана: какая база, только классика?, какие годы).*
 
 [EKRANO: tabulo #0]
+[EKRANO: reago giri ĉe „Aniŝ Giri“ dum 4]
 
 La partio komenciĝis per malgranda ceremonio: la unuan movon faris la nederlanda ĉefmajstro Aniŝ Giri. Li ŝovis la peonon al e kvar — kiel Sindarov en siaj du antaŭaj blankaj partioj. Sed Sindarov reprenis la peonon kaj ludis alian movon: ĉevalon fo tri.
 

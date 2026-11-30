@@ -62,6 +62,21 @@ def card_previous(out, F):
     img.save(out / "02-partioj-1-4.png")
 
 
+def card_even(out, F):
+    """«du kontraŭ du»: на весь экран 2 : 2 и оба портрета (после четырёх ничьих, до результата партии 5)."""
+    img, d = canvas()
+    header(d, HDR)
+    for x, key, name in ((96, "sindarov", "Sindarov"), (1324, "gukesh", "Gukeŝ")):
+        F.paste(img, key, x, 170, 500, 640)
+        d.text((x + 250 - d.textlength(name, font=font(64, True)) / 2, 840), name, font=font(64, True), fill=TEXT)
+    s, f = "2 : 2", font(260, True)
+    d.text((960 - d.textlength(s, font=f) / 2, 330), s, font=f, fill=ACCENT)
+    s, f = "post kvar remisoj", font(44)
+    d.text((960 - d.textlength(s, font=f) / 2, 680), s, font=f, fill=MUTED)
+    F.credit(d, ["sindarov", "gukesh"])
+    img.save(out / "07-du-du.png")
+
+
 def card_database(out, F):
     """Позиция после 11.Nc4 и база мастеров Lichess: 4 партии, 11…b5 — ни разу."""
     img, d = canvas()
@@ -136,7 +151,7 @@ def card_prize(out, F):
 def main(out_dir):
     out = Path(out_dir)
     F = Fotoj(out)
-    for f in (card_players, card_previous, card_database, card_clock, card_score, card_prize):
+    for f in (card_players, card_previous, card_even, card_database, card_clock, card_score, card_prize):
         f(out, F)
     print("preta:", ", ".join(sorted(p.name for p in out.glob("0*.png"))))
 
