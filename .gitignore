@@ -4,6 +4,7 @@
 *.aup4-*
 *.aup3-*
 videos/**/segmentoj.txt
+videos/**/kadroj.txt
 *.wav
 *.mp4
 *.log
@@ -12,6 +13,8 @@ videos/**/*.jpg
 videos/**/*.html
 videos/**/eligo/
 videos/**/.kasxmemoro/
+# Research notes quote third-party sources: they stay local (public repo)
+videos/**/notoj.md
 
 # Local tooling
 .venv*/
