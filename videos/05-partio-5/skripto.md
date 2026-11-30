@@ -108,6 +108,7 @@ Post la tridek-unua movo sur la tabulo restis po damo kaj turo, kaj la pozicio e
 *RU: 31…Qd2?? за 2,5 мин — предложил размен ферзей; с ферзями чёрные держали почти любым ходом: 31…bxa4, 31…a5, просто 31…Rd7 (облако Lichess 0,00, d46–48); Свидлер (вслед за Леко): «перекрываешь все входы… можешь просто ждать вечно» (Chess.com); Полгар: «какая ненужная ошибка» (Chess.com); Гукеш: «мог сыграть что-то другое, но не был уверен» (Chess.com). 32.Qxd2 < 2 мин, «на сто процентов уверен» (Chess.com, ChessBase). «Все говорят: позор, зевок» — но выигрыш не тривиальный: 33.axb5! и 34.Ra8+! — единственные выигрывающие (35 и 6 с); 33.Kf4? Rxb2 (SF) и 34.Kf4? Rxb2 (облако) — ничья; 34…Rd8 упорнее: 35.Rxd8+? Kxd8 — пешечный эндшпиль ничья (облако d95); 35.Ra5! Rd5 36.Kf4 — фигуры чёрных связаны (FIDE); где Гукеш просчитался: по FIDE, недооценил именно эту позицию; по Chess.com, считал ладейный эндшпиль нормальным; у него было 7:57 на 9 ходов. 35…b4 — упорнее всего, но у белых большой перевес (SF). В партии 34…Ke7 ~4 мин, отдал h7.*
 
 [EKRANO: tabulo #62 — 31… Qd2]
+[EKRANO: reago nakamura ĉe „grava eraro“]
 
 Kaj tiam venis la decida momento. Gukeŝ pensis du minutojn kaj duonon kaj ludis damon do du — li proponis interŝanĝi la damojn. Tio aspektis trankvile, sed estis grava eraro.
 

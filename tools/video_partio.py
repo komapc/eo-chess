@@ -592,11 +592,16 @@ class Video:
         if e.get("r"):                       # реакция: фото, имя, реплика поверх правой панели
             r = e["r"]
             d.rounded_rectangle([rx - 30, 130, W - 50, 1010], radius=24, fill=PANEL, outline=ACCENT2, width=4)
-            ph = Image.open(HOMOJ / r["dosiero"]).convert("RGB").crop(tuple(r["skatolo"])).resize((320, 400), Image.LANCZOS)
-            img.paste(ph, (rx, 160))
-            d.text((rx, 568), r["foto"], font=font(20), fill=MUTED)
-            for j, ln in enumerate(wrap(d, r["nomo"], font(52, True), W - 80 - (rx + 350))):
-                d.text((rx + 350, 170 + j * 64), ln, font=font(52, True), fill=TEXT)
+            ph = Image.open(HOMOJ / r["dosiero"]).convert("RGB").crop(tuple(r["skatolo"]))
+            if r.get("cit"):                 # с репликой: фото слева вверху, имя справа от него
+                img.paste(ph.resize((320, 400), Image.LANCZOS), (rx, 160))
+                d.text((rx, 568), r["foto"], font=font(20), fill=MUTED)
+                for j, ln in enumerate(wrap(d, r["nomo"], font(52, True), W - 80 - (rx + 350))):
+                    d.text((rx + 350, 170 + j * 64), ln, font=font(52, True), fill=TEXT)
+            else:                            # без реплики: имя сверху, фото крупно
+                d.text((rx, 160), r["nomo"], font=font(56, True), fill=TEXT)
+                img.paste(ph.resize((560, 700), Image.LANCZOS), (1205, 250))
+                d.text((1205, 960), r["foto"], font=font(20), fill=MUTED)
             if r.get("cit"):
                 lines = wrap(d, f"„{r['cit']}“", font(56, True), W - 90 - rx)
                 for j, ln in enumerate(lines[:5]):
