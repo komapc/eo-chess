@@ -1,0 +1,16 @@
+# toki pona tawa musi nanpa 5 — tools/musi_site.py
+0 | musi nanpa 5. jan Sintalo li walo. jan Kukesi li pimeja.
+1. Nf3 | lon utala ni la, jan Sintalo li open kepeken tawa ni lon tenpo nanpa wan.
+7. e4 | open «Réti».
+10... Rd8 | jan Kukesi li toki insa lon tenpo suli: 26 min.
+11... b5 | tawa sin! lon musi pi jan wawa la, jan ala li tawa e ni lon tenpo pini.
+13... Nd5 | jan Kukesi li toki insa lon tenpo suli: 33 min.
+18. fxg5 | moku. ijo lili g5 li kama. lon pini musi la, ona li suli.
+25. h6 | ijo lili h6 li lon insa pi jan pimeja.
+31. f3 | musi li sama. taso jan Kukesi li jo e tenpo lili: 10 min tawa tawa 10.
+31... Qd2 | ike mute! jan Kukesi li wile weka e ijo wawa tu. tawa ante mute li pona.
+33. axb5 | pona! tawa ni taso li ken anpa e jan pimeja. jan Sintalo li tawa lon 35 s.
+34. Ra8+ | pona! tawa ni taso li ken. jan Sintalo li tawa lon 6 s.
+37... Rd8 | jan Kukesi li jo e tenpo lili mute: 51 s tawa tawa 3.
+40. g6 | ijo lili tan 18. fxg5 li open e nasin.
+47. e7 | jan Kukesi li pini e musi: ijo lili e7 li ken kama ijo wawa. jan Sintalo li anpa e jan Kukesi! 1 : 0. 3 : 2.

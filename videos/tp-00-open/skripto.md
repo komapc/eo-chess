@@ -1,6 +1,6 @@
 # sitelen tawa 0 (toki pona) — utala suli 2026: jan Kukesi – jan Sintalo
 
-> Короткая версия (30.11.2026): ~110 слов ≈ 1 мин. Длинная (23.11, ~470 слов, «матч начнётся завтра») — в истории git.
+> Короткая версия (30.11.2026): 169 слов ≈ 1,5 мин. Длинная (23.11, ~470 слов, «матч начнётся завтра») — в истории git.
 > Матч уже идёт, поэтому без «tenpo suno kama»; счёт не называем (устареет), только то, что уже было: 4 ничьи, 5-ю выиграл Синдаров.
 > `[EKRANO: …]` — что на экране; `*RU: …*` — смысл; `⚠` — проверь (список внизу). Числа в речи — nasin nanpa pona.
 > Чистый текст: `skripto-legado.txt` (`python3 -I tools/legado.py videos/tp-00-open`); куски для записи — `pecoj.txt` (`tools/pecoj.py`).
@@ -42,7 +42,7 @@ jan tu ni li jo e tenpo sike mute taso.
 ## 3. musi  (~0:10)
 *RU: первые четыре партии — ничьи; в пятой Синдаров выиграл.*
 
-[EKRANO: ⚠ новая карточка: партии 1–5 (½ ½ ½ ½, 1–0) — ещё нет]
+[EKRANO: bildoj/video/musi-1-5.png]
 
 musi tu tu li pini sama. lon musi nanpa luka la, jan Sintalo li anpa e jan Kukesi!
 
@@ -61,4 +61,4 @@ o lukin e lipu tp.chess.lipu.dev. mi toki e musi ale lon ni. o awen pona!
 - **Имена и места** — как в длинной версии: jan Kukesi, jan Sintalo, jan Tin; ma Palata, ma Usupekisan, ma tomo Senewa (Usupekisan и Senewa — моя адаптация).
 - **utala pi jan wile** = турнир претендентов; **sewi** = первое место (не «nanpa wan» — это «чемпион»).
 - «luka luka luka tu wan» = 18 лет — без «самый молодой» (Пономарёв в FIDE-нокауте был моложе).
-- **Карточка партий 1–5** — нужна новая (горизонтальная); старые `pini.png` и `nasin-*.png` больше не используются (на `pini.png` — «tenpo suno kama»).
+- **Карточка партий 1–5** — `musi-1-5.png` (`tools/cards_tp_00.py`, функция `musi_1_5`): конечные позиции, ½ ½ ½ ½ 1–0, без общего счёта; старые `pini.png` и `nasin-*.png` больше не используются (на `pini.png` — «tenpo suno kama»).

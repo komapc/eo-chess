@@ -13,7 +13,8 @@ from PIL import Image, ImageDraw  # noqa: E402
 
 import cards_00_video as cv  # noqa: E402
 import mapoj_00 as mp  # noqa: E402
-from cards_00 import ACCENT, ACCENT2, BG, MUTED, PANEL, TEXT, W, canvas, font, header, title, wrap  # noqa: E402
+from cards_00 import ACCENT, ACCENT2, BG, MUTED, PANEL, TEXT, W, board_png, canvas, font, header, title, wrap  # noqa: E402
+from cards_03 import game  # noqa: E402  конечные позиции партий из data/wcc2026.pgn
 
 ROOT = Path(__file__).resolve().parents[1]
 HEADER = "MUSI PI JAN LAWA MOLI · UTALA SULI 2026"
@@ -186,6 +187,29 @@ def favorite(out):
     img.save(out / "seme-b.png")
 
 
+DATOJ = {1: "24.11", 2: "25.11", 3: "26.11", 4: "28.11", 5: "29.11"}
+
+
+def musi_1_5(out):
+    """Партии 1–5 (раздел «3. musi»): конечные позиции и результаты. Общий счёт не пишем — устареет."""
+    img, d = canvas()
+    header(d, HEADER)
+    centered(d, 120, "musi 1 – 5", 72)
+    for i, n in enumerate(range(1, 6)):
+        x = 96 + i * 352
+        b, last, plies = game(n)
+        d.rounded_rectangle([x - 10, 240, x + 330, 780], radius=18, fill=PANEL)
+        bp = board_png(b, 300, lastmove=last)
+        img.paste(bp, (x + 10, 260), bp)
+        col = ACCENT if n == 5 else TEXT
+        d.text((x + 15, 590), f"musi {n}", font=font(40, True), fill=col)
+        d.text((x + 15, 645), "1 – 0" if n == 5 else "½ – ½", font=font(40, True), fill=col)
+        d.text((x + 15, 705), f"{DATOJ[n]} · tawa {(plies + 1) // 2}", font=font(28), fill=MUTED)
+    centered(d, 840, "musi 1 – 4: pini sama", 52, bold=False, fill=MUTED)
+    centered(d, 920, "musi 5: jan Sintalo li anpa e jan Kukesi!", 60, fill=ACCENT2)
+    img.save(out / "musi-1-5.png")
+
+
 def comments(out):
     img, d = canvas()
     header(d, HEADER)
@@ -220,6 +244,7 @@ def main(video_dir):
     two(out)
     head_to_head(out)
     favorite(out)
+    musi_1_5(out)
     comments(out)
     end_screen(out)
     print(len(list(out.glob("*.png"))), "bildoj →", out)
