@@ -15,6 +15,7 @@
 Saluton, karaj ŝakemaj geesperantistoj, kaj bonvenon al la kanalo Ŝakludo!
 
 [EKRANO: bildoj/02-partioj-1-4.png]
+[EKRANO: bildoj/07-du-du.png ĉe „du kontraŭ du“]
 
 Kvar partioj de la matĉo por la mondĉampioneco jam pasis, kaj ĉiuj kvar finiĝis per remiso. Do la poentaro estas du kontraŭ du.
 
@@ -28,6 +29,7 @@ En la kvina partio blanke ludis la defianto, Javokhir Sindarov el Uzbekio, kaj n
 *RU: церемониальный ход Гири 1.e4 — Синдаров вернул пешку и сыграл 1.Nf3, впервые в матче (Chess.com, FIDE); «просто хотел борьбы» (Chess.com); Гукеш ~10 мин уже на 2-м ходу; дебют — два названия (Lichess / Championat); 10…Rd8 и 11.Nc4 — по ~26 мин; 11…b5 — в базе мастеров 4 партии с 11.Nc4, ни одной с 11…b5; 13.e5 — новинка (ChessBase, Championat); 13…Nd5 — 33 мин, движок за 13…bxc4 (FIDE); «с самого начала было неприятно» (Chess.com); ⚠ Рети у Синдарова за последние годы — всего 2 раза, обе победы (слова Марка; нужен источник для экрана: какая база, только классика?, какие годы).*
 
 [EKRANO: tabulo #0]
+[EKRANO: reago giri ĉe „Aniŝ Giri“ dum 4]
 
 La partio komenciĝis per malgranda ceremonio: la unuan movon faris la nederlanda ĉefmajstro Aniŝ Giri. Li ŝovis la peonon al e kvar — kiel Sindarov en siaj du antaŭaj blankaj partioj. Sed Sindarov reprenis la peonon kaj ludis alian movon: ĉevalon fo tri.
 
@@ -35,7 +37,9 @@ La partio komenciĝis per malgranda ceremonio: la unuan movon faris la nederland
 
 En ĉi tiu matĉo li ankoraŭ ne komencis tiel. Kaj ankaŭ antaŭe li ludis tiel tre malofte: dum la lastaj jaroj nur dufoje — kaj ambaŭfoje li venkis. ⚠ Post la partio li diris: „Hodiaŭ mi ne celis premi jam el la malfermo — mi simple volis batalon.“ Kaj Gukeŝ pensis preskaŭ dek minutojn jam ĉe sia dua movo.
 
-[EKRANO: tabulo #4 → #13 — 2… Nf6 … 7. e4]
+[EKRANO: bildoj/08-vikipedio-hra.png]
+[EKRANO: bildoj/09-vikipedio-reti.png ĉe „malfermo de Réti“]
+[EKRANO: tabulo #4 → #13 — 2… Nf6 … 7. e4; ekde „La ideo estas simpla“]
 
 Tian malfermon oni nomas diverse: ie „reĝa hinda atako“, aliloke „malfermo de Réti“. ⚠ La ideo estas simpla: blanko starigas siajn figurojn kiel nigro en la reĝa hinda defendo, sed kun unu movo pli.
 
@@ -53,6 +57,8 @@ Kaj tiam Gukeŝ ludis peonon bo kvin. En la majstra datumbazo de Lichess estas n
 Sindarov ne retiris sian ĉevalon. Li eligis la kurieron al fo kvar, kaj poste puŝis la peonon al e kvin — nova movo. Nun ambaŭ ĉevaloj estas atakataj: la blanka sur co kvar kaj la nigra sur fo ses.
 
 [EKRANO: tabulo #26 — 13… Nd5; surskribo: „Gukeŝ: 33 min“ (Lichess)]
+[EKRANO: tabulo #117 — 13… bxc4 (varianto); ekde „preni la blankan ĉevalon“]
+[EKRANO: tabulo #28 — 14… Be6; ekde „Post la dek-kvara movo“]
 
 Gukeŝ pensis preskaŭ tridek tri minutojn — pli longe ol iam ajn en ĉi tiu partio — kaj retiris sian ĉevalon al do kvin. La komputilo preferis simple preni la blankan ĉevalon. Post la dek-kvara movo al Gukeŝ restis kvardek du minutoj, al Sindarov — horo kaj dudek minutoj. Gukeŝ poste diris: „De la komenco estis iom malagrable.“
 
@@ -69,7 +75,7 @@ Gukeŝ pensis preskaŭ tridek tri minutojn — pli longe ol iam ajn en ĉi tiu p
 
 Post la interŝanĝo sur fo kvar Gukeŝ ludis tre bonan movon: kuriero ho ses! Laŭ la komputilo, ĝi estis la plej bona. La kuriero atakas la peonon sur fo kvar.
 
-[EKRANO: tabulo #33 — 17. Ng5; sagoj: g2b7 ĉe „la longan diagonalon“]
+[EKRANO: tabulo #33 — 17. Ng5; sagoj: g2b7 ĉe „la longan diagonalon“; ligo: g2 c6 b7 ĉe „ligita“]
 
 Sindarov pensis dudek unu minutojn kaj ludis ĉevalon go kvin. Tiu movo faras du aferojn: ĝi fermas la vojon de la nigra kuriero, kaj ĝi malfermas la longan diagonalon por la blanka kuriero sur go du. Nun la nigra ĉevalo sur co ses estas ligita: malantaŭ ĝi staras la nigra damo.
 
@@ -77,7 +83,7 @@ Sindarov pensis dudek unu minutojn kaj ludis ĉevalon go kvin. Tiu movo faras du
 
 Nigro interŝanĝis la kurieron kontraŭ la ĉevalo, kaj blanka peono venis al go kvin — memoru ĝin, ĝi ankoraŭ ludos gravan rolon.
 
-[EKRANO: tabulo #36 — 18… Qb6; sagoj: g2a8 e5e5 ĉe „la ligo restis“]
+[EKRANO: tabulo #36 — 18… Qb6; sagoj: e5e5 ĉe „preni la peonon“; ligo: g2 c6 a8 ĉe „la ligo restis“]
 
 La damo foriris, sed la ligo restis: nun malantaŭ la ĉevalo staras la turo sur a ok. Tial nigro ne povas preni la peonon sur e kvin.
 
@@ -93,7 +99,7 @@ Poste blanko provis denove: la ĉevalo saltis al do kvin. Nun nigro havis nur un
 
 De tiam, laŭ la komputilo, la pozicio estis egala.
 
-[EKRANO: tabulo #49 — 25. h6]
+[EKRANO: tabulo #49 — 25. h6; kampoj: h6 g5 e5; sagoj: h6g7 g5f6 e5d6 ĉe „kojno“]
 
 Tamen blanko ankoraŭ havis ion: la peono ho ses enŝoviĝis kiel kojno en la nigran tendaron, kune kun la peonoj sur go kvin kaj e kvin.
 
@@ -107,11 +113,14 @@ Post la tridek-unua movo sur la tabulo restis po damo kaj turo, kaj la pozicio e
 ## 3. La eraro  (~2:50)
 *RU: 31…Qd2?? за 2,5 мин — предложил размен ферзей; с ферзями чёрные держали почти любым ходом: 31…bxa4, 31…a5, просто 31…Rd7 (облако Lichess 0,00, d46–48); Свидлер (вслед за Леко): «перекрываешь все входы… можешь просто ждать вечно» (Chess.com); Полгар: «какая ненужная ошибка» (Chess.com); Гукеш: «мог сыграть что-то другое, но не был уверен» (Chess.com). 32.Qxd2 < 2 мин, «на сто процентов уверен» (Chess.com, ChessBase). «Все говорят: позор, зевок» — но выигрыш не тривиальный: 33.axb5! и 34.Ra8+! — единственные выигрывающие (35 и 6 с); 33.Kf4? Rxb2 (SF) и 34.Kf4? Rxb2 (облако) — ничья; 34…Rd8 упорнее: 35.Rxd8+? Kxd8 — пешечный эндшпиль ничья (облако d95); 35.Ra5! Rd5 36.Kf4 — фигуры чёрных связаны (FIDE); где Гукеш просчитался: по FIDE, недооценил именно эту позицию; по Chess.com, считал ладейный эндшпиль нормальным; у него было 7:57 на 9 ходов. 35…b4 — упорнее всего, но у белых большой перевес (SF). В партии 34…Ke7 ~4 мин, отдал h7.*
 
-[EKRANO: tabulo #62 — 31… Qd2]
+[EKRANO: tabulo #62 — 31… Qd2; sagoj: d2d2 e3e3 ĉe „interŝanĝi la damojn“]
+[EKRANO: reago nakamura ĉe „grava eraro“ dum 2]
 
 Kaj tiam venis la decida momento. Gukeŝ pensis du minutojn kaj duonon kaj ludis damon do du — li proponis interŝanĝi la damojn. Tio aspektis trankvile, sed estis grava eraro.
 
 [EKRANO: tabulo #110 — 31… Rd7; sagoj: d5a8 ĉe „la kampon a ok“; surskribo: „0,00“ (Lichess)]
+[EKRANO: reago svidler „Vi povas simple atendi senfine.“ ĉe „Peter Svidler“ dum 3]
+[EKRANO: reago polgar „Kia nenecesa eraro!“ ĉe „Judit Polgar“ dum 3]
 
 Kun la damoj nigro tenis sen problemoj. Li povis simple atendi, ekzemple per turo do sep: la nigra damo en la centro gardas ĉiujn enirejojn, ankaŭ la kampon a ok. Peter Svidler, kiu komentis la elsendon, diris: „Vi povas simple atendi senfine.“ Kaj Judit Polgar: „Kia nenecesa eraro!“
 
@@ -177,7 +186,8 @@ La turo prenis ankaŭ la peonon sur e ses, kaj la blanka e-peono ekmarŝis. Post
 ## 5. Fino  (~0:55)
 *RU: первая победа в матче, 3:2; Гукеш: «неприятно, но это часть игры» (Chess.com), «осталось девять партий, это не катастрофа» (ChessBase); 6-я партия — Гукеш белыми; призовой фонд 2,5 млн $, за каждую победу в классической партии 200 000 $ (Chess.com) — только здесь, после результата.*
 
-[EKRANO: bildoj/05-poentaro.png]
+[EKRANO: tabulo #93 — 47. e7; surskribo: „1–0“]
+[EKRANO: bildoj/05-poentaro.png ĉe „tri kontraŭ du“]
 
 Jen la unua venko en la matĉo: Sindarov gvidas per tri kontraŭ du.
 

@@ -9,10 +9,15 @@
   [EKRANO: tabulo #122 → #127 …]  все #N по порядку — точки пути; узел вне партии → плашка VARIANTO
   … sagoj: e5d6 e5f6              стрелки (в конце пути);  kampoj: d6 f6 — подсветка полей
   … sagoj: b1b7 ĉe „atakos“       стрелки и поля — на этом слове, на MARK секунд (угроза в момент, когда о ней говорят)
+  … ligo: g2 c6 b7 ĉe „ligita“   связка: красный луч от связывающей фигуры к фигуре за связанной, связанное поле
+                                  мигает (MARK секунд); своё «ĉe» сразу после полей, остальное «ĉe» подсказки — для sagoj/kampoj
   … sagoj: a6a6                   стрелка с полем = кружок; «peono a ses», «la peono sur a ses» — кружок сам, если пешка там стоит
   … ekde „ĉevalon do du“         эта доска — с этого слова (а не с начала абзаца): например, вернуться к доске после картинки
   … surskribo: „текст“ (автор)    подпись справа
   [EKRANO: bildoj/02-….png]       карточка;   [EKRANO: retejo …] — финальный кадр с адресом сайта
+  [EKRANO: reago svidler „Vi povas simple atendi senfine.“ ĉe „Peter Svidler“ dum 0.5]
+                                  фото, имя и реплика поверх правой панели на dum с (по умолчанию 0,5) с этого слова;
+                                  люди (файл, кадрирование, автор фото) — data/fotoj/homoj.json
   [EKRANO: bildoj/03-b.png ĉe „Botvinnik“]  карточка с этого слова абзаца (несколько подсказок подряд — смена внутри абзаца)
 Выход: video/<nomo>.mp4, video/plano.json (что и когда на экране), video/kadroj/*.png.
 Правка: поменять подсказку в skripto.md или звук — и запустить снова (кадры кэшируются).
@@ -49,6 +54,9 @@ BOARD, BX, BY = 880, 180, 150
 FPS = 25                                     # кадров в секунду (анимация ходов)
 ANIM = 0.3                                   # сколько секунд фигура едет к своему полю
 MARK = 2.5                                   # сколько секунд подсвечено названное поле
+REAGO = 0.5                                  # реакция (reago): сколько секунд по умолчанию
+HOMOJ = Path(__file__).resolve().parents[1] / "data/fotoj"
+BLINK = 0.3                                  # связка (ligo): полупериод мигания; после 6 полупериодов — горит
 SQW = {v: k for k, v in FILES.items()}, {v: k for k, v in RANKS.items()}
 ATAK = {"atakas", "atakos", "atakis", "atakante", "minacas", "minacos", "minacis"}
 TARGET = {"turon": "r", "turojn": "r", "reĝon": "k", "damon": "q", "kurieron": "b", "kurierojn": "b",
@@ -347,6 +355,23 @@ class Video:
                             t = max(ts, self.T[hit] - 0.2)
                     ev.append({"t": t, "k": "bildo", "f": cue.split()[0]})
                     continue
+                if cue.startswith("reago"):            # «reago svidler „реплика“ ĉe „Peter Svidler“ dum 0.5»
+                    who = cue.split()[1]
+                    qs = re.findall(r"„([^“”\"]+)", cue)
+                    m = re.search(r"ĉe\s*„([^“”\"]+)", cue)
+                    t = ts
+                    if m:
+                        q = norm(m.group(1)).split()
+                        hit = next((i for i in range(a, z + 1) if ws[i:i + len(q)] == q), None)
+                        if hit is None:
+                            print(f"  ⚠ {pid}: «{m.group(1)}» ne troviĝis — la reago ekde la komenco")
+                        else:
+                            t = self.T[hit]
+                    md = re.search(r"dum\s*([\d.]+)", cue)
+                    h = json.loads((HOMOJ / "homoj.json").read_text(encoding="utf-8"))[who]
+                    ev.append({"t": t, "k": "marko", "dum": float(md.group(1)) if md else REAGO,
+                               "reago": dict(h, cit=qs[0] if qs and not (m and qs[0] == m.group(1)) else "")})
+                    continue
                 if cue.startswith("retejo"):
                     ev.append({"t": ts, "k": "fino"})
                     continue
@@ -397,7 +422,8 @@ class Video:
                 for (kind, i), t in zip(steps, tl):
                     sk = {"skip": self.skips[i]} if kind == "jump" and i in self.skips else {}
                     ev.append({"t": t, "k": "tabulo", "n": i, "s": [], **sk})
-                m = re.search(r"ĉe\s*„([^“”\"]+)", cue)   # «kampoj: d2 d1 ĉe „du kampojn“» — поля подсвечиваются на этом слове
+                ml = re.search(r"ligo:\s*([a-h][1-8])\s+([a-h][1-8])\s+([a-h][1-8])(?:\s+ĉe\s*„([^“”\"]+)[“”\"]?)?", cue)
+                m = re.search(r"ĉe\s*„([^“”\"]+)", cue[:ml.start()] + cue[ml.end():] if ml else cue)   # «kampoj: d2 d1 ĉe „du kampojn“» — поля подсвечиваются на этом слове
                 if m and (fills or arrows):
                     q = norm(m.group(1)).split()
                     hit = next((i for i in range(a, z + 1) if ws[i:i + len(q)] == q), None)
@@ -407,6 +433,16 @@ class Video:
                         ev.append({"t": self.T[hit], "k": "marko", "sq": fills, "sagoj": arrows})
                         fills, arrows = [], []
                 ev[-1] = dict(ev[-1], s=arrows, f=fills, c=caption)
+                if ml:                                 # «ligo: g2 c6 b7 ĉe „ligita“» — связка на этом слове
+                    tl = ts
+                    if ml.group(4):
+                        q = norm(ml.group(4)).split()
+                        hit = next((i for i in range(a, z + 1) if ws[i:i + len(q)] == q), None)
+                        if hit is None:
+                            print(f"  ⚠ {pid}: «{ml.group(4)}» ne troviĝis — la ligo ekde la komenco")
+                        else:
+                            tl = self.T[hit]
+                    ev.append({"t": tl, "k": "marko", "ligo": list(ml.groups()[:3])})
                 ts = ts0
             for k in range(a, z + 1):                          # названные поля, вертикали, «atakas la turon»
                 if k in used or k in self.unspoken:
@@ -510,9 +546,19 @@ class Video:
                 check=b.king(b.turn) if b.is_check() else None,
                 arrows=[chess.svg.Arrow(chess.parse_square(a[:2]), chess.parse_square(a[2:]), color="#d9453acc") for a in e.get("s", [])],
                 fill={**{chess.parse_square(s): "#e8a33a99" for s in e.get("f", [])},
+                      **{chess.parse_square(s): "#d9453a40" for s in e.get("fl", [])},
                       **{chess.parse_square(s): "#d9453aaa" for s in e.get("fa", [])}})
             bp = Image.open(io.BytesIO(cairosvg.svg2png(bytestring=svg.encode(), output_width=BOARD, output_height=BOARD)))
         img.paste(bp, (BX, BY), bp.convert("RGBA"))
+        gl = self.nodes[i].get("g") if i and not e.get("anim") else None
+        if gl:                                # значок оценки хода (! ? !! ?? !? ?!) в углу поля, куда пошла фигура
+            sq, k = g.move.to_square, BOARD / 400   # chess.svg: поле 45, поле координат 20 (при размере 400)
+            cx = BX + (20 + 45 * chess.square_file(sq) + 45) * k - 6
+            cy = BY + (20 + 45 * (7 - chess.square_rank(sq))) * k + 6
+            col = {"!": "#22ac38", "!!": "#168226", "?": "#e69f00", "??": "#df5353", "!?": "#ea45d8", "?!": "#56b4e9"}.get(gl, ACCENT2)
+            d.ellipse([cx - 30, cy - 30, cx + 30, cy + 30], fill=col, outline="#ffffff", width=3)
+            gf = font(40 if len(gl) == 1 else 32, True)
+            d.text((cx - d.textlength(gl, font=gf) / 2, cy - 26), gl, font=gf, fill="#ffffff")
         ev = self.evals[i] if i < len(self.evals) else None
         sh = white_share(ev)
         x0, x1, y0, y1 = 110, 146, BY + 20, BY + BOARD - 20
@@ -531,7 +577,7 @@ class Video:
             d.text((rx, 220), clock(bc), font=font(60), fill=MUTED)
             d.text((rx, 930), clock(wc), font=font(60), fill=MUTED)
         if i:
-            label = f"{node['n']}{'.' if node['w'] else '…'} {node['s']}"
+            label = f"{node['n']}{'.' if node['w'] else '…'} {node['s']}{node.get('g', '')}"
             if not main:
                 bf = font(40, True)
                 d.rounded_rectangle([rx, 360, rx + 56 + d.textlength("VARIANTO", font=bf), 420], radius=12, fill=ACCENT2)
@@ -552,6 +598,23 @@ class Video:
             d.rounded_rectangle([rx - 10, 660, W - 70, 660 + 48 + lh * len(lines)], radius=14, fill=PANEL)
             for j, ln in enumerate(lines):
                 d.text((rx + 14, 684 + j * lh), ln, font=font(size), fill=ACCENT)
+        if e.get("r"):                       # реакция: фото, имя, реплика поверх правой панели
+            r = e["r"]
+            d.rounded_rectangle([rx - 30, 130, W - 50, 1010], radius=24, fill=PANEL, outline=ACCENT2, width=4)
+            ph = Image.open(HOMOJ / r["dosiero"]).convert("RGB").crop(tuple(r["skatolo"]))
+            if r.get("cit"):                 # с репликой: фото слева вверху, имя справа от него
+                img.paste(ph.resize((320, 400), Image.LANCZOS), (rx, 160))
+                d.text((rx, 568), r["foto"], font=font(20), fill=MUTED)
+                for j, ln in enumerate(wrap(d, r["nomo"], font(52, True), W - 80 - (rx + 350))):
+                    d.text((rx + 350, 170 + j * 64), ln, font=font(52, True), fill=TEXT)
+            else:                            # без реплики: имя сверху, фото крупно
+                d.text((rx, 160), r["nomo"], font=font(56, True), fill=TEXT)
+                img.paste(ph.resize((560, 700), Image.LANCZOS), (1205, 250))
+                d.text((1205, 960), r["foto"], font=font(20), fill=MUTED)
+            if r.get("cit"):
+                lines = wrap(d, f"„{r['cit']}“", font(56, True), W - 90 - rx)
+                for j, ln in enumerate(lines[:5]):
+                    d.text((rx, 640 + j * 70), ln, font=font(56, True), fill=ACCENT2)
         img.save(p, compress_level=1)
         return p
 
@@ -610,7 +673,8 @@ class Video:
         ev = self.plan()
         marks = [e for e in ev if e["k"] == "marko"]
         base = [e for e in ev if e["k"] != "marko"]
-        pts = sorted({e["t"] for e in base} | {m["t"] for m in marks} | {m["t"] + MARK for m in marks})
+        pts = sorted({e["t"] for e in base} | {m["t"] for m in marks} | {m["t"] + m.get("dum", MARK) for m in marks}
+                     | {m["t"] + k * BLINK for m in marks if "ligo" in m for k in range(1, 7)})
         out, bi, cur = [], 0, None
         for t in pts:
             while bi < len(base) and base[bi]["t"] <= t + 1e-6:
@@ -624,9 +688,20 @@ class Video:
             if cur["k"] == "tabulo":                  # подсветка живёт MARK секунд и гаснет при смене позиции
                 g = self.gnodes[cur["n"]]
                 b, lm = g.board(), g.move
-                sq, sa, sg = set(), set(), set()
+                sq, sa, sg, sl = set(), set(), set(), set()
                 for m in marks:
-                    if not (cur["t"] - 1e-6 <= m["t"] <= t + 1e-6 < m["t"] + MARK):
+                    if "reago" in m:                   # реакция держится все dum секунд, даже если позиция сменилась
+                        if m["t"] - 1e-6 <= t + 1e-6 < m["t"] + m["dum"]:
+                            e["r"] = m["reago"]
+                        continue
+                    if not (cur["t"] - 1e-6 <= m["t"] <= t + 1e-6 < m["t"] + m.get("dum", MARK)):
+                        continue
+                    if "ligo" in m:                    # луч, фигура за связанной — оранжевая, связанная — мигает красным
+                        pa, pp, pr = m["ligo"]
+                        sg.add(pa + pr)
+                        sq.add(pr)
+                        ph = int((t - m["t"]) / BLINK + 1e-6)
+                        (sa if ph % 2 == 0 or ph >= 6 else sl).add(pp)
                         continue
                     if "sq" in m:
                         sq.update(m["sq"])
@@ -643,10 +718,11 @@ class Video:
                             pc = b.piece_at(x)
                             if pc and pc.symbol().lower() == m["atako"] and pc.color != b.color_at(lm.to_square):
                                 sa.add(chess.square_name(x))
-                if sq or sa or sg:
+                if sq or sa or sg or sl:
                     e["s"] = list(cur.get("s", [])) + sorted(sg - set(cur.get("s", [])))
                     e["f"] = sorted(set(cur.get("f", [])) | sq)
                     e["fa"] = sorted(sa)
+                    e["fl"] = sorted(sl)
             f = self.frame(e)
             if out and out[-1][1] == f:
                 continue

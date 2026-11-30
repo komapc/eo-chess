@@ -8,3 +8,10 @@ ding-commons.jpg     — "DingLiren24a" · Stefan64 · CC BY-SA 3.0 (2024)
                        https://commons.wikimedia.org/wiki/File:DingLiren24a.jpg
 Nomoj en la gepatra lingvo: దొమ్మరాజు గుకేష్ (te.wikipedia, titolo de la artikolo; Vikidatumoj P103 = la telugua),
                             丁立人 (zh.wikipedia; Vikidatumoj P1559).
+svidler-commons.jpg  — "PeterSvidler19" · Stefan64 · CC BY-SA 4.0 (2019), 1280 px (elŝutita 2026-11-30)
+                       https://commons.wikimedia.org/wiki/File:PeterSvidler19.jpg
+polgar-commons.jpg   — "Judit Polgar opens the festival in 2019" · Tibor Erdősi · CC BY-SA 4.0, 1280 px (elŝutita 2026-11-30)
+                       https://commons.wikimedia.org/wiki/File:Judit_Polgar_opens_the_festival_in_2019.jpg
+Reagoj en video 5 (tools/video_partio.py, «reago»): kadrigo kaj aŭtoroj en homoj.json.
+giri-commons.jpg     — "Anish Giri in 2025" · Frans Peeters · CC BY-SA 2.0, 1000 px (elŝutita 2026-11-30)
+                       https://commons.wikimedia.org/wiki/File:Anish_Giri_in_2025.jpg
