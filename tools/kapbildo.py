@@ -1,6 +1,7 @@
 """Баннер (kapbildo) канала ŝakludo для YouTube: 2560×1440.
 
-Запуск:  .venv/bin/python -I tools/kapbildo.py   → videos/kanalo/kapbildo.png
+Запуск:  .venv/bin/python -I tools/kapbildo.py      → videos/kanalo/kapbildo.png
+         .venv/bin/python -I tools/kapbildo.py tp   → videos/kanalo/kapbildo-tp.png (канал @musi-pi-jan-lawa-moli)
 Всё важное — в «безопасной зоне» 1546×423 по центру (её видно на всех устройствах);
 полоса 2560×423 видна на компьютере, весь холст — только на ТВ.
 """
@@ -17,6 +18,12 @@ ROOT = Path(__file__).resolve().parent.parent
 W, H = 2560, 1440
 SAFE = (507, 509, 2053, 931)          # x0, y0, x1, y1
 SQ = 141                               # клетка фона: 423 / 3
+TEKSTOJ = {  # название, подзаголовок, строка, адрес, файл
+    "eo": ("ŝakludo", "Esperanto chess", "Ŝakpartioj analizitaj esperante · Mondĉampioneco 2026",
+           "eo.chess.lipu.dev", "kapbildo.png"),
+    "tp": ("musi pi jan lawa moli", "chess in Toki Pona", "utala pi jan nanpa wan 2026 · jan Kukesi – jan Sintalo",
+           "tp.chess.lipu.dev", "kapbildo-tp.png"),
+}
 
 
 def fit(d, text, size, max_w, bold=True):
@@ -25,7 +32,8 @@ def fit(d, text, size, max_w, bold=True):
     return font(size, bold)
 
 
-def main():
+def main(lingvo="eo"):
+    nomo, sub, line, url, fn = TEKSTOJ[lingvo]
     img, d = canvas((W, H))
     # фон — едва заметная шахматная доска, клетки совпадают с полосой для компьютера
     y0 = SAFE[1] - SQ * 4
@@ -49,17 +57,16 @@ def main():
     img.paste(bp, (bx, by), bp)
 
     x, max_w = SAFE[0] + 20, bx - 60 - (SAFE[0] + 20)
-    d.text((x, SAFE[1] + 10), "ŝakludo", font=fit(d, "ŝakludo", 170, max_w), fill=TEXT, anchor="la")
-    d.text((x, SAFE[1] + 190), "Esperanto chess", font=fit(d, "Esperanto chess", 80, max_w), fill=ACCENT, anchor="la")
-    line = "Ŝakpartioj analizitaj esperante · Mondĉampioneco 2026"
+    d.text((x, SAFE[1] + 10), nomo, font=fit(d, nomo, 170, max_w), fill=TEXT, anchor="la")
+    d.text((x, SAFE[1] + 190), sub, font=fit(d, sub, 80, max_w), fill=ACCENT, anchor="la")
     d.text((x, SAFE[1] + 300), line, font=fit(d, line, 40, max_w, False), fill=MUTED, anchor="la")
-    d.text((x, SAFE[3] - 18), "eo.chess.lipu.dev", font=font(34, True), fill=ACCENT2, anchor="ls")
+    d.text((x, SAFE[3] - 18), url, font=font(34, True), fill=ACCENT2, anchor="ls")
 
-    out = ROOT / "videos/kanalo/kapbildo.png"
+    out = ROOT / "videos/kanalo" / fn
     out.parent.mkdir(parents=True, exist_ok=True)
     img.save(out, optimize=True)
     print(out, f"{out.stat().st_size // 1024} KB")
 
 
 if __name__ == "__main__":
-    main()
+    main(*sys.argv[1:])
