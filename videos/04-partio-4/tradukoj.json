@@ -1,0 +1,116 @@
+{
+  "_noto": "La angla (titolo kaj priskribo) jam estas en YouTube, skribita permane, do ĝi mankas ĉi tie. Sen uzbeka (decido de la aŭtoro, 26.11). hi ne kontrolis denaska parolanto.",
+  "titoloj": {
+    "es": "Gukesh – Sindarov, partida 4: Db1 en 7 segundos | Mundial de Ajedrez 2026 (en esperanto)",
+    "pt": "Gukesh – Sindarov, partida 4: Db1 em 7 segundos | Mundial de Xadrez 2026 (em esperanto)",
+    "fr": "Gukesh – Sindarov, partie 4 : Db1 en 7 secondes | Mondial d'échecs 2026 (en espéranto)",
+    "de": "Gukesh – Sindarov, Partie 4: Db1 in 7 Sekunden | Schach-WM 2026 (auf Esperanto)",
+    "ru": "Гукеш – Синдаров, партия 4: Фb1 за 7 секунд | Матч за звание чемпиона мира 2026 (на эсперанто)",
+    "hi": "गुकेश – सिंदारोव, बाज़ी 4: 7 सेकंड में रानी b1 पर | विश्व शतरंज चैंपियनशिप 2026 (एस्पेरांतो में)"
+  },
+  "enkonduko": {
+    "es": "La cuarta partida del match por el título mundial de ajedrez 2026 en Ginebra: el campeón del mundo Gukesh (India) con blancas contra el aspirante Javokhir Sindarov (Uzbekistán). La Defensa Petrov (rusa) y una jugada muy rara de Gukesh; el peón de a6, que importa hasta el final; Db1, preparación casera jugada en siete segundos; un mate en la última fila que las negras tuvieron que evitar; y un final con damas y poco tiempo en el reloj. En pantalla: el tablero, las evaluaciones de Stockfish y los relojes.",
+    "pt": "A quarta partida do match pelo título mundial de xadrez 2026 em Genebra: o campeão mundial Gukesh (Índia) de brancas contra o desafiante Javokhir Sindarov (Uzbequistão). A Defesa Petrov (russa) e um lance muito raro de Gukesh; o peão de a6, que importa até o fim; Db1, preparação caseira jogada em sete segundos; um mate na última fileira que as pretas tiveram de evitar; e um final com damas e pouco tempo no relógio. Na tela: o tabuleiro, as avaliações do Stockfish e os relógios.",
+    "fr": "La quatrième partie du match pour le titre mondial d'échecs 2026 à Genève : le champion du monde Gukesh (Inde) avec les Blancs contre le challenger Javokhir Sindarov (Ouzbékistan). La défense Petrov (russe) et un coup très rare de Gukesh ; le pion a6, qui compte jusqu'à la fin ; Db1, une préparation maison jouée en sept secondes ; un mat du couloir que les Noirs devaient éviter ; et une finale avec les dames et peu de temps à la pendule. À l'écran : l'échiquier, les évaluations de Stockfish et les pendules.",
+    "de": "Die vierte Partie des WM-Kampfs 2026 in Genf: Weltmeister Gukesh (Indien) mit Weiß gegen Herausforderer Javokhir Sindarov (Usbekistan). Die Russische Verteidigung (Petrow) und ein sehr seltener Zug von Gukesh; der Bauer auf a6, der bis zum Schluss eine Rolle spielt; Db1 – Heimvorbereitung, gespielt in sieben Sekunden; ein Grundreihenmatt, das Schwarz vermeiden musste; und ein Endspiel mit Damen und wenig Zeit auf der Uhr. Auf dem Bildschirm: das Brett, die Stockfish-Bewertungen und die Uhren.",
+    "ru": "Четвёртая партия матча за звание чемпиона мира по шахматам 2026 в Женеве: чемпион мира Гукеш (Индия) белыми против претендента Джавохира Синдарова (Узбекистан). Русская партия и очень редкий ход Гукеша; пешка a6, которая важна до самого конца; Фb1 — домашняя заготовка, сыгранная за семь секунд; мат по последней горизонтали, которого чёрным нужно было избежать; и эндшпиль с ферзями при нехватке времени. На экране: доска, оценки Stockfish и часы.",
+    "hi": "जिनेवा में विश्व शतरंज चैंपियनशिप मैच 2026 की चौथी बाज़ी: विश्व चैंपियन गुकेश (भारत) सफ़ेद मोहरों से, चैलेंजर जावोखिर सिंदारोव (उज़्बेकिस्तान) के ख़िलाफ़। पेत्रोव (रशियन) डिफ़ेंस और गुकेश की एक बहुत दुर्लभ चाल; a6 का प्यादा, जो आख़िर तक अहम रहता है; रानी b1 पर — घर की तैयारी, सात सेकंड में खेली गई; आख़िरी पंक्ति पर मात, जिससे काले मोहरों को बचना था; और रानियों वाला एंडगेम, घड़ी पर कम समय के साथ। स्क्रीन पर: बोर्ड, Stockfish के आकलन और घड़ियाँ।"
+  },
+  "capitroj": {
+    "es": [
+      "Introducción",
+      "La apertura",
+      "El peón de a6",
+      "Dama a b1",
+      "El medio juego",
+      "Otra vez el peón de a6",
+      "El final",
+      "La próxima partida"
+    ],
+    "pt": [
+      "Introdução",
+      "A abertura",
+      "O peão de a6",
+      "Dama para b1",
+      "O meio-jogo",
+      "De novo o peão de a6",
+      "O final",
+      "A próxima partida"
+    ],
+    "fr": [
+      "Introduction",
+      "L'ouverture",
+      "Le pion a6",
+      "La dame en b1",
+      "Le milieu de jeu",
+      "Encore le pion a6",
+      "La finale",
+      "La prochaine partie"
+    ],
+    "de": [
+      "Einleitung",
+      "Die Eröffnung",
+      "Der Bauer auf a6",
+      "Dame nach b1",
+      "Das Mittelspiel",
+      "Wieder der Bauer auf a6",
+      "Das Endspiel",
+      "Die nächste Partie"
+    ],
+    "ru": [
+      "Вступление",
+      "Дебют",
+      "Пешка a6",
+      "Ферзь на b1",
+      "Миттельшпиль",
+      "Снова пешка a6",
+      "Эндшпиль",
+      "Следующая партия"
+    ],
+    "hi": [
+      "परिचय",
+      "ओपनिंग",
+      "a6 का प्यादा",
+      "रानी b1 पर",
+      "मिडलगेम",
+      "फिर से a6 का प्यादा",
+      "एंडगेम",
+      "अगली बाज़ी"
+    ]
+  },
+  "fontoj": "chess.com, fide.com, chessbase.in, championat.com, lichess.org",
+  "stockfish": true,
+  "etikedoj": [
+    "ŝako",
+    "Esperanto",
+    "ŝakludo",
+    "mondĉampioneco",
+    "Gukesh",
+    "Gukeŝ",
+    "Sindarov",
+    "Gukesh Sindarov",
+    "Sindarov Gukesh",
+    "D Gukesh",
+    "Javokhir Sindarov",
+    "World Chess Championship 2026",
+    "WCC 2026",
+    "game 4",
+    "partio 4",
+    "Gukesh Sindarov game 4",
+    "rusa defendo",
+    "Petrov Defence",
+    "Russian Defence",
+    "Petroff",
+    "chess",
+    "esperanto chess",
+    "шахматы",
+    "Гукеш",
+    "Синдаров",
+    "ajedrez",
+    "xadrez",
+    "échecs",
+    "Schach",
+    "शतरंज"
+  ],
+  "kradvortoj": "#Esperanto #ŝako #Gukesh #Sindarov #mondĉampioneco"
+}

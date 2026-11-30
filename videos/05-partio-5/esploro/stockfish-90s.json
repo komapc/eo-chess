@@ -1,0 +1,134 @@
+[
+ {
+  "label": "после 40...fxg6 (Championat 20:57: «один из трёх вариантов»)",
+  "fen": "3r1k2/6R1/4p1pP/1p2Pp2/2p5/2P3K1/1P6/8 w - - 0 41",
+  "lines": [
+   {
+    "cp": 432,
+    "mate": null,
+    "depth": 24,
+    "pv": "41. Rxg6 Kf7 42. Rf6+ Kg8 43. Rxe6 Rd1 44. Rb6 Rf1 45. Rf6 Kh7"
+   },
+   {
+    "cp": 376,
+    "mate": null,
+    "depth": 24,
+    "pv": "41. Kf4 Rd2 42. Kg5 Rh2 43. Kxg6 Rg2+ 44. Kf6 Rxg7 45. hxg7+ Kg8"
+   },
+   {
+    "cp": 371,
+    "mate": null,
+    "depth": 24,
+    "pv": "41. Kh4 Rd1 42. Kg5 Rh1 43. Kxg6 Rg1+ 44. Kf6 Rxg7 45. hxg7+ Kg8"
+   },
+   {
+    "cp": 157,
+    "mate": null,
+    "depth": 24,
+    "pv": "41. Kf3 Rd3+ 42. Kf4 Rh3 43. Kg5 f4 44. Ra7 f3 45. Kf6 Kg8"
+   },
+   {
+    "cp": 79,
+    "mate": null,
+    "depth": 24,
+    "pv": "41. Kh3 Rd1 42. Rxg6 Kf7 43. Rg7+ Kf8 44. Kh4 Rh1+ 45. Kg5 f4"
+   },
+   {
+    "cp": 8,
+    "mate": null,
+    "depth": 24,
+    "pv": "41. Kg2 Rd2+ 42. Kh3 Rxb2 43. Rxg6 Rb1 44. Rxe6 Kf7 45. Rb6 Re1"
+   }
+  ]
+ },
+ {
+  "label": "после 32...Rxd2 (33.axb5 единственный?)",
+  "fen": "4k3/5p1p/p3p1pP/1p2P1P1/P1p5/2P2PK1/1P1r4/R7 w - - 0 33",
+  "lines": [
+   {
+    "cp": 308,
+    "mate": null,
+    "depth": 30,
+    "pv": "33. axb5"
+   },
+   {
+    "cp": 0,
+    "mate": null,
+    "depth": 30,
+    "pv": "33. Kf4 Rxb2 34. axb5 axb5 35. Ra8+ Ke7 36. Ra7+ Kf8 37. Rb7 Rb3"
+   },
+   {
+    "cp": 0,
+    "mate": null,
+    "depth": 30,
+    "pv": "33. Ra2 b4 34. cxb4 Kd7 35. Kf4 Re2 36. b5 c3 37. Ra3 cxb2"
+   },
+   {
+    "cp": 0,
+    "mate": null,
+    "depth": 30,
+    "pv": "33. Rb1 Kd7 34. axb5 axb5 35. b3 cxb3 36. Rxb3 Rd5 37. Ra3 Rxe5"
+   }
+  ]
+ },
+ {
+  "label": "после 33...axb5 (34.Ra8+ единственный?)",
+  "fen": "4k3/5p1p/4p1pP/1p2P1P1/2p5/2P2PK1/1P1r4/R7 w - - 0 34",
+  "lines": [
+   {
+    "cp": 236,
+    "mate": null,
+    "depth": 33,
+    "pv": "34. Ra8+ Rd8 35. Ra5 b4 36. cxb4 Rb8 37. b5 Kd7 38. Kf4 Kc7"
+   },
+   {
+    "cp": 5,
+    "mate": null,
+    "depth": 32,
+    "pv": "34. Ra2 Kd7 35. Kf4 Kc6 36. Ke3 Rg2 37. Ra7 Rxg5 38. Rxf7 Rxe5+"
+   },
+   {
+    "cp": 0,
+    "mate": null,
+    "depth": 32,
+    "pv": "34. Kf4 Rxb2 35. Ra8+ Kd7 36. Ra7+ Kc6 37. Rxf7 Rd2 38. Rf8 Kb7"
+   },
+   {
+    "cp": 0,
+    "mate": null,
+    "depth": 32,
+    "pv": "34. Rb1 Rc2 35. Kf4 Kd8 36. Ra1 Rxb2 37. Ke3 Rg2 38. f4 Kc7"
+   }
+  ]
+ },
+ {
+  "label": "после 39...gxf5",
+  "fen": "3r1k2/5pR1/4p2P/1p2PpP1/2p5/2P3K1/1P6/8 w - - 0 40",
+  "lines": [
+   {
+    "cp": 512,
+    "mate": null,
+    "depth": 29,
+    "pv": "40. g6 fxg6 41. Rxg6 Kf7 42. Rf6+ Ke7 43. h7 Rh8 44. Rh6 b4"
+   },
+   {
+    "cp": 508,
+    "mate": null,
+    "depth": 29,
+    "pv": "40. Rh7 Rd3+ 41. Kh4 Rd1 42. Rh8+ Ke7 43. h7 Rg1 44. Re8+ Kxe8"
+   },
+   {
+    "cp": 406,
+    "mate": null,
+    "depth": 28,
+    "pv": "40. Kh4 Rd1 41. g6 fxg6 42. Kg5 Rh1 43. Kxg6 Rg1+ 44. Kf6 Rxg7"
+   },
+   {
+    "cp": 403,
+    "mate": null,
+    "depth": 28,
+    "pv": "40. Kf4 Rd2 41. g6 fxg6 42. Kg5 Rh2 43. Kxg6 Rg2+ 44. Kf6 Rxg7"
+   }
+  ]
+ }
+]

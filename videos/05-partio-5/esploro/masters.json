@@ -1,0 +1,1528 @@
+[
+ {
+  "ply": 0,
+  "next": "1.Nf3",
+  "pos_total": 2997412,
+  "played_count": 303299,
+  "played_stats": {
+   "white": 99692,
+   "draws": 137007,
+   "black": 66600,
+   "averageRating": 2413
+  },
+  "top": [
+   [
+    "e4",
+    1368125
+   ],
+   [
+    "d4",
+    1070515
+   ],
+   [
+    "Nf3",
+    303299
+   ],
+   [
+    "c4",
+    206316
+   ],
+   [
+    "g3",
+    20769
+   ],
+   [
+    "b3",
+    11637
+   ]
+  ],
+  "opening": null,
+  "topGames": [
+   [
+    "Nakamura, Hi",
+    "Carlsen, M.",
+    2025,
+    "black",
+    "zEaZZlau"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    null,
+    "dfYKaW8J"
+   ],
+   [
+    "Nakamura, Hi",
+    "Carlsen, M.",
+    2025,
+    null,
+    "bjSF8DMw"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    "white",
+    "fdEBFvQj"
+   ]
+  ],
+  "url": "https://explorer.lichess.ovh/masters?moves=12&topGames=4&play="
+ },
+ {
+  "ply": 1,
+  "next": "1...d5",
+  "pos_total": 303300,
+  "played_count": 91917,
+  "played_stats": {
+   "white": 29253,
+   "draws": 42743,
+   "black": 19921,
+   "averageRating": 2404
+  },
+  "top": [
+   [
+    "Nf6",
+    140875
+   ],
+   [
+    "d5",
+    91917
+   ],
+   [
+    "c5",
+    34596
+   ],
+   [
+    "g6",
+    13763
+   ],
+   [
+    "f5",
+    7052
+   ],
+   [
+    "d6",
+    6863
+   ]
+  ],
+  "opening": {
+   "eco": "A04",
+   "name": "Zukertort Opening"
+  },
+  "topGames": [
+   [
+    "Carlsen, M.",
+    "Ding Liren",
+    2022,
+    null,
+    "eVTBhl4K"
+   ],
+   [
+    "Carlsen, M.",
+    "Ding Liren",
+    2022,
+    null,
+    "CchXqKRa"
+   ],
+   [
+    "Ding, Liren",
+    "Carlsen, Magnus",
+    2020,
+    null,
+    "IbLx4dJd"
+   ],
+   [
+    "Ding, Liren",
+    "Carlsen, Magnus",
+    2020,
+    "black",
+    "6ra0xjZ4"
+   ]
+  ],
+  "url": "https://explorer.lichess.ovh/masters?moves=12&topGames=4&play=g1f3"
+ },
+ {
+  "ply": 2,
+  "next": "2.g3",
+  "pos_total": 91917,
+  "played_count": 36392,
+  "played_stats": {
+   "white": 12349,
+   "draws": 16035,
+   "black": 8008,
+   "averageRating": 2429
+  },
+  "top": [
+   [
+    "g3",
+    36392
+   ],
+   [
+    "d4",
+    27393
+   ],
+   [
+    "c4",
+    18120
+   ],
+   [
+    "e3",
+    5556
+   ],
+   [
+    "b3",
+    3924
+   ],
+   [
+    "d3",
+    304
+   ]
+  ],
+  "opening": {
+   "eco": "A06",
+   "name": "Zukertort Opening"
+  },
+  "topGames": [
+   [
+    "Carlsen, M.",
+    "Ding Liren",
+    2022,
+    null,
+    "eVTBhl4K"
+   ],
+   [
+    "Carlsen, M.",
+    "Ding Liren",
+    2022,
+    null,
+    "CchXqKRa"
+   ],
+   [
+    "Carlsen, Magnus",
+    "Ding, Liren",
+    2020,
+    null,
+    "BryUj3vF"
+   ],
+   [
+    "Carlsen, Magnus",
+    "Ding, Liren",
+    2020,
+    null,
+    "cnujkxtE"
+   ]
+  ],
+  "url": "https://explorer.lichess.ovh/masters?moves=12&topGames=4&play=g1f3,d7d5"
+ },
+ {
+  "ply": 3,
+  "next": "2...Nf6",
+  "pos_total": 38946,
+  "played_count": 14323,
+  "played_stats": {
+   "white": 5177,
+   "draws": 6507,
+   "black": 2639,
+   "averageRating": 2374
+  },
+  "top": [
+   [
+    "Nf6",
+    14323
+   ],
+   [
+    "c6",
+    8051
+   ],
+   [
+    "g6",
+    5268
+   ],
+   [
+    "Bg4",
+    4316
+   ],
+   [
+    "c5",
+    2911
+   ],
+   [
+    "Nc6",
+    1941
+   ]
+  ],
+  "opening": {
+   "eco": "A07",
+   "name": "King's Indian Attack"
+  },
+  "topGames": [
+   [
+    "Carlsen, M.",
+    "Ding Liren",
+    2022,
+    null,
+    "CchXqKRa"
+   ],
+   [
+    "Carlsen, M.",
+    "Ding Liren",
+    2022,
+    null,
+    "eVTBhl4K"
+   ],
+   [
+    "Ding, Liren",
+    "Carlsen, Magnus",
+    2020,
+    null,
+    "3RvRz7l7"
+   ],
+   [
+    "Caruana, F.",
+    "Carlsen, M.",
+    2017,
+    "white",
+    "5VnllYLs"
+   ]
+  ],
+  "url": "https://explorer.lichess.ovh/masters?moves=12&topGames=4&play=g1f3,d7d5,g2g3"
+ },
+ {
+  "ply": 4,
+  "next": "3.Bg2",
+  "pos_total": 25879,
+  "played_count": 25068,
+  "played_stats": {
+   "white": 8688,
+   "draws": 11429,
+   "black": 4951,
+   "averageRating": 2419
+  },
+  "top": [
+   [
+    "Bg2",
+    25068
+   ],
+   [
+    "c4",
+    518
+   ],
+   [
+    "d4",
+    192
+   ],
+   [
+    "b3",
+    56
+   ],
+   [
+    "d3",
+    42
+   ],
+   [
+    "b4",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  },
+  "topGames": [
+   [
+    "Carlsen, M.",
+    "Ding Liren",
+    2022,
+    null,
+    "eVTBhl4K"
+   ],
+   [
+    "Carlsen, M.",
+    "Ding Liren",
+    2022,
+    null,
+    "CchXqKRa"
+   ],
+   [
+    "Carlsen, Magnus",
+    "Karjakin, Sergey",
+    2013,
+    "white",
+    "n0jfW5WW"
+   ],
+   [
+    "Caruana, F.",
+    "Carlsen, M.",
+    2017,
+    "white",
+    "5VnllYLs"
+   ]
+  ],
+  "url": "https://explorer.lichess.ovh/masters?moves=12&topGames=4&play=g1f3,d7d5,g2g3,g8f6"
+ },
+ {
+  "ply": 5,
+  "next": "3...c5",
+  "pos_total": 26829,
+  "played_count": 3220,
+  "played_stats": {
+   "white": 949,
+   "draws": 1715,
+   "black": 556,
+   "averageRating": 2377
+  },
+  "top": [
+   [
+    "c6",
+    10275
+   ],
+   [
+    "e6",
+    6980
+   ],
+   [
+    "c5",
+    3220
+   ],
+   [
+    "g6",
+    2640
+   ],
+   [
+    "Bf5",
+    2060
+   ],
+   [
+    "Bg4",
+    1087
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  },
+  "topGames": [
+   [
+    "Carlsen, M.",
+    "Ding Liren",
+    2022,
+    null,
+    "eVTBhl4K"
+   ],
+   [
+    "Carlsen, M.",
+    "Ding Liren",
+    2022,
+    null,
+    "CchXqKRa"
+   ],
+   [
+    "Caruana, F.",
+    "Carlsen, M.",
+    2014,
+    "white",
+    "8nDz67kQ"
+   ],
+   [
+    "Caruana, F.",
+    "Carlsen, M.",
+    2017,
+    "white",
+    "5VnllYLs"
+   ]
+  ],
+  "url": "https://explorer.lichess.ovh/masters?moves=12&topGames=4&play=g1f3,d7d5,g2g3,g8f6,f1g2"
+ },
+ {
+  "ply": 6,
+  "next": "4.O-O",
+  "pos_total": 4203,
+  "played_count": 0,
+  "played_stats": null,
+  "top": [
+   [
+    "O-O",
+    3724
+   ],
+   [
+    "c4",
+    285
+   ],
+   [
+    "d3",
+    109
+   ],
+   [
+    "d4",
+    62
+   ],
+   [
+    "b3",
+    16
+   ],
+   [
+    "c3",
+    6
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  },
+  "topGames": [
+   [
+    "Carlsen, M.",
+    "Ding Liren",
+    2022,
+    null,
+    "CchXqKRa"
+   ],
+   [
+    "Carlsen, M.",
+    "Ding Liren",
+    2022,
+    null,
+    "eVTBhl4K"
+   ],
+   [
+    "Carlsen, M.",
+    "Firouzja, Alireza",
+    2024,
+    null,
+    "jgGCAwtF"
+   ],
+   [
+    "So, W.",
+    "Anand, V.",
+    2017,
+    "white",
+    "sMfJ0Wn1"
+   ]
+  ],
+  "url": "https://explorer.lichess.ovh/masters?moves=12&topGames=4&play=g1f3,d7d5,g2g3,g8f6,f1g2,c7c5"
+ },
+ {
+  "ply": 7,
+  "next": "4...g6",
+  "pos_total": 3724,
+  "played_count": 453,
+  "played_stats": {
+   "white": 130,
+   "draws": 262,
+   "black": 61,
+   "averageRating": 2437
+  },
+  "top": [
+   [
+    "e6",
+    1643
+   ],
+   [
+    "Nc6",
+    1566
+   ],
+   [
+    "g6",
+    453
+   ],
+   [
+    "h6",
+    47
+   ],
+   [
+    "b5",
+    6
+   ],
+   [
+    "Bg4",
+    3
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  },
+  "topGames": [
+   [
+    "Carlsen, M.",
+    "Ding Liren",
+    2022,
+    null,
+    "CchXqKRa"
+   ],
+   [
+    "Carlsen, M.",
+    "Ding Liren",
+    2022,
+    null,
+    "eVTBhl4K"
+   ],
+   [
+    "Carlsen, M.",
+    "Firouzja, Alireza",
+    2024,
+    null,
+    "jgGCAwtF"
+   ],
+   [
+    "Carlsen, M.",
+    "Ding Liren",
+    2024,
+    "white",
+    "Kaiuubis"
+   ]
+  ],
+  "url": "https://explorer.lichess.ovh/masters?moves=12&topGames=4&play=g1f3,d7d5,g2g3,g8f6,f1g2,c7c5,e1g1"
+ },
+ {
+  "ply": 8,
+  "next": "5.d3",
+  "pos_total": 476,
+  "played_count": 78,
+  "played_stats": {
+   "white": 27,
+   "draws": 32,
+   "black": 19,
+   "averageRating": 2412
+  },
+  "top": [
+   [
+    "c4",
+    201
+   ],
+   [
+    "d4",
+    122
+   ],
+   [
+    "d3",
+    78
+   ],
+   [
+    "c3",
+    46
+   ],
+   [
+    "b3",
+    27
+   ],
+   [
+    "Nc3",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  },
+  "topGames": [
+   [
+    "So, W.",
+    "Anand, V.",
+    2017,
+    "white",
+    "sMfJ0Wn1"
+   ],
+   [
+    "Carlsen, M.",
+    "Erigaisi, Arjun",
+    2022,
+    "white",
+    "UYx6aWwR"
+   ],
+   [
+    "Firouzja, Alireza",
+    "Caruana, Fabiano",
+    2020,
+    null,
+    "GH9RmXPI"
+   ],
+   [
+    "Ding, Liren",
+    "Anand, Viswanathan",
+    2020,
+    null,
+    "Y1HGh5rM"
+   ]
+  ],
+  "url": "https://explorer.lichess.ovh/masters?moves=12&topGames=4&play=g1f3,d7d5,g2g3,g8f6,f1g2,c7c5,e1g1,g7g6"
+ },
+ {
+  "ply": 9,
+  "next": "5...Bg7",
+  "pos_total": 88,
+  "played_count": 77,
+  "played_stats": {
+   "white": 28,
+   "draws": 27,
+   "black": 22,
+   "averageRating": 2395
+  },
+  "top": [
+   [
+    "Bg7",
+    77
+   ],
+   [
+    "Nc6",
+    11
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  },
+  "topGames": [
+   [
+    "Caruana, F.",
+    "Wei Yi",
+    2025,
+    "white",
+    "qNmaU3nv"
+   ],
+   [
+    "Caruana, F.",
+    "Vidit, S.",
+    2024,
+    "white",
+    "VibFX4mD"
+   ],
+   [
+    "So, W.",
+    "Robson, R.",
+    2024,
+    "white",
+    "LbG6XxOx"
+   ],
+   [
+    "Tabatabaei, M.",
+    "Karthik, V4.",
+    2024,
+    "white",
+    "qGzcUZTL"
+   ]
+  ],
+  "url": "https://explorer.lichess.ovh/masters?moves=12&topGames=4&play=g1f3,d7d5,g2g3,g8f6,f1g2,c7c5,e1g1,g7g6,d2d3"
+ },
+ {
+  "ply": 10,
+  "next": "6.Nbd2",
+  "pos_total": 174,
+  "played_count": 122,
+  "played_stats": {
+   "white": 44,
+   "draws": 41,
+   "black": 37,
+   "averageRating": 2388
+  },
+  "top": [
+   [
+    "Nbd2",
+    122
+   ],
+   [
+    "Nc3",
+    22
+   ],
+   [
+    "c3",
+    16
+   ],
+   [
+    "c4",
+    8
+   ],
+   [
+    "Be3",
+    2
+   ],
+   [
+    "a3",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  },
+  "topGames": [
+   [
+    "Caruana, F.",
+    "Wei Yi",
+    2025,
+    "white",
+    "qNmaU3nv"
+   ],
+   [
+    "Caruana, F.",
+    "Vidit, S.",
+    2024,
+    "white",
+    "VibFX4mD"
+   ],
+   [
+    "So, W.",
+    "Robson, R.",
+    2024,
+    "white",
+    "LbG6XxOx"
+   ],
+   [
+    "Grischuk, A.",
+    "Robson, R.",
+    2022,
+    "white",
+    "JadKKTWG"
+   ]
+  ],
+  "url": "https://explorer.lichess.ovh/masters?moves=12&topGames=4&play=g1f3,d7d5,g2g3,g8f6,f1g2,c7c5,e1g1,g7g6,d2d3,f8g7"
+ },
+ {
+  "ply": 11,
+  "next": "6...O-O",
+  "pos_total": 128,
+  "played_count": 0,
+  "played_stats": null,
+  "top": [
+   [
+    "O-O",
+    72
+   ],
+   [
+    "Nc6",
+    55
+   ],
+   [
+    "d4",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  },
+  "topGames": [
+   [
+    "So, W.",
+    "Robson, R.",
+    2024,
+    "white",
+    "LbG6XxOx"
+   ],
+   [
+    "Tabatabaei, M.",
+    "Karthik, V4.",
+    2024,
+    "white",
+    "qGzcUZTL"
+   ],
+   [
+    "Rodshtein, M..",
+    "Bluebaum, M..",
+    2021,
+    null,
+    "4aysP7Rn"
+   ],
+   [
+    "Naiditsch, A.",
+    "Lupulescu, C.",
+    2023,
+    "white",
+    "rdvK5wV0"
+   ]
+  ],
+  "url": "https://explorer.lichess.ovh/masters?moves=12&topGames=4&play=g1f3,d7d5,g2g3,g8f6,f1g2,c7c5,e1g1,g7g6,d2d3,f8g7,b1d2"
+ },
+ {
+  "ply": 12,
+  "next": "7.e4",
+  "pos_total": 730,
+  "played_count": 648,
+  "played_stats": {
+   "white": 211,
+   "draws": 246,
+   "black": 191,
+   "averageRating": 2370
+  },
+  "top": [
+   [
+    "e4",
+    648
+   ],
+   [
+    "c3",
+    43
+   ],
+   [
+    "c4",
+    25
+   ],
+   [
+    "Re1",
+    10
+   ],
+   [
+    "h3",
+    2
+   ],
+   [
+    "Nb3",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  },
+  "topGames": [
+   [
+    "Caruana, F.",
+    "Le Quang Liem",
+    2014,
+    "white",
+    "t87f955C"
+   ],
+   [
+    "Amin, B.",
+    "Inarkiev, E.",
+    2019,
+    "black",
+    "OCqcRAzD"
+   ],
+   [
+    "Nakamura, Hi",
+    "Grigoriants, S RUS.",
+    2017,
+    "white",
+    "9dLo7dIK"
+   ],
+   [
+    "Petrosian, TL.",
+    "Wang Hao",
+    2017,
+    "black",
+    "r7DrkPHY"
+   ]
+  ],
+  "url": "https://explorer.lichess.ovh/masters?moves=12&topGames=4&play=g1f3,d7d5,g2g3,g8f6,f1g2,c7c5,e1g1,g7g6,d2d3,f8g7,b1d2,e8g8"
+ },
+ {
+  "ply": 13,
+  "next": "7...Nc6",
+  "pos_total": 674,
+  "played_count": 556,
+  "played_stats": {
+   "white": 184,
+   "draws": 205,
+   "black": 167,
+   "averageRating": 2374
+  },
+  "top": [
+   [
+    "Nc6",
+    556
+   ],
+   [
+    "dxe4",
+    68
+   ],
+   [
+    "e6",
+    42
+   ],
+   [
+    "d4",
+    6
+   ],
+   [
+    "Re8",
+    1
+   ],
+   [
+    "Qc7",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  },
+  "topGames": [
+   [
+    "Caruana, F.",
+    "Le Quang Liem",
+    2014,
+    "white",
+    "t87f955C"
+   ],
+   [
+    "Amin, B.",
+    "Inarkiev, E.",
+    2019,
+    "black",
+    "OCqcRAzD"
+   ],
+   [
+    "Nakamura, Hi",
+    "Grigoriants, S RUS.",
+    2017,
+    "white",
+    "9dLo7dIK"
+   ],
+   [
+    "Petrosian, TL.",
+    "Wang Hao",
+    2017,
+    "black",
+    "r7DrkPHY"
+   ]
+  ],
+  "url": "https://explorer.lichess.ovh/masters?moves=12&topGames=4&play=g1f3,d7d5,g2g3,g8f6,f1g2,c7c5,e1g1,g7g6,d2d3,f8g7,b1d2,e8g8,e2e4"
+ },
+ {
+  "ply": 14,
+  "next": "8.c3",
+  "pos_total": 1047,
+  "played_count": 373,
+  "played_stats": {
+   "white": 117,
+   "draws": 148,
+   "black": 108,
+   "averageRating": 2384
+  },
+  "top": [
+   [
+    "Re1",
+    557
+   ],
+   [
+    "c3",
+    373
+   ],
+   [
+    "exd5",
+    62
+   ],
+   [
+    "h3",
+    18
+   ],
+   [
+    "Qe2",
+    14
+   ],
+   [
+    "a3",
+    13
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  },
+  "topGames": [
+   [
+    "Caruana, F.",
+    "Le Quang Liem",
+    2014,
+    "white",
+    "t87f955C"
+   ],
+   [
+    "Nakamura, Hi",
+    "Duda, J.",
+    2019,
+    null,
+    "d7jLVx8O"
+   ],
+   [
+    "So, W.",
+    "Robson, R.",
+    2024,
+    "white",
+    "LbG6XxOx"
+   ],
+   [
+    "Amin, B.",
+    "Inarkiev, E.",
+    2019,
+    "black",
+    "OCqcRAzD"
+   ]
+  ],
+  "url": "https://explorer.lichess.ovh/masters?moves=12&topGames=4&play=g1f3,d7d5,g2g3,g8f6,f1g2,c7c5,e1g1,g7g6,d2d3,f8g7,b1d2,e8g8,e2e4,b8c6"
+ },
+ {
+  "ply": 15,
+  "next": "8...dxe4",
+  "pos_total": 477,
+  "played_count": 79,
+  "played_stats": {
+   "white": 24,
+   "draws": 30,
+   "black": 25,
+   "averageRating": 2362
+  },
+  "top": [
+   [
+    "e5",
+    200
+   ],
+   [
+    "dxe4",
+    79
+   ],
+   [
+    "b6",
+    60
+   ],
+   [
+    "e6",
+    40
+   ],
+   [
+    "Qc7",
+    37
+   ],
+   [
+    "d4",
+    26
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  },
+  "topGames": [
+   [
+    "Caruana, F.",
+    "Le Quang Liem",
+    2014,
+    "white",
+    "t87f955C"
+   ],
+   [
+    "Movsesian, Sergei",
+    "Rublevsky, Sergei",
+    2010,
+    null,
+    "5w8s6elY"
+   ],
+   [
+    "Fedorov, Alexei",
+    "Movsesian, Sergei",
+    1999,
+    "black",
+    "Tx8kfmps"
+   ],
+   [
+    "Petrosian, TL.",
+    "Wang Hao",
+    2017,
+    "black",
+    "r7DrkPHY"
+   ]
+  ],
+  "url": "https://explorer.lichess.ovh/masters?moves=12&topGames=4&play=g1f3,d7d5,g2g3,g8f6,f1g2,c7c5,e1g1,g7g6,d2d3,f8g7,b1d2,e8g8,e2e4,b8c6,c2c3"
+ },
+ {
+  "ply": 16,
+  "next": "9.dxe4",
+  "pos_total": 79,
+  "played_count": 73,
+  "played_stats": {
+   "white": 23,
+   "draws": 27,
+   "black": 23,
+   "averageRating": 2381
+  },
+  "top": [
+   [
+    "dxe4",
+    73
+   ],
+   [
+    "Nxe4",
+    6
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  },
+  "topGames": [
+   [
+    "Amin, B.",
+    "Michalik, P.",
+    2022,
+    "white",
+    "imHn2ySa"
+   ],
+   [
+    "Georgiev, Kiril",
+    "Ristic, Nenad",
+    2002,
+    null,
+    "tcgPUEyZ"
+   ],
+   [
+    "Paragua, Mark",
+    "Banikas, Hristos",
+    2008,
+    "white",
+    "sDWreMLp"
+   ],
+   [
+    "Maghsoodloo, Parham",
+    "Narayanan, SL.",
+    2016,
+    "white",
+    "tNuyORd6"
+   ]
+  ],
+  "url": "https://explorer.lichess.ovh/masters?moves=12&topGames=4&play=g1f3,d7d5,g2g3,g8f6,f1g2,c7c5,e1g1,g7g6,d2d3,f8g7,b1d2,e8g8,e2e4,b8c6,c2c3,d5e4"
+ },
+ {
+  "ply": 17,
+  "next": "9...Qc7",
+  "pos_total": 144,
+  "played_count": 45,
+  "played_stats": {
+   "white": 15,
+   "draws": 17,
+   "black": 13,
+   "averageRating": 2326
+  },
+  "top": [
+   [
+    "Qc7",
+    45
+   ],
+   [
+    "h6",
+    26
+   ],
+   [
+    "b6",
+    22
+   ],
+   [
+    "e5",
+    16
+   ],
+   [
+    "Ng4",
+    14
+   ],
+   [
+    "Bg4",
+    6
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  },
+  "topGames": [
+   [
+    "Petrosian, Tigran L",
+    "Mamedyarov, Shakhriyar",
+    2007,
+    "white",
+    "dkhGnkQ8"
+   ],
+   [
+    "Petrosian, Tigran L",
+    "Mamedyarov, Shakhriyar",
+    2007,
+    "white",
+    "yP39rUbz"
+   ],
+   [
+    "Shoker, S.",
+    "Li Chao2",
+    2015,
+    "black",
+    "ZAfjvYFj"
+   ],
+   [
+    "Amin, B.",
+    "Michalik, P.",
+    2022,
+    "white",
+    "imHn2ySa"
+   ]
+  ],
+  "url": "https://explorer.lichess.ovh/masters?moves=12&topGames=4&play=g1f3,d7d5,g2g3,g8f6,f1g2,c7c5,e1g1,g7g6,d2d3,f8g7,b1d2,e8g8,e2e4,b8c6,c2c3,d5e4,d3e4"
+ },
+ {
+  "ply": 18,
+  "next": "10.Qe2",
+  "pos_total": 46,
+  "played_count": 21,
+  "played_stats": {
+   "white": 8,
+   "draws": 8,
+   "black": 5,
+   "averageRating": 2366
+  },
+  "top": [
+   [
+    "Qe2",
+    21
+   ],
+   [
+    "Re1",
+    12
+   ],
+   [
+    "Qc2",
+    12
+   ],
+   [
+    "a4",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  },
+  "topGames": [
+   [
+    "Petrosian, Tigran L",
+    "Mamedyarov, Shakhriyar",
+    2007,
+    "white",
+    "yP39rUbz"
+   ],
+   [
+    "Vogt, Lothar",
+    "Petursson, Margeir",
+    1990,
+    "black",
+    "btdWAnOY"
+   ],
+   [
+    "Strikovic, Aleksa",
+    "Petursson, Margeir",
+    1993,
+    "white",
+    "N9rxijQU"
+   ],
+   [
+    "Safin, Shukhrat",
+    "Vorontsov, Nikolay",
+    1996,
+    "white",
+    "rK1xVZkp"
+   ]
+  ],
+  "url": "https://explorer.lichess.ovh/masters?moves=12&topGames=4&play=g1f3,d7d5,g2g3,g8f6,f1g2,c7c5,e1g1,g7g6,d2d3,f8g7,b1d2,e8g8,e2e4,b8c6,c2c3,d5e4,d3e4,d8c7"
+ },
+ {
+  "ply": 19,
+  "next": "10...Rd8",
+  "pos_total": 23,
+  "played_count": 9,
+  "played_stats": {
+   "white": 3,
+   "draws": 3,
+   "black": 3,
+   "averageRating": 2316
+  },
+  "top": [
+   [
+    "Rd8",
+    9
+   ],
+   [
+    "e5",
+    6
+   ],
+   [
+    "Nd7",
+    3
+   ],
+   [
+    "Ng4",
+    2
+   ],
+   [
+    "h6",
+    2
+   ],
+   [
+    "b6",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  },
+  "topGames": [
+   [
+    "Pourramezanali, A.",
+    "Yu Yangyi",
+    2017,
+    "black",
+    "PpnRnh6Z"
+   ],
+   [
+    "Strikovic, Aleksa",
+    "Petursson, Margeir",
+    1993,
+    "white",
+    "N9rxijQU"
+   ],
+   [
+    "Gausel, Einar",
+    "Sammalvuo, Tapani",
+    1995,
+    null,
+    "nI4YaQNQ"
+   ],
+   [
+    "Pap, Gyula",
+    "Solomon, Kenny",
+    2010,
+    null,
+    "EO9nHYD0"
+   ]
+  ],
+  "url": "https://explorer.lichess.ovh/masters?moves=12&topGames=4&play=g1f3,d7d5,g2g3,g8f6,f1g2,c7c5,e1g1,g7g6,d2d3,f8g7,b1d2,e8g8,e2e4,b8c6,c2c3,d5e4,d3e4,d8c7,d1e2"
+ },
+ {
+  "ply": 20,
+  "next": "11.Nc4",
+  "pos_total": 9,
+  "played_count": 4,
+  "played_stats": {
+   "white": 2,
+   "draws": 2,
+   "black": 0,
+   "averageRating": 2358
+  },
+  "top": [
+   [
+    "Nc4",
+    4
+   ],
+   [
+    "Re1",
+    2
+   ],
+   [
+    "h3",
+    2
+   ],
+   [
+    "Ne1",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  },
+  "topGames": [
+   [
+    "Vajda, Levente",
+    "Balogh, Csaba",
+    2000,
+    "white",
+    "5qEtIDoD"
+   ],
+   [
+    "Tattersall Rodriguez, Lester Antonio",
+    "Schenk, Andreas",
+    2003,
+    "black",
+    "LNe4PmN8"
+   ],
+   [
+    "Almeida Quintana, Omar",
+    "Yanes Canizares, Alejandro",
+    2013,
+    "black",
+    "cml3WYiH"
+   ],
+   [
+    "Niermann, Michael",
+    "Holzke, Frank",
+    1995,
+    null,
+    "2PbK9bWQ"
+   ]
+  ],
+  "url": "https://explorer.lichess.ovh/masters?moves=12&topGames=4&play=g1f3,d7d5,g2g3,g8f6,f1g2,c7c5,e1g1,g7g6,d2d3,f8g7,b1d2,e8g8,e2e4,b8c6,c2c3,d5e4,d3e4,d8c7,d1e2,f8d8"
+ },
+ {
+  "ply": 21,
+  "next": "11...b5",
+  "pos_total": 4,
+  "played_count": 0,
+  "played_stats": null,
+  "top": [
+   [
+    "e5",
+    3
+   ],
+   [
+    "Ng4",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  },
+  "topGames": [
+   [
+    "Niermann, Michael",
+    "Holzke, Frank",
+    1995,
+    null,
+    "2PbK9bWQ"
+   ],
+   [
+    "Amin, Bassem",
+    "Mamedjarova, Turkan",
+    2006,
+    "white",
+    "PprrGs67"
+   ],
+   [
+    "Tilak, Sharad S",
+    "Dave, Kantilal",
+    1994,
+    "white",
+    "ez5WOXVP"
+   ],
+   [
+    "Arnold, Horst",
+    "Van Damme, Liban",
+    2007,
+    null,
+    "5UpZsJeC"
+   ]
+  ],
+  "url": "https://explorer.lichess.ovh/masters?moves=12&topGames=4&play=g1f3,d7d5,g2g3,g8f6,f1g2,c7c5,e1g1,g7g6,d2d3,f8g7,b1d2,e8g8,e2e4,b8c6,c2c3,d5e4,d3e4,d8c7,d1e2,f8d8,d2c4"
+ },
+ {
+  "ply": 22,
+  "next": "12.Bf4",
+  "pos_total": 0,
+  "played_count": 0,
+  "played_stats": null,
+  "top": [],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  },
+  "topGames": [],
+  "url": "https://explorer.lichess.ovh/masters?moves=12&topGames=4&play=g1f3,d7d5,g2g3,g8f6,f1g2,c7c5,e1g1,g7g6,d2d3,f8g7,b1d2,e8g8,e2e4,b8c6,c2c3,d5e4,d3e4,d8c7,d1e2,f8d8,d2c4,b7b5"
+ }
+]

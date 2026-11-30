@@ -1,0 +1,139 @@
+[White "Sindarov, Javokhir"]
+[Black "Gukesh D"]
+[Round "5"]
+[Date "2026.11.29"]
+[Site "Cologny (Ĝenevo), Svislando"]
+[Result "1-0"]
+[Annotator "Ŝakludo (eo.chess.lipu.dev)"]
+
+{Partio 5 de la matĉo por la mondĉampioneco 2026 (Ĝenevo, 29.11.2026).
+Blanke ludas la defianto Sindarov, nigre la mondĉampiono Gukesh.
+Komentoj: laŭ Chess.com, FIDE, ChessBase, ChessBase India kaj
+Championat.com. Tempoj: laŭ la elsendo de Lichess; malnovaj partioj: laŭ la
+majstra datumbazo de Lichess.}
+1. Nf3
+{La ceremonian unuan movon faris la nederlanda ĉefmajstro Anish Giri: li
+ludis 1. e4, kiel Sindarov en la partioj 1 kaj 3. Sed Sindarov reprenis la
+peonon kaj ludis 1. Nf3 — unuafoje en la matĉo (Chess.com, FIDE). Sindarov:
+„Hodiaŭ mi ne celis premi jam el la malfermo — mi simple volis batalon.“
+(Chess.com)}
+1... d5 2. g3 Nf6
+{Gukesh pensis preskaŭ 10 minutojn jam ĉe la dua movo.}
+3. Bg2 c5 4. O-O g6 5. d3 Bg7 6. Nbd2 O-O 7. e4
+{La malfermon oni nomas diverse: ie „reĝa hinda atako“ (Lichess), aliloke
+„malfermo de Réti“ (Championat.com). Blanko starigas siajn figurojn kiel
+nigro en la reĝa hinda defendo, sed kun unu movo pli.}
+7... Nc6 8. c3 dxe4 9. dxe4 Qc7 10. Qe2 Rd8
+{Gukesh pensis preskaŭ 26 minutojn. Pli kutima kaj, laŭ FIDE, praktike pli
+sekura estas 10... e5.}
+(10... e5)
+11. Nc4
+{Nun ankaŭ Sindarov pensis preskaŭ 26 minutojn. Laŭ la komputilo, tio estas
+la plej bona movo.}
+11... b5
+{En la majstra datumbazo de Lichess estas kvar partioj kun 11. Nc4, kaj en
+neniu el ili nigro ludis 11... b5 (tri fojojn 11... e5, unufoje 11... Ng4).
+Laŭ Championat.com, ĝi ne estas la plej forta movo: blanko kun tempo eligas
+la kurieron kaj ricevas avantaĝon en la centro.}
+12. Bf4 Qb7 13. e5
+{Nova movo de Sindarov (ChessBase, Championat.com). La peono atakas la
+ĉevalon f6, kaj la blanka ĉevalo c4 staras sub atako de la peono b5.}
+13... Nd5
+{La plej longa pripenso de la partio: preskaŭ 33 minutoj. La komputilo
+preferas preni la ĉevalon (FIDE). Post la 14-a movo al Gukesh restis
+42 minutoj, al Sindarov — 1 horo kaj 20 minutoj. Gukesh: „De la komenco
+estis iom malagrable.“ (Chess.com)}
+(13... bxc4 14. exf6 exf6)
+14. Ne3 Be6 15. Rfd1
+{Pli forta estis 15. h4. Sindarov post la partio: „Se mi ludas h2–h4, la
+pozicio estas ege malfacila por nigro. Mi komprenis tion nur poste.“
+(ChessBase)}
+(15. h4)
+15... Nxf4 16. gxf4 Bh6
+{Laŭ la komputilo, la plej bona movo: la kuriero atakas la peonon f4.}
+17. Ng5
+{Sindarov pensis 21 minutojn. La ĉevalo fermas la diagonalon de la kuriero
+h6 kaj samtempe malfermas la longan diagonalon por la blanka kuriero g2. Nun
+la nigra ĉevalo c6 estas ligita: malantaŭ ĝi staras la nigra damo b7.}
+17... Bxg5 18. fxg5
+{Tiel aperis la blanka peono g5. En la finludo ĝi ludos gravan rolon.}
+18... Qb6
+{Nun la ĉevalo c6 estas ligita al la turo a8, tial nigro ne povas preni la
+peonon e5. La ligo daŭros ĝis 23... Rac8.}
+19. h4 c4
+(19... Nxe5 $2 20. Bxa8 Rxa8 {Blanko prenis la turon a8 kontraŭ la kuriero.})
+20. Nd5
+{Nun nigro havas nur unu bonan respondon: preni la ĉevalon per la kuriero.
+Gukesh pensis 6 minutojn kaj trovis ĝin.}
+20... Bxd5
+(20... Rxd5 $2 21. Bxd5)
+21. Bxd5 e6 22. Bg2
+{De ĉi tie, laŭ la komputilo, la pozicio estas egala.}
+22... Qc5 23. h5 Rac8 24. Bxc6 Qxc6 25. h6
+{La peono h6 enŝoviĝis kiel kojno en la nigran tendaron (Chess.com).}
+25... Kf8 26. Kh2 Ke8 27. Qe3 a6 28. Kg3 Rd5 29. Rxd5 Qxd5 30. a4 Rd8 31. f3
+{Ĉiu flanko havas damon kaj turon, kaj la pozicio estas egala. Sed al
+Gukesh restas nur 10,5 minutoj por 10 movoj ĝis la 40-a movo, al Sindarov —
+21 minutoj. Sindarov: „La pozicio iĝis egala, kaj mi pensis, ke mia sola
+ŝanco estas premi per lia tempo — kaj tio funkciis. Simple bonŝanco.“
+(Chess.com)}
+31... Qd2 $4
+{La decida eraro. Gukesh pensis 2,5 minutojn kaj proponis interŝanĝi la
+damojn. Remison tenis preskaŭ ĉiu alia movo, ekzemple 31... bxa4,
+31... a5 aŭ simple 31... Rd7. Sen la damoj la a-vertikalo malfermiĝas por la
+blanka turo. „Kia nenecesa eraro“, diris Judit Polgár (Chess.com). Gukesh:
+„Anstataŭ ...Qd2 mi povis ludi ion alian, sed mi ne estis tre certa.“
+(Chess.com)}
+(31... bxa4)
+(31... a5)
+(31... Rd7
+{Nigro povas simple atendi: la damo d5 gardas la kampon a8 kaj la
+vertikalon d. Peter Svidler, post Peter Lékó: „Vi gardas ĉiujn enirejojn. Vi
+povas simple atendi senfine.“ (Chess.com) Stockfish: 0,00.})
+32. Qxd2
+{Sindarov pensis malpli ol du minutojn: „Mi estis cent procente certa, ke
+tio gajnas, ĉar mi kalkulis ĉion.“ (Chess.com, ChessBase)}
+32... Rxd2 33. axb5 $1
+{La sola gajnanta movo: post aliaj movoj la pozicio restas egala. Sindarov
+ludis ĝin en 35 sekundoj.}
+(33. Kf4 Rxb2 {Remiso: la nigra turo prenis la peonon b2.})
+33... axb5 34. Ra8+ $1
+{Denove la sola gajnanta movo, ĉi-foje en 6 sekundoj. La a-vertikalo estas
+malfermita, kaj la blanka turo eniras la lastan horizontalon. Poste ĝi
+prenos la peonon h7, kaj la blankaj peonoj g5 kaj h6 iĝos decidaj. La ŝako
+gajnas tempon.}
+(34. Kf4 Rxb2 {Remiso.})
+34... Ke7
+{Gukesh pensis preskaŭ 4 minutojn; al li restis 4 minutoj por 6 movoj. Li
+fordonas la peonon h7. Pli rezista estis 34... Rd8, sed ankaŭ tiam blanko
+gajnas (FIDE). Laŭ FIDE, Gukesh poste klarigis, ke li ne komprenis, kiel
+senespera estos la turfinludo post 34... Rd8 35. Ra5 Rd5 36. Kf4. Laŭ
+Chess.com, li opiniis, ke la turfinludo estas en ordo por li.}
+(34... Rd8 35. Ra5
+(35. Rxd8+ $2 Kxd8 {La peona finludo estas remiso: blanko devas konservi la
+turojn.})
+35... Rd5
+(35... b4 36. cxb4 Rb8 37. b5 {La plej rezista defendo. Blanko havas grandan
+avantaĝon, sed ankoraŭ devas labori (Stockfish).})
+36. Kf4 {Ĉi tiun pozicion Gukesh, laŭ FIDE, ne taksis ĝuste: la nigraj
+figuroj estas tute ligitaj. La turo devas gardi la peonon b5, kaj la blanka
+turo baldaŭ eniras la lastan horizontalon kaj prenas la peonon h7
+(Stockfish).})
+35. Rh8 Rd8 36. Rxh7 Rb8 37. f4 Rd8
+{Al Gukesh restis malpli ol unu minuto por tri movoj.}
+38. Rg7 Kf8 39. f5 $1
+{Rompo — la plej rekta vojo (Chess.com). Al Gukesh restis 31 sekundoj.}
+39... gxf5 40. g6 $1
+{La peono g5 — tiu, kiu aperis post 18. fxg5 — rompas la nigran tendaron.}
+40... fxg6 41. Rxg6
+{Sindarov pensis 8 minutojn. Laŭ Championat.com, ĉi tie gajnis nur tri
+movoj: 41. Rxg6, 41. Kf4 kaj 41. Kh4.}
+41... Kf7 42. Rf6+ Kg8 43. Rxe6 Rd2 44. Re7 Rxb2 45. e6 Re2 46. Rg7+ Kh8
+47. e7
+{Gukesh rezignis: la peono estas unu paŝon de la damiĝo. Sindarov gvidas
+3:2 — la unua venko en la matĉo. Gukesh: „Certe estas malagrable perdi
+partion, sed tio estas parto de la ludo.“ (Chess.com) „Restas ankoraŭ naŭ
+partioj, do tio ne estas krizo.“ (ChessBase) Por ĉiu venko en klasika partio la
+ludanto ricevas 200 000 usonajn dolarojn el la premifonduso de 2,5 milionoj
+(Chess.com).}
+1-0

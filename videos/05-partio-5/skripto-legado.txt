@@ -1,0 +1,51 @@
+0. ENKONDUKO
+Saluton, karaj ŝakemaj geesperantistoj, kaj bonvenon al la kanalo Ŝakludo!
+Kvar partioj de la matĉo por la mondĉampioneco jam pasis, kaj ĉiuj kvar finiĝis per remiso. Do la poentaro estas du kontraŭ du.
+En la kvina partio blanke ludis la defianto, Javokhir Sindarov el Uzbekio, kaj nigre — la mondĉampiono, Gukeŝ el Barato.
+
+1. LA MALFERMO
+La partio komenciĝis per malgranda ceremonio: la unuan movon faris la nederlanda ĉefmajstro Aniŝ Giri. Li ŝovis la peonon al e kvar — kiel Sindarov en siaj du antaŭaj blankaj partioj. Sed Sindarov reprenis la peonon kaj ludis alian movon: ĉevalon fo tri.
+En ĉi tiu matĉo li ankoraŭ ne komencis tiel. Kaj ankaŭ antaŭe li ludis tiel tre malofte: dum la lastaj jaroj nur dufoje — kaj ambaŭfoje li venkis. Post la partio li diris: „Hodiaŭ mi ne celis premi jam el la malfermo — mi simple volis batalon.“ Kaj Gukeŝ pensis preskaŭ dek minutojn jam ĉe sia dua movo.
+Tian malfermon oni nomas diverse: ie „reĝa hinda atako“, aliloke „malfermo de Réti“. La ideo estas simpla: blanko starigas siajn figurojn kiel nigro en la reĝa hinda defendo, sed kun unu movo pli.
+Post la deka movo ambaŭ longe pensis. Gukeŝ pensis preskaŭ dudek ses minutojn, antaŭ ol meti la turon al do ok, kaj Sindarov same longe pensis pri sia respondo: ĉevalo co kvar.
+Kaj tiam Gukeŝ ludis peonon bo kvin. En la majstra datumbazo de Lichess estas nur kvar partioj kun ĉi tiu pozicio, kaj en neniu el ili nigro ludis tiel. La peono atakas la ĉevalon, sed laŭ la komputilo ĝi ne estas la plej forta movo.
+Sindarov ne retiris sian ĉevalon. Li eligis la kurieron al fo kvar, kaj poste puŝis la peonon al e kvin — nova movo. Nun ambaŭ ĉevaloj estas atakataj: la blanka sur co kvar kaj la nigra sur fo ses.
+Gukeŝ pensis preskaŭ tridek tri minutojn — pli longe ol iam ajn en ĉi tiu partio — kaj retiris sian ĉevalon al do kvin. La komputilo preferis simple preni la blankan ĉevalon. Post la dek-kvara movo al Gukeŝ restis kvardek du minutoj, al Sindarov — horo kaj dudek minutoj. Gukeŝ poste diris: „De la komenco estis iom malagrable.“
+
+2. LA MEZLUDO
+Ĉi tie Sindarov havis bonan ŝancon: peono ho kvar. Li ludis alian movon, turon al do unu, kaj poste mem bedaŭris: „Se mi ludas ho kvar, la pozicio estas ege malfacila por nigro. Mi komprenis tion nur poste.“
+Post la interŝanĝo sur fo kvar Gukeŝ ludis tre bonan movon: kuriero ho ses! Laŭ la komputilo, ĝi estis la plej bona. La kuriero atakas la peonon sur fo kvar.
+Sindarov pensis dudek unu minutojn kaj ludis ĉevalon go kvin. Tiu movo faras du aferojn: ĝi fermas la vojon de la nigra kuriero, kaj ĝi malfermas la longan diagonalon por la blanka kuriero sur go du. Nun la nigra ĉevalo sur co ses estas ligita: malantaŭ ĝi staras la nigra damo.
+Nigro interŝanĝis la kurieron kontraŭ la ĉevalo, kaj blanka peono venis al go kvin — memoru ĝin, ĝi ankoraŭ ludos gravan rolon.
+La damo foriris, sed la ligo restis: nun malantaŭ la ĉevalo staras la turo sur a ok. Tial nigro ne povas preni la peonon sur e kvin.
+Se la ĉevalo prenus ĝin, la blanka kuriero prenus la turon. Tiu ligo ĝenis nigron ĝis la dudek-tria movo.
+Poste blanko provis denove: la ĉevalo saltis al do kvin. Nun nigro havis nur unu bonan respondon — preni ĝin per la kuriero. Gukeŝ pensis ses minutojn kaj trovis ĝin.
+De tiam, laŭ la komputilo, la pozicio estis egala.
+Tamen blanko ankoraŭ havis ion: la peono ho ses enŝoviĝis kiel kojno en la nigran tendaron, kune kun la peonoj sur go kvin kaj e kvin.
+Post la tridek-unua movo sur la tabulo restis po damo kaj turo, kaj la pozicio estis egala. Sed la horloĝo ne estis egala: al Gukeŝ restis dek minutoj kaj duono por dek movoj ĝis la kvardeka movo, al Sindarov — dudek unu minutoj. Sindarov diris: „La pozicio iĝis egala, kaj mi pensis, ke mia sola ŝanco estas premi per lia tempo.“
+
+3. LA ERARO
+Kaj tiam venis la decida momento. Gukeŝ pensis du minutojn kaj duonon kaj ludis damon do du — li proponis interŝanĝi la damojn. Tio aspektis trankvile, sed estis grava eraro.
+Kun la damoj nigro tenis sen problemoj. Li povis simple atendi, ekzemple per turo do sep: la nigra damo en la centro gardas ĉiujn enirejojn, ankaŭ la kampon a ok. Peter Svidler, kiu komentis la elsendon, diris: „Vi povas simple atendi senfine.“ Kaj Judit Polgar: „Kia nenecesa eraro!“
+Sindarov pensis malpli ol du minutojn kaj prenis. Poste li diris: „Mi estis cent procente certa, ke tio gajnas, ĉar mi kalkulis ĉion.“
+Multaj nomis la movon de Gukeŝ hontinda fuŝo. Sed la gajno tute ne estas simpla: blanko devis trovi kelkajn precizajn movojn. Mi montros ilin.
+Unue blanko devis preni sur bo kvin, por malfermi la a-vertikalon.
+Ekzemple post reĝo fo kvar nigro prenas la peonon sur bo du, kaj la pozicio estas egala.
+Due — turo a ok, ŝako! Ankaŭ tio estis la sola gajnanta movo. La ŝako gajnas gravan tempon. Sindarov trovis ambaŭ movojn en tridek kvin kaj en ses sekundoj.
+La plej rezista respondo estis turo do ok. Kaj ĉi tie kaŝiĝas kaptilo por blanko.
+Se blanko interŝanĝas la turojn, la peona finludo estas remiso.
+Sed blanko konservas la turon: turo a kvin, kaj post turo do kvin — reĝo fo kvar. Nun la nigraj figuroj estas tute ligitaj. La turo devas gardi la peonon sur bo kvin, kaj baldaŭ la blanka turo eniros la lastan horizontalon kaj prenos la peonon sur ho sep.
+Ĝuste ĉi tiun pozicion, laŭ la raportoj, Gukeŝ ne taksis ĝuste: li opiniis, ke la turfinludo estas en ordo por li. Kaj memoru: kiam li decidis interŝanĝi la damojn, al li restis nur dek minutoj por dek movoj.
+Pli rezista estis peono bo kvar, sed ankaŭ tiam blanko havas grandan avantaĝon.
+En la partio Gukeŝ pensis preskaŭ kvar minutojn kaj elektis alian vojon: reĝo e sep. Li fordonis la peonon sur ho sep, kaj nun la blankaj peonoj sur go kvin kaj ho ses iĝis tre danĝeraj.
+
+4. TEMPOMANKO KAJ ROMPO
+Dume la tempo de Gukeŝ preskaŭ finiĝis: malpli ol unu minuto por tri movoj.
+Kaj Sindarov rompis: peono fo kvin! Nigro prenis, sed sekvis peono go ses — jen la peono, kiu aperis sur go kvin post la kuriero ho ses. Post la preno la blanka turo prenis sur go ses. Sindarov pensis ok minutojn pri ĉi tiu movo — laŭ la komentistoj, ĉi tie gajnis nur tri movoj.
+La turo prenis ankaŭ la peonon sur e ses, kaj la blanka e-peono ekmarŝis. Post peono e sep Gukeŝ rezignis.
+
+5. FINO
+Jen la unua venko en la matĉo: Sindarov gvidas per tri kontraŭ du.
+Kaj ĉi tiu venko valoras multe da mono: por ĉiu venko en klasika partio la ludanto ricevas ducent mil usonajn dolarojn. La tuta premifonduso de la matĉo estas du milionoj kaj duono.
+Gukeŝ restis trankvila. „Certe estas malagrable perdi partion, sed tio estas parto de la ludo“, li diris. Kaj ankaŭ: „Restas ankoraŭ naŭ partioj, do tio ne estas krizo.“
+La tutan partion kun komentoj kaj variantoj vi trovos en mia retejo — la ligilo estas en la priskribo. En la sesa partio blanke ludas Gukeŝ — pri ĝi en la venonta video. Kion vi pensas, geamikoj: ĉu Gukeŝ revenos? Skribu en la komentoj — prefere en Esperanto! Abonu la kanalon, kaj ĝis la venonta partio — kaj bonan ŝakludon!
