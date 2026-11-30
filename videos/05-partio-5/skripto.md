@@ -69,7 +69,7 @@ Gukeŝ pensis preskaŭ tridek tri minutojn — pli longe ol iam ajn en ĉi tiu p
 
 Post la interŝanĝo sur fo kvar Gukeŝ ludis tre bonan movon: kuriero ho ses! Laŭ la komputilo, ĝi estis la plej bona. La kuriero atakas la peonon sur fo kvar.
 
-[EKRANO: tabulo #33 — 17. Ng5; sagoj: g2b7 ĉe „la longan diagonalon“]
+[EKRANO: tabulo #33 — 17. Ng5; sagoj: g2b7 ĉe „la longan diagonalon“; ligo: g2 c6 b7 ĉe „ligita“]
 
 Sindarov pensis dudek unu minutojn kaj ludis ĉevalon go kvin. Tiu movo faras du aferojn: ĝi fermas la vojon de la nigra kuriero, kaj ĝi malfermas la longan diagonalon por la blanka kuriero sur go du. Nun la nigra ĉevalo sur co ses estas ligita: malantaŭ ĝi staras la nigra damo.
 
@@ -77,7 +77,7 @@ Sindarov pensis dudek unu minutojn kaj ludis ĉevalon go kvin. Tiu movo faras du
 
 Nigro interŝanĝis la kurieron kontraŭ la ĉevalo, kaj blanka peono venis al go kvin — memoru ĝin, ĝi ankoraŭ ludos gravan rolon.
 
-[EKRANO: tabulo #36 — 18… Qb6; sagoj: g2a8 e5e5 ĉe „la ligo restis“]
+[EKRANO: tabulo #36 — 18… Qb6; sagoj: e5e5 ĉe „preni la peonon“; ligo: g2 c6 a8 ĉe „la ligo restis“]
 
 La damo foriris, sed la ligo restis: nun malantaŭ la ĉevalo staras la turo sur a ok. Tial nigro ne povas preni la peonon sur e kvin.
 
@@ -93,7 +93,7 @@ Poste blanko provis denove: la ĉevalo saltis al do kvin. Nun nigro havis nur un
 
 De tiam, laŭ la komputilo, la pozicio estis egala.
 
-[EKRANO: tabulo #49 — 25. h6]
+[EKRANO: tabulo #49 — 25. h6; kampoj: h6 g5 e5; sagoj: h6g7 g5f6 e5d6 ĉe „kojno“]
 
 Tamen blanko ankoraŭ havis ion: la peono ho ses enŝoviĝis kiel kojno en la nigran tendaron, kune kun la peonoj sur go kvin kaj e kvin.
 

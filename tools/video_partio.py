@@ -9,6 +9,8 @@
   [EKRANO: tabulo #122 → #127 …]  все #N по порядку — точки пути; узел вне партии → плашка VARIANTO
   … sagoj: e5d6 e5f6              стрелки (в конце пути);  kampoj: d6 f6 — подсветка полей
   … sagoj: b1b7 ĉe „atakos“       стрелки и поля — на этом слове, на MARK секунд (угроза в момент, когда о ней говорят)
+  … ligo: g2 c6 b7 ĉe „ligita“   связка: красный луч от связывающей фигуры к фигуре за связанной, связанное поле
+                                  мигает (MARK секунд); своё «ĉe» сразу после полей, остальное «ĉe» подсказки — для sagoj/kampoj
   … sagoj: a6a6                   стрелка с полем = кружок; «peono a ses», «la peono sur a ses» — кружок сам, если пешка там стоит
   … ekde „ĉevalon do du“         эта доска — с этого слова (а не с начала абзаца): например, вернуться к доске после картинки
   … surskribo: „текст“ (автор)    подпись справа
@@ -49,6 +51,7 @@ BOARD, BX, BY = 880, 180, 150
 FPS = 25                                     # кадров в секунду (анимация ходов)
 ANIM = 0.3                                   # сколько секунд фигура едет к своему полю
 MARK = 2.5                                   # сколько секунд подсвечено названное поле
+BLINK = 0.3                                  # связка (ligo): полупериод мигания; после 6 полупериодов — горит
 SQW = {v: k for k, v in FILES.items()}, {v: k for k, v in RANKS.items()}
 ATAK = {"atakas", "atakos", "atakis", "atakante", "minacas", "minacos", "minacis"}
 TARGET = {"turon": "r", "turojn": "r", "reĝon": "k", "damon": "q", "kurieron": "b", "kurierojn": "b",
@@ -397,7 +400,8 @@ class Video:
                 for (kind, i), t in zip(steps, tl):
                     sk = {"skip": self.skips[i]} if kind == "jump" and i in self.skips else {}
                     ev.append({"t": t, "k": "tabulo", "n": i, "s": [], **sk})
-                m = re.search(r"ĉe\s*„([^“”\"]+)", cue)   # «kampoj: d2 d1 ĉe „du kampojn“» — поля подсвечиваются на этом слове
+                ml = re.search(r"ligo:\s*([a-h][1-8])\s+([a-h][1-8])\s+([a-h][1-8])(?:\s+ĉe\s*„([^“”\"]+)[“”\"]?)?", cue)
+                m = re.search(r"ĉe\s*„([^“”\"]+)", cue[:ml.start()] + cue[ml.end():] if ml else cue)   # «kampoj: d2 d1 ĉe „du kampojn“» — поля подсвечиваются на этом слове
                 if m and (fills or arrows):
                     q = norm(m.group(1)).split()
                     hit = next((i for i in range(a, z + 1) if ws[i:i + len(q)] == q), None)
@@ -407,6 +411,16 @@ class Video:
                         ev.append({"t": self.T[hit], "k": "marko", "sq": fills, "sagoj": arrows})
                         fills, arrows = [], []
                 ev[-1] = dict(ev[-1], s=arrows, f=fills, c=caption)
+                if ml:                                 # «ligo: g2 c6 b7 ĉe „ligita“» — связка на этом слове
+                    tl = ts
+                    if ml.group(4):
+                        q = norm(ml.group(4)).split()
+                        hit = next((i for i in range(a, z + 1) if ws[i:i + len(q)] == q), None)
+                        if hit is None:
+                            print(f"  ⚠ {pid}: «{ml.group(4)}» ne troviĝis — la ligo ekde la komenco")
+                        else:
+                            tl = self.T[hit]
+                    ev.append({"t": tl, "k": "marko", "ligo": list(ml.groups()[:3])})
                 ts = ts0
             for k in range(a, z + 1):                          # названные поля, вертикали, «atakas la turon»
                 if k in used or k in self.unspoken:
@@ -510,6 +524,7 @@ class Video:
                 check=b.king(b.turn) if b.is_check() else None,
                 arrows=[chess.svg.Arrow(chess.parse_square(a[:2]), chess.parse_square(a[2:]), color="#d9453acc") for a in e.get("s", [])],
                 fill={**{chess.parse_square(s): "#e8a33a99" for s in e.get("f", [])},
+                      **{chess.parse_square(s): "#d9453a40" for s in e.get("fl", [])},
                       **{chess.parse_square(s): "#d9453aaa" for s in e.get("fa", [])}})
             bp = Image.open(io.BytesIO(cairosvg.svg2png(bytestring=svg.encode(), output_width=BOARD, output_height=BOARD)))
         img.paste(bp, (BX, BY), bp.convert("RGBA"))
@@ -610,7 +625,8 @@ class Video:
         ev = self.plan()
         marks = [e for e in ev if e["k"] == "marko"]
         base = [e for e in ev if e["k"] != "marko"]
-        pts = sorted({e["t"] for e in base} | {m["t"] for m in marks} | {m["t"] + MARK for m in marks})
+        pts = sorted({e["t"] for e in base} | {m["t"] for m in marks} | {m["t"] + MARK for m in marks}
+                     | {m["t"] + k * BLINK for m in marks if "ligo" in m for k in range(1, 7)})
         out, bi, cur = [], 0, None
         for t in pts:
             while bi < len(base) and base[bi]["t"] <= t + 1e-6:
@@ -624,9 +640,16 @@ class Video:
             if cur["k"] == "tabulo":                  # подсветка живёт MARK секунд и гаснет при смене позиции
                 g = self.gnodes[cur["n"]]
                 b, lm = g.board(), g.move
-                sq, sa, sg = set(), set(), set()
+                sq, sa, sg, sl = set(), set(), set(), set()
                 for m in marks:
                     if not (cur["t"] - 1e-6 <= m["t"] <= t + 1e-6 < m["t"] + MARK):
+                        continue
+                    if "ligo" in m:                    # луч, фигура за связанной — оранжевая, связанная — мигает красным
+                        pa, pp, pr = m["ligo"]
+                        sg.add(pa + pr)
+                        sq.add(pr)
+                        ph = int((t - m["t"]) / BLINK + 1e-6)
+                        (sa if ph % 2 == 0 or ph >= 6 else sl).add(pp)
                         continue
                     if "sq" in m:
                         sq.update(m["sq"])
@@ -643,10 +666,11 @@ class Video:
                             pc = b.piece_at(x)
                             if pc and pc.symbol().lower() == m["atako"] and pc.color != b.color_at(lm.to_square):
                                 sa.add(chess.square_name(x))
-                if sq or sa or sg:
+                if sq or sa or sg or sl:
                     e["s"] = list(cur.get("s", [])) + sorted(sg - set(cur.get("s", [])))
                     e["f"] = sorted(set(cur.get("f", [])) | sq)
                     e["fa"] = sorted(sa)
+                    e["fl"] = sorted(sl)
             f = self.frame(e)
             if out and out[-1][1] == f:
                 continue
