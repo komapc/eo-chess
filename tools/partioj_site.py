@@ -135,6 +135,7 @@ def head(title, desc, url, extra=""):
 FOOT = '''
 <footer>
   <p>Neoficiala retejo de la kanalo <a href="https://www.youtube.com/@%C5%9Dakludo">ŝakludo</a>. Parto de <a href="https://lipu.dev/">lipu.dev</a>.</p>
+  <p>Ĉi tiu retejo ekzistas ankaŭ en <a href="https://eo.wikipedia.org/wiki/Tokipono">tokipono</a>: <a href="https://tp.chess.lipu.dev/" hreflang="tok">tp.chess.lipu.dev</a>.</p>
   <p class="muted">Pecoj: Colin M. L. Burnett (GPL/BSD/GFDL), per python-chess.</p>
   <p class="muted"><a href="#" data-lipu-consent-open>Agordoj pri kuketoj</a></p>
 </footer>
