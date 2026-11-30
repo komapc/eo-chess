@@ -139,7 +139,7 @@ VIDEOS = [
         "id": "v4",
         "dir": "videos/04-partio-4",
         "title": "Partio 4: Gukesh – Sindarov",
-        "youtube": "",
+        "youtube": "https://www.youtube.com/watch?v=XrhuFo64zpA",
         "sources": "Chess.com, ChessBase India, FIDE, Championat.com, Lichess, Stockfish",
         "alt": {
             "01-ludantoj": "Partio 4. Blanke: Gukesh, Barato, mondĉampiono, Elo 2710. Nigre: Sindarov, Uzbekio, "

@@ -1,6 +1,7 @@
 # YouTube — video 4
 
-Dosieroj: `video/v4.mp4` (9:41), subtekstoj `video/v4.eo.srt` kaj `video/v4.en.srt`, miniaturo `bildoj/miniaturo.png` (`tools/miniaturoj.py`).
+Publikigita la 30-an de novembro 2026: https://youtu.be/XrhuFo64zpA (9:46).
+Dosieroj: `video/v4.mp4` (9:46), subtekstoj `video/v4.eo.srt` kaj `video/v4.en.srt` (ambaŭ alŝutitaj; angla titolo/priskribo publikigitaj; fina ekrano de v3 → v4), miniaturo `bildoj/miniaturo.png` (`tools/miniaturoj.py`).
 **Sen rezulto** en la titolo, priskribo, ĉapitroj kaj miniaturo (nek „remiso“, nek „draw“). Ligiloj al fontoj — nur domajnoj.
 
 ## Titolo (≤100 signoj)
