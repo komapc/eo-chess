@@ -8,6 +8,9 @@
                                   (не названные — быстро, между названными); узлы — как в просмотрщике на сайте
   [EKRANO: tabulo #122 → #127 …]  все #N по порядку — точки пути; узел вне партии → плашка VARIANTO
   … sagoj: e5d6 e5f6              стрелки (в конце пути);  kampoj: d6 f6 — подсветка полей
+  … sagoj: b1b7 ĉe „atakos“       стрелки и поля — на этом слове, на MARK секунд (угроза в момент, когда о ней говорят)
+  … sagoj: a6a6                   стрелка с полем = кружок; «peono a ses», «la peono sur a ses» — кружок сам, если пешка там стоит
+  … ekde „ĉevalon do du“         эта доска — с этого слова (а не с начала абзаца): например, вернуться к доске после картинки
   … surskribo: „текст“ (автор)    подпись справа
   [EKRANO: bildoj/02-….png]       карточка;   [EKRANO: retejo …] — финальный кадр с адресом сайта
   [EKRANO: bildoj/03-b.png ĉe „Botvinnik“]  карточка с этого слова абзаца (несколько подсказок подряд — смена внутри абзаца)
@@ -16,12 +19,14 @@
 """
 import difflib
 import hashlib
+import inspect
 import io
 import json
 import re
 import subprocess
 import sys
 import wave
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import cairosvg
@@ -41,11 +46,30 @@ FILES = dict(zip("abcdefgh", ["a", "bo", "co", "do", "e", "fo", "go", "ho"]))
 RANKS = dict(zip("12345678", ["unu", "du", "tri", "kvar", "kvin", "ses", "sep", "ok"]))
 PIECEW = {"reĝo", "damo", "turo", "kuriero", "ĉevalo", "peono", "prenas", "prenis", "ŝako"}
 BOARD, BX, BY = 880, 180, 150
+FPS = 25                                     # кадров в секунду (анимация ходов)
+ANIM = 0.3                                   # сколько секунд фигура едет к своему полю
 MARK = 2.5                                   # сколько секунд подсвечено названное поле
 SQW = {v: k for k, v in FILES.items()}, {v: k for k, v in RANKS.items()}
 ATAK = {"atakas", "atakos", "atakis", "atakante", "minacas", "minacos", "minacis"}
 TARGET = {"turon": "r", "turojn": "r", "reĝon": "k", "damon": "q", "kurieron": "b", "kurierojn": "b",
           "ĉevalon": "n", "ĉevalojn": "n", "peonon": "p", "peonojn": "p"}
+PECO = {w + e: c for w, c in [("reĝo", "k"), ("damo", "q"), ("turo", "r"), ("kuriero", "b"), ("ĉevalo", "n"),
+                              ("peono", "p")] for e in ("", "n")}       # «kurieron co kvin» — ход, а не поле
+
+
+def move_arrow(b, last, sym, to, color=None):
+    """Стрелка для названного, но не сыгранного хода («kurieron co kvin»): фигура типа sym, которая может пойти на to.
+    Сначала ищем у стороны, сделавшей последний ход (альтернатива ему), потом у другой; неоднозначно — без стрелки."""
+    t = chess.parse_square(to)
+    first = color if color is not None else (not b.turn) if last else b.turn
+    for color in (first, not first):
+        bb = b.copy(stack=False)
+        bb.turn, bb.ep_square = color, None
+        c = {chess.square_name(mv.from_square) + to for mv in bb.pseudo_legal_moves
+             if mv.to_square == t and bb.piece_at(mv.from_square).symbol().lower() == sym}
+        if c:
+            return sorted(c) if len(c) == 1 else []
+    return []
 COLORS = {"square light": "#EEEED2", "square dark": "#769656", "margin": "#101613", "coord": "#A0B0A7"}
 
 
@@ -95,7 +119,10 @@ class Video:
         (d / "video" / "kadroj").mkdir(parents=True, exist_ok=True)
         self.clk = self._clocks()
         self.skips = {}
-        self.src = hashlib.sha1(Path(__file__).read_bytes()).hexdigest()[:8]   # правка дизайна → новые кадры
+        draw = [canvas, header, font, wrap, clock, eval_txt, white_share, Video.frame, Video.anim_board]   # правка рисования → новые кадры
+        self.src = hashlib.sha1(("".join(inspect.getsource(x) for x in draw)
+                                 + repr((BOARD, BX, BY, COLORS, ACCENT, ACCENT2, BG, MUTED, PANEL, TEXT, W))).encode()).hexdigest()[:8]
+        self._ab = {}
 
     def _clocks(self):
         """Время на часах после каждого полухода главной линии — из официального PGN (data/wcc2026.pgn, %clk)."""
@@ -189,6 +216,13 @@ class Video:
             for i in range(m.size):
                 T[m.a + i] = ft[m.b + i]
         known = [i for i, t in enumerate(T) if t is not None]
+        # непрочитанные слова: ряд несовпавших слов, между соседями которого почти нет времени
+        # (фразу пропустили при записи) — для них не подсвечиваем поля
+        self.unspoken = set()
+        for lo, hi in zip(known, known[1:]):
+            n = hi - lo - 1
+            if n >= 3 and T[hi] - T[lo] < 0.12 * n:
+                self.unspoken.update(range(lo + 1, hi))
         for i in range(len(T)):
             if T[i] is None:
                 lo = max((k for k in known if k < i), default=None)
@@ -200,7 +234,8 @@ class Video:
                 else:
                     T[i] = T[lo] + (T[hi] - T[lo]) * (i - lo) / (hi - lo)
         self.T = T
-        print(f"vortoj: {len(known)}/{len(T)} kongruis kun la rekonado")
+        print(f"vortoj: {len(known)}/{len(T)} kongruis kun la rekonado"
+              + (f"; ne legitaj: {len(self.unspoken)}" if self.unspoken else ""))
 
     def final_words(self):
         """Слова готовой дорожки и их время: распознавание дублей (klipoj/asr-1.json) + карта склейки assemble.py."""
@@ -248,6 +283,27 @@ class Video:
         idx = [i for i, (_, p) in enumerate(self.words) if p == pid]
         return idx[0], idx[-1]
 
+    def find_capture(self, node_i, w_from, w_to):
+        """Взятие без поля: «(re)prenis per la peono» — слово «(re)pren…», после которого (до 4 слов) «per» и фигура
+        того же типа; или просто «reprenis», если фигура не названа."""
+        g = self.gnodes[node_i]
+        b = g.parent.board()
+        if not b.is_capture(g.move):
+            return None
+        sym = b.piece_at(g.move.from_square).symbol().lower()
+        ws = [w for w, _ in self.words]
+        for k in range(w_from, w_to + 1):
+            if not ws[k].startswith(("repren", "pren")):
+                continue
+            nx = ws[k + 1:min(w_to, k + 4) + 1]
+            if "per" in nx:
+                pc = next((PECO[x] for x in nx[nx.index("per"):] if x in PECO), None)
+                if pc == sym:
+                    return k, k
+            elif ws[k].startswith("repren") and not any(x in PECO or x in SQW[0] for x in nx):
+                return k, k
+        return None
+
     def find_move(self, node_i, w_from, w_to):
         """Индекс слова, с которого произносится ход (поле назначения), или None."""
         mv = self.gnodes[node_i].move
@@ -276,6 +332,7 @@ class Video:
         for n, (pid, _) in enumerate(self.pieces):
             a, z = self.piece_words(pid)
             ts = max(prev_end, self.T[a] - 0.3) if n else 0.0
+            tp = min(ts, prev_end + 0.1) if n else 0.0      # начало паузы перед абзацем
             te = self.T[z] + 0.6
             prev_end = te
             for cue in self.cues.get(pid, []):
@@ -301,20 +358,32 @@ class Video:
                 fills = re.findall(r"[a-h][1-8]", m.group(1)) if m else []
                 m = re.search(r"surskribo:\s*„([^“”\"]+)[“”\"]\s*(\([^)]*\))?", cue)
                 caption = (m.group(1) + (" " + m.group(2) if m.group(2) else "")) if m else ""
+                ts0, ts, ptr = ts, ts, a
+                m = re.search(r"ekde\s*„([^“”\"]+)", cue)
+                if m:
+                    q = norm(m.group(1)).split()
+                    hit = next((i for i in range(a, z + 1) if ws[i:i + len(q)] == q), None)
+                    if hit is None:
+                        print(f"  ⚠ {pid}: «{m.group(1)}» ne troviĝis — la tabulo ekde la komenco")
+                    else:
+                        ts, ptr = max(ts, self.T[hit] - 0.2), hit
+                ekde = bool(m)                         # с «ekde» можно вернуться назад по партии
                 steps = []
                 start_node = cur
                 for wi, w in enumerate(int(x) for x in re.findall(r"#(\d+)", cue)):
-                    st = self.path(cur, w, wi == 0)
+                    st = self.path(cur, w, wi == 0 and not ekde)
                     steps += st
                     if st:
                         cur = w
                 # время шагов
-                times, ptr = [], a
+                times = []
                 for kind, i in steps:
                     if kind == "jump":
                         times.append(("j", ts))
                         continue
                     r = self.find_move(i, ptr, z)
+                    if r is None:
+                        r = self.find_capture(i, ptr, z)
                     if r is not None:
                         j, k = r
                         times.append(("f", self.T[j]))
@@ -322,30 +391,38 @@ class Video:
                         used.update((k, k + 1))
                     else:
                         times.append(("u", None))
-                tl = self._spread(times, ts, te)
+                tl = self._spread(times, ts, te, ts if ekde else tp)
                 if not steps or tl[0] > ts + 0.05:
                     ev.append({"t": ts, "k": "tabulo", "n": start_node, "s": []})
                 for (kind, i), t in zip(steps, tl):
                     sk = {"skip": self.skips[i]} if kind == "jump" and i in self.skips else {}
                     ev.append({"t": t, "k": "tabulo", "n": i, "s": [], **sk})
                 m = re.search(r"ĉe\s*„([^“”\"]+)", cue)   # «kampoj: d2 d1 ĉe „du kampojn“» — поля подсвечиваются на этом слове
-                if m and fills:
+                if m and (fills or arrows):
                     q = norm(m.group(1)).split()
                     hit = next((i for i in range(a, z + 1) if ws[i:i + len(q)] == q), None)
                     if hit is None:
                         print(f"  ⚠ {pid}: «{m.group(1)}» ne troviĝis — la kampoj ĉe la fino de la indiko")
                     else:
-                        ev.append({"t": self.T[hit], "k": "marko", "sq": fills})
-                        fills = []
+                        ev.append({"t": self.T[hit], "k": "marko", "sq": fills, "sagoj": arrows})
+                        fills, arrows = [], []
                 ev[-1] = dict(ev[-1], s=arrows, f=fills, c=caption)
+                ts = ts0
             for k in range(a, z + 1):                          # названные поля, вертикали, «atakas la turon»
-                if k in used:
+                if k in used or k in self.unspoken:
                     continue
                 w, nx = ws[k], ws[k + 1] if k < z else ""
                 if w in SQW[0] and (k > a and ws[k - 1].startswith("vertikal") or nx.startswith("vertikal")):   # «vertikalo co» и «co-vertikalo»
                     ev.append({"t": self.T[k], "k": "marko", "sq": [SQW[0][w] + r for r in "12345678"]})
                 elif w in SQW[0] and nx in SQW[1]:
-                    ev.append({"t": self.T[k], "k": "marko", "sq": [SQW[0][w] + SQW[1][nx]]})
+                    pv = ws[k - 1] if k > a else ""
+                    pw = ws[k - 2] if k - 2 >= a and pv in ("al", "sur") else pv
+                    mv = {("loko" if pv == "sur" else "movo"): PECO[pw]} if pw in PECO else {}
+                    if "movo" in mv:               # чей ход: ближайшее слово «blanko/nigro» или имя игрока перед ним
+                        cw = next((c for x in reversed(ws[max(a, k - 8):k]) for c in [self.color_word(x)] if c is not None), None)
+                        if cw is not None:
+                            mv["koloro"] = cw
+                    ev.append({"t": self.T[k], "k": "marko", "sq": [SQW[0][w] + SQW[1][nx]], **mv})
                 elif w in ATAK:
                     tg = next((TARGET[x] for x in ws[k + 1:min(z, k + 3) + 1] if x in TARGET), None)
                     if tg:
@@ -354,9 +431,24 @@ class Video:
         ev.sort(key=lambda e: e["t"])
         return ev
 
+    def color_word(self, w):
+        if w.startswith("blank"):
+            return chess.WHITE
+        if w.startswith("nigr"):
+            return chess.BLACK
+        w = w.replace("ŝ", "sh").replace("ĉ", "ch")
+        for name, c in ((self.white, chess.WHITE), (self.black, chess.BLACK)):
+            key = re.split(r"[ ,]", name.strip())[0].lower().replace("ŝ", "sh").replace("ĉ", "ch")
+            if len(key) >= 4 and w.startswith(key[:5]):
+                return c
+        return None
+
     @staticmethod
-    def _spread(times, ts, te):
+    def _spread(times, ts, te, tp=None):
+        """Время ходов. Непроизнесённые ходы перед первым названным играются с начала паузы перед абзацем
+        (tp), чтобы доска была готова до того, как о позиции заговорят; остальные — ровно перед следующим названным."""
         out, n = [None] * len(times), len(times)
+        tp = ts if tp is None else tp
         for i, (k, t) in enumerate(times):
             if k in ("j", "f"):
                 out[i] = t
@@ -369,7 +461,11 @@ class Video:
             while j < n and out[j] is None:
                 j += 1
             lo = out[i - 1] if i else ts
-            if j < n:
+            if i == 0 and j < n and out[j] - 0.3 > tp:      # ведущие ходы — с паузы, не позже чем за 0,3 с до названного
+                step = min(STEP, (out[j] - 0.3 - tp) / j)
+                for q in range(j):
+                    out[q] = tp + step * q
+            elif j < n:
                 hi = out[j]
                 step = min(STEP, (hi - lo) / (j - i + 1))
                 for q in range(i, j):
@@ -380,7 +476,7 @@ class Video:
                 for q in range(i, j):
                     out[q] = start + step * (q - i)
             i = j
-        prev = ts
+        prev = min(ts, tp)
         for i in range(n):                    # монотонно
             out[i] = max(out[i], prev + 0.05 if i else prev)
             prev = out[i]
@@ -406,13 +502,16 @@ class Video:
         i = e["n"]
         g = self.gnodes[i]
         b = g.board()
-        svg = chess.svg.board(
-            b, size=BOARD, coordinates=True, colors=COLORS, lastmove=g.move,
-            check=b.king(b.turn) if b.is_check() else None,
-            arrows=[chess.svg.Arrow(chess.parse_square(a[:2]), chess.parse_square(a[2:]), color="#d9453acc") for a in e.get("s", [])],
-            fill={**{chess.parse_square(s): "#e8a33a99" for s in e.get("f", [])},
-                  **{chess.parse_square(s): "#d9453aaa" for s in e.get("fa", [])}})
-        bp = Image.open(io.BytesIO(cairosvg.svg2png(bytestring=svg.encode(), output_width=BOARD, output_height=BOARD)))
+        if e.get("anim"):                     # фигура в пути: доска без неё + фигура между полями
+            bp = self.anim_board(i, *e["anim"])
+        else:
+            svg = chess.svg.board(
+                b, size=BOARD, coordinates=True, colors=COLORS, lastmove=g.move,
+                check=b.king(b.turn) if b.is_check() else None,
+                arrows=[chess.svg.Arrow(chess.parse_square(a[:2]), chess.parse_square(a[2:]), color="#d9453acc") for a in e.get("s", [])],
+                fill={**{chess.parse_square(s): "#e8a33a99" for s in e.get("f", [])},
+                      **{chess.parse_square(s): "#d9453aaa" for s in e.get("fa", [])}})
+            bp = Image.open(io.BytesIO(cairosvg.svg2png(bytestring=svg.encode(), output_width=BOARD, output_height=BOARD)))
         img.paste(bp, (BX, BY), bp.convert("RGBA"))
         ev = self.evals[i] if i < len(self.evals) else None
         sh = white_share(ev)
@@ -453,8 +552,59 @@ class Video:
             d.rounded_rectangle([rx - 10, 660, W - 70, 660 + 48 + lh * len(lines)], radius=14, fill=PANEL)
             for j, ln in enumerate(lines):
                 d.text((rx + 14, 684 + j * lh), ln, font=font(size), fill=ACCENT)
-        img.save(p)
+        img.save(p, compress_level=1)
         return p
+
+    def anim_board(self, dest, ch, u):
+        """Доска в момент u∈[0,1) хода узла ch (вперёд, если dest == ch, иначе назад): позиция до хода без
+        движущихся фигур, они нарисованы между полями. Подсвечен последний ход позиции dest."""
+        g = self.gnodes[ch]
+        mv, pb = g.move, g.parent.board()
+        if (dest, ch) not in self._ab:
+            movers = [(pb.piece_at(mv.from_square), mv.from_square, mv.to_square)]
+            if pb.is_castling(mv):
+                r = chess.square_rank(mv.from_square)
+                rf, rt = (7, 5) if pb.is_kingside_castling(mv) else (0, 3)
+                movers = [(pb.piece_at(mv.from_square), mv.from_square, chess.square(6 if rf == 7 else 2, r)),
+                          (pb.piece_at(chess.square(rf, r)), chess.square(rf, r), chess.square(rt, r))]
+            base = pb.copy(stack=False)
+            for _, a, _ in movers:
+                base.remove_piece_at(a)
+            svg = chess.svg.board(base, size=BOARD, coordinates=True, colors=COLORS, lastmove=self.gnodes[dest].move)
+            bimg = Image.open(io.BytesIO(cairosvg.svg2png(bytestring=svg.encode(), output_width=BOARD, output_height=BOARD))).convert("RGBA")
+            sc = BOARD / 390                          # chess.svg: поле 45, поля с координатами 15
+            sz = round(45 * sc)
+            pcs = [(Image.open(io.BytesIO(cairosvg.svg2png(bytestring=chess.svg.piece(pc, size=sz).encode(),
+                                                           output_width=sz, output_height=sz))).convert("RGBA"), a, z) for pc, a, z in movers]
+            self._ab[(dest, ch)] = bimg, pcs, sc
+        bimg, pcs, sc = self._ab[(dest, ch)]
+        out = bimg.copy()
+        for pim, a, z in pcs:
+            if dest != ch:
+                a, z = z, a
+            xy = [(15 + chess.square_file(s) * 45) * sc for s in (a, z)], [(15 + (7 - chess.square_rank(s)) * 45) * sc for s in (a, z)]
+            x, y = (c[0] + (c[1] - c[0]) * u for c in xy)
+            out.alpha_composite(pim, (round(x), round(y)))
+        return out
+
+    def animate(self, out):
+        """Между соседними позициями (ход вперёд или назад на один полуход) фигура едет ANIM с, а не прыгает."""
+        res, g = [], self.gnodes
+        for k, (t, f, e) in enumerate(out):
+            pe = out[k - 1][2] if k else None
+            if pe and pe["k"] == e["k"] == "tabulo" and pe["n"] != e["n"]:
+                p, c = pe["n"], e["n"]
+                ch = c if g[c].parent is g[p] else p if g[p].parent is g[c] else None
+                nxt = out[k + 1][0] if k + 1 < len(out) else self.dur
+                n = min(round(ANIM * FPS), int(0.7 * (nxt - t) * FPS))
+                if ch is not None and n >= 3:
+                    for j in range(n):
+                        u = j / n
+                        a = {"t": t + j / FPS, "k": "tabulo", "n": c, "c": e.get("c", ""), "anim": [ch, round(u * u * (3 - 2 * u), 3)]}
+                        res.append((a["t"], self.frame(a), a))
+                    t = t + n / FPS
+            res.append((t, f, e))
+        return res
 
     def render(self):
         ev = self.plan()
@@ -474,18 +624,27 @@ class Video:
             if cur["k"] == "tabulo":                  # подсветка живёт MARK секунд и гаснет при смене позиции
                 g = self.gnodes[cur["n"]]
                 b, lm = g.board(), g.move
-                sq, sa = set(), set()
+                sq, sa, sg = set(), set(), set()
                 for m in marks:
                     if not (cur["t"] - 1e-6 <= m["t"] <= t + 1e-6 < m["t"] + MARK):
                         continue
                     if "sq" in m:
                         sq.update(m["sq"])
+                        sg.update(m.get("sagoj", []))
+                        pc = m.get("movo") or m.get("loko")
+                        if pc:                         # ход — стрелкой; фигура на своём поле — кружком
+                            arr = move_arrow(b, lm, pc, m["sq"][0], m.get("koloro")) if "movo" in m else []
+                            here = b.piece_at(chess.parse_square(m["sq"][0]))
+                            if not arr and here and here.symbol().lower() == pc:
+                                arr = [m["sq"][0] * 2]
+                            sg.update(arr)
                     elif lm:
                         for x in b.attacks(lm.to_square):
                             pc = b.piece_at(x)
                             if pc and pc.symbol().lower() == m["atako"] and pc.color != b.color_at(lm.to_square):
                                 sa.add(chess.square_name(x))
-                if sq or sa:
+                if sq or sa or sg:
+                    e["s"] = list(cur.get("s", [])) + sorted(sg - set(cur.get("s", [])))
                     e["f"] = sorted(set(cur.get("f", [])) | sq)
                     e["fa"] = sorted(sa)
             f = self.frame(e)
@@ -495,17 +654,67 @@ class Video:
         (self.d / "video" / "plano.json").write_text(json.dumps(
             [{"t": round(t, 2), "kadro": f.name, **{k: v for k, v in e.items() if k != "t"}} for t, f, e in out],
             ensure_ascii=False, indent=0), encoding="utf-8")
-        lst = self.d / "video" / "kadroj.txt"
-        with open(lst, "w") as fh:
-            fh.write("ffconcat version 1.0\n")
-            for (t, f, _), nxt in zip(out, out[1:] + [(self.dur, None, None)]):
-                fh.write(f"file '{f.resolve()}'\nduration {max(0.04, nxt[0] - t):.3f}\n")
-            fh.write(f"file '{out[-1][1].resolve()}'\n")
         mp4 = self.d / "video" / f"{self.name}.mp4"
+        nov = self.encode(self.animate(out), mp4)
+        print(f"preta: {mp4} ({len(out)} kadroj, {self.dur / 60:.1f} min; segmentoj: {nov} novaj)")
+
+    def encode(self, out, mp4):
+        """Видео по кускам: кадры выровнены по сетке 1/FPS с, куски режутся по самим кадрам (граница — кадр,
+        у чьего имени хэш делится на 6, не чаще чем раз в 10 с), поэтому правка в одном месте меняет 1–2 куска.
+        Готовые куски лежат в video/segmentoj/ под хэшем списка кадров и склеиваются без перекодирования."""
+        q = []
+        for t, f, _ in out:                                     # сетка 1/FPS с: кадр, не доживший до своего шага, выпадает
+            tq = round(t * FPS)
+            if q and q[-1][0] == tq:
+                q[-1] = (tq, f)
+            else:
+                q.append((tq, f))
+        end = round(self.dur * FPS)
+        rows = [(f, nx - tq) for (tq, f), nx in zip(q, [x[0] for x in q[1:]] + [end]) if nx > tq]
+        chunks, cur, dur = [], [], 0
+        for f, n in rows:
+            if cur and dur >= 10 * FPS and int(f.stem[:4], 16) % 6 == 0:
+                chunks.append(cur)
+                cur, dur = [], 0
+            cur.append((f, n))
+            dur += n
+        if cur:
+            chunks.append(cur)
+        sd = self.d / "video" / "segmentoj"
+        sd.mkdir(exist_ok=True)
+        todo, parts = [], []
+        for ch in chunks:
+            txt = "ffconcat version 1.0\n" + "".join(f"file '{f.resolve()}'\nduration {n / FPS:.3f}\n" for f, n in ch) \
+                + f"file '{ch[-1][0].resolve()}'\n"
+            key = hashlib.sha1(txt.encode()).hexdigest()[:12]
+            seg = sd / f"{key}.mp4"
+            parts.append(seg)
+            if not seg.exists():
+                todo.append((txt, seg, sum(n for _, n in ch)))
+
+        def enc(job):
+            txt, seg, n = job
+            lst = seg.with_suffix(".txt")
+            lst.write_text(txt)
+            tmp = seg.with_suffix(".tmp.mp4")
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
+                            "-vf", f"fps={FPS},format=yuv420p", "-frames:v", str(n), "-an", "-c:v", "libx264", "-preset", "veryfast",
+                            "-tune", "stillimage", "-crf", "20", "-threads", "2", str(tmp)], check=True)
+            tmp.rename(seg)
+            lst.unlink()
+
+        with ThreadPoolExecutor(max_workers=4) as ex:
+            list(ex.map(enc, todo))
+        keep = {p.name for p in parts}
+        for p in sd.glob("*.mp4"):
+            if p.name not in keep:
+                p.unlink()
+        lst = self.d / "video" / "segmentoj.txt"
+        lst.write_text("ffconcat version 1.0\n" + "".join(f"file '{p.resolve()}'\n" for p in parts))
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(self.wav),
-                        "-vf", "fps=10,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-tune", "stillimage",
-                        "-crf", "20", "-c:a", "aac", "-b:a", "192k", "-shortest", str(mp4)], check=True)
-        print(f"preta: {mp4} ({len(out)} kadroj, {self.dur / 60:.1f} min)")
+                        "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest",
+                        "-movflags", "+faststart", str(mp4)], check=True)
+        return len(todo)
 
 
 def main(video_dir, wav, name="v1"):

@@ -18,7 +18,7 @@ cd "$R/tools/sono"
 python3 -I aup3_struct.py "$B" "$S/projekto/struct.json" "$R/tools/sono" > /dev/null
 if [ "${4:-}" != "--sen-asr" ]; then
   rm -rf "$S/klipoj"
-  python3 -I rec_clips.py "$B" "$S/projekto/struct.json" "$S/klipoj" > /dev/null
+  "$R/.venv/bin/python" -I rec_clips.py "$B" "$S/projekto/struct.json" "$S/klipoj" > /dev/null
   echo "rekonado…"
   HF_HUB_OFFLINE=1 "$R/.venv/bin/python" -I asr_mms.py "$S/klipoj" > "$S/asr.log" 2>&1
 fi

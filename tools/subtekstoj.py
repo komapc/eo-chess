@@ -22,7 +22,7 @@ LINE, MAXC, MAXDUR = 42, 84, 7.0
 LEAD, TAIL, GAP, MINDUR = 0.12, 0.6, 0.08, 1.0
 # служебные слова: титр и строка на них не кончаются
 FUNC = {"la", "de", "en", "al", "je", "por", "kaj", "el", "pri", "lia", "liaj", "unu", "ĉe", "kun", "sen",
-        "kiel", "ke", "tiel", "plej", "pli", "ne", "jam", "ĉi", "da", "post", "antaŭ", "dum", "ĝis", "nur", "tre"}
+        "kiel", "ke", "tiel", "plej", "pli", "ne", "jam", "ĉi", "da", "post", "antaŭ", "dum", "ĝis", "nur", "tre", "sur", "per", "sub", "super", "inter", "kontraŭ"}
 
 
 def one(vd, pattern):
@@ -88,6 +88,15 @@ def word_times(text, hc):
     return list(zip(words, st, en))
 
 
+FILEW = {"a", "bo", "co", "do", "e", "fo", "go", "ho"}
+RANKW = {"unu", "du", "tri", "kvar", "kvin", "ses", "sep", "ok"}
+
+
+def square_split(left, right):
+    """Разрыв посреди названия поля («sur bo | du»): так не режем ни титр, ни строку."""
+    return left.lower() in FILEW and re.sub(r"[^\w]", "", right.lower()) in RANKW
+
+
 def chunks(sentence_words):
     """Режем фразу на титры: ≤ MAXC знаков и ≤ MAXDUR секунд, лучше после , : — ;"""
     out, cur = [], []
@@ -102,7 +111,7 @@ def chunks(sentence_words):
                 cur = cur[cut + 1:] + [w]
             else:
                 k = len(cur)
-                while k > 1 and cur[k - 1][0].lower() in FUNC:
+                while k > 1 and (cur[k - 1][0].lower() in FUNC or square_split(cur[k - 1][0], (cur + [w])[k][0])):
                     k -= 1
                 out.append(cur[:k])
                 cur = cur[k:] + [w]
@@ -124,6 +133,8 @@ def two_lines(txt):
             c -= 10
         if re.search(r"(?:^|\s)[\d½-]+$", txt[:i]) or txt[:i].rsplit(" ", 1)[-1].lower() in FUNC:
             c += 8
+        if square_split(txt[:i].rsplit(" ", 1)[-1], txt[i + 1:].split(" ", 1)[0]):
+            c += 30
         return c
     best = min(ok, key=cost)
     return txt[:best] + "\n" + txt[best + 1:]

@@ -20,6 +20,7 @@ VIDEOS = {
     1: ("sindarov", "gukesh", "BERLINA MURO", 16, None),        # после 8…Kxd8
     2: ("gukesh", "sindarov", "LONDONA SISTEMO", 5, None),      # после 3.Bf4
     3: ("sindarov", "gukesh", "8 SEKUNDOJ!", 77, "0:08"),       # после 39-го хода белых
+    4: ("gukesh", "sindarov", "DAMO BO UNU!", 17, "7 s"),       # после 9.Qb1 (сыгран за 7 секунд)
 }
 
 

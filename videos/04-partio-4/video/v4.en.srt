@@ -1,0 +1,514 @@
+1
+00:00:00,770 --> 00:00:06,550
+Hello, dear chess-loving Esperantists,
+and welcome to the Ŝakludo channel!
+
+2
+00:00:07,360 --> 00:00:12,520
+So far in the match for the world
+championship there have been three games,
+
+3
+00:00:12,600 --> 00:00:15,420
+and all three ended in a draw.
+
+4
+00:00:15,500 --> 00:00:20,640
+So the score is one and a
+half to one and a half.
+
+5
+00:00:20,970 --> 00:00:27,530
+In the fourth game the world champion,
+Gukesh from India, played White,
+
+6
+00:00:27,610 --> 00:00:32,490
+and the challenger, Javokhir Sindarov
+from Uzbekistan, played Black.
+
+7
+00:00:32,570 --> 00:00:37,590
+And this time Gukesh
+brought a few surprises.
+
+8
+00:00:38,950 --> 00:00:43,790
+Gukesh started with the pawn to e4,
+and Sindarov chose a defence
+
+9
+00:00:43,870 --> 00:00:51,450
+known by different names:
+"Russian Defence" or "Petrov Defence".
+
+10
+00:00:51,530 --> 00:00:56,170
+It is not new to Sindarov:
+he himself often plays the pawn to e4,
+
+11
+00:00:56,250 --> 00:01:00,250
+and with White he has often met it.
+
+12
+00:01:00,410 --> 00:01:05,070
+Besides, his second, Nikita Vitiugov,
+
+13
+00:01:05,150 --> 00:01:10,470
+knows the Russian Defence well:
+he plays it himself with Black.
+
+14
+00:01:10,780 --> 00:01:15,740
+After a few well-known moves
+Gukesh played the bishop to e2.
+
+15
+00:01:15,820 --> 00:01:18,320
+This is a very rare move.
+
+16
+00:01:18,500 --> 00:01:25,760
+In the Lichess masters database there
+are almost 600 games with this position;
+
+17
+00:01:26,080 --> 00:01:31,260
+in 530 of them White
+played the knight to d2,
+
+18
+00:01:31,340 --> 00:01:35,480
+and the bishop to e2 appears only once.
+
+19
+00:01:35,660 --> 00:01:41,960
+Gukesh probably wanted to get out
+of his opponent's preparation.
+
+20
+00:01:42,890 --> 00:01:50,470
+And it worked: Sindarov thought for
+18 minutes and played the knight to c6.
+
+21
+00:01:50,550 --> 00:01:54,830
+After this move the position
+was completely new —
+
+22
+00:01:54,910 --> 00:01:58,410
+the masters database has no games.
+
+23
+00:01:59,420 --> 00:02:06,780
+After White castled, Sindarov played a
+small but interesting move: the pawn to a6.
+
+24
+00:02:06,910 --> 00:02:12,090
+It surprised not only Gukesh,
+but also the experts.
+
+25
+00:02:12,170 --> 00:02:13,670
+Why a6?
+
+26
+00:02:13,750 --> 00:02:20,170
+Now neither a white bishop nor a white
+knight can come to b5 — Sindarov said
+
+27
+00:02:20,250 --> 00:02:24,070
+that he wanted to guard
+exactly that square.
+
+28
+00:02:24,170 --> 00:02:28,370
+And against the pawn to
+c4 he had a ready answer:
+
+29
+00:02:28,450 --> 00:02:32,130
+the bishop to e6.
+
+30
+00:02:32,660 --> 00:02:40,280
+Also, according to Chess.com, this move
+took Gukesh a bit out of his preparation.
+
+31
+00:02:40,790 --> 00:02:46,430
+The computer prefers other moves,
+for example the bishop to c5,
+
+32
+00:02:46,770 --> 00:02:51,890
+but the difference is small —
+the position stayed almost equal.
+
+33
+00:02:51,970 --> 00:02:58,390
+Still, remember this pawn:
+it will play a role later in the game.
+
+34
+00:02:58,530 --> 00:03:05,950
+And Gukesh was ready for a6 too —
+his ninth move showed that.
+
+35
+00:03:07,030 --> 00:03:12,490
+And here is the most beautiful
+move of the game: queen to b1.
+
+36
+00:03:12,690 --> 00:03:18,970
+Gukesh played it in seven seconds —
+it was home preparation.
+
+37
+00:03:19,130 --> 00:03:25,570
+At first sight the queen attacks nothing:
+in front of it stand its own pawns
+
+38
+00:03:25,650 --> 00:03:28,330
+on b2 and c2.
+
+39
+00:03:28,810 --> 00:03:32,610
+But as soon as one of them moves,
+
+40
+00:03:32,690 --> 00:03:38,870
+the queen will attack the pawn
+on b7 or the black knight
+
+41
+00:03:38,950 --> 00:03:40,410
+on e4.
+
+42
+00:03:40,490 --> 00:03:46,750
+After the game Gukesh said:
+"It was simply too beautiful — I hoped
+
+43
+00:03:46,830 --> 00:03:49,190
+that I would be able to play it."
+
+44
+00:03:49,540 --> 00:03:52,860
+Here Black had to be careful.
+
+45
+00:03:53,020 --> 00:03:59,580
+For example, if Black simply castled,
+White would take the pawn on d5
+
+46
+00:03:59,660 --> 00:04:04,860
+with the knight, and after the
+recapture — the pawn to c4.
+
+47
+00:04:04,940 --> 00:04:08,380
+Now the queen's diagonal is open:
+
+48
+00:04:08,480 --> 00:04:14,780
+the bishop on d5 and the knight on
+e4 are attacked at the same time,
+
+49
+00:04:14,860 --> 00:04:18,480
+and White wins back the
+piece with an advantage.
+
+50
+00:04:18,850 --> 00:04:22,570
+Sindarov thought for almost eight minutes.
+
+51
+00:04:22,650 --> 00:04:27,190
+He called queen to b1 "a
+big surprise" and said
+
+52
+00:04:27,270 --> 00:04:34,790
+that his answer was probably the
+only move: the knight took on c3.
+
+53
+00:04:34,870 --> 00:04:40,850
+White recaptured with the pawn —
+and now the b-file is open.
+
+54
+00:04:40,930 --> 00:04:48,390
+That is why the black queen immediately
+went to c8, to defend the pawn on b7.
+
+55
+00:04:48,760 --> 00:04:55,780
+Now Gukesh thought — 25 minutes,
+the longest in the whole game.
+
+56
+00:04:55,860 --> 00:05:02,220
+He wanted to play the knight to d4,
+but did not find a good answer
+
+57
+00:05:02,300 --> 00:05:05,940
+if Black takes the pawn on e5.
+
+58
+00:05:06,020 --> 00:05:09,580
+In the end he played the pawn to a4.
+
+59
+00:05:10,560 --> 00:05:15,320
+In the middlegame Black
+played the pawn to f6.
+
+60
+00:05:15,400 --> 00:05:19,520
+Sindarov thought for almost 14 minutes;
+
+61
+00:05:19,680 --> 00:05:23,060
+he wanted to play it
+as early as possible —
+
+62
+00:05:23,140 --> 00:05:30,560
+before White arranges his pieces
+so that it is no longer possible.
+
+63
+00:05:31,270 --> 00:05:36,970
+A few exchanges followed:
+the white pawn on e5 disappeared,
+
+64
+00:05:37,050 --> 00:05:41,710
+and a pair of knights left the board.
+
+65
+00:05:42,340 --> 00:05:46,540
+And here is the a6 pawn again.
+
+66
+00:05:46,620 --> 00:05:52,260
+White played the pawn to a5,
+Black answered with b5 —
+
+67
+00:05:52,340 --> 00:05:57,560
+and now the pawn on a6 is left behind:
+
+68
+00:05:57,640 --> 00:06:01,860
+no black pawn can defend it any more.
+
+69
+00:06:02,250 --> 00:06:06,330
+Gukesh immediately went for it:
+queen to b4.
+
+70
+00:06:06,570 --> 00:06:13,210
+His target was the weak pawn
+on a6 and the c5 square.
+
+71
+00:06:13,290 --> 00:06:16,690
+Judit Polgár,
+who commented on the game, said
+
+72
+00:06:16,770 --> 00:06:20,490
+that White has "a very pleasant position".
+
+73
+00:06:21,360 --> 00:06:27,640
+But Sindarov found a precise answer —
+Gukesh himself said so:
+
+74
+00:06:27,720 --> 00:06:30,980
+the black bishop went to f5.
+
+75
+00:06:31,330 --> 00:06:37,770
+After bishop to f3,
+the black bishop took the white one on d4,
+
+76
+00:06:37,870 --> 00:06:40,790
+and White recaptured with the pawn.
+
+77
+00:06:42,040 --> 00:06:47,160
+The black rook went from a8 to e8 —
+
+78
+00:06:47,240 --> 00:06:50,900
+Sindarov played it in 12 seconds.
+
+79
+00:06:50,980 --> 00:06:57,700
+Gukesh, by contrast, thought almost
+15 minutes before exchanging the rooks.
+
+80
+00:06:57,880 --> 00:07:02,240
+From now on Sindarov had
+more time on the clock.
+
+81
+00:07:03,160 --> 00:07:10,040
+The last rooks were exchanged as well,
+and the black bishop took a pawn on c2.
+
+82
+00:07:10,140 --> 00:07:16,280
+According to the computer, this was a
+good move: the position stayed equal.
+
+83
+00:07:16,710 --> 00:07:22,090
+White answered with the bishop,
+which took on d5 with check.
+
+84
+00:07:22,210 --> 00:07:26,530
+Black could not recapture
+the bishop with the queen:
+
+85
+00:07:26,690 --> 00:07:33,890
+then the white queen would go to e8,
+and it would be mate on the back rank.
+
+86
+00:07:33,970 --> 00:07:37,030
+Again Gukesh thought
+for almost 15 minutes.
+
+87
+00:07:37,110 --> 00:07:43,830
+He chose this endgame and looked
+for a win, but, in his own words,
+
+88
+00:07:43,910 --> 00:07:47,510
+he was not sure whether it existed.
+
+89
+00:07:47,590 --> 00:07:52,110
+And now he had only
+12 minutes for 16 moves.
+
+90
+00:07:53,140 --> 00:07:59,740
+The black bishop went to e4,
+and the bishops were exchanged.
+
+91
+00:08:00,950 --> 00:08:03,630
+A queen endgame remained.
+
+92
+00:08:03,850 --> 00:08:10,460
+Black has a passed pawn on b5;
+White attacks the pawn on a6
+
+93
+00:08:10,540 --> 00:08:15,730
+— the very one Sindarov
+played as early as move six —
+
+94
+00:08:15,810 --> 00:08:19,510
+but finds no safe way to it.
+
+95
+00:08:20,120 --> 00:08:26,540
+And then the white queen started
+giving checks: c8, b7, c8,
+
+96
+00:08:26,620 --> 00:08:28,600
+b7, c8.
+
+97
+00:08:28,690 --> 00:08:32,130
+When the same position
+appeared for the third time,
+
+98
+00:08:32,210 --> 00:08:36,950
+Gukesh called the arbiter.
+
+99
+00:08:37,030 --> 00:08:39,710
+Threefold repetition — a draw!
+
+100
+00:08:40,360 --> 00:08:43,840
+The a6 pawn survived the whole game.
+
+101
+00:08:43,920 --> 00:08:51,380
+Already the fourth draw in a row,
+and the score is two to two.
+
+102
+00:08:51,500 --> 00:08:57,280
+According to Stockfish, the position
+stayed almost equal throughout the game.
+
+103
+00:08:58,110 --> 00:09:05,170
+And Sindarov summed it up like this:
+"In general, chess is an equal game:
+
+104
+00:09:05,410 --> 00:09:10,010
+if both play well,
+it will always be a draw."
+
+105
+00:09:11,650 --> 00:09:18,310
+You will find the whole game with
+comments and variations on my website —
+
+106
+00:09:18,390 --> 00:09:22,410
+the link is in the description.
+
+107
+00:09:22,830 --> 00:09:30,410
+In the fifth game Sindarov plays White —
+more about it in the next video.
+
+108
+00:09:30,610 --> 00:09:35,270
+What do you think, friends:
+will someone finally win?
+
+109
+00:09:35,430 --> 00:09:37,480
+Write in the comments —
+preferably in Esperanto!
+
+110
+00:09:37,560 --> 00:09:44,260
+Subscribe to the channel, and see you at
+the next game — and enjoy your chess!

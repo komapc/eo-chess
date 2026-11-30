@@ -135,6 +135,28 @@ VIDEOS = [
                                  "en la partio 3 — 5… Be7.",
         },
     },
+    {
+        "id": "v4",
+        "dir": "videos/04-partio-4",
+        "title": "Partio 4: Gukesh – Sindarov",
+        "youtube": "",
+        "sources": "Chess.com, ChessBase India, FIDE, Championat.com, Lichess, Stockfish",
+        "alt": {
+            "01-ludantoj": "Partio 4. Blanke: Gukesh, Barato, mondĉampiono, Elo 2710. Nigre: Sindarov, Uzbekio, "
+                           "defianto, Elo 2782. Cologny (Ĝenevo), la kvara el 14 partioj, poentaro 1½ : 1½.",
+            "02-partioj-1-3": "Ĝis nun: tri remisoj. Partio 1, 24.11.2026, Sindarov – Gukesh, la berlina defendo, "
+                              "38 movoj; partio 2, 25.11.2026, Gukesh – Sindarov, la Londona sistemo, 20 movoj; "
+                              "partio 3, 26.11.2026, Sindarov – Gukesh, la berlina defendo, 60 movoj; ĉiuj ½ – ½. "
+                              "Poentaro: 1½ : 1½.",
+            "03-be2": "La rusa defendo: post 4… d5 estas 582 majstraj partioj. 5. Nbd2 — 530 partioj, "
+                      "5. Be2 — 1 partio (2020), aliaj movoj — 51 partioj. Post 5. Be2 Nc6: neniu partio — "
+                      "la pozicio estas tute nova. Fonto: Lichess, majstraj partioj.",
+            "04-poentaro": "Kvar remisoj sinsekve: partioj 1–4, ĉiuj ½ – ½ (38, 20, 60 kaj 34 movoj). "
+                           "Poentaro: 2 : 2.",
+            "05-gazetara": "Post la partio. Gukeŝ pri 9. Qb1: „Ĝi estis simple tro bela.“ Sindarov: „Ĝenerale "
+                           "ŝako estas egala ludo: se ambaŭ ludas bone, ĉiam estos remiso.“",
+        },
+    },
 ]
 
 NAV = ('<nav class="nav" aria-label="Paĝoj"><a href="/">Matĉo</a><a href="/partioj/">Partioj</a>'
