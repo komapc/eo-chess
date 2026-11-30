@@ -1,0 +1,106 @@
+[Event "FIDE World Chess Championship Match"]
+[Site "Cologny (Ĝenevo), Svislando"]
+[Date "2026.11.30"]
+[Round "6"]
+[White "Gukesh D"]
+[Black "Sindarov, Javokhir"]
+[Result "0-1"]
+[Annotator "Ŝakludo (eo.chess.lipu.dev)"]
+[WhiteElo "2710"]
+[BlackElo "2782"]
+[WhiteFideId "46616543"]
+[BlackFideId "14205483"]
+[TimeControl "120'/40m + 30'/end, 30/move from move 41"]
+[ECO "B27"]
+[Opening "Sicilian Defense: Hyperaccelerated Dragon"]
+
+{ Partio 6 de la matĉo por la mondĉampioneco 2026 (Ĝenevo, 30.11.2026).
+Blanke ludas la mondĉampiono Gukesh, nigre la defianto Sindarov, kiu
+gvidas 3:2. Komentoj: laŭ Chess.com, The Guardian, AFP, Gazeta.uz, ANI kaj
+Championat.com. Tempoj: laŭ la elsendo de Lichess; malnovaj partioj: laŭ la
+majstra datumbazo de Lichess; taksoj: Stockfish kaj la nubo de Lichess. }
+1. e4 { [%clk 1:59:55] } 1... c5 { [%clk 1:59:54] } 2. Nf3 { [%clk 1:59:42] }
+2... g6
+{ Sicilia defendo kun tuja g6 — la „hiperakcelita drako“ (Lichess). En la
+majstra datumbazo de Lichess nigro ludas 2... g6 nur en ĉirkaŭ 2 % de la
+partioj. Laŭ Chess.com, la akcelitan drakon oni laste vidis en matĉo por la
+mondĉampioneco en 1969 (Spaskij – Petrosjan, partio 3). Sindarov: „Kutime
+post venko ĉiuj atendas denove la rusan defendon, pli solidan ludon. Sed ni
+preparis ĉi tiun varianton por eble unu aŭ du partioj.“ (Chess.com) [%clk 1:59:48] }
+3. d4 { [%clk 1:57:38] } 3... cxd4 { [%clk 1:59:39] } 4. Qxd4
+{ La pli kutima movo estas 4. Nxd4 (pli ol 4000 partioj en la majstra
+datumbazo); 4. Qxd4 — ĉirkaŭ 1200. [%clk 1:57:31] }
+4... Nf6 { [%clk 1:59:25] } 5. e5 { [%clk 1:57:24] } 5... Nc6
+{ [%clk 1:59:16] } 6. Qa4 { [%clk 1:57:18] } 6... Nd5 { [%clk 1:58:59] } 7. Bd2
+{ Malofta movo: en la majstra datumbazo estas 441 partioj kun ĉi tiu
+pozicio, kaj nur en du el ili blanko ludis 7. Bd2. Kutime 7. Qe4. Sed
+Sindarov estis preta ankaŭ por ĝi (Chess.com). [%clk 1:57:10] }
+( 7. Qe4 ) 7... Bg7 { [%clk 1:58:45] } 8. Nc3 { [%clk 1:56:50] } 8... Nb6
+{ Post 8. Nc3 la datumbazo konas nur unu partion, kaj tie nigro ludis
+8... Nc7. Pozicio post 8... Nb6 ne estas en la datumbazo. [%clk 1:58:19] }
+9. Qf4 { [%clk 1:56:07] } 9... O-O { [%clk 1:58:12] } 10. O-O-O
+{ Kontraŭaj arokoj: la blanka reĝo iris al la damflanko. Por la unuaj
+10 movoj Gukesh uzis malpli ol 5 minutojn (The Guardian). [%clk 1:55:45] }
+10... f6 { [%clk 1:58:02] } 11. exf6
+{ Gukesh pensis 24,5 minutojn. [%clk 1:31:14] } 11... Rxf6 { [%clk 1:57:26] }
+12. Qg3
+{ Sindarov preparis ĉefe 12. Qh4; post 12. Qg3 ankaŭ li estis ekster sia
+preparo (Chess.com). Gukesh: „Mi ne vere povis rememori miajn notojn.“
+(Chess.com) [%clk 1:26:42] }
+12... d5 { Sindarov pensis preskaŭ 18 minutojn. [%clk 1:39:40] } 13. Be3
+{ Judit Polgár, antaŭ la sekva movo: „Mi estas preskaŭ certa, ke Gukesh
+falos de sia seĝo, kiam — aŭ se — Sindarov ludos ...Rxf3.“ (Chess.com) [%clk 1:21:31] }
+13... Rxf3 $5
+{ Kvalita ofero — la unua en la matĉo (The Guardian): nigro donas la turon
+kontraŭ la ĉevalo. Sindarov pensis 13 minutojn. Laŭ la nubo de Lichess, la
+pozicio restas egala. Sindarov: „Oni konas min. Mi amas ludi tiajn
+poziciojn, kie mi oferas kaj ricevas atakon kontraŭ la reĝo.“ (Chess.com)
+Magnus Carlsen: „Vi fordonis turon, kiu estas multe pli bona ol ĉevalo, kaj
+ankoraŭ ne kreis veran minacon … Por mi tio estas tre abstrakta kaj
+malfacile komprenebla.“ (Chess.com) [%clk 1:26:30] }
+14. Qxf3
+{ Gukesh pensis 21,5 minutojn. Post ĉi tiu movo al li restis
+1 horo, al Sindarov — preskaŭ 1,5 horoj. Laŭ Chess.com, Polgár, Carlsen kaj
+Neiksans opiniis, ke nun nigro ludas pli facile, kvankam blanko ankoraŭ
+tenas la remison. [%clk 0:59:51] }
+( 14. gxf3 d4 { Laŭ la komputilo, iom pli preciza ol 14. Qxf3. } ) 14... d4
+{ [%clk 1:26:15] } 15. Ne4
+{ Gukesh pensis 16 minutojn; restis 43 minutoj. [%clk 0:43:28] } 15... Be6
+{ [%clk 1:11:12] } 16. Bf4 { [%clk 0:38:25] } 16... Bd5
+{ Sindarov pensis 22 minutojn. Laŭ la komputilo, pli forta estis
+16... Rc8. Laŭ Chess.com, Sindarov vidis ĝin, sed en la longa varianto ne
+vidis unu movon plu. [%clk 0:48:54] }
+( 16... Rc8 ) 17. a3 { [%clk 0:37:03] } 17... Qd7 { [%clk 0:46:44] } 18. Nc5
+{ [%clk 0:34:55] } 18... Qc8 { [%clk 0:42:34] } 19. Ne4
+{ Laŭ la komputilo, la sola bona movo: la ĉevalo revenas al e4. [%clk 0:27:39] }
+19... Na5
+{ Nigro povis ripeti la movojn per 19... Qd7. Sindarov: „Se li havus pli da
+tempo, mi kompreneble ludus ...Qd7, sed mi pensis, ke mi havas bonan
+ŝancon fari ion per la ĉevaloj.“ (Chess.com) Al Gukesh restis 28 minutoj,
+al Sindarov — 34. [%clk 0:34:01] }
+( 19... Qd7 20. Nc5 Qc8 21. Ne4 ) 20. Bd3 { [%clk 0:23:25] } 20... Qc6
+{ [%clk 0:33:39] } 21. Qe2 $2
+{ Gukesh ludis tre rapide (malpli ol unu minuto). Pli bona estis 21. Rhe1
+kun la damo al h3 (Chess.com). Gukesh: „Mi tie iom tro rapidis, mi
+pensas.“ (The Guardian) [%clk 0:22:36] }
+( 21. Rhe1 ) 21... Nac4 { [%clk 0:32:16] } 22. Rde1 { [%clk 0:19:17] } 22...
+Rc8
+{ Al Gukesh restis 19 minutoj por 18 movoj ĝis la 40-a movo, al Sindarov —
+28 minutoj. [%clk 0:27:49] }
+23. Qg4 $4
+{ La decida eraro (Chess.com). Gukesh pensis 10 minutojn; al li restis
+9 minutoj por 17 movoj. La damo forlasas la defendon de la reĝo (ANI). Pli
+bona estis 23. h4, por ke la turo h1 povu helpi en la defendo
+(Gazeta.uz). [%clk 0:09:04] }
+( 23. h4 ) 23... Na4 $1
+{ La plej forta respondo (Chess.com). Sindarov pensis 1,5 minutojn. La
+ĉevaloj iras al b2, al la blanka reĝo. [%clk 0:26:21] }
+24. Re2 { [%clk 0:06:46] } 24... Naxb2 { [%clk 0:25:24] } 25. Bxc4
+{ [%clk 0:06:36] } 25... Qxc4
+{ Gukesh rezignis (AFP, The Guardian). Blanko havas eĉ iom pli da
+materialo, sed lia reĝo staras sen ŝildo, kaj laŭ la komputilo nigro
+baldaŭ gajnas almenaŭ figuron. Sindarov gvidas 4:2. Gukesh: „Mi ne bone
+kalkulis. Mi ne pensas, ke pli da tempo vere helpus.“ (The Guardian) Peter
+Svidler: „Ĉi tiu partio eniros la kolektojn de partioj … eble inter la plej
+bonaj partioj de la mondĉampionecoj.“ (Chess.com) [%clk 0:23:58] }
+0-1

@@ -1,0 +1,1495 @@
+[
+ {
+  "ply": 0,
+  "next": "1.e4",
+  "pos_total": 2997412,
+  "played_count": 1368125,
+  "played_stats": {
+   "white": 431551,
+   "draws": 610338,
+   "black": 326236,
+   "averageRating": 2390
+  },
+  "top": [
+   [
+    "e4",
+    1368125
+   ],
+   [
+    "d4",
+    1070515
+   ],
+   [
+    "Nf3",
+    303299
+   ],
+   [
+    "c4",
+    206316
+   ],
+   [
+    "g3",
+    20769
+   ],
+   [
+    "b3",
+    11637
+   ],
+   [
+    "f4",
+    6904
+   ],
+   [
+    "Nc3",
+    4105
+   ],
+   [
+    "b4",
+    2269
+   ],
+   [
+    "e3",
+    937
+   ],
+   [
+    "a3",
+    875
+   ],
+   [
+    "d3",
+    829
+   ]
+  ],
+  "opening": null,
+  "topGames": [
+   [
+    "Nakamura, Hi",
+    "Carlsen, M.",
+    2025,
+    null,
+    "bjSF8DMw"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    "white",
+    "fdEBFvQj"
+   ],
+   [
+    "Nakamura, Hi",
+    "Carlsen, M.",
+    2025,
+    "black",
+    "zEaZZlau"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    "black",
+    "aRWPtH7a"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    null,
+    "dfYKaW8J"
+   ],
+   [
+    "Nakamura, Hi",
+    "Carlsen, M.",
+    2025,
+    null,
+    "ZbGaixvk"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    null,
+    "dUpyzpF3"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    "white",
+    "SirnWkMC"
+   ]
+  ]
+ },
+ {
+  "ply": 1,
+  "next": "1...c5",
+  "pos_total": 1368125,
+  "played_count": 627286,
+  "played_stats": {
+   "white": 194269,
+   "draws": 273851,
+   "black": 159166,
+   "averageRating": 2396
+  },
+  "top": [
+   [
+    "c5",
+    627286
+   ],
+   [
+    "e5",
+    332635
+   ],
+   [
+    "e6",
+    158336
+   ],
+   [
+    "c6",
+    111624
+   ],
+   [
+    "d6",
+    46459
+   ],
+   [
+    "g6",
+    35861
+   ],
+   [
+    "d5",
+    24938
+   ],
+   [
+    "Nf6",
+    21866
+   ],
+   [
+    "Nc6",
+    6513
+   ],
+   [
+    "b6",
+    2015
+   ],
+   [
+    "a6",
+    482
+   ],
+   [
+    "g5",
+    42
+   ]
+  ],
+  "opening": {
+   "eco": "B00",
+   "name": "King's Pawn Game"
+  },
+  "topGames": [
+   [
+    "Nakamura, Hi",
+    "Carlsen, M.",
+    2025,
+    null,
+    "MjziHYV7"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    "white",
+    "fdEBFvQj"
+   ],
+   [
+    "Nakamura, Hi",
+    "Carlsen, M.",
+    2025,
+    "black",
+    "zEaZZlau"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    null,
+    "dfYKaW8J"
+   ],
+   [
+    "Nakamura, Hi",
+    "Carlsen, M.",
+    2025,
+    null,
+    "bjSF8DMw"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    null,
+    "dUpyzpF3"
+   ],
+   [
+    "Nakamura, Hi",
+    "Carlsen, M.",
+    2025,
+    null,
+    "ZbGaixvk"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    "white",
+    "SirnWkMC"
+   ]
+  ]
+ },
+ {
+  "ply": 2,
+  "next": "2.Nf3",
+  "pos_total": 627286,
+  "played_count": 519537,
+  "played_stats": {
+   "white": 162059,
+   "draws": 229527,
+   "black": 127951,
+   "averageRating": 2389
+  },
+  "top": [
+   [
+    "Nf3",
+    519537
+   ],
+   [
+    "Nc3",
+    46925
+   ],
+   [
+    "c3",
+    39198
+   ],
+   [
+    "d4",
+    3604
+   ],
+   [
+    "d3",
+    3220
+   ],
+   [
+    "b3",
+    3123
+   ],
+   [
+    "Ne2",
+    2964
+   ],
+   [
+    "f4",
+    2725
+   ],
+   [
+    "g3",
+    1755
+   ],
+   [
+    "c4",
+    1416
+   ],
+   [
+    "Be2",
+    915
+   ],
+   [
+    "b4",
+    709
+   ]
+  ],
+  "opening": {
+   "eco": "B20",
+   "name": "Sicilian Defense"
+  },
+  "topGames": [
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    "white",
+    "fdEBFvQj"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    null,
+    "dfYKaW8J"
+   ],
+   [
+    "Carlsen, M..",
+    "Nepomniachtchi, I..",
+    2021,
+    null,
+    "owPCpQLq"
+   ],
+   [
+    "Carlsen, M.",
+    "Firouzja, Alireza",
+    2023,
+    null,
+    "eXO1AN7r"
+   ],
+   [
+    "Carlsen, M..",
+    "Nepomniachtchi, I..",
+    2021,
+    "white",
+    "CNQkMr8G"
+   ],
+   [
+    "Erigaisi, Arjun",
+    "Carlsen, M.",
+    2025,
+    "white",
+    "orMwOXjU"
+   ],
+   [
+    "Erigaisi, Arjun",
+    "Carlsen, M.",
+    2025,
+    null,
+    "g34i58SJ"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2024,
+    null,
+    "QqQ2PBDy"
+   ]
+  ]
+ },
+ {
+  "ply": 3,
+  "next": "2...g6",
+  "pos_total": 523463,
+  "played_count": 10893,
+  "played_stats": {
+   "white": 4048,
+   "draws": 4234,
+   "black": 2611,
+   "averageRating": 2359
+  },
+  "top": [
+   [
+    "d6",
+    242681
+   ],
+   [
+    "Nc6",
+    141364
+   ],
+   [
+    "e6",
+    118921
+   ],
+   [
+    "g6",
+    10893
+   ],
+   [
+    "a6",
+    5157
+   ],
+   [
+    "Nf6",
+    3678
+   ],
+   [
+    "b6",
+    594
+   ],
+   [
+    "Qc7",
+    57
+   ],
+   [
+    "Qa5",
+    49
+   ],
+   [
+    "d5",
+    20
+   ],
+   [
+    "h6",
+    19
+   ],
+   [
+    "Qb6",
+    17
+   ]
+  ],
+  "opening": {
+   "eco": "B27",
+   "name": "Sicilian Defense"
+  },
+  "topGames": [
+   [
+    "Caruana, F.",
+    "Carlsen, M.",
+    2022,
+    "black",
+    "5cEbmnTo"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    null,
+    "dfYKaW8J"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    "white",
+    "fdEBFvQj"
+   ],
+   [
+    "Vachier Lagrave, M..",
+    "Carlsen, M..",
+    2021,
+    "white",
+    "5p5Plo3D"
+   ],
+   [
+    "Vachier Lagrave, M..",
+    "Carlsen, M..",
+    2021,
+    "white",
+    "kON1qJuh"
+   ],
+   [
+    "Nepomniachtchi, I..",
+    "Carlsen, M..",
+    2020,
+    null,
+    "URQYx9hO"
+   ],
+   [
+    "Firouzja, Alireza",
+    "Carlsen, M.",
+    2022,
+    null,
+    "VMVLRH8w"
+   ],
+   [
+    "Firouzja, Alireza",
+    "Carlsen, M.",
+    2022,
+    null,
+    "Uh5F0IOI"
+   ]
+  ]
+ },
+ {
+  "ply": 4,
+  "next": "3.d4",
+  "pos_total": 11535,
+  "played_count": 7455,
+  "played_stats": {
+   "white": 2707,
+   "draws": 2991,
+   "black": 1757,
+   "averageRating": 2375
+  },
+  "top": [
+   [
+    "d4",
+    7455
+   ],
+   [
+    "c3",
+    2204
+   ],
+   [
+    "c4",
+    909
+   ],
+   [
+    "Bc4",
+    385
+   ],
+   [
+    "Nc3",
+    227
+   ],
+   [
+    "g3",
+    185
+   ],
+   [
+    "d3",
+    92
+   ],
+   [
+    "h4",
+    61
+   ],
+   [
+    "Be2",
+    8
+   ],
+   [
+    "Bb5",
+    3
+   ],
+   [
+    "Na3",
+    2
+   ],
+   [
+    "Bd3",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "B27",
+   "name": "Sicilian Defense: Hyperaccelerated Dragon"
+  },
+  "topGames": [
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    "white",
+    "fdEBFvQj"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    null,
+    "dfYKaW8J"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2024,
+    null,
+    "QqQ2PBDy"
+   ],
+   [
+    "Caruana, F.",
+    "Nakamura, Hi",
+    2025,
+    "white",
+    "n6eAOgYq"
+   ],
+   [
+    "Caruana, F.",
+    "Nakamura, Hi",
+    2025,
+    null,
+    "UkLyC1Fo"
+   ],
+   [
+    "Carlsen, Magnus",
+    "Topalov, Veselin",
+    2012,
+    null,
+    "BNjKtRX2"
+   ],
+   [
+    "Gukesh, D.",
+    "Nakamura, Hi",
+    2025,
+    "black",
+    "epmEFGfj"
+   ],
+   [
+    "Vachier Lagrave, M.",
+    "Carlsen, M.",
+    2024,
+    "white",
+    "IIKO2gQp"
+   ]
+  ]
+ },
+ {
+  "ply": 5,
+  "next": "3...cxd4",
+  "pos_total": 7476,
+  "played_count": 5447,
+  "played_stats": {
+   "white": 2047,
+   "draws": 2225,
+   "black": 1175,
+   "averageRating": 2351
+  },
+  "top": [
+   [
+    "cxd4",
+    5447
+   ],
+   [
+    "Bg7",
+    2027
+   ],
+   [
+    "d6",
+    1
+   ],
+   [
+    "Nf6",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "B27",
+   "name": "Sicilian Defense: Hyperaccelerated Dragon"
+  },
+  "topGames": [
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    null,
+    "dfYKaW8J"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    "white",
+    "fdEBFvQj"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2024,
+    null,
+    "QqQ2PBDy"
+   ],
+   [
+    "Giri, A..",
+    "Carlsen, M..",
+    2021,
+    "white",
+    "LdrjbTID"
+   ],
+   [
+    "Firouzja, Alireza",
+    "Carlsen, M.",
+    2024,
+    null,
+    "pYvf7akI"
+   ],
+   [
+    "Kramnik, Vladimir",
+    "Aronian, Levon",
+    2011,
+    null,
+    "xJfAbImx"
+   ],
+   [
+    "Gukesh, D.",
+    "Nakamura, Hi",
+    2025,
+    "black",
+    "epmEFGfj"
+   ],
+   [
+    "Nepomniachtchi, I.",
+    "Caruana, F.",
+    2024,
+    "black",
+    "iKx66zOM"
+   ]
+  ]
+ },
+ {
+  "ply": 6,
+  "next": "4.Qxd4",
+  "pos_total": 5453,
+  "played_count": 1243,
+  "played_stats": {
+   "white": 489,
+   "draws": 450,
+   "black": 304,
+   "averageRating": 2380
+  },
+  "top": [
+   [
+    "Nxd4",
+    4157
+   ],
+   [
+    "Qxd4",
+    1243
+   ],
+   [
+    "c3",
+    50
+   ],
+   [
+    "Bc4",
+    3
+   ]
+  ],
+  "opening": {
+   "eco": "B27",
+   "name": "Sicilian Defense: Hyperaccelerated Dragon"
+  },
+  "topGames": [
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    "white",
+    "fdEBFvQj"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    null,
+    "dfYKaW8J"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2024,
+    null,
+    "QqQ2PBDy"
+   ],
+   [
+    "Firouzja, Alireza",
+    "Carlsen, M.",
+    2024,
+    null,
+    "pYvf7akI"
+   ],
+   [
+    "Gukesh, D.",
+    "Nakamura, Hi",
+    2025,
+    "black",
+    "epmEFGfj"
+   ],
+   [
+    "Nepomniachtchi, I.",
+    "Caruana, F.",
+    2024,
+    "black",
+    "iKx66zOM"
+   ],
+   [
+    "Firouzja, Alireza",
+    "Caruana, F.",
+    2025,
+    "white",
+    "v0zjlwk5"
+   ],
+   [
+    "Vachier Lagrave, M.",
+    "Nakamura, Hi",
+    2024,
+    "black",
+    "eRue3T5h"
+   ]
+  ]
+ },
+ {
+  "ply": 7,
+  "next": "4...Nf6",
+  "pos_total": 1243,
+  "played_count": 1237,
+  "played_stats": {
+   "white": 487,
+   "draws": 446,
+   "black": 304,
+   "averageRating": 2354
+  },
+  "top": [
+   [
+    "Nf6",
+    1237
+   ],
+   [
+    "f6",
+    6
+   ]
+  ],
+  "opening": {
+   "eco": "B27",
+   "name": "Sicilian Defense: Hyperaccelerated Dragon"
+  },
+  "topGames": [
+   [
+    "Vachier Lagrave, M.",
+    "Giri, A.",
+    2013,
+    null,
+    "3mCUcKJg"
+   ],
+   [
+    "Ponomariov, R.",
+    "Giri, A.",
+    2013,
+    null,
+    "CWk5tV4H"
+   ],
+   [
+    "Ponomariov, Ruslan",
+    "Iturrizaga Bonelli, Eduardo",
+    2012,
+    null,
+    "pznSCZPQ"
+   ],
+   [
+    "Karjakin, Sergey",
+    "Guseinov, Gadir",
+    2009,
+    null,
+    "WVSfrMwF"
+   ],
+   [
+    "Sutovsky, Emil",
+    "Zvjaginsev, Vadim",
+    2012,
+    null,
+    "W1Mxt5Jf"
+   ],
+   [
+    "Vallejo Pons, F.",
+    "Iturrizaga, E.",
+    2014,
+    null,
+    "F3KIYtxh"
+   ],
+   [
+    "Amin, B.",
+    "Ivanchuk, V.",
+    2023,
+    null,
+    "lDCrYG9B"
+   ],
+   [
+    "Saric, Iv",
+    "Hou Yifan",
+    2015,
+    null,
+    "qhXVTZSE"
+   ]
+  ]
+ },
+ {
+  "ply": 8,
+  "next": "5.e5",
+  "pos_total": 1237,
+  "played_count": 502,
+  "played_stats": {
+   "white": 209,
+   "draws": 161,
+   "black": 132,
+   "averageRating": 2384
+  },
+  "top": [
+   [
+    "e5",
+    502
+   ],
+   [
+    "Nc3",
+    477
+   ],
+   [
+    "Bb5",
+    225
+   ],
+   [
+    "Qa4",
+    14
+   ],
+   [
+    "c4",
+    7
+   ],
+   [
+    "Bg5",
+    6
+   ],
+   [
+    "Bc4",
+    4
+   ],
+   [
+    "Be2",
+    2
+   ]
+  ],
+  "opening": {
+   "eco": "B27",
+   "name": "Sicilian Defense: Hyperaccelerated Dragon"
+  },
+  "topGames": [
+   [
+    "Vachier Lagrave, M.",
+    "Giri, A.",
+    2013,
+    null,
+    "3mCUcKJg"
+   ],
+   [
+    "Ponomariov, R.",
+    "Giri, A.",
+    2013,
+    null,
+    "CWk5tV4H"
+   ],
+   [
+    "Ponomariov, Ruslan",
+    "Iturrizaga Bonelli, Eduardo",
+    2012,
+    null,
+    "pznSCZPQ"
+   ],
+   [
+    "Sutovsky, Emil",
+    "Zvjaginsev, Vadim",
+    2012,
+    null,
+    "W1Mxt5Jf"
+   ],
+   [
+    "Vallejo Pons, F.",
+    "Iturrizaga, E.",
+    2014,
+    null,
+    "F3KIYtxh"
+   ],
+   [
+    "Amin, B.",
+    "Ivanchuk, V.",
+    2023,
+    null,
+    "lDCrYG9B"
+   ],
+   [
+    "Saric, Iv",
+    "Hou Yifan",
+    2015,
+    null,
+    "qhXVTZSE"
+   ],
+   [
+    "Chadaev, Nikolay",
+    "Topalov, Veselin",
+    2012,
+    "white",
+    "RvOitTHm"
+   ]
+  ]
+ },
+ {
+  "ply": 9,
+  "next": "5...Nc6",
+  "pos_total": 502,
+  "played_count": 501,
+  "played_stats": {
+   "white": 208,
+   "draws": 161,
+   "black": 132,
+   "averageRating": 2355
+  },
+  "top": [
+   [
+    "Nc6",
+    501
+   ],
+   [
+    "Ng8",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "B27",
+   "name": "Sicilian Defense: Hyperaccelerated Dragon"
+  },
+  "topGames": [
+   [
+    "Karjakin, Sergey",
+    "Guseinov, Gadir",
+    2009,
+    null,
+    "WVSfrMwF"
+   ],
+   [
+    "Sutovsky, Emil",
+    "Zvjaginsev, Vadim",
+    2012,
+    null,
+    "W1Mxt5Jf"
+   ],
+   [
+    "Saric, Iv",
+    "Hou Yifan",
+    2015,
+    null,
+    "qhXVTZSE"
+   ],
+   [
+    "Morozevich, Alexander",
+    "Petursson, Margeir",
+    1999,
+    "black",
+    "Eo9sZSBr"
+   ],
+   [
+    "Najer, Evgeniy",
+    "Guseinov, Gadir",
+    2008,
+    "black",
+    "SY4jAy6L"
+   ],
+   [
+    "Sutovsky, Emil",
+    "Guseinov, Gadir",
+    2007,
+    "white",
+    "2EDrVM3K"
+   ],
+   [
+    "Shabalov, Alexander",
+    "Perelshteyn, Eugene",
+    2009,
+    "white",
+    "xyDNUD6n"
+   ],
+   [
+    "Bachmann Schiavo, Axel",
+    "Guseinov, Gadir",
+    2009,
+    null,
+    "GrqpMnQj"
+   ]
+  ]
+ },
+ {
+  "ply": 10,
+  "next": "6.Qa4",
+  "pos_total": 501,
+  "played_count": 446,
+  "played_stats": {
+   "white": 190,
+   "draws": 143,
+   "black": 113,
+   "averageRating": 2390
+  },
+  "top": [
+   [
+    "Qa4",
+    446
+   ],
+   [
+    "Qf4",
+    29
+   ],
+   [
+    "Qh4",
+    10
+   ],
+   [
+    "Qc4",
+    10
+   ],
+   [
+    "Qc3",
+    3
+   ],
+   [
+    "Qe3",
+    2
+   ],
+   [
+    "Qd2",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "B27",
+   "name": "Sicilian Defense: Hyperaccelerated Dragon"
+  },
+  "topGames": [
+   [
+    "Karjakin, Sergey",
+    "Guseinov, Gadir",
+    2009,
+    null,
+    "WVSfrMwF"
+   ],
+   [
+    "Sutovsky, Emil",
+    "Zvjaginsev, Vadim",
+    2012,
+    null,
+    "W1Mxt5Jf"
+   ],
+   [
+    "Saric, Iv",
+    "Hou Yifan",
+    2015,
+    null,
+    "qhXVTZSE"
+   ],
+   [
+    "Morozevich, Alexander",
+    "Petursson, Margeir",
+    1999,
+    "black",
+    "Eo9sZSBr"
+   ],
+   [
+    "Najer, Evgeniy",
+    "Guseinov, Gadir",
+    2008,
+    "black",
+    "SY4jAy6L"
+   ],
+   [
+    "Sutovsky, Emil",
+    "Guseinov, Gadir",
+    2007,
+    "white",
+    "2EDrVM3K"
+   ],
+   [
+    "Shabalov, Alexander",
+    "Perelshteyn, Eugene",
+    2009,
+    "white",
+    "xyDNUD6n"
+   ],
+   [
+    "Bachmann Schiavo, Axel",
+    "Guseinov, Gadir",
+    2009,
+    null,
+    "GrqpMnQj"
+   ]
+  ]
+ },
+ {
+  "ply": 11,
+  "next": "6...Nd5",
+  "pos_total": 446,
+  "played_count": 441,
+  "played_stats": {
+   "white": 186,
+   "draws": 143,
+   "black": 112,
+   "averageRating": 2360
+  },
+  "top": [
+   [
+    "Nd5",
+    441
+   ],
+   [
+    "Nh5",
+    2
+   ],
+   [
+    "Ng8",
+    2
+   ],
+   [
+    "d6",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "B27",
+   "name": "Sicilian Defense: Hyperaccelerated Dragon"
+  },
+  "topGames": [
+   [
+    "Karjakin, Sergey",
+    "Guseinov, Gadir",
+    2009,
+    null,
+    "WVSfrMwF"
+   ],
+   [
+    "Sutovsky, Emil",
+    "Zvjaginsev, Vadim",
+    2012,
+    null,
+    "W1Mxt5Jf"
+   ],
+   [
+    "Saric, Iv",
+    "Hou Yifan",
+    2015,
+    null,
+    "qhXVTZSE"
+   ],
+   [
+    "Morozevich, Alexander",
+    "Petursson, Margeir",
+    1999,
+    "black",
+    "Eo9sZSBr"
+   ],
+   [
+    "Najer, Evgeniy",
+    "Guseinov, Gadir",
+    2008,
+    "black",
+    "SY4jAy6L"
+   ],
+   [
+    "Sutovsky, Emil",
+    "Guseinov, Gadir",
+    2007,
+    "white",
+    "2EDrVM3K"
+   ],
+   [
+    "Shabalov, Alexander",
+    "Perelshteyn, Eugene",
+    2009,
+    "white",
+    "xyDNUD6n"
+   ],
+   [
+    "Bachmann Schiavo, Axel",
+    "Guseinov, Gadir",
+    2009,
+    null,
+    "GrqpMnQj"
+   ]
+  ]
+ },
+ {
+  "ply": 12,
+  "next": "7.Bd2",
+  "pos_total": 441,
+  "played_count": 2,
+  "played_stats": {
+   "white": 1,
+   "draws": 1,
+   "black": 0,
+   "averageRating": 2393
+  },
+  "top": [
+   [
+    "Qe4",
+    342
+   ],
+   [
+    "Qb3",
+    78
+   ],
+   [
+    "Bb5",
+    8
+   ],
+   [
+    "a3",
+    5
+   ],
+   [
+    "c4",
+    4
+   ],
+   [
+    "Bd2",
+    2
+   ],
+   [
+    "Bd3",
+    1
+   ],
+   [
+    "Be2",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "B27",
+   "name": "Sicilian Defense: Hyperaccelerated Dragon"
+  },
+  "topGames": [
+   [
+    "Karjakin, Sergey",
+    "Guseinov, Gadir",
+    2009,
+    null,
+    "WVSfrMwF"
+   ],
+   [
+    "Sutovsky, Emil",
+    "Zvjaginsev, Vadim",
+    2012,
+    null,
+    "W1Mxt5Jf"
+   ],
+   [
+    "Saric, Iv",
+    "Hou Yifan",
+    2015,
+    null,
+    "qhXVTZSE"
+   ],
+   [
+    "Morozevich, Alexander",
+    "Petursson, Margeir",
+    1999,
+    "black",
+    "Eo9sZSBr"
+   ],
+   [
+    "Najer, Evgeniy",
+    "Guseinov, Gadir",
+    2008,
+    "black",
+    "SY4jAy6L"
+   ],
+   [
+    "Sutovsky, Emil",
+    "Guseinov, Gadir",
+    2007,
+    "white",
+    "2EDrVM3K"
+   ],
+   [
+    "Shabalov, Alexander",
+    "Perelshteyn, Eugene",
+    2009,
+    "white",
+    "xyDNUD6n"
+   ],
+   [
+    "Bachmann Schiavo, Axel",
+    "Guseinov, Gadir",
+    2009,
+    null,
+    "GrqpMnQj"
+   ]
+  ]
+ },
+ {
+  "ply": 13,
+  "next": "7...Bg7",
+  "pos_total": 2,
+  "played_count": 1,
+  "played_stats": {
+   "white": 1,
+   "draws": 0,
+   "black": 0,
+   "averageRating": 2342
+  },
+  "top": [
+   [
+    "Bg7",
+    1
+   ],
+   [
+    "Nb6",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "B27",
+   "name": "Sicilian Defense: Hyperaccelerated Dragon"
+  },
+  "topGames": [
+   [
+    "Hunt, Harriet",
+    "Turner, Matthew",
+    2000,
+    null,
+    "EQ8Aiqt3"
+   ],
+   [
+    "Babarykin, S.",
+    "Phiri, R.",
+    2016,
+    "white",
+    "U4w9CEIH"
+   ]
+  ]
+ },
+ {
+  "ply": 14,
+  "next": "8.Nc3",
+  "pos_total": 1,
+  "played_count": 1,
+  "played_stats": {
+   "white": 1,
+   "draws": 0,
+   "black": 0,
+   "averageRating": 2339
+  },
+  "top": [
+   [
+    "Nc3",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "B27",
+   "name": "Sicilian Defense: Hyperaccelerated Dragon"
+  },
+  "topGames": [
+   [
+    "Babarykin, S.",
+    "Phiri, R.",
+    2016,
+    "white",
+    "U4w9CEIH"
+   ]
+  ]
+ },
+ {
+  "ply": 15,
+  "next": "8...Nb6",
+  "pos_total": 1,
+  "played_count": 0,
+  "played_stats": null,
+  "top": [
+   [
+    "Nc7",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "B27",
+   "name": "Sicilian Defense: Hyperaccelerated Dragon"
+  },
+  "topGames": [
+   [
+    "Babarykin, S.",
+    "Phiri, R.",
+    2016,
+    "white",
+    "U4w9CEIH"
+   ]
+  ]
+ },
+ {
+  "ply": 16,
+  "next": "9.Qf4",
+  "pos_total": 0,
+  "played_count": 0,
+  "played_stats": null,
+  "top": [],
+  "opening": {
+   "eco": "B27",
+   "name": "Sicilian Defense: Hyperaccelerated Dragon"
+  },
+  "topGames": []
+ }
+]

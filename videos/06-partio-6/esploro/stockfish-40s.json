@@ -1,0 +1,524 @@
+[
+ {
+  "label": "после 12... (следующий в партии: Be3)",
+  "fen": "r1bq2k1/pp2p1bp/1nn2rp1/3p4/8/2N2NQ1/PPPB1PPP/2KR1B1R w - - 0 13",
+  "lines": [
+   {
+    "cp": 8,
+    "mate": null,
+    "depth": 22,
+    "pv": "13. Bg5 Rf8 14. Bb5 a6 15. Bxc6 bxc6 16. Rhe1 Ra7 17. Ne5 Qd6"
+   },
+   {
+    "cp": 0,
+    "mate": null,
+    "depth": 22,
+    "pv": "13. Be3 Rxf3 14. gxf3 d4 15. Qh4 Bf5 16. Bh6 Bf6 17. Bg5 Bg7"
+   },
+   {
+    "cp": -16,
+    "mate": null,
+    "depth": 22,
+    "pv": "13. h4 Bf5 14. h5 d4 15. Bg5 Rf8 16. Bd3 Bxd3 17. Rxd3 h6"
+   },
+   {
+    "cp": -23,
+    "mate": null,
+    "depth": 21,
+    "pv": "13. Bf4 Qf8 14. Bc7 Bf5 15. Bb5 e6 16. Bd6 Qd8 17. Rhe1 Rc8"
+   }
+  ]
+ },
+ {
+  "label": "после 13. (следующий в партии: Rxf3)",
+  "fen": "r1bq2k1/pp2p1bp/1nn2rp1/3p4/8/2N1BNQ1/PPP2PPP/2KR1B1R b - - 1 13",
+  "lines": [
+   {
+    "cp": 0,
+    "mate": null,
+    "depth": 23,
+    "pv": "13...Rxf3 14. gxf3 d4 15. Qh4 Bf5 16. Bh6 Bf6 17. Bg5 Bg7"
+   },
+   {
+    "cp": 0,
+    "mate": null,
+    "depth": 23,
+    "pv": "13...Rf5 14. h4 Qf8 15. h5 Rxf3 16. gxf3 d4 17. hxg6 h6 18. Rh5"
+   },
+   {
+    "cp": 0,
+    "mate": null,
+    "depth": 23,
+    "pv": "13...Bf5 14. Bxb6 Qxb6 15. Nxd5 Qc5 16. Nxf6+ Bxf6 17. Ne1 Be6 18. h4"
+   },
+   {
+    "cp": 1,
+    "mate": null,
+    "depth": 23,
+    "pv": "13...Rf8"
+   }
+  ]
+ },
+ {
+  "label": "после 13... (следующий в партии: Qxf3)",
+  "fen": "r1bq2k1/pp2p1bp/1nn3p1/3p4/8/2N1BrQ1/PPP2PPP/2KR1B1R w - - 0 14",
+  "lines": [
+   {
+    "cp": 0,
+    "mate": null,
+    "depth": 25,
+    "pv": "14. gxf3 d4 15. Qh4 Bf5 16. Bh6 Bf6 17. Bg5 Bg7"
+   },
+   {
+    "cp": -35,
+    "mate": null,
+    "depth": 25,
+    "pv": "14. Qxf3 d4"
+   },
+   {
+    "cp": -340,
+    "mate": null,
+    "depth": 24,
+    "pv": "14. Bxb6 Rxg3 15. Bxd8 Rxc3 16. bxc3 Nxd8 17. Rxd5 Be6 18. Rc5 Bh6+"
+   },
+   {
+    "cp": -505,
+    "mate": null,
+    "depth": 24,
+    "pv": "14. Rxd5 Nxd5 15. Qxf3 Nxc3 16. Bc4+ Kh8 17. bxc3 Qa5 18. Bd2 Ne5"
+   }
+  ]
+ },
+ {
+  "label": "после 14. (следующий в партии: d4)",
+  "fen": "r1bq2k1/pp2p1bp/1nn3p1/3p4/8/2N1BQ2/PPP2PPP/2KR1B1R b - - 0 14",
+  "lines": [
+   {
+    "cp": -28,
+    "mate": null,
+    "depth": 23,
+    "pv": "14...d4 15. Bg5 h6 16. Bh4 Bf5 17. Bb5 Qc8 18. Nd5 Kh7 19. Bd3"
+   },
+   {
+    "cp": 156,
+    "mate": null,
+    "depth": 23,
+    "pv": "14...Be6 15. Bxb6 Qxb6 16. Qe3 Kf7 17. Qxb6 axb6 18. a3 Bxc3 19. bxc3"
+   },
+   {
+    "cp": 204,
+    "mate": null,
+    "depth": 22,
+    "pv": "14...e6 15. h4 Bd7 16. Bg5 Qc7 17. Bf4 Qc8 18. h5 e5 19. Nxd5"
+   },
+   {
+    "cp": 227,
+    "mate": null,
+    "depth": 22,
+    "pv": "14...Bxc3 15. bxc3 Be6 16. Bxb6 Qxb6 17. Qe3 Qxe3+ 18. fxe3 Rc8 19. Kb2"
+   }
+  ]
+ },
+ {
+  "label": "после 15. (следующий в партии: Be6)",
+  "fen": "r1bq2k1/pp2p1bp/1nn3p1/8/3pN3/4BQ2/PPP2PPP/2KR1B1R b - - 1 15",
+  "lines": [
+   {
+    "cp": -70,
+    "mate": null,
+    "depth": 23,
+    "pv": "15...Be6"
+   },
+   {
+    "cp": 0,
+    "mate": null,
+    "depth": 22,
+    "pv": "15...Qd5 16. Bd2 Qxa2 17. Qa3 Qd5 18. f3 Be6 19. Ng5 Bd7 20. Bd3"
+   },
+   {
+    "cp": 0,
+    "mate": null,
+    "depth": 22,
+    "pv": "15...Bf5 16. Bf4 Qd5 17. Ng3 Qxa2 18. Nxf5 Qa1+ 19. Kd2 Qa5+ 20. Kc1"
+   },
+   {
+    "cp": 78,
+    "mate": null,
+    "depth": 22,
+    "pv": "15...Qe8 16. Bd2 Be6 17. Ng5 Bd5 18. Qh3 h6 19. Ne6 Qd7 20. Re1"
+   }
+  ]
+ },
+ {
+  "label": "после 16. (следующий в партии: Bd5)",
+  "fen": "r2q2k1/pp2p1bp/1nn1b1p1/8/3pNB2/5Q2/PPP2PPP/2KR1B1R b - - 3 16",
+  "lines": [
+   {
+    "cp": -93,
+    "mate": null,
+    "depth": 19,
+    "pv": "16...Nb4 17. a3 Na2+ 18. Kd2 Nc4+ 19. Bxc4 Bxc4 20. Ke1 Bd5 21. Qd3"
+   },
+   {
+    "cp": -66,
+    "mate": null,
+    "depth": 19,
+    "pv": "16...Bxa2 17. Qh3"
+   },
+   {
+    "cp": -54,
+    "mate": null,
+    "depth": 18,
+    "pv": "16...h6 17. Qa3 a5 18. Re1 Nd5 19. Bd2 Bf7 20. Qh3 Qc7 21. Kb1"
+   },
+   {
+    "cp": -41,
+    "mate": null,
+    "depth": 18,
+    "pv": "16...Rc8 17. Qa3 Bd5 18. Bd3 a5 19. Rhe1 Nb4 20. Bd2 Nxd3+ 21. Qxd3"
+   }
+  ]
+ },
+ {
+  "label": "после 16... (следующий в партии: a3)",
+  "fen": "r2q2k1/pp2p1bp/1nn3p1/3b4/3pNB2/5Q2/PPP2PPP/2KR1B1R w - - 4 17",
+  "lines": [
+   {
+    "cp": 0,
+    "mate": null,
+    "depth": 20,
+    "pv": "17. a3 Qd7 18. Nc5 Qc8 19. Ne4"
+   },
+   {
+    "cp": -42,
+    "mate": null,
+    "depth": 20,
+    "pv": "17. Bd3"
+   },
+   {
+    "cp": -72,
+    "mate": null,
+    "depth": 19,
+    "pv": "17. h4 Nb4 18. Bd2 Nxa2+ 19. Kb1 Rc8 20. Qa3 Qc7 21. Bd3 Nc4"
+   },
+   {
+    "cp": -86,
+    "mate": null,
+    "depth": 19,
+    "pv": "17. Kb1 Qd7 18. Nc5 Qe8 19. Qh3 Qf7 20. Bd2 Bxa2+ 21. Ka1 Bd5"
+   }
+  ]
+ },
+ {
+  "label": "после 20. (следующий в партии: Qc6)",
+  "fen": "r1q3k1/pp2p1bp/1n4p1/n2b4/3pNB2/P2B1Q2/1PP2PPP/2KR3R b - - 6 20",
+  "lines": [
+   {
+    "cp": 0,
+    "mate": null,
+    "depth": 20,
+    "pv": "20...Qc6 21. Rhe1 Na4 22. Qh3 e5 23. Ng5 h5 24. Bxe5 Nb3+ 25. Kb1"
+   },
+   {
+    "cp": 21,
+    "mate": null,
+    "depth": 20,
+    "pv": "20...Nb3+ 21. Kb1 Nc5 22. Rhe1 Qc6 23. Qe2 Nxd3 24. Rxd3 Rc8 25. h4"
+   },
+   {
+    "cp": 75,
+    "mate": null,
+    "depth": 20,
+    "pv": "20...Nac4 21. Rhe1 Qc6 22. Qh3 h5 23. Qg3 e5 24. Bg5 Rc8 25. Be7"
+   },
+   {
+    "cp": 86,
+    "mate": null,
+    "depth": 20,
+    "pv": "20...e5"
+   }
+  ]
+ },
+ {
+  "label": "после 20... (следующий в партии: Qe2)",
+  "fen": "r5k1/pp2p1bp/1nq3p1/n2b4/3pNB2/P2B1Q2/1PP2PPP/2KR3R w - - 7 21",
+  "lines": [
+   {
+    "cp": 0,
+    "mate": null,
+    "depth": 21,
+    "pv": "21. Rhe1 Na4 22. Qh3 e5 23. Ng5 h5 24. Bxe5 Nb3+ 25. Kb1 Qc3"
+   },
+   {
+    "cp": -56,
+    "mate": null,
+    "depth": 21,
+    "pv": "21. Rde1"
+   },
+   {
+    "cp": -66,
+    "mate": null,
+    "depth": 20,
+    "pv": "21. Bg5 Re8 22. Qe2 Rc8 23. Kb1 Nac4 24. Bc1 Nxa3+ 25. bxa3 Na4"
+   },
+   {
+    "cp": -101,
+    "mate": null,
+    "depth": 20,
+    "pv": "21. Bd2 Nac4 22. Rhe1 Rc8 23. Qh3 Nxb2 24. Kxb2 Nc4+ 25. Bxc4 Qxc4"
+   }
+  ]
+ },
+ {
+  "label": "после 21. (следующий в партии: Nac4)",
+  "fen": "r5k1/pp2p1bp/1nq3p1/n2b4/3pNB2/P2B4/1PP1QPPP/2KR3R b - - 8 21",
+  "lines": [
+   {
+    "cp": -116,
+    "mate": null,
+    "depth": 21,
+    "pv": "21...Nbc4 22. Rhe1 Qb6 23. b4 Nxa3 24. Qf3 Qxb4 25. Nf6+ Bxf6 26. Qxd5+"
+   },
+   {
+    "cp": -99,
+    "mate": null,
+    "depth": 20,
+    "pv": "21...Rc8 22. Kb1 Nac4 23. Bc1 Nxa3+ 24. bxa3 Na4 25. Ka1 Bxe4 26. Qxe4"
+   },
+   {
+    "cp": -72,
+    "mate": null,
+    "depth": 20,
+    "pv": "21...Rf8 22. Bg5 Rc8 23. h4 Nac4 24. Rh3 h6 25. Bxe7 Re8 26. Bb4"
+   },
+   {
+    "cp": -71,
+    "mate": null,
+    "depth": 20,
+    "pv": "21...Nac4 22. b3 Nxa3 23. Kd2 Rf8 24. Bg5 Rf5 25. Ke1 Re5 26. f3"
+   }
+  ]
+ },
+ {
+  "label": "после 22. (следующий в партии: Rc8)",
+  "fen": "r5k1/pp2p1bp/1nq3p1/3b4/2npNB2/P2B4/1PP1QPPP/2K1R2R b - - 10 22",
+  "lines": [
+   {
+    "cp": -84,
+    "mate": null,
+    "depth": 22,
+    "pv": "22...Rc8 23. h4 e5 24. Bg5 h6 25. Bd2 Na4 26. b3 Nxa3 27. Bb4"
+   },
+   {
+    "cp": -73,
+    "mate": null,
+    "depth": 22,
+    "pv": "22...e5 23. Bg5 Rc8 24. h4 h6 25. Bd2 a5 26. Rh3 Na4 27. Bxc4"
+   },
+   {
+    "cp": -40,
+    "mate": null,
+    "depth": 22,
+    "pv": "22...Rf8 23. Bg5 Rc8 24. Bxe7 Nxb2 25. Kxb2 Re8 26. Bb4 Rxe4 27. Qd1"
+   },
+   {
+    "cp": -12,
+    "mate": null,
+    "depth": 21,
+    "pv": "22...Qa4 23. Bg5 Nxb2 24. Kxb2 Nc4+ 25. Bxc4 Bxc4 26. Qd2 d3+ 27. Nc3"
+   }
+  ]
+ },
+ {
+  "label": "после 22... (следующий в партии: Qg4)",
+  "fen": "2r3k1/pp2p1bp/1nq3p1/3b4/2npNB2/P2B4/1PP1QPPP/2K1R2R w - - 11 23",
+  "lines": [
+   {
+    "cp": -63,
+    "mate": null,
+    "depth": 22,
+    "pv": "23. h4 e5 24. Bg5 h6 25. Bd2 Na4 26. b3 Nxa3 27. Bb4 Nxc2"
+   },
+   {
+    "cp": -125,
+    "mate": null,
+    "depth": 22,
+    "pv": "23. Qf3 Rf8 24. Qg3 Na4 25. Bxc4 Qxc4 26. b3 Qc6 27. bxa4 Bxe4"
+   },
+   {
+    "cp": -214,
+    "mate": null,
+    "depth": 22,
+    "pv": "23. Bg5 Rc7"
+   },
+   {
+    "cp": -244,
+    "mate": null,
+    "depth": 21,
+    "pv": "23. b3 Nxa3 24. Kd2 Qxc2+ 25. Bxc2 Rxc2+ 26. Kd1 Bxb3 27. Qf3 Rb2+"
+   }
+  ]
+ },
+ {
+  "label": "после 23. (следующий в партии: Na4)",
+  "fen": "2r3k1/pp2p1bp/1nq3p1/3b4/2npNBQ1/P2B4/1PP2PPP/2K1R2R b - - 12 23",
+  "lines": [
+   {
+    "cp": -457,
+    "mate": null,
+    "depth": 23,
+    "pv": "23...Na4 24. b4 Ncb2 25. Qh3 Nxd3+ 26. Qxd3 Bc4 27. Qf3 d3 28. Bg5"
+   },
+   {
+    "cp": -128,
+    "mate": null,
+    "depth": 23,
+    "pv": "23...Rf8"
+   },
+   {
+    "cp": -127,
+    "mate": null,
+    "depth": 23,
+    "pv": "23...Qa4 24. b3 Qxa3+ 25. Kd1 Nb2+ 26. Ke2 Nxd3 27. cxd3 Qxb3 28. Rc1"
+   },
+   {
+    "cp": -114,
+    "mate": null,
+    "depth": 22,
+    "pv": "23...e5 24. Bg5 Na4 25. Nf6+ Bxf6 26. Bxf6 e4 27. Bxe4 Bxe4 28. Qxe4"
+   }
+  ]
+ },
+ {
+  "label": "после 24. (следующий в партии: Naxb2)",
+  "fen": "2r3k1/pp2p1bp/2q3p1/3b4/n1npNBQ1/P2B4/1PP1RPPP/2K4R b - - 14 24",
+  "lines": [
+   {
+    "cp": -528,
+    "mate": null,
+    "depth": 21,
+    "pv": "24...Naxb2 25. Qh3 Nxd3+ 26. Qxd3 Qb6 27. Qb3 Qxb3 28. cxb3 Nd6+ 29. Rc2"
+   },
+   {
+    "cp": -442,
+    "mate": null,
+    "depth": 21,
+    "pv": "24...a6 25. f3 Naxb2 26. Rd1 e5 27. Bg5 Be6 28. Qh4 Qb5 29. Bxc4"
+   },
+   {
+    "cp": -413,
+    "mate": null,
+    "depth": 21,
+    "pv": "24...Rf8 25. Ng5 Ncxb2 26. Be4 Bxe4 27. Qe6+ Qxe6 28. Nxe6 Bxg2 29. Nxf8"
+   },
+   {
+    "cp": -237,
+    "mate": null,
+    "depth": 20,
+    "pv": "24...Be5 25. b3 Bxf4+ 26. Qxf4 Ncb2 27. Qd2 Bxb3 28. Kb1 Be6 29. Qb4"
+   }
+  ]
+ },
+ {
+  "label": "после 25. (следующий в партии: Qxc4)",
+  "fen": "2r3k1/pp2p1bp/2q3p1/3b4/2BpNBQ1/P7/1nP1RPPP/2K4R b - - 0 25",
+  "lines": [
+   {
+    "cp": -638,
+    "mate": null,
+    "depth": 23,
+    "pv": "25...Qxc4 26. Nd6 exd6 27. Bxd6 d3 28. Qxc4 Nxc4 29. cxd3 Nxd6+ 30. Rc2"
+   },
+   {
+    "cp": -605,
+    "mate": null,
+    "depth": 23,
+    "pv": "25...Bxc4 26. Rhe1 Nd3+ 27. Kd2 Nxf4 28. Qxf4 Bxe2 29. Kxe2 Qc4+ 30. Kf3"
+   },
+   {
+    "cp": -545,
+    "mate": null,
+    "depth": 23,
+    "pv": "25...Nxc4 26. Qh3 Ne3 27. Bxe3 Bxe4 28. Bxd4 Bxd4 29. Qxc8+ Qxc8 30. Rxe4"
+   },
+   {
+    "cp": 313,
+    "mate": null,
+    "depth": 23,
+    "pv": "25...Rd8 26. Bxd5+ Rxd5 27. Kxb2 d3+ 28. Kc1 Rb5 29. Nf6+ Kf7 30. Qe6+"
+   }
+  ]
+ },
+ {
+  "label": "после 23...Na4",
+  "fen": "2r3k1/pp2p1bp/2q3p1/3b4/n1npNBQ1/P2B4/1PP2PPP/2K1R2R w - - 13 24",
+  "lines": [
+   {
+    "cp": -407,
+    "mate": null,
+    "depth": 22,
+    "pv": "24. b4 Ncb2 25. Qh3 Be6 26. Qf3 Bc4 27. Bxc4+ Qxc4 28. Nc3 Qxc3 29. Qxc3 Rxc3"
+   },
+   {
+    "cp": -529,
+    "mate": null,
+    "depth": 22,
+    "pv": "24. Re2 Naxb2 25. Rd1 e6 26. Qh3 Nxd3+ 27. Qxd3 Qb5 28. Qb3 Qxb3 29. cxb3 Nd6+"
+   },
+   {
+    "cp": -530,
+    "mate": null,
+    "depth": 21,
+    "pv": "24. Nd6 exd6 25. Re7 Ncxb2 26. Bxg6 hxg6 27. Qxg6 Qxc2+ 28. Qxc2 Nd3+ 29. Kd2 Rxc2+"
+   },
+   {
+    "cp": -540,
+    "mate": null,
+    "depth": 21,
+    "pv": "24. Qh3 Naxb2 25. Re2 Nxd3+ 26. Qxd3 Qb5 27. Qb3 Qxb3 28. cxb3 Nxa3+ 29. Kd2 Rc2+"
+   },
+   {
+    "cp": -552,
+    "mate": null,
+    "depth": 21,
+    "pv": "24. Nf6+ Bxf6 25. Bxg6 hxg6 26. Qxg6+ Bg7 27. Qxc6 Rxc6 28. Rxe7 Ncxb2 29. Rxg7+ Kxg7"
+   }
+  ]
+ },
+ {
+  "label": "после 25...Qxc4 (конец)",
+  "fen": "2r3k1/pp2p1bp/6p1/3b4/2qpNBQ1/P7/1nP1RPPP/2K4R w - - 0 26",
+  "lines": [
+   {
+    "cp": -680,
+    "mate": null,
+    "depth": 22,
+    "pv": "26. Bg3 Bh6+ 27. Ng5 Bxg5+ 28. Qxg5 d3 29. Qe5 d2+ 30. Rxd2 Nd3+ 31. Kd1 Nxe5"
+   },
+   {
+    "cp": -693,
+    "mate": null,
+    "depth": 22,
+    "pv": "26. Bd6 d3 27. Nf6+ Bxf6 28. Qxc4 Nxc4 29. cxd3 Nxd6+ 30. Rc2 Rd8 31. f3 Nb5"
+   },
+   {
+    "cp": -705,
+    "mate": null,
+    "depth": 22,
+    "pv": "26. Bb8 d3 27. Nf6+ Bxf6 28. Qxc4 Nxc4 29. cxd3 Nxa3+ 30. Kd2 Rxb8 31. h4 Nb5"
+   },
+   {
+    "cp": -721,
+    "mate": null,
+    "depth": 21,
+    "pv": "26. Rd2 Bxe4 27. Be5 Bf5 28. Qxd4 Bxe5 29. Qxc4+ Nxc4 30. Rd5 Bf4+ 31. Kb1 Nxa3+"
+   },
+   {
+    "cp": -755,
+    "mate": null,
+    "depth": 21,
+    "pv": "26. Nd6 exd6 27. Bg3 Bh6+ 28. f4 d3 29. Rhe1 dxe2 30. Rxe2 Na4 31. Qd7 Bf7"
+   }
+  ]
+ }
+]
