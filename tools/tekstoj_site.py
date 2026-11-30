@@ -311,7 +311,7 @@ def page():
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/style.css">
-<script defer src="https://geo.lipu.dev/consent.js" data-ga="G-5YPG95DL5B" data-accent="var(--accent)"></script>
+<script defer src="https://geo.lipu.dev/consent.js" data-ga="G-5YPG95DL5B" data-notice="off" data-accent="var(--accent)"></script>
 </head>
 <body>
 <div class="wrap">
