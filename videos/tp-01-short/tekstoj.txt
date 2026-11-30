@@ -1,0 +1,14 @@
+# Short tp-01 (канал @musi-pi-jan-lawa-moli) — тексты для tools/short_tp.py.  «ключ | текст».
+# «# ⚠» в конце строки — новое слово/фраза, проверить (в кадр не попадает). Тайминги — TEMPOJ в начале short_tp.py.
+supra | utala pi jan nanpa wan 2026
+open  | musi 5 la, seme li kama?          # ⚠
+m1    | pini sama.
+m2    | pini sama…
+m2b   | musi ni li musi ala.              # ⚠ игра слов: «эта игра не игра/не весёлая» (= скучная)
+m3    | PINI SAMA!!!
+m4    | pini sama.
+m4b   | tenpo nanpa 4…                    # ⚠ «в четвёртый раз…»
+m5    | PINI SAMA ALA!                    # ⚠ «НЕ ничья!»
+m5b   | jan Sintalo li anpa e jan Kukesi! # ⚠ «Синдаров победил Гукеша»
+m5c   | A A A A A!
+fino  | o lukin e lipu: tp.chess.lipu.dev # ⚠
