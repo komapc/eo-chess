@@ -77,6 +77,38 @@ def card_even(out, F):
     img.save(out / "07-du-du.png")
 
 
+WIKI = [("08-vikipedio-hra.png", "Hinda_re%C4%9Da_atako", "Hinda reĝa atako", 1100, (80, 680, 300, 1075)),
+        ("09-vikipedio-reti.png", "Malfermo_Reti", "Malfermo Reti", 1000, None)]
+
+
+def card_wiki(out, F):
+    """Выдержка из Википедии на эсперанто (скриншот мобильной версии, Chrome без окна; кэш — bildoj/vikipedio/).
+    В «Hinda reĝa atako» обведены ходы 1.Ĉf3 … 7.e4 — ровно ходы Синдарова."""
+    from PIL import Image, ImageDraw
+    import subprocess
+    vd = out / "vikipedio"
+    vd.mkdir(exist_ok=True)
+    for name, page, title, h, box in WIKI:
+        shot = vd / name
+        if not shot.exists():
+            subprocess.run(["google-chrome", "--headless=new", "--disable-gpu", "--hide-scrollbars",
+                            f"--user-data-dir={vd / 'profilo'}", "--window-size=900,1300", "--force-device-scale-factor=2",
+                            f"--screenshot={shot}", f"https://eo.m.wikipedia.org/wiki/{page}"],
+                           check=True, capture_output=True, timeout=90)
+        ph = Image.open(shot).convert("RGB").crop((0, 0, 1800, h))
+        if box:
+            ImageDraw.Draw(ph).rounded_rectangle(box, radius=16, outline="#e8a33a", width=8)
+        s = 860 / ph.height
+        ph = ph.resize((round(ph.width * s), 860), Image.LANCZOS)
+        img, d = canvas()
+        header(d, HDR)
+        x = (1920 - ph.width) // 2
+        d.rounded_rectangle([x - 8, 112, x + ph.width + 8, 112 + 860 + 16], radius=14, fill="#e8a33a" if box else MUTED)
+        img.paste(ph, (x, 120))
+        d.text((96, 1010), f"Vikipedio: {title} · eo.wikipedia.org · CC BY-SA 4.0", font=font(28), fill=MUTED)
+        img.save(out / name)
+
+
 def card_database(out, F):
     """Позиция после 11.Nc4 и база мастеров Lichess: 4 партии, 11…b5 — ни разу."""
     img, d = canvas()
@@ -151,7 +183,7 @@ def card_prize(out, F):
 def main(out_dir):
     out = Path(out_dir)
     F = Fotoj(out)
-    for f in (card_players, card_previous, card_even, card_database, card_clock, card_score, card_prize):
+    for f in (card_players, card_previous, card_even, card_wiki, card_database, card_clock, card_score, card_prize):
         f(out, F)
     print("preta:", ", ".join(sorted(p.name for p in out.glob("0*.png"))))
 

@@ -550,6 +550,15 @@ class Video:
                       **{chess.parse_square(s): "#d9453aaa" for s in e.get("fa", [])}})
             bp = Image.open(io.BytesIO(cairosvg.svg2png(bytestring=svg.encode(), output_width=BOARD, output_height=BOARD)))
         img.paste(bp, (BX, BY), bp.convert("RGBA"))
+        gl = self.nodes[i].get("g") if i and not e.get("anim") else None
+        if gl:                                # значок оценки хода (! ? !! ?? !? ?!) в углу поля, куда пошла фигура
+            sq, k = g.move.to_square, BOARD / 400   # chess.svg: поле 45, поле координат 20 (при размере 400)
+            cx = BX + (20 + 45 * chess.square_file(sq) + 45) * k - 6
+            cy = BY + (20 + 45 * (7 - chess.square_rank(sq))) * k + 6
+            col = {"!": "#22ac38", "!!": "#168226", "?": "#e69f00", "??": "#df5353", "!?": "#ea45d8", "?!": "#56b4e9"}.get(gl, ACCENT2)
+            d.ellipse([cx - 30, cy - 30, cx + 30, cy + 30], fill=col, outline="#ffffff", width=3)
+            gf = font(40 if len(gl) == 1 else 32, True)
+            d.text((cx - d.textlength(gl, font=gf) / 2, cy - 26), gl, font=gf, fill="#ffffff")
         ev = self.evals[i] if i < len(self.evals) else None
         sh = white_share(ev)
         x0, x1, y0, y1 = 110, 146, BY + 20, BY + BOARD - 20
@@ -568,7 +577,7 @@ class Video:
             d.text((rx, 220), clock(bc), font=font(60), fill=MUTED)
             d.text((rx, 930), clock(wc), font=font(60), fill=MUTED)
         if i:
-            label = f"{node['n']}{'.' if node['w'] else '…'} {node['s']}"
+            label = f"{node['n']}{'.' if node['w'] else '…'} {node['s']}{node.get('g', '')}"
             if not main:
                 bf = font(40, True)
                 d.rounded_rectangle([rx, 360, rx + 56 + d.textlength("VARIANTO", font=bf), 420], radius=12, fill=ACCENT2)
@@ -681,10 +690,11 @@ class Video:
                 b, lm = g.board(), g.move
                 sq, sa, sg, sl = set(), set(), set(), set()
                 for m in marks:
-                    if not (cur["t"] - 1e-6 <= m["t"] <= t + 1e-6 < m["t"] + m.get("dum", MARK)):
+                    if "reago" in m:                   # реакция держится все dum секунд, даже если позиция сменилась
+                        if m["t"] - 1e-6 <= t + 1e-6 < m["t"] + m["dum"]:
+                            e["r"] = m["reago"]
                         continue
-                    if "reago" in m:
-                        e["r"] = m["reago"]
+                    if not (cur["t"] - 1e-6 <= m["t"] <= t + 1e-6 < m["t"] + m.get("dum", MARK)):
                         continue
                     if "ligo" in m:                    # луч, фигура за связанной — оранжевая, связанная — мигает красным
                         pa, pp, pr = m["ligo"]
