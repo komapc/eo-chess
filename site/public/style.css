@@ -225,3 +225,8 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
 .atendo p:last-child { margin: 0; }
 .atendo-t { font-weight: 700; font-size: 20px; }
 @media (max-width: 560px) { .embed.atendo { aspect-ratio: auto; min-height: 240px; } }
+.rekordoj td:first-child { font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+.rekordoj td:nth-child(2) { white-space: nowrap; }
+.rekordoj tr.nun td { background: #23302a; }
+.rekordoj + .rekordoj { margin-top: 28px; }
+.rekordoj th:first-child { text-align: right; width: 4em; }
