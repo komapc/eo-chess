@@ -130,6 +130,9 @@ def main(pecoj, asr, segs_p, out, fiksoj=None):
             for jj in ((j + d, j - d) if side > 0 else (j - d, j + d)):
                 if jj in b["map"]:
                     return b["t"][b["map"][jj]]
+        if b["map"]:                            # длинное нераспознанное место — ближайшая сопоставленная буква
+            jj = min(b["map"], key=lambda q: abs(q - j))
+            return b["t"][b["map"][jj]]
         return None
 
     def word_bounds(b, j_first, j_last):        # [начало первого слова, конец последнего] по буквам блока

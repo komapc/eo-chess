@@ -34,5 +34,23 @@
   "cp": 0,
   "mate": null,
   "pv": "c8d7 e4c5 d5f3 c5d7 f3d1 d7b6 a8f8 f4d2 d1g4 f2f3"
+ },
+ "r5k1/pp2R1b1/6p1/n1nb2Np/3p1B2/P2B3Q/1qP2PPP/3RK3 b - -": {
+  "http": 404
+ },
+ "5rk1/pp4bp/2q1p1p1/3n2B1/3pQ3/nP1B4/2P2PPP/3RKR2 b - -": {
+  "http": 404
+ },
+ "2r3k1/pp2p1bp/6p1/3b4/3p1BQ1/P7/1nqNRPPP/2K4R w - -": {
+  "http": 404
+ },
+ "2r3k1/pp2p1bp/6p1/8/2q1bBQ1/P2p4/2P1RPPP/2K4R w - -": {
+  "depth": 55,
+  "cp": null,
+  "mate": -10,
+  "pv": "g4c8 c4c8 f2f3 e4f5 c1d1 d3e2 d1e2 c8c2 f4d2 c2d3"
+ },
+ "2r3k1/pp2p2p/3n1bp1/3b4/8/P2P4/4RPPP/2K4R w - -": {
+  "http": 404
  }
 }

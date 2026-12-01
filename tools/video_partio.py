@@ -9,12 +9,14 @@
   [EKRANO: tabulo #122 → #127 …]  все #N по порядку — точки пути; узел вне партии → плашка VARIANTO
   … sagoj: e5d6 e5f6              стрелки (в конце пути);  kampoj: d6 f6 — подсветка полей
   … sagoj: b1b7 ĉe „atakos“       стрелки и поля — на этом слове, на MARK секунд (угроза в момент, когда о ней говорят)
+  … radio: g7 b2 ĉe „diagonalo“ стрела бежит по линии от поля к полю (RADIO с на поле), поля по пути подсвечены
   … ligo: g2 c6 b7 ĉe „ligita“   связка: красный луч от связывающей фигуры к фигуре за связанной, связанное поле
                                   мигает (MARK секунд); своё «ĉe» сразу после полей, остальное «ĉe» подсказки — для sagoj/kampoj
   … sagoj: a6a6                   стрелка с полем = кружок; «peono a ses», «la peono sur a ses» — кружок сам, если пешка там стоит
   … ekde „ĉevalon do du“         эта доска — с этого слова (а не с начала абзаца): например, вернуться к доске после картинки
   … surskribo: „текст“ (автор)    подпись справа
   [EKRANO: bildoj/02-….png]       карточка;   [EKRANO: retejo …] — финальный кадр с адресом сайта
+  [EKRANO: jaro 1901 „Duz-Ĥotimirskij“ ĉe „mil naŭcent unu“ dum 2.5]   год крупно справа (доска видна)
   [EKRANO: reago svidler „Vi povas simple atendi senfine.“ ĉe „Peter Svidler“ dum 0.5]
                                   фото, имя и реплика поверх правой панели на dum с (по умолчанию 0,5) с этого слова;
                                   люди (файл, кадрирование, автор фото) — data/fotoj/homoj.json
@@ -27,6 +29,7 @@ import hashlib
 import inspect
 import io
 import json
+import math
 import re
 import subprocess
 import sys
@@ -38,7 +41,7 @@ import cairosvg
 import chess
 import chess.pgn
 import chess.svg
-from PIL import Image
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from cards_00 import ACCENT, ACCENT2, BG, MUTED, PANEL, TEXT, W, canvas, font, header, wrap  # noqa: E402
@@ -54,9 +57,12 @@ BOARD, BX, BY = 880, 180, 150
 FPS = 25                                     # кадров в секунду (анимация ходов)
 ANIM = 0.3                                   # сколько секунд фигура едет к своему полю
 MARK = 2.5                                   # сколько секунд подсвечено названное поле
+JARO = 2.5                                   # год (jaro): сколько секунд по умолчанию
 REAGO = 0.5                                  # реакция (reago): сколько секунд по умолчанию
 HOMOJ = Path(__file__).resolve().parents[1] / "data/fotoj"
 BLINK = 0.3                                  # связка (ligo): полупериод мигания; после 6 полупериодов — горит
+VOJO = 4.0                                   # путь короля (vojo): сколько секунд линия на доске
+RADIO = 0.15                                 # стрела по линии (radio): секунд на поле; потом горит MARK секунд
 SQW = {v: k for k, v in FILES.items()}, {v: k for k, v in RANKS.items()}
 ATAK = {"atakas", "atakos", "atakis", "atakante", "minacas", "minacos", "minacis"}
 TARGET = {"turon": "r", "turojn": "r", "reĝon": "k", "damon": "q", "kurieron": "b", "kurierojn": "b",
@@ -79,6 +85,15 @@ def move_arrow(b, last, sym, to, color=None):
             return sorted(c) if len(c) == 1 else []
     return []
 COLORS = {"square light": "#EEEED2", "square dark": "#769656", "margin": "#101613", "coord": "#A0B0A7"}
+
+
+def radio_path(a, b):
+    """Поля по прямой или диагонали от a (не включая) до b: radio_path("g7", "b2") → f6 e5 d4 c3 b2."""
+    fa, ra, fb, rb = ord(a[0]), int(a[1]), ord(b[0]), int(b[1])
+    df, dr = (fb > fa) - (fb < fa), (rb > ra) - (rb < ra)
+    n = max(abs(fb - fa), abs(rb - ra))
+    assert (fb - fa, rb - ra) == (df * n, dr * n), f"radio {a}–{b}: ne rekta linio"
+    return [f"{chr(fa + df * k)}{ra + dr * k}" for k in range(1, n + 1)]
 
 
 def norm(s):
@@ -108,6 +123,162 @@ def white_share(e):
     return 1 / (1 + 10 ** (-e["cp"] / 400))
 
 
+EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
+
+
+def emoji(ch, size):
+    """Цветной эмодзи (Noto Color Emoji рисуется только в размере 109) шириной size."""
+    im = Image.new("RGBA", (180, 180))
+    ImageDraw.Draw(im).text((10, 10), ch, font=ImageFont.truetype(EMOJI, 109), embedded_color=True)
+    im = im.crop(im.getbbox())
+    return im.resize((size, round(size * im.height / im.width)), Image.LANCZOS)
+
+
+def piece_img(sym, size):
+    svg = chess.svg.piece(chess.Piece.from_symbol(sym), size=size)
+    return Image.open(io.BytesIO(cairosvg.svg2png(bytestring=svg.encode(), output_width=size, output_height=size))).convert("RGBA")
+
+
+def shape_sprite(mask, fill, edge, ew):
+    """Силуэт из маски: заливка fill и обводка edge толщиной ew (через расширение маски)."""
+    out = Image.new("RGBA", mask.size)
+    out.paste(Image.new("RGBA", mask.size, edge), (0, 0), mask.filter(ImageFilter.MaxFilter(2 * ew + 1)))
+    out.paste(Image.new("RGBA", mask.size, fill), (0, 0), mask)
+    return out
+
+
+def fork_sprite(h):
+    """Столовая вилка (для «forko!») высотой h, наклонена."""
+    S = 4
+    m = Image.new("L", (400 * S, 1040 * S))
+    dm = ImageDraw.Draw(m)
+    for i in range(4):                                       # зубцы
+        x = 80 + i * 66
+        dm.rounded_rectangle([x * S, 40 * S, (x + 40) * S, 440 * S], radius=20 * S, fill=255)
+    dm.rounded_rectangle([80 * S, 380 * S, 320 * S, 480 * S], radius=50 * S, fill=255)
+    dm.polygon([(100 * S, 450 * S), (300 * S, 450 * S), (225 * S, 620 * S), (175 * S, 620 * S)], fill=255)
+    dm.rounded_rectangle([160 * S, 600 * S, 240 * S, 1000 * S], radius=40 * S, fill=255)
+    im = shape_sprite(m.filter(ImageFilter.MaxFilter(3)), "#dfe4ea", "#6b747d", 5 * S)
+    ImageDraw.Draw(im).rounded_rectangle([182 * S, 660 * S, 194 * S, 960 * S], radius=6 * S, fill="#ffffff")   # блик
+    im = im.rotate(-22, resample=Image.BICUBIC, expand=True)
+    im = im.crop(im.getbbox())
+    return im.resize((round(im.width * h / im.height), h), Image.LANCZOS)
+
+
+def party_hat(w):
+    """Праздничный колпак шириной w, наклонён вправо."""
+    S, W0, H0 = 4, 200, 240
+    m = Image.new("L", (W0 * S, H0 * S))
+    ImageDraw.Draw(m).polygon([(100 * S, 30 * S), (22 * S, 212 * S), (178 * S, 212 * S)], fill=255)
+    body = Image.new("RGBA", m.size, "#e8457a")
+    db = ImageDraw.Draw(body)
+    for k in range(-12, 12):                                 # косые полосы
+        x = k * 46 * S
+        db.polygon([(x, H0 * S), (x + 20 * S, H0 * S), (x + 20 * S + 140 * S, 0), (x + 140 * S, 0)], fill="#ffd23f")
+    out = Image.new("RGBA", m.size)
+    out.paste(body, (0, 0), m)
+    do = ImageDraw.Draw(out)
+    do.rounded_rectangle([14 * S, 200 * S, 186 * S, 226 * S], radius=13 * S, fill="#3fa9f5")
+    do.ellipse([76 * S, 4 * S, 124 * S, 52 * S], fill="#ffffff")
+    out = out.rotate(-16, resample=Image.BICUBIC, expand=True)
+    out = out.crop(out.getbbox())
+    return out.resize((w, round(out.height * w / out.width)), Image.LANCZOS)
+
+
+def sq_center(s):
+    """Центр поля в пикселях доски (chess.svg: поле 45, поле координат 20 при размере 400)."""
+    k, q = BOARD / 400, chess.parse_square(s)
+    return (42.5 + 45 * chess.square_file(q)) * k, (42.5 + 45 * (7 - chess.square_rank(q))) * k
+
+
+def path_line(img, sqs):
+    """Путь фигуры по полям: толстая синяя линия, точки на полях, наконечник в конце."""
+    S, col = 3, "#3fa9f5"
+    lay = Image.new("RGBA", (BOARD * S, BOARD * S))
+    dr = ImageDraw.Draw(lay)
+    pts = [(x * S, y * S) for x, y in map(sq_center, sqs)]
+    (ax, ay), (zx, zy) = pts[-2], pts[-1]
+    dd = math.hypot(zx - ax, zy - ay)
+    ux, uy = (zx - ax) / dd, (zy - ay) / dd
+    hl, hw = 40 * S, 26 * S
+    bx, by = zx - ux * hl, zy - uy * hl
+    dr.line(pts[:-1] + [(bx, by)], fill=col, width=14 * S, joint="curve")
+    for x, y in pts[:-1]:
+        dr.ellipse([x - 16 * S, y - 16 * S, x + 16 * S, y + 16 * S], fill=col)
+    dr.polygon([(zx, zy), (bx - uy * hw, by + ux * hw), (bx + uy * hw, by - ux * hw)], fill=col)
+    lay = lay.resize((BOARD, BOARD), Image.LANCZOS)
+    a = lay.getchannel("A").point(lambda v: v * 0.85)
+    lay.putalpha(a)
+    img.paste(lay, (BX, BY), lay)
+
+
+def bow_arrow(img, a, z, fr):
+    """Стрела из лука от поля a к полю z: fr∈[0,1] — сколько пролетела; при fr = 1 воткнулась в z."""
+    k = BOARD / 400
+    (ax, ay), (zx, zy) = sq_center(a), sq_center(z)
+    dist = math.hypot(zx - ax, zy - ay)
+    ux, uy = (zx - ax) / dist, (zy - ay) / dist
+    sq = 45 * k
+    go = fr * (dist + 0.22 * sq)
+    tx, ty = ax + ux * go, ay + uy * go
+    L = min(2.6 * sq, go + 0.7 * sq)
+    S = 3
+    lay = Image.new("RGBA", (BOARD * S, BOARD * S))
+    dr = ImageDraw.Draw(lay)
+
+    def p(t, w):                                             # t — вдоль стрелы от острия (назад < 0), w — поперёк
+        return ((tx + ux * t - uy * w) * S, (ty + uy * t + ux * w) * S)
+    dr.polygon([p(-36, 7), p(-L, 7), p(-L, -7), p(-36, -7)], fill="#8a5a2b", outline="#3b2612")
+    dr.polygon([p(0, 0), p(-52, 22), p(-38, 0), p(-52, -22)], fill="#e3e8ee", outline="#3b4148")
+    for sg in (1, -1):
+        dr.polygon([p(-L + 66, sg * 5), p(-L + 24, sg * 28), p(-L - 8, sg * 28), p(-L + 14, sg * 5)],
+                   fill="#d9453a", outline="#7a1d16")
+    lay = lay.resize((BOARD, BOARD), Image.LANCZOS)
+    img.paste(lay, (BX, BY), lay)
+
+
+def sticker(img, d, box, j):
+    """Панель поверх кадра: год крупно (jaro) или картинка-наклейка (glumarko forko / ofero) с подписью."""
+    x0, y0, x1, y1 = box
+    cx, h, w = (x0 + x1) / 2, y1 - y0, x1 - x0
+    d.rounded_rectangle(box, radius=24, fill=PANEL, outline=ACCENT2, width=4)
+
+    def center(s, f, y, col):
+        d.text((cx - d.textlength(s, font=f) / 2, y), s, font=f, fill=col)
+
+    def lines(s, size, y, col):
+        for i, ln in enumerate(wrap(d, s, font(size, True), w - 80)[:4]):
+            center(ln, font(size, True), y + i * (size + 14), col)
+    if j["k"] == "jaro":
+        size = int(h * 0.34)
+        while d.textlength(j["a"], font=font(size, True)) > w - 80:
+            size -= 8
+        f = font(size, True)
+        bb = d.textbbox((0, 0), j["a"], font=f)
+        d.text((cx - (bb[2] + bb[0]) / 2, y0 + h * 0.40 - (bb[3] + bb[1]) / 2), j["a"], font=f, fill=ACCENT2)
+        if j["sub"]:
+            lines(j["sub"], max(40, int(h * 0.06)), y0 + h * 0.70, TEXT)
+    elif j["a"] == "forko":
+        fk = fork_sprite(int(h * 0.62))
+        img.paste(fk, (int(cx - fk.width / 2), int(y0 + h * 0.05)), fk)
+        lines(j["sub"], int(h * 0.12), y0 + h * 0.72, ACCENT2)
+    elif j["a"] == "ofero":                                  # turo (≈5) kontraŭ ĉevalo (≈3)
+        lines(j["sub"], int(h * 0.07), y0 + h * 0.05, ACCENT2)
+        ps = int(h * 0.22)
+        for sym, val, name, dx in (("r", "5", "turo", -0.25), ("N", "3", "ĉevalo", 0.25)):
+            px = cx + dx * w
+            d.rounded_rectangle([px - ps / 2 - 10, y0 + h * 0.18, px + ps / 2 + 10, y0 + h * 0.18 + ps + 20],
+                                radius=16, fill="#f0d9b5")
+            pc = piece_img(sym, ps)
+            img.paste(pc, (int(px - ps / 2), int(y0 + h * 0.18 + 10)), pc)
+            vf = font(int(h * 0.12), True)
+            d.text((px - d.textlength(val, font=vf) / 2, y0 + h * 0.45), val, font=vf, fill=TEXT)
+            nf = font(int(h * 0.05))
+            d.text((px - d.textlength(name, font=nf) / 2, y0 + h * 0.585), name, font=nf, fill=MUTED)
+        center("kontraŭ", font(int(h * 0.045)), y0 + h * 0.30, MUTED)
+        lines("„kvalito“ — la diferenco inter turo kaj ĉevalo aŭ kuriero", int(h * 0.045), y0 + h * 0.70, TEXT)
+
+
 class Video:
     def __init__(self, d, wav, name):
         self.d, self.name = d, name
@@ -127,7 +298,8 @@ class Video:
         (d / "video" / "kadroj").mkdir(parents=True, exist_ok=True)
         self.clk = self._clocks()
         self.skips = {}
-        draw = [canvas, header, font, wrap, clock, eval_txt, white_share, Video.frame, Video.anim_board]   # правка рисования → новые кадры
+        draw = [canvas, header, font, wrap, clock, eval_txt, white_share, Video.frame, Video.anim_board,
+                sticker, fork_sprite, party_hat, emoji, bow_arrow, piece_img, path_line, sq_center]   # правка рисования → новые кадры
         self.src = hashlib.sha1(("".join(inspect.getsource(x) for x in draw)
                                  + repr((BOARD, BX, BY, COLORS, ACCENT, ACCENT2, BG, MUTED, PANEL, TEXT, W))).encode()).hexdigest()[:8]
         self._ab = {}
@@ -353,10 +525,13 @@ class Video:
                             print(f"  ⚠ {pid}: «{m.group(1)}» ne troviĝis — la bildo ekde la komenco")
                         else:
                             t = max(ts, self.T[hit] - 0.2)
-                    ev.append({"t": t, "k": "bildo", "f": cue.split()[0]})
+                    md = re.search(r"dum\s*([\d.]+)", cue)                 # карточка держится не меньше dum с
+                    ev.append({"t": t, "k": "bildo", "f": cue.split()[0], **({"dum": float(md.group(1))} if md else {})})
                     continue
                 if cue.startswith("reago"):            # «reago svidler „реплика“ ĉe „Peter Svidler“ dum 0.5»
                     who = cue.split()[1]
+                    mf = re.search(r"festo:\s*„([^“”\"]+)[“”\"]?", cue)   # «festo: „36 jaroj hodiaŭ!“» — колпак и торт
+                    cue = cue.replace(mf.group(0), "") if mf else cue
                     qs = re.findall(r"„([^“”\"]+)", cue)
                     m = re.search(r"ĉe\s*„([^“”\"]+)", cue)
                     t = ts
@@ -367,10 +542,28 @@ class Video:
                             print(f"  ⚠ {pid}: «{m.group(1)}» ne troviĝis — la reago ekde la komenco")
                         else:
                             t = self.T[hit]
-                    md = re.search(r"dum\s*([\d.]+)", cue)
+                    md = re.search(r"dum\s*([\d.]+|fino)", cue)            # «dum fino» — до конца абзаца
+                    dum = (max(3.0, te - t) if md.group(1) == "fino" else float(md.group(1))) if md else REAGO
                     h = json.loads((HOMOJ / "homoj.json").read_text(encoding="utf-8"))[who]
-                    ev.append({"t": t, "k": "marko", "dum": float(md.group(1)) if md else REAGO,
-                               "reago": dict(h, cit=qs[0] if qs and not (m and qs[0] == m.group(1)) else "")})
+                    ev.append({"t": t, "k": "marko", "dum": dum,
+                               "reago": dict(h, cit=qs[0] if qs and not (m and qs[0] == m.group(1)) else "",
+                                             **({"festo": mf.group(1)} if mf else {}))})
+                    continue
+                if cue.startswith(("jaro", "glumarko")):   # «jaro 1901 „подпись“ ĉe „mil naŭcent unu“ dum 2.5» — год крупно;
+                    kind, yr = cue.split()[:2]             # «glumarko forko|ofero „подпись“ ĉe …» — картинка-наклейка
+                    qs = re.findall(r"„([^“”\"]+)", cue)
+                    m = re.search(r"ĉe\s*„([^“”\"]+)", cue)
+                    t = ts
+                    if m:
+                        q = norm(m.group(1)).split()
+                        hit = next((i for i in range(a, z + 1) if ws[i:i + len(q)] == q), None)
+                        if hit is None:
+                            print(f"  ⚠ {pid}: «{m.group(1)}» ne troviĝis — la jaro ekde la komenco")
+                        else:
+                            t = self.T[hit]
+                    md = re.search(r"dum\s*([\d.]+)", cue)
+                    ev.append({"t": t, "k": "marko", "dum": float(md.group(1)) if md else JARO,
+                               "jaro": {"k": kind, "a": yr, "sub": qs[0] if qs and not (m and qs[0] == m.group(1)) else ""}})
                     continue
                 if cue.startswith("retejo"):
                     ev.append({"t": ts, "k": "fino"})
@@ -423,16 +616,34 @@ class Video:
                     sk = {"skip": self.skips[i]} if kind == "jump" and i in self.skips else {}
                     ev.append({"t": t, "k": "tabulo", "n": i, "s": [], **sk})
                 ml = re.search(r"ligo:\s*([a-h][1-8])\s+([a-h][1-8])\s+([a-h][1-8])(?:\s+ĉe\s*„([^“”\"]+)[“”\"]?)?", cue)
-                m = re.search(r"ĉe\s*„([^“”\"]+)", cue[:ml.start()] + cue[ml.end():] if ml else cue)   # «kampoj: d2 d1 ĉe „du kampojn“» — поля подсвечиваются на этом слове
+                mr = re.search(r"radio:\s*([a-h][1-8])\s+([a-h][1-8])(?:\s+ĉe\s*„([^“”\"]+)[“”\"]?)?", cue)
+                mv = re.search(r"vojo:\s*((?:[a-h][1-8]\s+)+[a-h][1-8])(?:\s+ĉe\s*„([^“”\"]+)[“”\"]?)?", cue)
+                rest = cue
+                for mm in (ml, mr, mv):
+                    if mm:
+                        rest = rest.replace(mm.group(0), "")
+                m = re.search(r"ĉe\s*„([^“”\"]+)", rest)   # «kampoj: d2 d1 ĉe „du kampojn“» — поля подсвечиваются на этом слове
                 if m and (fills or arrows):
                     q = norm(m.group(1)).split()
                     hit = next((i for i in range(a, z + 1) if ws[i:i + len(q)] == q), None)
                     if hit is None:
                         print(f"  ⚠ {pid}: «{m.group(1)}» ne troviĝis — la kampoj ĉe la fino de la indiko")
                     else:
-                        ev.append({"t": self.T[hit], "k": "marko", "sq": fills, "sagoj": arrows})
+                        md = re.search(r"dum\s*([\d.]+)", rest)          # «kampoj: … ĉe „…“ dum 4» — дольше MARK
+                        ev.append({"t": self.T[hit], "k": "marko", "sq": fills, "sagoj": arrows,
+                                   **({"dum": float(md.group(1))} if md else {})})
                         fills, arrows = [], []
                 ev[-1] = dict(ev[-1], s=arrows, f=fills, c=caption)
+                if mv:                                 # «vojo: c1 d2 e1 ĉe „forkuras“» — путь (короля) линией
+                    tl = ts
+                    if mv.group(2):
+                        q = norm(mv.group(2)).split()
+                        hit = next((i for i in range(a, z + 1) if ws[i:i + len(q)] == q), None)
+                        if hit is None:
+                            print(f"  ⚠ {pid}: «{mv.group(2)}» ne troviĝis — la vojo ekde la komenco")
+                        else:
+                            tl = self.T[hit]
+                    ev.append({"t": tl, "k": "marko", "vojo": mv.group(1).split(), "dum": VOJO})
                 if ml:                                 # «ligo: g2 c6 b7 ĉe „ligita“» — связка на этом слове
                     tl = ts
                     if ml.group(4):
@@ -443,6 +654,17 @@ class Video:
                         else:
                             tl = self.T[hit]
                     ev.append({"t": tl, "k": "marko", "ligo": list(ml.groups()[:3])})
+                if mr:                                 # «radio: g7 b2 ĉe „diagonalo“» — стрела бежит по линии
+                    tl = ts
+                    if mr.group(3):
+                        q = norm(mr.group(3)).split()
+                        hit = next((i for i in range(a, z + 1) if ws[i:i + len(q)] == q), None)
+                        if hit is None:
+                            print(f"  ⚠ {pid}: «{mr.group(3)}» ne troviĝis — la radio ekde la komenco")
+                        else:
+                            tl = self.T[hit]
+                    vojo = radio_path(mr.group(1), mr.group(2))
+                    ev.append({"t": tl, "k": "marko", "radio": [mr.group(1)] + vojo, "dum": len(vojo) * RADIO + MARK})
                 ts = ts0
             for k in range(a, z + 1):                          # названные поля, вертикали, «atakas la turon»
                 if k in used or k in self.unspoken:
@@ -533,7 +755,7 @@ class Video:
         # Ключ кэша зависит только от того, что рисует этот вид кадра:
         #   bildo — содержимое файла карточки; fino — код fino(); доска — self.src (код рисования доски).
         if e["k"] == "bildo":
-            src = hashlib.sha1((self.d / e["f"]).read_bytes()).hexdigest() + repr(W)
+            src = hashlib.sha1((self.d / e["f"]).read_bytes()).hexdigest() + repr(W) + (self.src if e.get("j") else "")
         elif e["k"] == "fino":
             src = "".join(inspect.getsource(x) for x in (canvas, header, font, Video.fino)) + self.hdr
         else:
@@ -543,7 +765,10 @@ class Video:
         if p.exists():
             return p
         if e["k"] == "bildo":
-            Image.open(self.d / e["f"]).convert("RGB").resize((W, 1080)).save(p)
+            img = Image.open(self.d / e["f"]).convert("RGB").resize((W, 1080))
+            if e.get("j"):                    # год / наклейка посреди карточки
+                sticker(img, ImageDraw.Draw(img), (460, 200, 1460, 880), e["j"])
+            img.save(p)
             return p
         if e["k"] == "fino":
             self.fino(p)
@@ -565,6 +790,10 @@ class Video:
                       **{chess.parse_square(s): "#d9453aaa" for s in e.get("fa", [])}})
             bp = Image.open(io.BytesIO(cairosvg.svg2png(bytestring=svg.encode(), output_width=BOARD, output_height=BOARD)))
         img.paste(bp, (BX, BY), bp.convert("RGBA"))
+        if e.get("strelo"):
+            bow_arrow(img, *e["strelo"])
+        if e.get("vojo"):
+            path_line(img, e["vojo"])
         gl = self.nodes[i].get("g") if i and not e.get("anim") else None
         if gl:                                # значок оценки хода (! ? !! ?? !? ?!) в углу поля, куда пошла фигура
             sq, k = g.move.to_square, BOARD / 400   # chess.svg: поле 45, поле координат 20 (при размере 400)
@@ -619,6 +848,13 @@ class Video:
             ph = Image.open(HOMOJ / r["dosiero"]).convert("RGB").crop(tuple(r["skatolo"]))
             if r.get("cit"):                 # с репликой: фото слева вверху, имя справа от него
                 img.paste(ph.resize((320, 400), Image.LANCZOS), (rx, 160))
+                if r.get("festo"):           # день рождения: колпак на голове, торт и подпись под именем
+                    hat = party_hat(190)
+                    img.paste(hat, (rx + 185 - hat.width // 2, 200 - hat.height), hat)
+                    ck = emoji("🎂", 84)
+                    img.paste(ck, (rx + 350, 312), ck)
+                    for j, ln in enumerate(wrap(d, r["festo"], font(44, True), W - 80 - (rx + 350))):
+                        d.text((rx + 350, 410 + j * 54), ln, font=font(44, True), fill=ACCENT2)
                 d.text((rx, 568), r["foto"], font=font(20), fill=MUTED)
                 for j, ln in enumerate(wrap(d, r["nomo"], font(52, True), W - 80 - (rx + 350))):
                     d.text((rx + 350, 170 + j * 64), ln, font=font(52, True), fill=TEXT)
@@ -630,6 +866,8 @@ class Video:
                 lines = wrap(d, f"„{r['cit']}“", font(56, True), W - 90 - rx)
                 for j, ln in enumerate(lines[:5]):
                     d.text((rx, 640 + j * 70), ln, font=font(56, True), fill=ACCENT2)
+        if e.get("j"):                       # год / наклейка поверх правой панели (доска остаётся видна)
+            sticker(img, d, (rx - 30, 130, W - 50, 1010), e["j"])
         img.save(p, compress_level=1)
         return p
 
@@ -688,8 +926,14 @@ class Video:
         ev = self.plan()
         marks = [e for e in ev if e["k"] == "marko"]
         base = [e for e in ev if e["k"] != "marko"]
+        for c in [e for e in base if e["k"] == "bildo" and e.get("dum")]:   # карточка с dum: доски внутри окна — после него
+            for e in base:
+                if e["k"] == "tabulo" and c["t"] + 1e-6 < e["t"] < c["t"] + c["dum"]:
+                    e["t"] = c["t"] + c["dum"]
+        base.sort(key=lambda e: e["t"])
         pts = sorted({e["t"] for e in base} | {m["t"] for m in marks} | {m["t"] + m.get("dum", MARK) for m in marks}
-                     | {m["t"] + k * BLINK for m in marks if "ligo" in m for k in range(1, 7)})
+                     | {m["t"] + k * BLINK for m in marks if "ligo" in m for k in range(1, 7)}
+                     | {m["t"] + k * RADIO / 3 for m in marks if "radio" in m for k in range(1, 3 * len(m["radio"]) - 2)})
         out, bi, cur = [], 0, None
         for t in pts:
             while bi < len(base) and base[bi]["t"] <= t + 1e-6:
@@ -700,11 +944,22 @@ class Video:
             if cur["k"] == "fino_de_sono":
                 break
             e = dict(cur, t=t)
+            e.pop("dum", None)
+            if cur["k"] in ("tabulo", "bildo"):        # год / наклейка — и поверх доски, и поверх карточки
+                for m in marks:
+                    if "jaro" in m and m["t"] - 1e-6 <= t + 1e-6 < m["t"] + m["dum"]:
+                        e["j"] = m["jaro"]
             if cur["k"] == "tabulo":                  # подсветка живёт MARK секунд и гаснет при смене позиции
                 g = self.gnodes[cur["n"]]
                 b, lm = g.board(), g.move
                 sq, sa, sg, sl = set(), set(), set(), set()
                 for m in marks:
+                    if "jaro" in m:
+                        continue
+                    if "vojo" in m:                    # путь держится dum секунд, даже если король уже пошёл
+                        if m["t"] - 1e-6 <= t + 1e-6 < m["t"] + m["dum"]:
+                            e["vojo"] = m["vojo"]
+                        continue
                     if "reago" in m:                   # реакция держится все dum секунд, даже если позиция сменилась
                         if m["t"] - 1e-6 <= t + 1e-6 < m["t"] + m["dum"]:
                             e["r"] = m["reago"]
@@ -717,6 +972,12 @@ class Video:
                         sq.add(pr)
                         ph = int((t - m["t"]) / BLINK + 1e-6)
                         (sa if ph % 2 == 0 or ph >= 6 else sl).add(pp)
+                        continue
+                    if "radio" in m:                   # стрела из лука летит по линии (RADIO с на поле) и втыкается
+                        n = len(m["radio"]) - 1
+                        fr = min(1.0, (t - m["t"]) / (n * RADIO))
+                        sq.update(m["radio"][1:1 + int(fr * n + 1e-6)])
+                        e["strelo"] = [m["radio"][0], m["radio"][-1], round(fr, 3)]
                         continue
                     if "sq" in m:
                         sq.update(m["sq"])

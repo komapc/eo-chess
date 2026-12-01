@@ -1,0 +1,3139 @@
+[
+{
+"t": 0.0,
+"kadro": "edc53f858934.png",
+"k": "bildo",
+"f": "bildoj/01-ludantoj.png"
+},
+{
+"t": 7.98,
+"kadro": "0d026a98ceb8.png",
+"k": "bildo",
+"f": "bildoj/02-partioj-1-5.png"
+},
+{
+"t": 20.04,
+"kadro": "edc53f858934.png",
+"k": "bildo",
+"f": "bildoj/01-ludantoj.png"
+},
+{
+"t": 31.42,
+"kadro": "b0451f5a9027.png",
+"k": "tabulo",
+"n": 0,
+"s": []
+},
+{
+"t": 33.39,
+"kadro": "73e88ab29bdd.png",
+"k": "tabulo",
+"n": 1,
+"s": []
+},
+{
+"t": 38.0,
+"kadro": "fce1dd7ae004.png",
+"k": "bildo",
+"f": "bildoj/vikipedio/sicilia-defendo.png"
+},
+{
+"t": 45.0,
+"kadro": "a056cd475490.png",
+"k": "tabulo",
+"n": 2,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 49.07,
+"kadro": "bf5ee0258220.png",
+"k": "tabulo",
+"n": 2,
+"s": [
+"e7e5"
+],
+"f": [
+"e5"
+],
+"c": "",
+"fa": [],
+"fl": []
+},
+{
+"t": 51.57,
+"kadro": "a056cd475490.png",
+"k": "tabulo",
+"n": 2,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 67.54,
+"kadro": "ce7985e55902.png",
+"k": "tabulo",
+"n": 3,
+"s": []
+},
+{
+"t": 70.63,
+"kadro": "b9252ef773d4.png",
+"k": "tabulo",
+"n": 4,
+"s": [
+"g7g6"
+],
+"f": [],
+"fa": [],
+"fl": []
+},
+{
+"t": 73.13,
+"kadro": "b7f1ed3c3879.png",
+"k": "tabulo",
+"n": 4,
+"s": []
+},
+{
+"t": 78.19,
+"kadro": "06c72169b804.png",
+"k": "tabulo",
+"n": 4,
+"s": [],
+"j": {
+"k": "jaro",
+"a": "1901",
+"sub": "Fjodor Duz-Ĥotimirskij"
+}
+},
+{
+"t": 81.19,
+"kadro": "b7f1ed3c3879.png",
+"k": "tabulo",
+"n": 4,
+"s": []
+},
+{
+"t": 89.01,
+"kadro": "a8c7cf8588d1.png",
+"k": "bildo",
+"f": "bildoj/vikipedio/drako-konstelacio.png"
+},
+{
+"t": 102.55,
+"kadro": "38db68dedc14.png",
+"k": "bildo",
+"f": "bildoj/03-datumbazo.png"
+},
+{
+"t": 112.87,
+"kadro": "e838c2427c21.png",
+"k": "bildo",
+"f": "bildoj/03-datumbazo.png",
+"j": {
+"k": "jaro",
+"a": "1969",
+"sub": "Spaskij – Petrosjan"
+}
+},
+{
+"t": 115.87,
+"kadro": "38db68dedc14.png",
+"k": "bildo",
+"f": "bildoj/03-datumbazo.png"
+},
+{
+"t": 134.1,
+"kadro": "b7f1ed3c3879.png",
+"k": "tabulo",
+"n": 4,
+"s": []
+},
+{
+"t": 135.83,
+"kadro": "1d1738018674.png",
+"k": "tabulo",
+"n": 5,
+"s": []
+},
+{
+"t": 136.53,
+"kadro": "55b11750a059.png",
+"k": "tabulo",
+"n": 6,
+"s": []
+},
+{
+"t": 137.03,
+"kadro": "ec8023a981e8.png",
+"k": "tabulo",
+"n": 7,
+"s": []
+},
+{
+"t": 137.85,
+"kadro": "7ea1e768f54d.png",
+"k": "tabulo",
+"n": 7,
+"s": [
+"f3d4"
+],
+"f": [],
+"fa": [],
+"fl": []
+},
+{
+"t": 140.35,
+"kadro": "ec8023a981e8.png",
+"k": "tabulo",
+"n": 7,
+"s": []
+},
+{
+"t": 140.36,
+"kadro": "447235a7a1e1.png",
+"k": "tabulo",
+"n": 8,
+"s": []
+},
+{
+"t": 140.86,
+"kadro": "ee9e15352a14.png",
+"k": "tabulo",
+"n": 9,
+"s": []
+},
+{
+"t": 141.36,
+"kadro": "35df8aaed32a.png",
+"k": "tabulo",
+"n": 10,
+"s": []
+},
+{
+"t": 141.86,
+"kadro": "a530a4701086.png",
+"k": "tabulo",
+"n": 11,
+"s": []
+},
+{
+"t": 142.36,
+"kadro": "9f808a2a7fe9.png",
+"k": "tabulo",
+"n": 12,
+"s": []
+},
+{
+"t": 144.18,
+"kadro": "0ac1a47873ff.png",
+"k": "tabulo",
+"n": 13,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 148.08,
+"kadro": "2d4483c20aef.png",
+"k": "bildo",
+"f": "bildoj/03-datumbazo-b.png"
+},
+{
+"t": 166.71,
+"kadro": "63819b222beb.png",
+"k": "tabulo",
+"n": 14,
+"s": []
+},
+{
+"t": 167.21,
+"kadro": "54bbeb9a2fbf.png",
+"k": "tabulo",
+"n": 15,
+"s": []
+},
+{
+"t": 167.71,
+"kadro": "d0e7e5529e72.png",
+"k": "tabulo",
+"n": 16,
+"s": []
+},
+{
+"t": 168.21,
+"kadro": "5c8b0e9c3b39.png",
+"k": "tabulo",
+"n": 17,
+"s": []
+},
+{
+"t": 168.71,
+"kadro": "1890d143ecb1.png",
+"k": "tabulo",
+"n": 18,
+"s": []
+},
+{
+"t": 169.21,
+"kadro": "aa5db556237a.png",
+"k": "tabulo",
+"n": 19,
+"s": []
+},
+{
+"t": 171.6,
+"kadro": "afada2360583.png",
+"k": "tabulo",
+"n": 19,
+"s": [],
+"f": [
+"c1",
+"g8"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 174.1,
+"kadro": "aa5db556237a.png",
+"k": "tabulo",
+"n": 19,
+"s": []
+},
+{
+"t": 175.44,
+"kadro": "606f48e253b4.png",
+"k": "tabulo",
+"n": 20,
+"s": []
+},
+{
+"t": 187.27,
+"kadro": "711e8fa47b9e.png",
+"k": "tabulo",
+"n": 21,
+"s": [],
+"f": [],
+"c": "Gukeŝ: 24,5 min (Lichess)"
+},
+{
+"t": 188.62,
+"kadro": "1da609b6fc81.png",
+"k": "tabulo",
+"n": 21,
+"s": []
+},
+{
+"t": 189.25,
+"kadro": "ce04ac4917f1.png",
+"k": "tabulo",
+"n": 22,
+"s": []
+},
+{
+"t": 192.89,
+"kadro": "e3444f5c0812.png",
+"k": "tabulo",
+"n": 23,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 199.57,
+"kadro": "4fba6b9f72c4.png",
+"k": "tabulo",
+"n": 23,
+"s": [
+"g3h4"
+],
+"f": [
+"h4"
+],
+"c": "",
+"fa": [],
+"fl": []
+},
+{
+"t": 202.07,
+"kadro": "e3444f5c0812.png",
+"k": "tabulo",
+"n": 23,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 208.24,
+"kadro": "dfd46c60202d.png",
+"k": "tabulo",
+"n": 23,
+"s": []
+},
+{
+"t": 214.13,
+"kadro": "b51bc36a818c.png",
+"k": "tabulo",
+"n": 24,
+"s": []
+},
+{
+"t": 218.65,
+"kadro": "96f7b9ade343.png",
+"k": "tabulo",
+"n": 25,
+"s": [],
+"f": [],
+"c": "Sindarov: 18 min (Lichess)"
+},
+{
+"t": 219.92,
+"kadro": "9ff990c0074b.png",
+"k": "tabulo",
+"n": 25,
+"s": []
+},
+{
+"t": 224.28,
+"kadro": "4d136826ab85.png",
+"k": "tabulo",
+"n": 25,
+"s": [],
+"r": {
+"dosiero": "polgar-commons.jpg",
+"skatolo": [
+440,
+740,
+760,
+1140
+],
+"nomo": "Judit Polgar",
+"foto": "Foto: Tibor Erdősi · CC BY-SA 4.0",
+"cit": "…falos de sia seĝo…"
+}
+},
+{
+"t": 231.4,
+"kadro": "edfe81070969.png",
+"k": "tabulo",
+"n": 25,
+"s": [
+"f6f3"
+],
+"r": {
+"dosiero": "polgar-commons.jpg",
+"skatolo": [
+440,
+740,
+760,
+1140
+],
+"nomo": "Judit Polgar",
+"foto": "Foto: Tibor Erdősi · CC BY-SA 4.0",
+"cit": "…falos de sia seĝo…"
+},
+"f": [],
+"fa": [],
+"fl": []
+},
+{
+"t": 232.13,
+"kadro": "59553d3cb0ab.png",
+"k": "tabulo",
+"n": 25,
+"s": [
+"f6f3"
+],
+"r": {
+"dosiero": "polgar-commons.jpg",
+"skatolo": [
+440,
+740,
+760,
+1140
+],
+"nomo": "Judit Polgar",
+"foto": "Foto: Tibor Erdősi · CC BY-SA 4.0",
+"cit": "…falos de sia seĝo…"
+},
+"f": [
+"f3"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 232.98,
+"kadro": "1ab24e305676.png",
+"k": "tabulo",
+"n": 25,
+"s": [
+"f6f3"
+],
+"f": [
+"f3"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 233.37,
+"kadro": "9ff990c0074b.png",
+"k": "tabulo",
+"n": 25,
+"s": []
+},
+{
+"t": 237.89,
+"kadro": "ae2d33a57023.png",
+"k": "tabulo",
+"n": 26,
+"s": [
+"f6f3",
+"f3f3"
+],
+"f": [],
+"c": ""
+},
+{
+"t": 239.97,
+"kadro": "aa461735fafd.png",
+"k": "tabulo",
+"n": 26,
+"s": [
+"f6f3",
+"f3f3"
+],
+"f": [],
+"c": "",
+"j": {
+"k": "glumarko",
+"a": "ofero",
+"sub": "KVALITA OFERO"
+}
+},
+{
+"t": 246.97,
+"kadro": "ae2d33a57023.png",
+"k": "tabulo",
+"n": 26,
+"s": [
+"f6f3",
+"f3f3"
+],
+"f": [],
+"c": ""
+},
+{
+"t": 256.36,
+"kadro": "d00e24a2ff50.png",
+"k": "tabulo",
+"n": 26,
+"s": [
+"f6f3",
+"f3f3"
+],
+"f": [],
+"c": "",
+"r": {
+"dosiero": "carlsen-commons.jpg",
+"skatolo": [
+340,
+130,
+900,
+830
+],
+"nomo": "Magnus Carlsen",
+"foto": "Foto: Miroslav.vajdic · CC BY 4.0",
+"cit": "Por mi tio estas tre abstrakta.",
+"festo": "36 jaroj hodiaŭ!"
+}
+},
+{
+"t": 278.65,
+"kadro": "ae2d33a57023.png",
+"k": "tabulo",
+"n": 26,
+"s": [
+"f6f3",
+"f3f3"
+],
+"f": [],
+"c": ""
+},
+{
+"t": 279.82,
+"kadro": "b1f6edd6a8d6.png",
+"k": "tabulo",
+"n": 26,
+"s": [
+"f6f3",
+"f3f3"
+],
+"f": [],
+"c": "",
+"r": {
+"dosiero": "sindarov-commons.jpg",
+"skatolo": [
+330,
+40,
+850,
+690
+],
+"nomo": "Javoĥir Sindarov",
+"foto": "Foto: MiroJP · CC BY-SA 4.0",
+"cit": "Mi amas ludi tiajn poziciojn."
+}
+},
+{
+"t": 290.18,
+"kadro": "ae2d33a57023.png",
+"k": "tabulo",
+"n": 26,
+"s": [
+"f6f3",
+"f3f3"
+],
+"f": [],
+"c": ""
+},
+{
+"t": 290.73,
+"kadro": "98e105af2963.png",
+"k": "tabulo",
+"n": 26,
+"s": []
+},
+{
+"t": 294.35,
+"kadro": "d75f3ef06d8f.png",
+"k": "tabulo",
+"n": 27,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 299.16,
+"kadro": "98e105af2963.png",
+"k": "tabulo",
+"n": 26,
+"s": []
+},
+{
+"t": 299.36,
+"kadro": "4fbfb46a4f5f.png",
+"k": "tabulo",
+"n": 96,
+"s": []
+},
+{
+"t": 300.06,
+"kadro": "370840852695.png",
+"k": "tabulo",
+"n": 97,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 307.18,
+"kadro": "98e105af2963.png",
+"k": "tabulo",
+"n": 26,
+"s": []
+},
+{
+"t": 308.18,
+"kadro": "473a69b17b3f.png",
+"k": "tabulo",
+"n": 27,
+"s": [],
+"f": [],
+"c": "Gukeŝ: 1 h · Sindarov: 1,5 h (Lichess)"
+},
+{
+"t": 315.12,
+"kadro": "b7eaa40d927f.png",
+"k": "tabulo",
+"n": 27,
+"s": []
+},
+{
+"t": 317.46,
+"kadro": "0c43452c9c05.png",
+"k": "tabulo",
+"n": 28,
+"s": []
+},
+{
+"t": 320.02,
+"kadro": "8f2b65df4a3e.png",
+"k": "tabulo",
+"n": 28,
+"s": [
+"d4c3",
+"d4e3"
+],
+"f": [],
+"fa": [],
+"fl": []
+},
+{
+"t": 321.43,
+"kadro": "89d7eaceed7c.png",
+"k": "tabulo",
+"n": 28,
+"s": [
+"c3c3",
+"d4c3",
+"d4e3"
+],
+"f": [
+"c3"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 322.52,
+"kadro": "2cb277d27995.png",
+"k": "tabulo",
+"n": 28,
+"s": [
+"c3c3"
+],
+"f": [
+"c3"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 323.13,
+"kadro": "eec042b4d2fc.png",
+"k": "tabulo",
+"n": 28,
+"s": [
+"c3c3",
+"e3e3"
+],
+"f": [
+"c3",
+"e3"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 323.93,
+"kadro": "5a6bf79c8558.png",
+"k": "tabulo",
+"n": 28,
+"s": [
+"e3e3"
+],
+"f": [
+"e3"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 324.02,
+"kadro": "642267e4bb3c.png",
+"k": "tabulo",
+"n": 28,
+"s": [
+"e3e3"
+],
+"j": {
+"k": "glumarko",
+"a": "forko",
+"sub": "FORKO!"
+},
+"f": [
+"e3"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 325.63,
+"kadro": "c653135232a0.png",
+"k": "tabulo",
+"n": 28,
+"s": [],
+"j": {
+"k": "glumarko",
+"a": "forko",
+"sub": "FORKO!"
+}
+},
+{
+"t": 326.52,
+"kadro": "0c43452c9c05.png",
+"k": "tabulo",
+"n": 28,
+"s": []
+},
+{
+"t": 329.72,
+"kadro": "b43e587bfb1c.png",
+"k": "tabulo",
+"n": 28,
+"s": [
+"d1d8"
+],
+"f": [
+"d8"
+],
+"fa": [
+"d4"
+],
+"fl": []
+},
+{
+"t": 330.02,
+"kadro": "e231ecf45b60.png",
+"k": "tabulo",
+"n": 28,
+"s": [
+"d1d8"
+],
+"f": [
+"d8"
+],
+"fa": [],
+"fl": [
+"d4"
+]
+},
+{
+"t": 330.32,
+"kadro": "b43e587bfb1c.png",
+"k": "tabulo",
+"n": 28,
+"s": [
+"d1d8"
+],
+"f": [
+"d8"
+],
+"fa": [
+"d4"
+],
+"fl": []
+},
+{
+"t": 330.62,
+"kadro": "e231ecf45b60.png",
+"k": "tabulo",
+"n": 28,
+"s": [
+"d1d8"
+],
+"f": [
+"d8"
+],
+"fa": [],
+"fl": [
+"d4"
+]
+},
+{
+"t": 330.92,
+"kadro": "b43e587bfb1c.png",
+"k": "tabulo",
+"n": 28,
+"s": [
+"d1d8"
+],
+"f": [
+"d8"
+],
+"fa": [
+"d4"
+],
+"fl": []
+},
+{
+"t": 331.22,
+"kadro": "e231ecf45b60.png",
+"k": "tabulo",
+"n": 28,
+"s": [
+"d1d8"
+],
+"f": [
+"d8"
+],
+"fa": [],
+"fl": [
+"d4"
+]
+},
+{
+"t": 331.52,
+"kadro": "b43e587bfb1c.png",
+"k": "tabulo",
+"n": 28,
+"s": [
+"d1d8"
+],
+"f": [
+"d8"
+],
+"fa": [
+"d4"
+],
+"fl": []
+},
+{
+"t": 332.22,
+"kadro": "0c43452c9c05.png",
+"k": "tabulo",
+"n": 28,
+"s": []
+},
+{
+"t": 343.07,
+"kadro": "741f9ddc93fe.png",
+"k": "tabulo",
+"n": 28,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 360.16,
+"kadro": "c6e47074b7ae.png",
+"k": "tabulo",
+"n": 28,
+"s": [
+"c6c6"
+],
+"f": [
+"c6"
+],
+"c": "",
+"fa": [],
+"fl": []
+},
+{
+"t": 362.63,
+"kadro": "32feaa3ebcf6.png",
+"k": "tabulo",
+"n": 28,
+"s": [
+"c6c6",
+"g7g7"
+],
+"f": [
+"c6",
+"g7"
+],
+"c": "",
+"fa": [],
+"fl": []
+},
+{
+"t": 362.66,
+"kadro": "777f407b79e1.png",
+"k": "tabulo",
+"n": 28,
+"s": [
+"g7g7"
+],
+"f": [
+"g7"
+],
+"c": "",
+"fa": [],
+"fl": []
+},
+{
+"t": 365.13,
+"kadro": "741f9ddc93fe.png",
+"k": "tabulo",
+"n": 28,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 366.16,
+"kadro": "d842164d9f3c.png",
+"k": "tabulo",
+"n": 28,
+"s": [],
+"f": [],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.0
+]
+},
+{
+"t": 366.21,
+"kadro": "0fb69925cab3.png",
+"k": "tabulo",
+"n": 28,
+"s": [],
+"f": [],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.067
+]
+},
+{
+"t": 366.26,
+"kadro": "f72d89b6ccdf.png",
+"k": "tabulo",
+"n": 28,
+"s": [],
+"f": [],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.133
+]
+},
+{
+"t": 366.31,
+"kadro": "8c187e02eb6c.png",
+"k": "tabulo",
+"n": 28,
+"s": [],
+"f": [
+"f6"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.2
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 366.36,
+"kadro": "d013d3ff90f9.png",
+"k": "tabulo",
+"n": 28,
+"s": [],
+"f": [
+"f6"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.267
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 366.41,
+"kadro": "aa1721f23668.png",
+"k": "tabulo",
+"n": 28,
+"s": [],
+"f": [
+"f6"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.333
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 366.46,
+"kadro": "1a62eb786828.png",
+"k": "tabulo",
+"n": 28,
+"s": [],
+"f": [
+"e5",
+"f6"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.4
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 366.51,
+"kadro": "96ab41a88259.png",
+"k": "tabulo",
+"n": 28,
+"s": [],
+"f": [
+"e5",
+"f6"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.467
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 366.56,
+"kadro": "83d8f77d49f9.png",
+"k": "tabulo",
+"n": 28,
+"s": [],
+"f": [
+"e5",
+"f6"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.533
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 366.61,
+"kadro": "1720fd8c36bb.png",
+"k": "tabulo",
+"n": 28,
+"s": [],
+"f": [
+"d4",
+"e5",
+"f6"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.6
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 366.66,
+"kadro": "80ff6b145fed.png",
+"k": "tabulo",
+"n": 28,
+"s": [],
+"f": [
+"d4",
+"e5",
+"f6"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.667
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 366.71,
+"kadro": "2d1bcd52029f.png",
+"k": "tabulo",
+"n": 28,
+"s": [],
+"f": [
+"d4",
+"e5",
+"f6"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.733
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 366.76,
+"kadro": "e6dd2cf5cc50.png",
+"k": "tabulo",
+"n": 28,
+"s": [],
+"f": [
+"c3",
+"d4",
+"e5",
+"f6"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.8
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 366.81,
+"kadro": "755eaa94ad63.png",
+"k": "tabulo",
+"n": 28,
+"s": [],
+"f": [
+"c3",
+"d4",
+"e5",
+"f6"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.867
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 366.86,
+"kadro": "fb5de52650ee.png",
+"k": "tabulo",
+"n": 28,
+"s": [],
+"f": [
+"c3",
+"d4",
+"e5",
+"f6"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.933
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 366.91,
+"kadro": "f6f8806f82ac.png",
+"k": "tabulo",
+"n": 28,
+"s": [],
+"f": [
+"b2",
+"c3",
+"d4",
+"e5",
+"f6"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+1.0
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 369.41,
+"kadro": "be2513caf282.png",
+"k": "tabulo",
+"n": 28,
+"s": [],
+"f": [
+"d4"
+],
+"c": "",
+"fa": [],
+"fl": []
+},
+{
+"t": 370.02,
+"kadro": "b77950a6a667.png",
+"k": "tabulo",
+"n": 28,
+"s": [],
+"f": [
+"b2",
+"d4"
+],
+"c": "",
+"fa": [],
+"fl": []
+},
+{
+"t": 370.98,
+"kadro": "9c13466e949b.png",
+"k": "tabulo",
+"n": 28,
+"s": [],
+"f": [
+"b2"
+],
+"c": "",
+"fa": [],
+"fl": []
+},
+{
+"t": 372.52,
+"kadro": "741f9ddc93fe.png",
+"k": "tabulo",
+"n": 28,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 379.97,
+"kadro": "0c43452c9c05.png",
+"k": "tabulo",
+"n": 28,
+"s": []
+},
+{
+"t": 383.2,
+"kadro": "56563e07b7fa.png",
+"k": "tabulo",
+"n": 29,
+"s": []
+},
+{
+"t": 383.9,
+"kadro": "0773ece4faca.png",
+"k": "tabulo",
+"n": 30,
+"s": []
+},
+{
+"t": 389.64,
+"kadro": "055b7e5cef9d.png",
+"k": "tabulo",
+"n": 30,
+"s": [
+"e3e3"
+],
+"f": [
+"e3"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 392.14,
+"kadro": "700a3940d452.png",
+"k": "tabulo",
+"n": 30,
+"s": [],
+"f": [
+"e3"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 393.39,
+"kadro": "0773ece4faca.png",
+"k": "tabulo",
+"n": 30,
+"s": []
+},
+{
+"t": 395.01,
+"kadro": "b8c1b9021372.png",
+"k": "tabulo",
+"n": 31,
+"s": []
+},
+{
+"t": 402.49,
+"kadro": "b5abcd3ffd95.png",
+"k": "tabulo",
+"n": 32,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 405.64,
+"kadro": "b8c1b9021372.png",
+"k": "tabulo",
+"n": 31,
+"s": []
+},
+{
+"t": 405.84,
+"kadro": "2922aee9b581.png",
+"k": "tabulo",
+"n": 95,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 413.06,
+"kadro": "b8c1b9021372.png",
+"k": "tabulo",
+"n": 31,
+"s": []
+},
+{
+"t": 414.45,
+"kadro": "092843d64f4d.png",
+"k": "tabulo",
+"n": 32,
+"s": []
+},
+{
+"t": 414.95,
+"kadro": "2d2dd0baa81b.png",
+"k": "tabulo",
+"n": 33,
+"s": []
+},
+{
+"t": 415.45,
+"kadro": "dd7b103942fd.png",
+"k": "tabulo",
+"n": 34,
+"s": []
+},
+{
+"t": 415.95,
+"kadro": "f9d59bb6d65a.png",
+"k": "tabulo",
+"n": 35,
+"s": []
+},
+{
+"t": 417.32,
+"kadro": "85a88487a4a6.png",
+"k": "tabulo",
+"n": 35,
+"s": [
+"c5d7"
+],
+"f": [],
+"fa": [
+"d7"
+],
+"fl": []
+},
+{
+"t": 419.82,
+"kadro": "f9d59bb6d65a.png",
+"k": "tabulo",
+"n": 35,
+"s": []
+},
+{
+"t": 420.41,
+"kadro": "40fdcd3e4ace.png",
+"k": "tabulo",
+"n": 36,
+"s": []
+},
+{
+"t": 420.91,
+"kadro": "fbbb138a6fbe.png",
+"k": "tabulo",
+"n": 37,
+"s": []
+},
+{
+"t": 430.01,
+"kadro": "91a34c7db94b.png",
+"k": "tabulo",
+"n": 91,
+"s": []
+},
+{
+"t": 432.84,
+"kadro": "557077a5b00a.png",
+"k": "tabulo",
+"n": 92,
+"s": []
+},
+{
+"t": 433.54,
+"kadro": "252456305243.png",
+"k": "tabulo",
+"n": 93,
+"s": []
+},
+{
+"t": 434.04,
+"kadro": "52f80a2a12f8.png",
+"k": "tabulo",
+"n": 94,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 436.35,
+"kadro": "fbbb138a6fbe.png",
+"k": "tabulo",
+"n": 37,
+"s": []
+},
+{
+"t": 438.23,
+"kadro": "d760f1ae64e2.png",
+"k": "tabulo",
+"n": 38,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 446.66,
+"kadro": "c7cb183c12a0.png",
+"k": "tabulo",
+"n": 38,
+"s": [
+"c8d7"
+],
+"f": [
+"d7"
+],
+"c": "",
+"fa": [],
+"fl": []
+},
+{
+"t": 449.16,
+"kadro": "d760f1ae64e2.png",
+"k": "tabulo",
+"n": 38,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 454.82,
+"kadro": "5d757bc3ab81.png",
+"k": "bildo",
+"f": "bildoj/04-horlogxo.png"
+},
+{
+"t": 461.51,
+"kadro": "f448f9d95a40.png",
+"k": "tabulo",
+"n": 38,
+"s": []
+},
+{
+"t": 464.52,
+"kadro": "874aa607228c.png",
+"k": "tabulo",
+"n": 39,
+"s": []
+},
+{
+"t": 466.41,
+"kadro": "d6c165252cc6.png",
+"k": "tabulo",
+"n": 40,
+"s": []
+},
+{
+"t": 474.03,
+"kadro": "17a6cf928943.png",
+"k": "tabulo",
+"n": 41,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 479.7,
+"kadro": "d6c165252cc6.png",
+"k": "tabulo",
+"n": 40,
+"s": []
+},
+{
+"t": 479.9,
+"kadro": "e6f89226d72a.png",
+"k": "tabulo",
+"n": 80,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 481.69,
+"kadro": "d6c165252cc6.png",
+"k": "tabulo",
+"n": 40,
+"s": []
+},
+{
+"t": 481.99,
+"kadro": "075590ae3e35.png",
+"k": "tabulo",
+"n": 40,
+"s": [],
+"r": {
+"dosiero": "gukesh-commons.jpg",
+"skatolo": [
+180,
+0,
+640,
+575
+],
+"nomo": "Gukeŝ",
+"foto": "Foto: Frans Peeters · CC BY-SA 2.0",
+"cit": "Mi tie iom tro rapidis."
+}
+},
+{
+"t": 482.69,
+"kadro": "c066b6460568.png",
+"k": "tabulo",
+"n": 41,
+"s": [],
+"f": [],
+"c": "",
+"r": {
+"dosiero": "gukesh-commons.jpg",
+"skatolo": [
+180,
+0,
+640,
+575
+],
+"nomo": "Gukeŝ",
+"foto": "Foto: Frans Peeters · CC BY-SA 2.0",
+"cit": "Mi tie iom tro rapidis."
+}
+},
+{
+"t": 487.21,
+"kadro": "17a6cf928943.png",
+"k": "tabulo",
+"n": 41,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 489.68,
+"kadro": "d6c165252cc6.png",
+"k": "tabulo",
+"n": 40,
+"s": []
+},
+{
+"t": 489.88,
+"kadro": "893bdaef605a.png",
+"k": "tabulo",
+"n": 80,
+"s": []
+},
+{
+"t": 498.11,
+"kadro": "72223458cfa7.png",
+"k": "tabulo",
+"n": 81,
+"s": []
+},
+{
+"t": 498.61,
+"kadro": "2a50a19d152e.png",
+"k": "tabulo",
+"n": 82,
+"s": [
+"g3h3"
+],
+"f": [],
+"fa": [],
+"fl": []
+},
+{
+"t": 500.87,
+"kadro": "9adfaf52ab7a.png",
+"k": "tabulo",
+"n": 82,
+"s": [
+"e4e4",
+"g3h3"
+],
+"f": [
+"e4"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 501.11,
+"kadro": "8ceee739a5f6.png",
+"k": "tabulo",
+"n": 82,
+"s": [
+"e4e4"
+],
+"f": [
+"e4"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 503.37,
+"kadro": "f0cae853c834.png",
+"k": "tabulo",
+"n": 82,
+"s": []
+},
+{
+"t": 505.0,
+"kadro": "cef984620e95.png",
+"k": "tabulo",
+"n": 83,
+"s": []
+},
+{
+"t": 505.5,
+"kadro": "6586d097b874.png",
+"k": "tabulo",
+"n": 84,
+"s": []
+},
+{
+"t": 506.0,
+"kadro": "e13d41833dab.png",
+"k": "tabulo",
+"n": 85,
+"s": []
+},
+{
+"t": 506.5,
+"kadro": "4450ba3a0108.png",
+"k": "tabulo",
+"n": 86,
+"s": []
+},
+{
+"t": 507.39,
+"kadro": "f0843e2cda42.png",
+"k": "tabulo",
+"n": 87,
+"s": []
+},
+{
+"t": 512.26,
+"kadro": "31ba02845d43.png",
+"k": "tabulo",
+"n": 87,
+"s": [],
+"vojo": [
+"c1",
+"d2",
+"e1"
+]
+},
+{
+"t": 512.74,
+"kadro": "d056819c8563.png",
+"k": "tabulo",
+"n": 88,
+"s": [],
+"vojo": [
+"c1",
+"d2",
+"e1"
+]
+},
+{
+"t": 513.24,
+"kadro": "a6d80c4fbba4.png",
+"k": "tabulo",
+"n": 89,
+"s": [],
+"vojo": [
+"c1",
+"d2",
+"e1"
+]
+},
+{
+"t": 513.74,
+"kadro": "ba410c9374e7.png",
+"k": "tabulo",
+"n": 90,
+"s": [],
+"f": [],
+"c": "",
+"vojo": [
+"c1",
+"d2",
+"e1"
+]
+},
+{
+"t": 516.26,
+"kadro": "e15f2d611a44.png",
+"k": "tabulo",
+"n": 90,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 516.7,
+"kadro": "fe8242149fc9.png",
+"k": "tabulo",
+"n": 90,
+"s": [],
+"f": [],
+"c": "",
+"r": {
+"dosiero": "shipov-commons.jpg",
+"skatolo": [
+60,
+70,
+220,
+270
+],
+"nomo": "Sergej Ŝipov",
+"foto": "Foto: Etery Kublashvili · CC BY-SA 3.0",
+"cit": "Ĉu iu iam mortis pro ŝako?"
+}
+},
+{
+"t": 527.01,
+"kadro": "e15f2d611a44.png",
+"k": "tabulo",
+"n": 90,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 527.19,
+"kadro": "d6c165252cc6.png",
+"k": "tabulo",
+"n": 40,
+"s": []
+},
+{
+"t": 528.63,
+"kadro": "52f257ef04f9.png",
+"k": "tabulo",
+"n": 41,
+"s": []
+},
+{
+"t": 529.13,
+"kadro": "15912dc23d7c.png",
+"k": "tabulo",
+"n": 42,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 534.47,
+"kadro": "5453bb9c5ba4.png",
+"k": "tabulo",
+"n": 42,
+"s": []
+},
+{
+"t": 534.67,
+"kadro": "8f71bb4e6fe6.png",
+"k": "tabulo",
+"n": 69,
+"s": []
+},
+{
+"t": 538.7,
+"kadro": "928a5830eb02.png",
+"k": "tabulo",
+"n": 70,
+"s": []
+},
+{
+"t": 541.84,
+"kadro": "899c0d5ab987.png",
+"k": "tabulo",
+"n": 70,
+"s": [],
+"vojo": [
+"c1",
+"d2",
+"e1"
+]
+},
+{
+"t": 545.66,
+"kadro": "df63142a9ea5.png",
+"k": "tabulo",
+"n": 71,
+"s": [],
+"vojo": [
+"c1",
+"d2",
+"e1"
+]
+},
+{
+"t": 545.84,
+"kadro": "f2f3a8e7a92a.png",
+"k": "tabulo",
+"n": 71,
+"s": []
+},
+{
+"t": 545.94,
+"kadro": "f0764020841a.png",
+"k": "tabulo",
+"n": 72,
+"s": []
+},
+{
+"t": 546.23,
+"kadro": "464ada8a56aa.png",
+"k": "tabulo",
+"n": 73,
+"s": []
+},
+{
+"t": 546.51,
+"kadro": "9d193795e36c.png",
+"k": "tabulo",
+"n": 74,
+"s": []
+},
+{
+"t": 546.79,
+"kadro": "6cafdc37e89e.png",
+"k": "tabulo",
+"n": 75,
+"s": []
+},
+{
+"t": 547.08,
+"kadro": "d3ed33e6bc2e.png",
+"k": "tabulo",
+"n": 76,
+"s": []
+},
+{
+"t": 547.36,
+"kadro": "2f38965b12a5.png",
+"k": "tabulo",
+"n": 77,
+"s": []
+},
+{
+"t": 547.64,
+"kadro": "d4c00e211463.png",
+"k": "tabulo",
+"n": 78,
+"s": []
+},
+{
+"t": 547.93,
+"kadro": "bd58f19d47e6.png",
+"k": "tabulo",
+"n": 79,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 554.03,
+"kadro": "731b2dd1d9dc.png",
+"k": "tabulo",
+"n": 79,
+"s": [],
+"f": [],
+"c": "",
+"r": {
+"dosiero": "nakamura-reago.png",
+"skatolo": [
+20,
+0,
+298,
+347
+],
+"nomo": "Hikaru Nakamura",
+"foto": "Kadro: elsendo de Hikaru Nakamura (YouTube)",
+"cit": "…neniu homo iam ludus tiel."
+}
+},
+{
+"t": 560.56,
+"kadro": "bd58f19d47e6.png",
+"k": "tabulo",
+"n": 79,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 561.67,
+"kadro": "15912dc23d7c.png",
+"k": "tabulo",
+"n": 42,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 564.91,
+"kadro": "83a1786da5a5.png",
+"k": "tabulo",
+"n": 42,
+"s": [],
+"f": [],
+"c": "",
+"r": {
+"dosiero": "kasparov-commons.jpg",
+"skatolo": [
+400,
+170,
+680,
+520
+],
+"nomo": "Garri Kasparov",
+"foto": "Foto: Mykola Swarnyk · CC BY-SA 3.0",
+"cit": ""
+}
+},
+{
+"t": 580.49,
+"kadro": "15912dc23d7c.png",
+"k": "tabulo",
+"n": 42,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 582.36,
+"kadro": "5453bb9c5ba4.png",
+"k": "tabulo",
+"n": 42,
+"s": []
+},
+{
+"t": 585.26,
+"kadro": "d9f1032405d9.png",
+"k": "tabulo",
+"n": 43,
+"s": []
+},
+{
+"t": 592.28,
+"kadro": "1b175e01f0d9.png",
+"k": "tabulo",
+"n": 43,
+"s": [],
+"f": [
+"e1"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 594.63,
+"kadro": "0adcacd47ba8.png",
+"k": "tabulo",
+"n": 43,
+"s": [],
+"f": [
+"d1",
+"e1"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 594.78,
+"kadro": "fe8f3d241fcc.png",
+"k": "tabulo",
+"n": 43,
+"s": [],
+"f": [
+"d1"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 597.13,
+"kadro": "d9f1032405d9.png",
+"k": "tabulo",
+"n": 43,
+"s": []
+},
+{
+"t": 597.64,
+"kadro": "80ca97bed8a4.png",
+"k": "tabulo",
+"n": 43,
+"s": [
+"h1h1"
+],
+"f": [
+"h1"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 600.14,
+"kadro": "d9f1032405d9.png",
+"k": "tabulo",
+"n": 43,
+"s": []
+},
+{
+"t": 601.52,
+"kadro": "965c0b4f97d2.png",
+"k": "tabulo",
+"n": 44,
+"s": []
+},
+{
+"t": 609.62,
+"kadro": "d37abdf6dd04.png",
+"k": "tabulo",
+"n": 44,
+"s": [],
+"f": [
+"c1",
+"c2",
+"c3",
+"c4",
+"c5",
+"c6",
+"c7",
+"c8"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 613.45,
+"kadro": "965c0b4f97d2.png",
+"k": "tabulo",
+"n": 44,
+"s": []
+},
+{
+"t": 620.73,
+"kadro": "b1be71aabfe6.png",
+"k": "tabulo",
+"n": 45,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 628.34,
+"kadro": "965c0b4f97d2.png",
+"k": "tabulo",
+"n": 44,
+"s": []
+},
+{
+"t": 628.54,
+"kadro": "048cfc3db473.png",
+"k": "tabulo",
+"n": 68,
+"s": []
+},
+{
+"t": 630.86,
+"kadro": "642f6d927370.png",
+"k": "tabulo",
+"n": 68,
+"s": [
+"h1h3"
+],
+"f": [],
+"fa": [],
+"fl": []
+},
+{
+"t": 631.37,
+"kadro": "57e81cb87c1a.png",
+"k": "tabulo",
+"n": 68,
+"s": [
+"h1h1",
+"h1h3"
+],
+"f": [
+"h1"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 633.36,
+"kadro": "e357e2f45e32.png",
+"k": "tabulo",
+"n": 68,
+"s": [
+"h1h1"
+],
+"f": [
+"h1"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 633.87,
+"kadro": "048cfc3db473.png",
+"k": "tabulo",
+"n": 68,
+"s": []
+},
+{
+"t": 640.01,
+"kadro": "4ef1ba399a0c.png",
+"k": "bildo",
+"f": "bildoj/04-horlogxo-b.png"
+},
+{
+"t": 644.17,
+"kadro": "965c0b4f97d2.png",
+"k": "tabulo",
+"n": 44,
+"s": []
+},
+{
+"t": 649.97,
+"kadro": "54c1770fe385.png",
+"k": "tabulo",
+"n": 45,
+"s": []
+},
+{
+"t": 650.47,
+"kadro": "b3cbc3367e06.png",
+"k": "tabulo",
+"n": 46,
+"s": []
+},
+{
+"t": 652.71,
+"kadro": "e573813e8b50.png",
+"k": "tabulo",
+"n": 46,
+"s": [
+"a4b2",
+"c4b2"
+],
+"f": [],
+"fa": [],
+"fl": []
+},
+{
+"t": 653.97,
+"kadro": "06e2b269fa5c.png",
+"k": "tabulo",
+"n": 46,
+"s": [
+"a4b2",
+"c4b2"
+],
+"f": [],
+"fa": [
+"b2"
+],
+"fl": []
+},
+{
+"t": 655.1,
+"kadro": "34f031b063f6.png",
+"k": "tabulo",
+"n": 46,
+"s": [
+"a4b2",
+"b2b2",
+"c4b2"
+],
+"f": [
+"b2"
+],
+"fa": [
+"b2"
+],
+"fl": []
+},
+{
+"t": 655.21,
+"kadro": "3adee2f3b36e.png",
+"k": "tabulo",
+"n": 46,
+"s": [
+"b2b2"
+],
+"f": [
+"b2"
+],
+"fa": [
+"b2"
+],
+"fl": []
+},
+{
+"t": 656.47,
+"kadro": "2d9dee2388de.png",
+"k": "tabulo",
+"n": 46,
+"s": [
+"b2b2"
+],
+"f": [
+"b2"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 657.6,
+"kadro": "b3cbc3367e06.png",
+"k": "tabulo",
+"n": 46,
+"s": []
+},
+{
+"t": 661.7,
+"kadro": "02683b24b022.png",
+"k": "tabulo",
+"n": 47,
+"s": []
+},
+{
+"t": 664.65,
+"kadro": "43edc0808129.png",
+"k": "tabulo",
+"n": 48,
+"s": []
+},
+{
+"t": 668.31,
+"kadro": "ca3b0d115c29.png",
+"k": "tabulo",
+"n": 48,
+"s": [],
+"f": [
+"c4"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 670.51,
+"kadro": "5109a2fa9978.png",
+"k": "tabulo",
+"n": 49,
+"s": []
+},
+{
+"t": 671.21,
+"kadro": "fccd477c1036.png",
+"k": "tabulo",
+"n": 50,
+"s": []
+},
+{
+"t": 682.09,
+"kadro": "a5a2725535fd.png",
+"k": "tabulo",
+"n": 50,
+"s": [],
+"f": [
+"c1"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 683.39,
+"kadro": "fccd477c1036.png",
+"k": "tabulo",
+"n": 50,
+"s": []
+},
+{
+"t": 686.61,
+"kadro": "435b00f2ce2e.png",
+"k": "tabulo",
+"n": 50,
+"s": [
+"d5e4"
+],
+"f": [],
+"fa": [],
+"fl": []
+},
+{
+"t": 688.34,
+"kadro": "4a6fbf7ce4f0.png",
+"k": "tabulo",
+"n": 50,
+"s": [
+"d5e4",
+"e4e4"
+],
+"f": [
+"e4"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 689.11,
+"kadro": "dc4356ae8bf6.png",
+"k": "tabulo",
+"n": 50,
+"s": [
+"e4e4"
+],
+"f": [
+"e4"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 690.84,
+"kadro": "fccd477c1036.png",
+"k": "tabulo",
+"n": 50,
+"s": []
+},
+{
+"t": 695.24,
+"kadro": "b3f6f1eccb44.png",
+"k": "tabulo",
+"n": 50,
+"s": [
+"f4f4"
+],
+"f": [
+"f4"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 696.29,
+"kadro": "fccd477c1036.png",
+"k": "tabulo",
+"n": 50,
+"s": []
+},
+{
+"t": 699.92,
+"kadro": "087ead712863.png",
+"k": "tabulo",
+"n": 50,
+"s": [
+"c4c2"
+],
+"f": [],
+"fa": [],
+"fl": []
+},
+{
+"t": 700.65,
+"kadro": "f8841fe18607.png",
+"k": "tabulo",
+"n": 50,
+"s": [
+"c4c2"
+],
+"f": [
+"c2"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 703.15,
+"kadro": "fccd477c1036.png",
+"k": "tabulo",
+"n": 50,
+"s": []
+},
+{
+"t": 704.9,
+"kadro": "5109a2fa9978.png",
+"k": "tabulo",
+"n": 49,
+"s": []
+},
+{
+"t": 705.0,
+"kadro": "a20aee8e497b.png",
+"k": "tabulo",
+"n": 51,
+"s": []
+},
+{
+"t": 705.1,
+"kadro": "e8da6f419306.png",
+"k": "tabulo",
+"n": 52,
+"s": []
+},
+{
+"t": 706.76,
+"kadro": "f1cfd029cc24.png",
+"k": "tabulo",
+"n": 52,
+"s": [],
+"f": [],
+"fa": [
+"c4"
+],
+"fl": []
+},
+{
+"t": 709.26,
+"kadro": "e8da6f419306.png",
+"k": "tabulo",
+"n": 52,
+"s": []
+},
+{
+"t": 710.42,
+"kadro": "c34485939b63.png",
+"k": "tabulo",
+"n": 53,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 713.76,
+"kadro": "5109a2fa9978.png",
+"k": "tabulo",
+"n": 49,
+"s": []
+},
+{
+"t": 715.16,
+"kadro": "1111bcf1d94f.png",
+"k": "tabulo",
+"n": 54,
+"s": []
+},
+{
+"t": 715.66,
+"kadro": "6e0ed113358a.png",
+"k": "tabulo",
+"n": 55,
+"s": []
+},
+{
+"t": 718.21,
+"kadro": "8e8366630516.png",
+"k": "tabulo",
+"n": 56,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 719.71,
+"kadro": "24f6fde258ac.png",
+"k": "tabulo",
+"n": 56,
+"s": [],
+"f": [],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.0
+]
+},
+{
+"t": 719.76,
+"kadro": "d86e474f5ca3.png",
+"k": "tabulo",
+"n": 56,
+"s": [],
+"f": [],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.067
+]
+},
+{
+"t": 719.81,
+"kadro": "ef8200d393c8.png",
+"k": "tabulo",
+"n": 56,
+"s": [],
+"f": [],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.133
+]
+},
+{
+"t": 719.86,
+"kadro": "29347fefe12d.png",
+"k": "tabulo",
+"n": 56,
+"s": [],
+"f": [
+"f6"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.2
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 719.91,
+"kadro": "4ed01cef0cee.png",
+"k": "tabulo",
+"n": 56,
+"s": [],
+"f": [
+"f6"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.267
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 719.96,
+"kadro": "1dac9fbe76c8.png",
+"k": "tabulo",
+"n": 56,
+"s": [],
+"f": [
+"f6"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.333
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 720.01,
+"kadro": "5364efd2e0bc.png",
+"k": "tabulo",
+"n": 56,
+"s": [],
+"f": [
+"e5",
+"f6"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.4
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 720.06,
+"kadro": "5c3b4d048191.png",
+"k": "tabulo",
+"n": 56,
+"s": [],
+"f": [
+"e5",
+"f6"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.467
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 720.11,
+"kadro": "cadf8f532daf.png",
+"k": "tabulo",
+"n": 56,
+"s": [],
+"f": [
+"e5",
+"f6"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.533
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 720.16,
+"kadro": "b18281cf1279.png",
+"k": "tabulo",
+"n": 56,
+"s": [],
+"f": [
+"d4",
+"e5",
+"f6"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.6
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 720.21,
+"kadro": "ed8ec61aa1d7.png",
+"k": "tabulo",
+"n": 56,
+"s": [],
+"f": [
+"d4",
+"e5",
+"f6"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.667
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 720.26,
+"kadro": "e29436021142.png",
+"k": "tabulo",
+"n": 56,
+"s": [],
+"f": [
+"d4",
+"e5",
+"f6"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.733
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 720.31,
+"kadro": "7ef4988cfbdd.png",
+"k": "tabulo",
+"n": 56,
+"s": [],
+"f": [
+"c3",
+"d4",
+"e5",
+"f6"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.8
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 720.36,
+"kadro": "d57448db61d8.png",
+"k": "tabulo",
+"n": 56,
+"s": [],
+"f": [
+"c3",
+"d4",
+"e5",
+"f6"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.867
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 720.41,
+"kadro": "b5012bbec9a7.png",
+"k": "tabulo",
+"n": 56,
+"s": [],
+"f": [
+"c3",
+"d4",
+"e5",
+"f6"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+0.933
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 720.46,
+"kadro": "24673944ca22.png",
+"k": "tabulo",
+"n": 56,
+"s": [],
+"f": [
+"b2",
+"c3",
+"d4",
+"e5",
+"f6"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+1.0
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 721.85,
+"kadro": "82ab1d2f9c82.png",
+"k": "tabulo",
+"n": 56,
+"s": [
+"g7g7"
+],
+"f": [
+"b2",
+"c3",
+"d4",
+"e5",
+"f6",
+"g7"
+],
+"c": "",
+"strelo": [
+"g7",
+"b2",
+1.0
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 722.96,
+"kadro": "735c013f4b56.png",
+"k": "tabulo",
+"n": 56,
+"s": [
+"g7g7"
+],
+"f": [
+"g7"
+],
+"c": "",
+"fa": [],
+"fl": []
+},
+{
+"t": 724.35,
+"kadro": "8e8366630516.png",
+"k": "tabulo",
+"n": 56,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 725.45,
+"kadro": "dea68ae92e00.png",
+"k": "tabulo",
+"n": 56,
+"s": []
+},
+{
+"t": 726.15,
+"kadro": "222e21fd6d14.png",
+"k": "tabulo",
+"n": 57,
+"s": []
+},
+{
+"t": 726.65,
+"kadro": "17d3f5cba0ae.png",
+"k": "tabulo",
+"n": 58,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 728.28,
+"kadro": "689094012401.png",
+"k": "tabulo",
+"n": 58,
+"s": [],
+"f": [
+"e4"
+],
+"c": "",
+"fa": [],
+"fl": []
+},
+{
+"t": 729.96,
+"kadro": "5109a2fa9978.png",
+"k": "tabulo",
+"n": 49,
+"s": []
+},
+{
+"t": 730.96,
+"kadro": "10ab9acbadc6.png",
+"k": "tabulo",
+"n": 59,
+"s": []
+},
+{
+"t": 731.46,
+"kadro": "40f22bf774ea.png",
+"k": "tabulo",
+"n": 60,
+"s": []
+},
+{
+"t": 731.96,
+"kadro": "0897763b35f6.png",
+"k": "tabulo",
+"n": 61,
+"s": []
+},
+{
+"t": 732.46,
+"kadro": "5892df511b44.png",
+"k": "tabulo",
+"n": 62,
+"s": []
+},
+{
+"t": 732.96,
+"kadro": "a55ce6da00b8.png",
+"k": "tabulo",
+"n": 63,
+"s": []
+},
+{
+"t": 733.46,
+"kadro": "b828800b3314.png",
+"k": "tabulo",
+"n": 64,
+"s": []
+},
+{
+"t": 733.96,
+"kadro": "5ca0b150bc39.png",
+"k": "tabulo",
+"n": 65,
+"s": []
+},
+{
+"t": 734.46,
+"kadro": "f24f687768c0.png",
+"k": "tabulo",
+"n": 66,
+"s": []
+},
+{
+"t": 734.96,
+"kadro": "9f7e6363bef1.png",
+"k": "tabulo",
+"n": 67,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 736.47,
+"kadro": "351b17cf49f8.png",
+"k": "bildo",
+"f": "bildoj/04-horlogxo-c.png"
+},
+{
+"t": 743.87,
+"kadro": "5109a2fa9978.png",
+"k": "tabulo",
+"n": 49,
+"s": []
+},
+{
+"t": 744.87,
+"kadro": "fccd477c1036.png",
+"k": "tabulo",
+"n": 50,
+"s": []
+},
+{
+"t": 745.96,
+"kadro": "64a7851abe22.png",
+"k": "tabulo",
+"n": 50,
+"s": [
+"h1h1"
+],
+"f": [
+"h1"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 748.46,
+"kadro": "fccd477c1036.png",
+"k": "tabulo",
+"n": 50,
+"s": []
+},
+{
+"t": 752.15,
+"kadro": "fd19ba057f29.png",
+"k": "tabulo",
+"n": 50,
+"s": [],
+"f": [],
+"c": "0–1"
+},
+{
+"t": 754.09,
+"kadro": "ebe67e5089fb.png",
+"k": "bildo",
+"f": "bildoj/09-takso.png"
+},
+{
+"t": 764.11,
+"kadro": "933650b2903b.png",
+"k": "bildo",
+"f": "bildoj/05-poentaro.png"
+},
+{
+"t": 796.57,
+"kadro": "0af51140635f.png",
+"k": "bildo",
+"f": "bildoj/06-historio.png"
+},
+{
+"t": 806.33,
+"kadro": "3c980219b29f.png",
+"k": "bildo",
+"f": "bildoj/06-historio.png",
+"j": {
+"k": "jaro",
+"a": "2013",
+"sub": "Ĉenajo"
+}
+},
+{
+"t": 809.33,
+"kadro": "0af51140635f.png",
+"k": "bildo",
+"f": "bildoj/06-historio.png"
+},
+{
+"t": 811.06,
+"kadro": "be55c06ac870.png",
+"k": "bildo",
+"f": "bildoj/08-cxenajo-2013.png"
+},
+{
+"t": 841.81,
+"kadro": "ba19da66c46f.png",
+"k": "bildo",
+"f": "bildoj/07-premio.png"
+},
+{
+"t": 851.08,
+"kadro": "933650b2903b.png",
+"k": "bildo",
+"f": "bildoj/05-poentaro.png"
+},
+{
+"t": 876.63,
+"kadro": "a74e0ef18977.png",
+"k": "fino"
+}
+]

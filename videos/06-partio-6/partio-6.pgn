@@ -83,8 +83,23 @@ al Sindarov — 34. [%clk 0:34:01] }
 { Gukesh ludis tre rapide (malpli ol unu minuto). Pli bona estis 21. Rhe1
 kun la damo al h3 (Chess.com). Gukesh: „Mi tie iom tro rapidis, mi
 pensas.“ (The Guardian) [%clk 0:22:36] }
-( 21. Rhe1 ) 21... Nac4 { [%clk 0:32:16] } 22. Rde1 { [%clk 0:19:17] } 22...
-Rc8
+( 21. Rhe1 Na4 22. Qh3
+{ La damo foriras de la diagonalo de la kuriero d5, kaj la ĉevalo e4 ne
+plu estas ligita (Sergej Ŝipov). }
+22... Qb6 $2 23. Ng5 h5 24. Rxe7 Qxb2+ 25. Kd2 Nc5 26. Ke1
+{ Varianto de Ŝipov: la nigra damo prenas la peonon b2 kun ŝako, sed la
+blanka reĝo simple forkuras al e1, kaj blanko atakas la nigran reĝon
+(Stockfish: +2,7). Ŝipov: „Ĉu iu iam mortis pro ŝako?“ (Crestbook) Sed
+nigro ne devas ludi 22... Qb6: post 22... Rf8 aŭ 22... e5 la pozicio estas
+egala. }
+) 21... Nac4 { [%clk 0:32:16] } 22. Rde1 { [%clk 0:19:17] } ( 22. b3 Nxa3 23.
+Kd2
+{ La „komputila“ savo: la ĉevalo prenas a3, kaj la blanka reĝo forkuras de
+la damflanko. Laŭ Hikaru Nakamura, neniu homo ludus tiel. }
+23... Rf8 24. Bg5 Bxe4 25. Qxe4 Nd5 26. Rhf1 e6 27. Ke1
+{ La reĝo atingis e1. Stockfish: −0,7 — same kiel post 22. Rde1 en la
+partio. }
+) 22... Rc8
 { Al Gukesh restis 19 minutoj por 18 movoj ĝis la 40-a movo, al Sindarov —
 28 minutoj. [%clk 0:27:49] }
 23. Qg4 $4
@@ -98,9 +113,19 @@ bona estis 23. h4, por ke la turo h1 povu helpi en la defendo
 24. Re2 { [%clk 0:06:46] } 24... Naxb2 { [%clk 0:25:24] } 25. Bxc4
 { [%clk 0:06:36] } 25... Qxc4
 { Gukesh rezignis (AFP, The Guardian). Blanko havas eĉ iom pli da
-materialo, sed lia reĝo staras sen ŝildo, kaj laŭ la komputilo nigro
-baldaŭ gajnas almenaŭ figuron. Sindarov gvidas 4:2. Gukesh: „Mi ne bone
+materialo (kvaliton kontraŭ peono), sed nigro minacas 26... Bxe4: la damo
+g4 ne povas repreni, ĉar la propra kuriero f4 staras inter ili, kaj post
+27. Rxe4 venas 27... Qxc2#. Krome minacas 26... d3 kaj 26... Nd3+. Eĉ post
+la plej bona defendo blanko perdas figuron (Stockfish), kaj al Gukesh
+restis 6,5 minutoj por 15 movoj. La turo h1 dum la tuta partio ne faris eĉ
+unu movon. Sindarov gvidas 4:2. Gukesh: „Mi ne bone
 kalkulis. Mi ne pensas, ke pli da tempo vere helpus.“ (The Guardian) Peter
 Svidler: „Ĉi tiu partio eniros la kolektojn de partioj … eble inter la plej
 bonaj partioj de la mondĉampionecoj.“ (Chess.com) [%clk 0:23:58] }
+( 25... Qxc4 26. Nd2 $4 Qxc2# { La ĉevalo atakas la damon, sed la damo
+matas. }
+) ( 25... Qxc4 26. Kxb2 d3+ { Malkovrita ŝako de la kuriero g7. } 27. Kc1 Bxe4
+{ Nigro gajnas la ĉevalon (Stockfish: −9,8). } ) ( 25... Qxc4 26. Bd6 d3 27.
+Nf6+ Bxf6 28. Qxc4 Nxc4 29. cxd3 Nxd6+
+{ La plej bona defendo laŭ Stockfish (−6,7): nigro restas kun figuro pli. } )
 0-1
