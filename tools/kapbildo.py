@@ -19,7 +19,7 @@ W, H = 2560, 1440
 SAFE = (507, 509, 2053, 931)          # x0, y0, x1, y1
 SQ = 141                               # клетка фона: 423 / 3
 TEKSTOJ = {  # название, подзаголовок, строка, адрес, файл
-    "eo": ("ŝakludo", "Esperanto chess", "Ŝakpartioj analizitaj esperante · Mondĉampioneco 2026",
+    "eo": ("ŝakludo", "Esperanto chess", "Ŝakpartioj analizitaj esperante · Nova video post ĉiu partio",
            "eo.chess.lipu.dev", "kapbildo.png"),
     "tp": ("musi pi jan lawa moli", "chess in Toki Pona", "utala pi jan nanpa wan 2026 · jan Kukesi – jan Sintalo",
            "tp.chess.lipu.dev", "kapbildo-tp.png"),
@@ -57,10 +57,10 @@ def main(lingvo="eo"):
     img.paste(bp, (bx, by), bp)
 
     x, max_w = SAFE[0] + 20, bx - 60 - (SAFE[0] + 20)
-    d.text((x, SAFE[1] + 10), nomo, font=fit(d, nomo, 170, max_w), fill=TEXT, anchor="la")
-    d.text((x, SAFE[1] + 190), sub, font=fit(d, sub, 80, max_w), fill=ACCENT, anchor="la")
-    d.text((x, SAFE[1] + 300), line, font=fit(d, line, 40, max_w, False), fill=MUTED, anchor="la")
-    d.text((x, SAFE[3] - 18), url, font=font(34, True), fill=ACCENT2, anchor="ls")
+    d.text((x, SAFE[1] - 15), nomo, font=fit(d, nomo, 170, max_w), fill=TEXT, anchor="la")
+    d.text((x, SAFE[1] + 165), sub, font=fit(d, sub, 80, max_w), fill=ACCENT, anchor="la")
+    d.text((x, SAFE[1] + 275), line, font=fit(d, line, 40, max_w, False), fill=MUTED, anchor="la")
+    d.text((x, SAFE[3] - 43), url, font=font(34, True), fill=ACCENT2, anchor="ls")  # не вплотную к зелёной линии
 
     out = ROOT / "videos/kanalo" / fn
     out.parent.mkdir(parents=True, exist_ok=True)
