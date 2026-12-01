@@ -1,5 +1,5 @@
 {
-  "_noto": "Nomo kaj priskribo de la kanalo ŝakludo (YouTube Studio → Customization → Profile). eo = la ĉefa; la aliaj iras al «Languages → Add language». La nomo restas sama en ĉiuj lingvoj. hi ne kontrolis denaska parolanto.",
+  "_noto": "Nomo kaj priskribo de la kanalo ŝakludo (YouTube Studio → Customization → Profile). eo = la ĉefa, ĝi estas en Studio. La tradukoj NE estas en Studio: por kanalaj tradukoj Studio postulas «Original language», kaj Esperanto mankas en tiu listo (1.12.2026, decido de la aŭtoro: sen tradukoj). Titolo de ligilo: maks. 30 signoj. hi ne kontrolis denaska parolanto.",
   "nomo": "ŝakludo · Esperanto chess",
   "priskribo": {
     "eo": "Ŝako esperante: analizoj de la matĉo por la ŝaka mondĉampioneco 2026 (Gukesh – Sindarov), partio post partio – tabulo, taksoj de Stockfish, subtekstoj. Nova video post ĉiu partio.\nEsperanto chess: World Chess Championship 2026 game analysis in Esperanto, with English subtitles.\nhttps://eo.chess.lipu.dev/",
@@ -12,8 +12,17 @@
     "hi": "एस्पेरांतो में शतरंज: विश्व शतरंज चैंपियनशिप मैच 2026 (गुकेश – सिंदारोव) का बाज़ी-दर-बाज़ी विश्लेषण – बोर्ड, Stockfish के आकलन, सबटाइटल। हर बाज़ी के बाद नया वीडियो।\nवीडियो एस्पेरांतो में हैं, अंग्रेज़ी सबटाइटल के साथ।\nhttps://eo.chess.lipu.dev/"
   },
   "ligiloj": [
-    ["Teksto, kalendaro, glosaro", "https://eo.chess.lipu.dev/"],
-    ["Tekstoj de la videoj", "https://eo.chess.lipu.dev/tekstoj/"],
-    ["toki pona: musi pi jan lawa moli", "https://www.youtube.com/@musi-pi-jan-lawa-moli"]
+    [
+      "Teksto, kalendaro, glosaro",
+      "https://eo.chess.lipu.dev/"
+    ],
+    [
+      "Tekstoj de la videoj",
+      "https://eo.chess.lipu.dev/tekstoj/"
+    ],
+    [
+      "Ŝako en toki pona",
+      "https://www.youtube.com/@musi-pi-jan-lawa-moli"
+    ]
   ]
 }
