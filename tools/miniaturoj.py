@@ -107,9 +107,40 @@ def mallongaj():
     print(out, f"{out.stat().st_size // 1024} KB")
 
 
+def mallongaj_short():
+    """Вертикальное превью шорта «0 movoj»: доска с огромным «0», «NUL MOVOJ — EĈ DUFOJE!», Фишер и Крамник."""
+    homoj = json.loads((ROOT / "data/fotoj/homoj.json").read_text(encoding="utf-8"))
+    W, H, flava = 1080, 1920, (255, 214, 92)
+    img, d = canvas((W, H))
+    d.rectangle([0, 0, W, 14], fill=ACCENT)
+    titolo = "ŜAKA MONDĈAMPIONECO"
+    d.text((W // 2, 82), titolo, font=fit(d, titolo, 56, 940), fill=ACCENT, anchor="mm")
+    bp = board_png(chess.Board(), 860)
+    img.paste(bp, ((W - 860) // 2, 140), bp)
+    d.text((W // 2, 590), "0", font=font(760, True), fill=flava, anchor="mm", stroke_width=14, stroke_fill=BG)
+    d.text((W // 2, 1120), "NUL MOVOJ", font=fit(d, "NUL MOVOJ", 170, 980), fill=TEXT, anchor="mm",
+           stroke_width=4, stroke_fill=BG)
+    hook = "— EĈ DUFOJE!"
+    f = fit(d, hook, 96, 760)
+    w = d.textlength(hook, font=f)
+    d.rounded_rectangle([(W - w) / 2 - 36, 1222, (W + w) / 2 + 36, 1342], radius=20, fill=flava)
+    d.text((W // 2, 1282), hook, font=f, fill=BG, anchor="mm")
+    for i, (key, nomo) in enumerate((("fischer72", "FISCHER 1972"), ("kramnik11", "KRAMNIK 2006"))):
+        x, e = 60 + i * 500, homoj[key]
+        ph = Image.open(ROOT / "data/fotoj" / e["dosiero"]).crop(tuple(e["skatolo"]))
+        photo(img, ph, x, 1400, 460, 400)
+        d.text((x + 230, 1852), nomo, font=fit(d, nomo, 56, 450), fill=TEXT, anchor="mm")
+    out = ROOT / "videos/mallongaj/short/bildoj/miniaturo.png"
+    out.parent.mkdir(exist_ok=True)
+    img.save(out)
+    print(out, f"{out.stat().st_size // 1024} KB")
+
+
 if __name__ == "__main__":
     if sys.argv[1:] == ["mallongaj"]:
         mallongaj()
+    elif sys.argv[1:] == ["mallongaj-short"]:
+        mallongaj_short()
     else:
         for n in VIDEOS:
             thumb(n)
