@@ -1,6 +1,6 @@
 # Short — Ĉu la plej mallonga partio? (kanalo ŝakludo)
 
-> MALNETO (1.12.2026). ~150 vortoj ≈ 60–65 s; kun `--rapido=1.1` ≈ 55–60 s. Faktoj kaj fontoj: `faktoj.md`.
+> MALNETO (1.12.2026). ~175 vortoj ≈ 70–75 s; kun `--rapido=1.1` ≈ 65–70 s (pli ol 1 min — en ordo). Faktoj kaj fontoj: `faktoj.md`.
 > `⚠` = kontrolu (Gemini ankoraŭ kontrolas). Fontoj — nur en la priskribo, ne parole.
 > Mankantaj fotoj en `data/fotoj/`: Gelfand, Steinitz, Zukertort, Smislov, Botvinnik, Petrosjan, Fischer, Kramnik (Wikimedia Commons).
 
@@ -14,7 +14,7 @@
 Dudek kvin movoj — kaj Gukeŝ rezignis. Ĉu la sesa partio estas la plej mallonga en la historio de la mondĉampionecoj?
 
 ## 2. Tute ne  (~0:20)
-*RU: 2012 Ананд–Гельфанд, 17 ходов, ферзь пойман на h1; 1886 Стейниц–Цукерторт, 19; короче 2026 г. было 11 партий.*
+*RU: 2012 Ананд–Гельфанд, 17 ходов, ферзь пойман на h1; 1886 Стейниц–Цукерторт, 19; короче 2026 г. было 11 партий. Но чёрными быстрее выиграл только Чигорин (1892, 24 хода); Синдаров делит 2-е место с Каспаровым (1995, 25). Партия 5 1890–91 (Гунсберг чёрными) — 25 ходов только по 365chess, в голос не берём.*
 
 [EKRANO: foto Anand + foto Gelfand]
 
@@ -31,6 +31,10 @@ Kaj jam en 1886 Steinitz venkis Zukertort post dek naŭ movoj.
 [EKRANO: karto — la plej mallongaj venkoj: 17, 19, 21, 21, 22, 22, 23, 24 ×4 … 25 — 2026 (12-a)]
 
 Entute dek unu partioj estis pli mallongaj ol nia.
+
+[EKRANO: foto Ĉigorin + tabulo 1892 p8 post 24… (fina pozicio), «1892 · 24 movoj · 0–1»; poste foto Kasparov, «1995 · 25 movoj · 0–1»]
+
+Sed kun la nigraj pecoj nur Ĉigorin venkis pli rapide — en 1892, post dudek kvar movoj. Do Sindarov dividas la duan lokon kun Kasparov.
 
 ## 3. Kaj la remisoj?  (~0:15)
 *RU: короткие ничьи — советские чемпионы: 1957 Смыслов–Ботвинник 11 ходов (проверено), 1963 Петросян–Ботвинник 10 ходов (⚠ только 365chess).*

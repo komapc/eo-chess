@@ -8,7 +8,9 @@ chessgames.com / lichess / chess.com estis neatingeblaj.
 - Kune 12-a–16-a inter rezultaj partioj; 11 estas pli mallongaj.
 - Inter venkoj de nigro: kune 2-a (kun 1995 p13 Anand–Kasparov); pli mallonga estas nur 1892 p8 (24).
 - La plej mallonga rezulta partio ekde 2012 p8 (17). Poste: 2013 p9 (28), 2023 p2 (29), 2024 p11 (29) — nur 365chess.
-- Malvenko de reganta ĉampiono: same mallonga kiel Kasparov 2000 p10 (25).
+- Malvenko de reganta ĉampiono (Gukeŝ, 25) — NE rekordo. Pli mallongaj: Steinitz 1890–91 p16 (21), Euwe 1937 p6 (23),
+  Steinitz 1890–91 p12 (24), Steinitz 1892 p8 (24), Petrosjan 1969 p19 (24). Same 25: Botvinnik 1954 p9, Karpov 1985 p11,
+  Kasparov 2000 p10. (Korektita 1.12.2026 post la kontrolo de Gemini; Euwe 1937 Gemini preterlasis.)
 - Atentu: 365chess donas 1890 p5 Steinitz–Gunsberg 0-1 kiel 25 movojn, en.wikipedia — 28 (eble Steinitz rezignis post 25, ne konfirmite).
 
 ## 1. Rezultaj partioj ≤ 25 movoj
@@ -73,3 +75,13 @@ Regulo: sen remizproponoj antaŭ la 30-a movo (2016, 2018), antaŭ la 40-a (2021
 
 ## Ekster la temo
 1948 (turniro): Botvinnik–Keres 1-0 en 23. 1998 FIDE KO-finalo: remizo Karpov–Anand en 19. Rapidaj tiebreak-oj: nenio tre mallonga (2018 Caruana–Carlsen 0-1 en 28).
+
+## Kontrolo de Gemini (1.12.2026)
+
+Gemini estas dua opinio, ne fonto: ĝiaj gid-numeroj de chessgames ne estas kontrolitaj.
+- Venkoj ≤25 movoj: neniu mankas en la tabelo (15 historiaj + 2026); ankaŭ la 26-movaj partioj kongruas.
+- 1890–91 p5 Steinitz – Gunsberg: Gemini — 28 movoj; 365chess fortranĉis la partion post 25… Rd3+. Do Vikipedio pravas;
+  en la tabelon ĝi ne eniras.
+- 1963 p21 kaj p22: Gemini konfirmas po 10 movoj kaj ke neniu remiso estis pli mallonga. Ni mem kontrolis nur per 365chess.
+- Nul-movaj partioj: nur 1972 p2 kaj 2006 p5 (Fischer 1975 perdis la tutan matĉon, ne partion).
+- 2013–2024: neniu rezulta partio sub 28 movoj (2013 p9 — 28; 2023 p2 kaj 2024 p11 — po 29).
