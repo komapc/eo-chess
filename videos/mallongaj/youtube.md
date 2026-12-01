@@ -1,5 +1,7 @@
 # YouTube — «Ĉu la plej mallonga partio?» (mallongaj)
 
+Publikigita la 1-an de decembro 2026: https://youtu.be/taWSNyFS0fA (3:26; plenigita per tools/yt_alsxuto.py; fina ekrano, karto 2:21 kaj Publish — per Claude in Chrome; aŭtomataj «rumanaj» subtekstoj forigitaj).
+
 Dosieroj: `video/mallonga-rapida.mp4` (1,25× rapidigita, tools/rapidigi.py; NE `video/mallonga.mp4`; 3:26), subtekstoj `video/mallonga-rapida.eo.srt` kaj `video/mallonga-rapida.en.srt`, miniaturo `bildoj/miniaturo.png` («0 MOVOJ», `tools/miniaturoj.py mallongaj`).
 **Sen la rezulto de la 6-a partio** en la titolo, priskribo kaj miniaturo (la video mem ĝin diras). Historiaj rezultoj (1886–2006) — en ordo.
 

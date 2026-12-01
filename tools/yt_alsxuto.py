@@ -9,6 +9,8 @@
   .venv/bin/python -I tools/yt_alsxuto.py videos/05-partio-5 v5-rapida              # только показать
   .venv/bin/python -I tools/yt_alsxuto.py videos/05-partio-5 v5-rapida --video ID   # показать для этого ролика
   .venv/bin/python -I tools/yt_alsxuto.py videos/05-partio-5 v5-rapida --video ID --fari
+  … --short: шорт — только тексты, переводы, дата, «не для детей» (без превью, srt и плейлиста;
+  «Angla titolo/priskribo» и «Ludlisto» в youtube.md не обязательны)
 
 OAuth-клиент (Desktop app): самый новый ~/keys/client_secret_*.json не из проекта daatan
 (или $YT_KLIENTO); токен — ~/keys/yt-token-sxakludo.json. При первом запуске откроется вход Google:
@@ -58,22 +60,25 @@ def servo():
     return build("youtube", "v3", credentials=creds)
 
 
-def sekcio(md, nomo):
+def sekcio(md, nomo, nepra=True):
     m = re.search(r"^## " + re.escape(nomo) + r"\n(.*?)(?=^## |^<!-- |\Z)", md, re.S | re.M)
     if not m:
+        if not nepra:
+            return None
         sys.exit(f"youtube.md: mankas «## {nomo}»")
     return "\n".join(l for l in m.group(1).splitlines() if not l.startswith(">")).strip()
 
 
-def legi(d):
+def legi(d, short=False):
     md = (d / "youtube.md").read_text(encoding="utf-8")
-    loc = {"en": {"title": sekcio(md, "Angla titolo").splitlines()[0], "description": sekcio(md, "Angla priskribo")}}
+    en = sekcio(md, "Angla titolo", not short)
+    loc = {"en": {"title": en.splitlines()[0], "description": sekcio(md, "Angla priskribo")}} if en else {}
     for lg, tit, pri in re.findall(r"^### (\w+) — .*?\nTitolo:\n```\n(.*?)\n```\nPriskribo:\n```\n(.*?)\n```", md, re.S | re.M):
         loc[lg] = {"title": tit, "description": pri}
     r = {"titolo": sekcio(md, "Titolo (≤100 signoj)").splitlines()[0],
          "priskribo": sekcio(md, "Priskribo"),
          "etikedoj": [t.strip() for t in sekcio(md, "Etikedoj (tags)").split("\n\n")[0].split(",") if t.strip()],
-         "ludlisto": sekcio(md, "Ludlisto").splitlines()[0],
+         "ludlisto": None if short else sekcio(md, "Ludlisto").splitlines()[0],
          "loc": loc}
     for nomo, t, p in [("eo", r["titolo"], r["priskribo"])] + [(k, v["title"], v["description"]) for k, v in loc.items()]:
         if len(t) > 100 or len(p) > 5000 or re.search(r"[<>]", t + p):
@@ -93,12 +98,13 @@ def main():
     ap.add_argument("nomo", help="ekz. v5-rapida → video/v5-rapida.eo.srt, .en.srt")
     ap.add_argument("--video", help="ID de la video en YouTube")
     ap.add_argument("--fari", action="store_true", help="vere ŝanĝi (sen ĝi — nur montri)")
+    ap.add_argument("--short", action="store_true", help="shorto: sen miniaturo, subtekstoj kaj ludlisto")
     a = ap.parse_args()
     d = Path(a.dir)
-    r = legi(d)
-    srt = {lg: d / "video" / f"{a.nomo}.{lg}.srt" for lg in ("eo", "en")}
-    bildo = d / "bildoj/miniaturo.png"
-    for p in [*srt.values(), bildo]:
+    r = legi(d, a.short)
+    srt = {} if a.short else {lg: d / "video" / f"{a.nomo}.{lg}.srt" for lg in ("eo", "en")}
+    bildo = None if a.short else d / "bildoj/miniaturo.png"
+    for p in [*srt.values(), *([bildo] if bildo else [])]:
         if not p.exists():
             sys.exit(f"mankas {p}")
     dato = registrodato(d)
@@ -136,6 +142,9 @@ def main():
         "localizations": r["loc"],
         "recordingDetails": {"recordingDate": dato}}).execute()
     print("✓ titolo, priskribo, etikedoj, tradukoj, registrodato, ne por infanoj (privateco ne ŝanĝita)")
+    if a.short:
+        print("Mane en Studio: ligita video (related video), Publish.")
+        return
 
     from googleapiclient.http import MediaFileUpload
     yt.thumbnails().set(videoId=a.video, media_body=MediaFileUpload(str(bildo), mimetype="image/png")).execute()

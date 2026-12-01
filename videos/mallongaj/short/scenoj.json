@@ -1,0 +1,299 @@
+{
+ "_noto": "Short «0 movoj»: propra sono (pecoj.txt de ĉi tiu dosierujo), 1080×1920, subtekstoj en la bildo. Konstruo: tools/sono/v_build.sh videos/mallongaj/short videos/mallongaj/mallonga.aup4 short; .venv/bin/python -I tools/video_tavoloj.py videos/mallongaj/short short",
+ "kapo": "ŜAKLUDO · LA PLEJ MALLONGAJ PARTIOJ",
+ "grando": [
+  1080,
+  1920
+ ],
+ "lok": {
+  "maldekstre": [
+   140,
+   160,
+   800,
+   800
+  ],
+  "kolumno": [
+   60,
+   980,
+   960,
+   380
+  ]
+ },
+ "rapido": 1.35,
+ "subtekstoj": {
+  "marĝeno": 400
+ },
+ "scenoj": [
+  {
+   "peco": "5.0",
+   "tavoloj": [
+    {
+     "speco": "fotoj",
+     "homoj": [
+      "gukesh"
+     ],
+     "pw": 500,
+     "subj": [
+      "la 6-a partio, 2026"
+     ],
+     "c": [
+      540,
+      540
+     ],
+     "ĝis": "neniam okazis"
+    },
+    {
+     "speco": "teksto",
+     "xy": [
+      60,
+      180
+     ],
+     "w": 960,
+     "maldekstre": true,
+     "linioj": [
+      [
+       "La plej mallongaj partioj",
+       62,
+       "T",
+       true
+      ]
+     ],
+     "ĉe": "neniam okazis"
+    },
+    {
+     "speco": "stangoj",
+     "w": 1000,
+     "xb": 450,
+     "maks": 25,
+     "xy": [
+      40,
+      300
+     ],
+     "stangoj": [
+      [
+       "2026",
+       "Gukeŝ – Sindarov",
+       25,
+       true
+      ],
+      [
+       "2012",
+       "Anand – Gelfand",
+       17,
+       false
+      ],
+      [
+       "1963",
+       "Botvinnik – Petrosjan",
+       10,
+       false
+      ],
+      [
+       "Pli mallonge?",
+       "",
+       null,
+       false
+      ]
+     ],
+     "ĉe": "neniam okazis"
+    }
+   ],
+   "kolumno": [
+    {
+     "s": "granda",
+     "t": "25",
+     "eti": "movoj",
+     "ĉe": "25 movoj"
+    }
+   ],
+   "lupeo": {
+    "r": 120,
+    "zomo": 1.6,
+    "movo": 0.45,
+    "haltoj": [
+     {
+      "ĉe": "neniam okazis",
+      "plus": 0.3,
+      "al": [
+       919,
+       380
+      ]
+     },
+     {
+      "ĉe": "okazis eĉ",
+      "al": [
+       807,
+       550
+      ]
+     },
+     {
+      "ĉe": "pli strange",
+      "al": [
+       709,
+       720
+      ]
+     },
+     {
+      "ĉe": "strange",
+      "plus": 0.45,
+      "al": [
+       726,
+       892
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "peco": "5.2",
+   "nombroj": false,
+   "tavoloj": [
+    {
+     "speco": "tabulo",
+     "fen": "start",
+     "grando": 800
+    },
+    {
+     "speco": "granda",
+     "t": "0",
+     "grando": 640,
+     "c": [
+      540,
+      560
+     ],
+     "ĉe": "nul movoj"
+    }
+   ],
+   "kolumno": [
+    {
+     "s": "granda",
+     "t": "0",
+     "eti": "movoj",
+     "ĉe": "nul movoj"
+    },
+    {
+     "s": "granda",
+     "t": "×2",
+     "ĉe": "dufoje"
+    }
+   ]
+  },
+  {
+   "peco": "5.3",
+   "tavoloj": [
+    {
+     "speco": "fotoj",
+     "homoj": [
+      "fischer72"
+     ],
+     "pw": 500,
+     "subj": [
+      "ne venis al la 2-a partio"
+     ],
+     "c": [
+      540,
+      540
+     ]
+    },
+    {
+     "speco": "emoji",
+     "ch": "📷",
+     "grando": 220,
+     "streko": true,
+     "c": [
+      770,
+      760
+     ],
+     "ĉe": "televidaj kameraoj"
+    }
+   ]
+  },
+  {
+   "peco": "5.4",
+   "tavoloj": [
+    {
+     "speco": "fotoj",
+     "homoj": [
+      "kramnik11"
+     ],
+     "pw": 500,
+     "subj": [
+      "ne ludis la 5-an partion"
+     ],
+     "c": [
+      540,
+      540
+     ]
+    },
+    {
+     "speco": "emoji",
+     "ch": "🔒",
+     "grando": 220,
+     "c": [
+      770,
+      760
+     ],
+     "ĉe": "ŝlosis"
+    }
+   ]
+  },
+  {
+   "peco": "6.1",
+   "tavoloj": [
+    {
+     "speco": "fotoj",
+     "homoj": [
+      "fischer72",
+      "kramnik11"
+     ],
+     "pw": 400,
+     "gap": 60,
+     "subj": [
+      "1972",
+      "2006"
+     ],
+     "c": [
+      540,
+      530
+     ]
+    }
+   ],
+   "kolumno": [
+    {
+     "s": "titolo",
+     "t": "Ambaŭ gajnis la matĉon!"
+    },
+    {
+     "s": "sub",
+     "t": "Kramnik — en la tajbreko",
+     "ĉe": "kramnik en la tajbreko"
+    }
+   ]
+  },
+  {
+   "peco": "6.2",
+   "tavoloj": [
+    {
+     "speco": "fotoj",
+     "homoj": [
+      "sindarov",
+      "gukesh"
+     ],
+     "pw": 400,
+     "gap": 60,
+     "c": [
+      540,
+      530
+     ]
+    }
+   ],
+   "kolumno": [
+    {
+     "s": "mez",
+     "t": "Ĉu Gukeŝ revenos?",
+     "ĉe": "ĉu gukeŝ povos"
+    }
+   ]
+  }
+ ]
+}

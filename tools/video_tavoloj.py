@@ -1,6 +1,7 @@
 """Видео из слоёв: каждая картинка — свой PNG со своим кэшем; время, появление и прокрутка — в ffmpeg.
 
 Запуск из корня проекта:  .venv/bin/python -I tools/video_tavoloj.py videos/mallongaj mallonga
+Шорт: третий аргумент — другой файл сцен (напр. scenoj-short.json: кадр 1080×1920, окно звука, титры).
 Читает: <dir>/scenoj.json (сцены), pecoj.txt, sono/<nomo>-provo.wav, sono/edl.json, sono/klipoj/asr-1.json,
         sono/<nomo>-tempmapo.json, sono/<nomo>-pecoj-tempoj.txt; партии — data/mallongaj.json, data/wcc2026.pgn;
         люди — data/fotoj/homoj.json.
@@ -22,6 +23,9 @@ scenoj.json: {"kapo": "…", "scenoj": [сцена, …]}; сцена:
                                 ходы de+1…ĝis по очереди на доске и растущим списком в колонке
   {"speco": "stangoj", "stangoj": [["Anand – Gelfand", "2012", 17, false], …], "maks": 25}  полосы ходов
   {"speco": "tempolinio", "punktoj": [[2012, 17, true], [2014, "", false], …], "krampo": [2013, 2024, "текст"]}
+Лупа сцены (не слой): "lupeo": {"haltoj": [{"ĉe": „слова“, "plus": 0.3, "al": [x, y]}, …], "r": 120, "zomo": 1.6, "movo": 0.45}
+  появляется на первой остановке, к каждой следующей плавно едет «movo» секунд и приходит к её слову;
+  под стеклом — увеличенный кадр (crop+scale в ffmpeg), сверху — оправа с ручкой (слой lupeo).
   "nombroj": false              числа куска сцена показывает сама (иначе годы и числа ходов из речи сами
                                  появляются в колонке на своём слове); сборка проверяет, что каждое число видно
 Партия в tabulo: "partio": "2012/8" (data/mallongaj.json) или "2026/2" (wcc2026.pgn, тур 2), "ply": N (без — конец),
@@ -42,7 +46,7 @@ from types import SimpleNamespace
 import chess
 import chess.pgn
 import chess.svg
-from PIL import Image, ImageDraw, ImageFont, ImageOps
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 TOOLS = Path(__file__).resolve().parent
 sys.path.insert(0, str(TOOLS))
@@ -50,6 +54,7 @@ sys.path.insert(0, str(TOOLS / "sono"))
 from cards_00 import ACCENT, BG, MUTED, TEXT, board_png, canvas, font, header, wrap  # noqa: E402
 from edl_auto import norm  # noqa: E402  (числа → слова: «2012» = «du mil dek du»)
 from video_partio import Video, emoji  # noqa: E402  (время слов готовой дорожки; цветные эмодзи)
+from short import ass_time, srt_cues  # noqa: E402  (вшитые субтитры шорта)
 
 RADIK = TOOLS.parent
 HOMOJ = RADIK / "data/fotoj"
@@ -93,7 +98,7 @@ def linioj(d, text, f, w):
 # ─────────────────────────── рисовальщики слоёв (каждый хешируется отдельно) ───────────────────────────
 
 def d_fono(p):
-    img, d = canvas()
+    img, d = canvas(tuple(p.get("grando", (W, H))))
     header(d, p["kapo"])
     return img
 
@@ -267,7 +272,7 @@ def d_stangoj(p):
     w, rh = p["w"], p.get("rh", 170)
     out = Image.new("RGBA", (w, rh * len(p["stangoj"])), (0, 0, 0, 0))
     d = ImageDraw.Draw(out)
-    xb, xmax = 640, w - 200
+    xb, xmax = p.get("xb", 640), w - 200
     for i, (nomo, sub, val, emf) in enumerate(p["stangoj"]):
         y = i * rh
         d.text((0, y + 20), nomo, font=font(50, True), fill=TEXT)
@@ -286,6 +291,44 @@ def d_stangoj(p):
         d.rounded_rectangle([xb, y0, x1, y1], radius=12, fill=STIL["flava"] if emf else ACCENT)
         d.text((x1 + 24, (y0 + y1) / 2), str(val), font=font(96, True), fill=STIL["flava"] if emf else TEXT, anchor="lm")
     return out
+
+
+LUPEO_PAD = 40                                             # поле вокруг оправы (тень); центр стекла — (r+PAD, r+PAD)
+
+
+def d_lupeo(p):
+    """Оправа лупы с ручкой и тенью; стекло прозрачное (увеличение — в ffmpeg)."""
+    import math
+    k, R, P = 3, p["r"], LUPEO_PAD                          # рисуем втрое крупнее и уменьшаем — гладкие края
+    S = 2 * (R + P) + 150
+    c, u = (R + P) * k, math.sqrt(0.5)
+    a = (c + (R + 6) * u * k, c + (R + 6) * u * k)
+    b = (c + (R + 140) * u * k, c + (R + 140) * u * k)
+
+    def kontur(d, col, dx=0, dy=0, rim=None):
+        d.line([(a[0] + dx, a[1] + dy), (b[0] + dx, b[1] + dy)], fill=col, width=34 * k)
+        d.ellipse([b[0] - 17 * k + dx, b[1] - 17 * k + dy, b[0] + 17 * k + dx, b[1] + 17 * k + dy], fill=col)
+        d.ellipse([c - (R + 8) * k + dx, c - (R + 8) * k + dy, c + (R + 8) * k + dx, c + (R + 8) * k + dy],
+                  outline=rim or col, width=17 * k)
+
+    sh = Image.new("RGBA", (S * k, S * k), (0, 0, 0, 0))
+    kontur(ImageDraw.Draw(sh), (0, 0, 0, 140), 8 * k, 12 * k)
+    im = sh.filter(ImageFilter.GaussianBlur(10 * k))
+    d = ImageDraw.Draw(im)
+    kontur(d, (34, 34, 34, 255))                            # ручка и тёмный обод
+    d.line([a, b], fill=(70, 70, 70, 255), width=12 * k)    # блик на ручке
+    d.ellipse([c - (R + 4) * k, c - (R + 4) * k, c + (R + 4) * k, c + (R + 4) * k], outline=(236, 236, 236, 255), width=9 * k)
+    d.arc([c - (R - 16) * k, c - (R - 16) * k, c + (R - 16) * k, c + (R - 16) * k], start=200, end=245,
+          fill=(255, 255, 255, 110), width=7 * k)            # отблеск стекла
+    return im.resize((S, S), Image.LANCZOS)
+
+
+def d_masko(p):
+    """Круг стекла (серый: 255 — видно) для alphamerge."""
+    k, R = 4, p["r"]
+    im = Image.new("L", (2 * R * k, 2 * R * k), 0)
+    ImageDraw.Draw(im).ellipse([0, 0, 2 * R * k - 1, 2 * R * k - 1], fill=255)
+    return im.resize((2 * R, 2 * R), Image.LANCZOS)
 
 
 def ero_img(e, w):
@@ -354,6 +397,8 @@ DRAW = {
     "kolumno": (d_kolumno, [ero_img, font, linioj]),
     "tempolinio": (d_tempolinio, [font]),
     "stangoj": (d_stangoj, [font]),
+    "lupeo": (d_lupeo, []),
+    "masko": (d_masko, []),
 }
 _SRC = {}
 
@@ -494,9 +539,16 @@ def daŭro(wav):
         return w.getnframes() / w.getframerate()
 
 
-def main(d, nomo):
+def main(d, nomo, scenoj="scenoj.json"):
+    """scenoj.json может задать шорт: "grando": [1080, 1920], "lok": раскладка, "fenestro": ["5.1", "6.3"]
+    (звук от начала куска до начала другого; null — до конца), "eligo": имя mp4, "rapido": 1.25,
+    "subtekstoj": {"marĝeno": px снизу} — титры из video/<nomo>.eo.srt вшиваются вместе с ускорением."""
     d = Path(d)
-    cfg = json.loads((d / "scenoj.json").read_text(encoding="utf-8"))
+    cfg = json.loads((d / scenoj).read_text(encoding="utf-8"))
+    lok = cfg.get("lok", LOK)
+    eligo = cfg.get("eligo", nomo)
+    fen = cfg.get("fenestro")
+    sufikso = "" if eligo == nomo else f"-{eligo}"
     tav = d / "video/tavoloj"
     seg = d / "video/segmentoj"
     tav.mkdir(parents=True, exist_ok=True)
@@ -508,7 +560,10 @@ def main(d, nomo):
 
     sc = cfg["scenoj"]
     for i, s in enumerate(sc):
-        s["t0"] = 0.0 if i == 0 else tj.ĉe(s["peco"], s["ekde"])[0] if s.get("ekde") else tj.komenco[s["peco"]] - 0.05
+        s["t0"] = ((tj.komenco[fen[0]] - 0.4 if fen else 0.0) if i == 0 else
+                   tj.ĉe(s["peco"], s["ekde"])[0] if s.get("ekde") else tj.komenco[s["peco"]] - 0.05)
+    if fen and fen[1]:
+        fin = tj.komenco[fen[1]] - 0.05
     for i, s in enumerate(sc):
         s["t1"] = sc[i + 1]["t0"] if i + 1 < len(sc) else fin
         s["f0"], s["f1"] = round(s["t0"] * FPS), round(s["t1"] * FPS)
@@ -523,6 +578,8 @@ def main(d, nomo):
         for wi, t, eti in nombroj(teksto):
             gi = tj.ek[pid] + wi
             tt = max(0.0, tj.T[gi] - 0.1)
+            if not sc[0]["t0"] <= tt < fin:                  # вне окна шорта
+                continue
             s = sceno_de(tt)
             tabelo.append(f"  {pid} {t:>6} {eti:6} @{tt:6.2f}  {'rekonita' if gi in tj.kongruis else 'INTERPOLITA'}")
             if s.get("nombroj", True):
@@ -532,7 +589,8 @@ def main(d, nomo):
     print("Nombroj (aperas ĉe la vorto):\n" + "\n".join(tabelo))
     assert not mankas, f"nombroj ne montritaj: {mankas}"
 
-    fono = tavolo(tav, "fono", {"kapo": cfg["kapo"]})
+    fono = tavolo(tav, "fono", {"kapo": cfg["kapo"], **({"grando": cfg["grando"]} if "grando" in cfg else {})})
+    ofs = sc[0]["f0"] / FPS                                 # начало mp4 на дорожке (у шорта — не 0)
     plano, laboroj = [], []
     for i, s in enumerate(sc):
         a0 = s["f0"] / FPS
@@ -585,7 +643,7 @@ def main(d, nomo):
             if "c" in L:
                 x, y = L["c"][0] - w // 2, L["c"][1] - h // 2
             else:
-                x, y = L.get("xy", LOK["maldekstre"][:2])
+                x, y = L.get("xy", lok["maldekstre"][:2])
             de = round(L["_t"] - a0, 3) if "_t" in L else rel(L.get("ĉe"), 0.0)
             fade = FADE if L.get("ĉe") else 0.1 if "_t" in L else 0
             gis = min(dur, rel(L["ĝis"], dur) + FADE) if L.get("ĝis") else dur
@@ -597,7 +655,7 @@ def main(d, nomo):
             eroj.append((max(0.0, t), {k: v for k, v in e.items() if k in ("s", "t", "eti", "id")}))
         eroj.sort(key=lambda x: x[0])
         momentoj = sorted({t for t, _ in eroj})
-        kx, ky, kw, kh = LOK["kolumno"]
+        kx, ky, kw, kh = lok["kolumno"]
         for j, t in enumerate(momentoj):
             vid, slot = [], {}
             for tt, e in eroj:                            # элемент с тем же "id" заменяет прежний на его месте
@@ -610,14 +668,26 @@ def main(d, nomo):
             p = {"eroj": [{k: v for k, v in e.items() if k != "id"} for e in vid], "w": kw, "h": kh}
             nxt = momentoj[j + 1] + FADE if j + 1 < len(momentoj) else dur
             lays.append([str(tavolo(tav, "kolumno", p)), kx, ky, t, nxt, FADE if t > 0 else 0, None])
-        plano.append({"sceno": i, "peco": s["peco"], "de": round(a0, 2), "ĝis": round(s["f1"] / FPS, 2),
-                      "tavoloj": [[Path(l[0]).name, l[1], l[2], round(a0 + l[3], 2), round(a0 + l[4], 2)] for l in lays]})
-        laboroj.append((i, s["f1"] - s["f0"], lays))
+        plano.append({"sceno": i, "peco": s["peco"], "de": round(a0 - ofs, 2), "ĝis": round(s["f1"] / FPS - ofs, 2),
+                      "tavoloj": [[Path(l[0]).name, l[1], l[2], round(a0 - ofs + l[3], 2), round(a0 - ofs + l[4], 2)] for l in lays]})
+        lup = None
+        if s.get("lupeo"):                                 # лупа: остановки по словам
+            L = s["lupeo"]
+            R = L.get("r", 120)
+            hs = [[round(rel(h["ĉe"], 0.0) + h.get("plus", 0), 3), h["al"]] for h in L["haltoj"]]
+            lup = {"r": R, "zomo": L.get("zomo", 1.6), "movo": L.get("movo", 0.45), "haltoj": hs,
+                   "ringo": str(tavolo(tav, "lupeo", {"r": R})), "masko": str(tavolo(tav, "masko", {"r": R}))}
+            plano[-1]["tavoloj"] += [[Path(lup["ringo"]).name, x, y, round(a0 - ofs + t, 2), plano[-1]["ĝis"]]
+                                     for t, (x, y) in hs]
+        laboroj.append((i, s["f1"] - s["f0"], lays, lup))
 
     def koduj(job):
-        i, n, lays = job
+        i, n, lays, lup = job
         dur = n / FPS
-        key = hashlib.sha1(json.dumps([n, [[Path(l[0]).name] + l[1:] for l in lays], FPS, "v1"]).encode()).hexdigest()[:16]
+        key = hashlib.sha1(json.dumps([n, [[Path(l[0]).name] + l[1:] for l in lays], FPS, "v1"]
+                                      + ([Path(fono).name] if "grando" in cfg else [])
+                                      + ([{k: Path(v).name if k in ("ringo", "masko") else v for k, v in lup.items()}]
+                                         if lup else [])).encode()).hexdigest()[:16]
         out = seg / f"{key}.mp4"
         if out.exists():
             return out, False
@@ -628,13 +698,15 @@ def main(d, nomo):
             ch = f"[{k}:v]format=rgba"
             if rul:
                 y0, y1 = rul
-                ch += (f",crop=w=iw:h={LOK['maldekstre'][3]}:x=0:"
+                ch += (f",crop=w=iw:h={lok['maldekstre'][3]}:x=0:"
                        f"y='{y0}+({y1 - y0})*(1-cos(PI*min(1,max(0,(t-{de})/{max(0.1, gis - de):.3f}))))/2'")
             if fade:
                 ch += f",fade=t=in:st={de:.3f}:d={fade}:alpha=1"
             fg.append(f"{ch}[l{k}]")
             fg.append(f"{cur}[l{k}]overlay=x={x}:y={y}:enable='between(t,{de:.3f},{gis:.3f})'[v{k}]")
             cur = f"[v{k}]"
+        if lup:
+            cur = lupeo_filtroj(lup, cur, len(lays) + 1, args, fg, dur)
         fg.append(f"{cur}format=yuv420p[out]")
         tmp = out.with_suffix(".tmp.mp4")
         subprocess.run(args + ["-filter_complex", ";".join(fg), "-map", "[out]", "-frames:v", str(n), "-r", str(FPS),
@@ -646,20 +718,89 @@ def main(d, nomo):
     with ThreadPoolExecutor(4) as ex:
         res = list(ex.map(koduj, laboroj))
     print(f"scenoj: {len(res)}, novaj: {sum(r[1] for r in res)}")
-    lst = d / "video/segmentoj.txt"
+    lst = d / f"video/segmentoj{sufikso}.txt"
     lst.write_text("".join(f"file '{r[0].resolve()}'\n" for r in res))
-    mp4 = d / f"video/{nomo}.mp4"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(wav),
-                    "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", str(mp4)], check=True)
-    (d / "video/plano.json").write_text(json.dumps(plano, ensure_ascii=False, indent=1), encoding="utf-8")
-    folio(mp4, plano, d / "video/folio.png")
-    print(f"preta: {mp4} ({fin:.1f} s)")
+    r = cfg.get("rapido", 1.0)
+    fina = "subtekstoj" in cfg or r != 1.0
+    mp4 = d / f"video/{eligo}{'-kruda' if fina else ''}.mp4"
+    longo = (sc[-1]["f1"] - sc[0]["f0"]) / FPS
+    sono = ["-ss", f"{ofs:.3f}", "-t", f"{longo:.3f}", "-i", str(wav)] if fen else ["-i", str(wav)]
+    af = ["-af", f"afade=t=in:d=0.15,afade=t=out:st={longo - 0.15:.3f}:d=0.15"] if fen else []
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), *sono,
+                    "-map", "0:v", "-map", "1:a", "-c:v", "copy", *af, "-c:a", "aac", "-b:a", "192k", "-shortest", str(mp4)],
+                   check=True)
+    if fina:                                               # титры (время до ускорения) + ускорение одним проходом
+        vf = []
+        if "subtekstoj" in cfg:
+            if not (d / f"video/{nomo}.eo.srt").exists():     # титры из сценария и sono/analizo/asr-<nomo>.json
+                subprocess.run([sys.executable, "-I", str(Path(__file__).with_name("subtekstoj.py")), str(d),
+                                f"video/{nomo}.eo.srt"], check=True)
+            ass = d / f"video/{eligo}.ass"
+            ass.write_text(ass_dosiero(srt_cues(d / f"video/{nomo}.eo.srt"), ofs, ofs + longo, cfg), encoding="utf-8")
+            vf.append(f"ass={ass.name}")
+        vf.append(f"setpts=PTS/{r}")
+        mp4, kruda = d / f"video/{eligo}.mp4", mp4
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", kruda.name, "-vf", ",".join(vf), "-af", f"atempo={r}",
+                        "-c:v", "libx264", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS),
+                        "-c:a", "aac", "-b:a", "192k", mp4.name], check=True, cwd=d / "video")
+    (d / f"video/plano{sufikso}.json").write_text(json.dumps(plano, ensure_ascii=False, indent=1), encoding="utf-8")
+    folio(mp4, plano, d / f"video/folio{sufikso}.png", r, cfg.get("grando", [W, H]))
+    print(f"preta: {mp4} ({longo / r:.1f} s)")
 
 
-def folio(mp4, plano, out):
-    """Контактный лист: кадр через 0,4 с после каждого появления слоя."""
-    ts = sorted({round(l[3] + 0.4, 2) for p in plano for l in p["tavoloj"]} | {round(p["de"] + 0.4, 2) for p in plano})
-    tw, th, cols = 384, 216, 6
+def lupeo_filtroj(lup, cur, k, args, fg, dur):
+    """Лупа поверх готового кадра: центр едет по остановкам (косинус), под стеклом — кадр крупнее в zomo раз."""
+    R, mv, hs = lup["r"], lup["movo"], lup["haltoj"]
+    c = round(2 * R / lup["zomo"]) // 2 * 2
+
+    def ex(j):                                             # координата центра (j=0 x, 1 y) как функция t
+        e = str(hs[-1][1][j])
+        for q in range(len(hs) - 1, 0, -1):
+            (ta, pa), (tb, pb) = hs[q - 1], hs[q]
+            m = min(mv, tb - ta)
+            s0 = tb - m
+            e = (f"if(lt(t,{s0:.3f}),{pa[j]},if(lt(t,{tb:.3f}),"
+                 f"{pa[j]}+({pb[j] - pa[j]})*(1-cos(PI*(t-{s0:.3f})/{m:.3f}))/2,{e}))")
+        return e
+    X, Y, t0 = ex(0), ex(1), hs[0][0]
+    for png in (lup["ringo"], lup["masko"]):
+        args += ["-loop", "1", "-framerate", str(FPS), "-t", f"{dur:.3f}", "-i", png]
+    on = f"enable='gte(t,{t0:.3f})'"
+    fg += [f"{cur}format=rgb24,split[za][zb]",
+           f"[zb]crop=w={c}:h={c}:x='{X}-{c // 2}':y='{Y}-{c // 2}',scale={2 * R}:{2 * R}:flags=lanczos,format=rgba[zc]",
+           f"[{k + 1}:v]format=gray[zm]",
+           f"[zc][zm]alphamerge,fade=t=in:st={t0:.3f}:d=0.25:alpha=1[zl]",
+           f"[za][zl]overlay=x='{X}-{R}':y='{Y}-{R}':{on}[zv]",
+           f"[{k}:v]format=rgba,fade=t=in:st={t0:.3f}:d=0.25:alpha=1[zr]",
+           f"[zv][zr]overlay=x='{X}-{R + LUPEO_PAD}':y='{Y}-{R + LUPEO_PAD}':{on}[zf]"]
+    return "[zf]"
+
+
+def ass_dosiero(cues, a, z, cfg):
+    """Вшитые субтитры шорта: реплики .eo.srt внутри [a, z), время от начала шорта."""
+    w, h = cfg["grando"]
+    ev = [f"Dialogue: 0,{ass_time(max(x, a) - a)},{ass_time(min(y, z) - a)},Sub,,0,0,0,,{t}"
+          for x, y, t in cues if y > a and x < z]
+    return f"""[Script Info]
+ScriptType: v4.00+
+PlayResX: {w}
+PlayResY: {h}
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Noto Sans,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,1,0,0,0,100,100,0,0,3,10,0,2,60,60,{cfg["subtekstoj"].get("marĝeno", 280)},1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+""" + "\n".join(ev) + "\n"
+
+
+def folio(mp4, plano, out, r=1.0, grando=(W, H)):
+    """Контактный лист: кадр через 0,4 с после каждого появления слоя (ролик ускорен в r раз)."""
+    ts = sorted({round((l[3] + 0.4) / r, 2) for p in plano for l in p["tavoloj"]} | {round((p["de"] + 0.4) / r, 2) for p in plano})
+    tw, cols = (384, 6) if grando[0] > grando[1] else (216, 8)
+    th = round(tw * grando[1] / grando[0])
     sheet = Image.new("RGB", (cols * tw, ((len(ts) + cols - 1) // cols) * (th + 24)), BG)
     d = ImageDraw.Draw(sheet)
 
@@ -678,4 +819,4 @@ def folio(mp4, plano, out):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:3])
+    main(*sys.argv[1:4])
