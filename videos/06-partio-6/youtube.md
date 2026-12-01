@@ -1,6 +1,6 @@
 # YouTube — video 6
 
-Video: https://youtu.be/nIhYQoqAYzQ (alŝutita 1.12.2026)
+Publikigita la 1-an de decembro 2026: https://youtu.be/nIhYQoqAYzQ (12:37).
 
 Dosieroj: `video/v6-rapida.mp4` (1,2× rapidigita, tools/rapidigi.py; NE `video/v6.mp4`; 12:37), subtekstoj `video/v6-rapida.eo.srt` kaj `video/v6-rapida.en.srt`, miniaturo `bildoj/miniaturo.png` („KVALITA OFERO!“).
 **Sen rezulto** en la titolo, priskribo, ĉapitroj kaj miniaturo. Ligiloj al fontoj — nur domajnoj; al Vikipedio — plenaj ligiloj.
