@@ -23,7 +23,26 @@ PAD_IN, PAD_OUT = 0.12, 0.22          # как в assemble.py
 L = "a-zĉĝĥĵŝŭ"
 
 
+UNU = ["", "unu", "du", "tri", "kvar", "kvin", "ses", "sep", "ok", "naŭ"]
+
+
+def vorte(n):
+    """Число словами, как его читают: 1886 → «mil okcent okdek ses», 2012 → «du mil dek du»."""
+    if n == 0:
+        return "nul"
+    w = []
+    for val, nomo in ((n // 1000 % 10, "mil"), (n // 100 % 10, "cent"), (n // 10 % 10, "dek")):
+        if val:
+            w.append(f"{UNU[val]} mil" if nomo == "mil" and val > 1 else ("" if val == 1 else UNU[val]) + nomo)
+    if n % 10:
+        w.append(UNU[n % 10])
+    return " ".join(w)
+
+
 def norm(s):
+    # Годы в сценарии — цифрами, а в записи — словами: без этого буквы года не находятся в распознавании
+    # и склейка отрезает год на краю куска (так пропали 2012 и 1963 в videos/mallongaj, 1.12.2026).
+    s = re.sub(r"\d+", lambda m: f" {vorte(int(m[0]))} ", s)
     return re.sub(r"\s+", " ", re.sub(rf"[^{L}]", " ", s.lower())).strip()
 
 
@@ -157,7 +176,9 @@ def main(pecoj, asr, segs_p, out, fiksoj=None):
         prev_end = t_at(b, a - 2, -1) if a > b["span"][0] else None    # конец предыдущего слова этого блока
         next_beg = t_at(b, z + 2, +1) if z < b["span"][1] else None
         start = b["de"] if a <= b["span"][0] else max(ta - 0.06, (prev_end + 0.08 + PAD_IN) if prev_end else 0)
-        end = b["ĝis"] if z >= b["span"][1] else min(tz + 0.12, (next_beg - PAD_OUT - 0.02) if next_beg else tz + 0.12)
+        # время буквы у распознавания — середина звука, начало слова раньше на ~0,1 с: без запаса PAD_OUT цеплял
+        # начало следующего слова старого дубля («ne vidis e|ekde 2012» в videos/mallongaj 1.2, 1.12.2026)
+        end = b["ĝis"] if z >= b["span"][1] else min(tz + 0.12, (next_beg - PAD_OUT - 0.10) if next_beg else tz + 0.12)
         start = min(start, ta) if ta is not None else start
         edl.setdefault(p, []).append([b["k"], round(start, 2), round(max(end, start + 0.2), 2)])
 

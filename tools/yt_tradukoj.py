@@ -92,6 +92,10 @@ FOTOJ_EN = [
     ("Drako (stelfiguro) — mapo:", "Draco constellation — map:"),
     ("; foto: ", "; photo: "),
     ("Ekrankopio de Vikipedio en Esperanto", "Screenshot of the Esperanto Wikipedia"),
+    ("Ĉigorin", "Chigorin"),
+    ("Smislov", "Smyslov"),
+    ("nekonata aŭtoro", "unknown author"),
+    ("Emoĝioj", "Emoji"),
     ("Emoĝio", "Emoji"),
 ]
 SPOILER = re.compile(r"draw|remis|remiz|ничь|empat|nulle|unentschieden|ड्रॉ|durang|"
