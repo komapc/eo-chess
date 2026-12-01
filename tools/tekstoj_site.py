@@ -26,7 +26,7 @@ from numeroj import ciferoj  # noqa: E402  числа цифрами (сцена
 ROOT = Path(__file__).resolve().parent.parent
 PUBLIC = ROOT / "site" / "public"
 SKIP = ("#", "[", "*", ">", "---", "-")  # те же правила, что в tools/legado.py
-EKRANO_IMG = re.compile(r"^\[EKRANO: ((?:site/public/)?bildoj/[\w.-]+\.png)\b")
+EKRANO_IMG = re.compile(r"^\[EKRANO: ((?:site/public/)?bildoj/(?:[\w-]+/)?[\w.-]+\.png)\b")  # ankaŭ bildoj/vikipedio/X.png
 KAMPO = re.compile(r"\b(a|bo|co|do|e|fo|go|ho)[ -](unu|du|tri|kvar|kvin|ses|sep|ok)\b", re.IGNORECASE)
 LITEROJ = dict(a="a", bo="b", co="c", do="d", e="e", fo="f", go="g", ho="h")
 NUMEROJ = dict(unu=1, du=2, tri=3, kvar=4, kvin=5, ses=6, sep=7, ok=8)
@@ -192,6 +192,49 @@ VIDEOS = [
                            "Restas naŭ partioj; la 6-a partio: 30.11.2026, Gukeŝ blanke.",
             "06-premio": "Kiom valoras venko? 200 000 $ por ĉiu venko en klasika partio. "
                          "La tuta premifonduso: 2,5 milionoj $. Fonto: Chess.com.",
+        },
+    },
+    {
+        "id": "v6",
+        "dir": "videos/06-partio-6",
+        "title": "Partio 6: Gukesh – Sindarov",
+        "youtube": "https://www.youtube.com/watch?v=nIhYQoqAYzQ",
+        "sources": "Chess.com, The Guardian, AFP, Gazeta.uz, ANI, Championat.com, FIDE, ChessBase, ChessBase India, "
+                   "Crestbook (Sergej Ŝipov), Hikaru Nakamura, Lichess, Stockfish, Vikipedio",
+        "alt": {
+            "01-ludantoj": "Partio 6. Blanke: Gukesh, Barato, mondĉampiono, Elo 2710. Nigre: Sindarov, Uzbekio, "
+                           "defianto, Elo 2782. Cologny (Ĝenevo), la sesa el 14 partioj, Sindarov gvidas 3 : 2.",
+            "02-partioj-1-5": "Ĝis nun: kvar remisoj kaj unu venko. Partioj 1–4: ½ – ½ (38, 20, 60 kaj 34 movoj); "
+                              "partio 5: 1 – 0, 47 movoj. Poentaro: Sindarov 3 : 2 Gukeŝ.",
+            "sicilia-defendo": "Vikipedio en Esperanto, artikolo „Sicilia defendo“: 1. e4 c5. "
+                               "eo.wikipedia.org, CC BY-SA 4.0.",
+            "drako-konstelacio": "Drako — stelfiguro de la norda ĉielo: mapo de la stelfiguro kaj foto de la steloj. "
+                                 "Mapo: Torsten Bronger, Kxx; foto: Till Credner, AlltheSky.com; CC BY-SA 3.0, "
+                                 "el la artikolo de Vikipedio en Esperanto.",
+            "03-datumbazo": "Post 2. Nf3 — Lichess: 523 463 majstraj partioj. 2… d6 — 46 %, 2… Nc6 — 27 %, "
+                            "2… e6 — 23 %, 2… g6 — 2 %: nur ĉirkaŭ 2 % de la partioj, la „hiperakcelita drako“. "
+                            "Fonto: Lichess, majstraj partioj.",
+            "03-datumbazo-b": "Post 6… Nd5 — Lichess: 441 majstraj partioj. 7. Qe4 — 342 partioj, 7. Qb3 — 78, "
+                              "7. Bd2 — nur 2. Gukeŝ elektis la maloftan 7. Bd2, sed Sindarov estis preta. "
+                              "Fonto: Lichess, majstraj partioj.",
+            "04-horlogxo": "La horloĝo post 19… Na5: Gukeŝ — 27:39 minutoj, Sindarov — 34:01 minutoj. "
+                           "Ĝis la 40-a movo restis 21 movoj. Fonto: oficiala PGN de FIDE.",
+            "04-horlogxo-b": "La horloĝo post 23. Qg4: Gukeŝ — 9:04 minutoj, Sindarov — 27:49 minutoj. "
+                             "Ĝis la 40-a movo restis 17 movoj. Fonto: oficiala PGN de FIDE.",
+            "04-horlogxo-c": "La horloĝo post 25… Qxc4: Gukeŝ — 6:36 minutoj, Sindarov — 23:58 minutoj. "
+                             "Ĝis la 40-a movo restis 15 movoj. Fonto: oficiala PGN de FIDE.",
+            "09-takso": "La takso de Stockfish por movoj 1–25: proksimume egala ĝis 13… Rxf3, poste 21. Qe2? "
+                        "kaj 23. Qg4?? — la grafikaĵo falas al la flanko de nigro.",
+            "05-poentaro": "Du venkoj sinsekve: partioj 1–4 ½ – ½, partio 5 1 – 0, partio 6 0 – 1. "
+                           "Sindarov 4 : 2 Gukeŝ. Restas ok partioj; la 7-a partio: 2.12.2026, Sindarov blanke.",
+            "06-historio": "Reveno post –2: nur kvarfoje. 1886 Steinitz kontraŭ Zukertort, 1892 Steinitz kontraŭ "
+                           "Ĉigorin, 1935 Euwe kontraŭ Aljeĥin, 1972 Fischer kontraŭ Spaskij — matĉoj por la "
+                           "mondĉampioneco, en kiuj ludanto estis du aŭ pli da poentoj malantaŭe kaj tamen gajnis "
+                           "la titolon. Fonto: Chess.com.",
+            "08-cxenajo-2013": "Ĉenajo 2013: Carlsen – Anand 6½ : 3½. Post kvar remisoj: venkoj en la 5-a kaj "
+                               "6-a partioj. Carlsen fariĝis mondĉampiono. Fotoj: Stefan64, CC BY-SA 3.0.",
+            "07-premio": "Kiom valoras venko? 200 000 $ por ĉiu venko en klasika partio. Sindarov jam gajnis: "
+                         "2 × 200 000 $ = 400 000 $. Fonto: Chess.com.",
         },
     },
 ]

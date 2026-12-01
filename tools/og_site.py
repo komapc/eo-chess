@@ -20,7 +20,7 @@ def main(out):
     img.paste(board, (1200 - 470 - 40, 80), board)
     d.rectangle([0, 0, 1200, 10], fill=c.ACCENT)
     d.text((50, 44), "ŜAKLUDO · ŜAKO ESPERANTE", font=c.font(28, True), fill=c.ACCENT)
-    d.text((50, 100), "Matĉo por la", font=c.font(40, True), fill=c.TEXT)
+    d.text((50, 100), "Matĉo por la ŝaka", font=c.font(40, True), fill=c.TEXT)
     d.text((50, 148), "mondĉampioneco 2026", font=c.font(40, True), fill=c.TEXT)
     d.text((50, 236), "GUKESH", font=c.font(78, True), fill=c.TEXT)
     d.text((50, 330), "SINDAROV", font=c.font(78, True), fill=c.TEXT)

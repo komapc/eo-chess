@@ -86,6 +86,13 @@ FOTOJ_EN = [
     ("Aljeĥin", "Alekhine"),
     ("Ekrankopioj de Vikipedio en Esperanto", "Screenshots of the Esperanto Wikipedia"),
     ("Kadro el elsendo de Hikaru Nakamura", "Frame from Hikaru Nakamura's stream"),
+    ("Garri Kasparov", "Garry Kasparov"),
+    ("Sergej Ŝipov", "Sergey Shipov"),
+    ("Carlsen kaj Anand", "Carlsen and Anand"),
+    ("Drako (stelfiguro) — mapo:", "Draco constellation — map:"),
+    ("; foto: ", "; photo: "),
+    ("Ekrankopio de Vikipedio en Esperanto", "Screenshot of the Esperanto Wikipedia"),
+    ("Emoĝio", "Emoji"),
 ]
 SPOILER = re.compile(r"draw|remis|remiz|ничь|empat|nulle|unentschieden|ड्रॉ|durang|"
                      r"победи|venkis|ganó|gagn|gewann|venceu|yutdi", re.I)

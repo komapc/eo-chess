@@ -22,6 +22,7 @@ VIDEOS = {
     3: ("sindarov", "gukesh", "8 SEKUNDOJ!", 77, "0:08"),       # после 39-го хода белых
     4: ("gukesh", "sindarov", "DAMO BO UNU!", 17, "7 s"),       # после 9.Qb1 (сыгран за 7 секунд)
     5: ("sindarov", "gukesh", "KOJNO SUR HO SES", 49, None),   # после 25.h6 (пешка-клин; без результата)
+    6: ("gukesh", "sindarov", "KVALITA OFERO!", 26, None),     # после 13…Rxf3 (без результата)
 }
 
 

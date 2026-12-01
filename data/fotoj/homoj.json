@@ -2,5 +2,12 @@
  "svidler": {"dosiero": "svidler-commons.jpg", "skatolo": [380, 30, 860, 630], "nomo": "Peter Svidler", "foto": "Foto: Stefan64 · CC BY-SA 4.0"},
  "polgar": {"dosiero": "polgar-commons.jpg", "skatolo": [440, 740, 760, 1140], "nomo": "Judit Polgar", "foto": "Foto: Tibor Erdősi · CC BY-SA 4.0"},
  "nakamura": {"dosiero": "nakamura-reago.png", "skatolo": [20, 0, 298, 347], "nomo": "Hikaru Nakamura", "foto": "Kadro: elsendo de Hikaru Nakamura (YouTube)"},
- "giri": {"dosiero": "giri-commons.jpg", "skatolo": [150, 30, 750, 780], "nomo": "Aniŝ Giri", "foto": "Foto: Frans Peeters · CC BY-SA 2.0"}
+ "giri": {"dosiero": "giri-commons.jpg", "skatolo": [150, 30, 750, 780], "nomo": "Aniŝ Giri", "foto": "Foto: Frans Peeters · CC BY-SA 2.0"},
+ "gukesh": {"dosiero": "gukesh-commons.jpg", "skatolo": [180, 0, 640, 575], "nomo": "Gukeŝ", "foto": "Foto: Frans Peeters · CC BY-SA 2.0"},
+ "sindarov": {"dosiero": "sindarov-commons.jpg", "skatolo": [330, 40, 850, 690], "nomo": "Javoĥir Sindarov", "foto": "Foto: MiroJP · CC BY-SA 4.0"},
+ "carlsen": {"dosiero": "carlsen-commons.jpg", "skatolo": [340, 130, 900, 830], "nomo": "Magnus Carlsen", "foto": "Foto: Miroslav.vajdic · CC BY 4.0"},
+ "kasparov": {"dosiero": "kasparov-commons.jpg", "skatolo": [400, 170, 680, 520], "nomo": "Garri Kasparov", "foto": "Foto: Mykola Swarnyk · CC BY-SA 3.0"},
+ "sxipov": {"dosiero": "shipov-commons.jpg", "skatolo": [60, 70, 220, 270], "nomo": "Sergej Ŝipov", "foto": "Foto: Etery Kublashvili · CC BY-SA 3.0"},
+ "carlsen13": {"dosiero": "carlsen13-commons.jpg", "skatolo": [500, 280, 940, 830], "nomo": "Magnus Carlsen (2013)", "foto": "Foto: Stefan64 · CC BY-SA 3.0"},
+ "anand13": {"dosiero": "anand13-commons.jpg", "skatolo": [500, 260, 940, 810], "nomo": "Viswanathan Anand (2013)", "foto": "Foto: Stefan64 · CC BY-SA 3.0"}
 }

@@ -8,6 +8,7 @@ def tick(s): print(f"[{_time.time() - _T0:5.0f} s] {s}", file=sys.stderr, flush=
 POS = [a for a in sys.argv[1:] if not a.startswith("--")]
 OPT = dict((a[2:].split("=", 1) + [""])[:2] for a in sys.argv[1:] if a.startswith("--"))
 kdir, outdir = POS[0], POS[1]
+FRAG_TOL = 1.5                                          # дБ: фрагмент тише/громче медианы больше чем на столько — выравниваем
 TARGET = float(POS[2]) if len(POS) > 2 else -17.0      # LUFS
 REL_MS = float(POS[3]) if len(POS) > 3 else 30.0       # спад лимитера
 USE_DF = "df" in OPT                                   # --df[=предел дБ]: DeepFilterNet3 вместо спектрального вычитания
@@ -57,6 +58,24 @@ def clip(k):
     if k not in clips:
         clips[k] = _raw(k) * 10 ** (GAIN_DB.get(k, 0.0) / 20)
     return clips[k]
+# уровень каждого склеиваемого фрагмента (после поправки дубля): вставка из другого дубля бывает тише на 3–5 дБ,
+# и на стыке громкость «скачет» (видео 6, кусок 5.7: k66 на 5 дБ тише соседей) — подтягиваем к медиане фрагментов
+def _frag_db(x):
+    F = int(0.05 * SR); m = len(x) // F
+    if m < 6:
+        return None
+    db = 10 * np.log10(np.mean(x[:m * F].reshape(m, F) ** 2, axis=1) + 1e-12)
+    sp = db[db > db.max() - 25]
+    return float(np.median(sp)) if len(sp) > 5 else None
+_FL = {(k, a, b): _frag_db(clip(k)[int(a * SR):int(b * SR)]) for _, cs in EDL for k, a, b in cs}
+_FREF = float(np.median([v for v in _FL.values() if v is not None]))
+def frag_gain(pid, k, a, b):
+    v = _FL[(k, a, b)]
+    if v is None or abs(_FREF - v) < FRAG_TOL:
+        return 1.0
+    g = max(-6.0, min(6.0, _FREF - v))
+    print(f"{pid} k{k:02d} {a:.1f}–{b:.1f}: {v:.1f} dB, mediano {_FREF:.1f} → {g:+.1f} dB", file=sys.stderr)
+    return 10 ** (g / 20)
 def fade(x, ms=12):
     n = min(len(x) // 2, int(ms / 1000 * SR)); r = np.linspace(0, 1, n)
     x = x.copy(); x[:n] *= r; x[-n:] *= r[::-1]; return x
@@ -145,7 +164,7 @@ for pid, segs in EDL:
     for n, (k, a, b) in enumerate(segs):
         if n: add_room(GAP_SPLICE); splices.append((pid, round(t, 2)))
         x = clip(k); s0 = max(0, int((a - PAD_IN) * SR)); s1 = min(len(x), int((b + PAD_OUT) * SR))
-        seg = shorten_pauses(fade(x[s0:s1]), k, s0 / SR)
+        seg = shorten_pauses(fade(x[s0:s1] * frag_gain(pid, k, a, b)), k, s0 / SR)
         TMAP.append({"k": k, "src0": s0 / SR, "src1": s1 / SR, "out0": t, "cuts": list(CUTS)})
         pieces.append(seg); t += len(seg) / SR
 add_room(1.5)
