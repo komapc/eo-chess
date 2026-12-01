@@ -3,7 +3,7 @@
 *.aup4
 *.aup4-*
 *.aup3-*
-videos/**/segmentoj.txt
+videos/**/segmentoj*.txt
 videos/**/kadroj.txt
 *.wav
 *.mp4

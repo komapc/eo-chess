@@ -1,0 +1,15 @@
+Short «0 movoj»: novaj la vortoj de [5.0] kaj [5.2] (registrita fine de videos/mallongaj/mallonga.aup4); la ceteraj — prenoj de la longa video.
+Konstruo de la sono: tools/sono/v_build.sh videos/mallongaj/short videos/mallongaj/mallonga.aup4 short
+
+[5.0]  ~6 s
+La mondĉampiono rezignis post nur 25 movoj! Ĉu tio neniam okazis? Okazis eĉ pli strange…
+[5.2]  ~3 s
+Nul movoj! Kaj eĉ dufoje.
+[5.3]  ~16 s
+En 1972 Fischer simple ne venis al la dua partio kontraŭ Spaskij — li protestis kontraŭ la televidaj kameraoj. Post du partioj la poentaro estis nul kontraŭ du.
+[5.4]  ~14 s
+En 2006 Kramnik ne ludis la kvinan partion kontraŭ Topalov, ĉar oni ŝlosis lian privatan necesejon post plendo de la teamo de Topalov.
+[6.1]  ~11 s
+Kaj ambaŭ tamen gajnis la matĉon! Fischer — eĉ post nul kontraŭ du, Kramnik — en la tajbreko.
+[6.2]  ~3 s
+Ĉu Gukeŝ povos reveni kiel Fischer?
