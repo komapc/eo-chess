@@ -9,7 +9,7 @@
   .venv/bin/python -I tools/yt_alsxuto.py videos/05-partio-5 v5-rapida              # только показать
   .venv/bin/python -I tools/yt_alsxuto.py videos/05-partio-5 v5-rapida --video ID   # показать для этого ролика
   .venv/bin/python -I tools/yt_alsxuto.py videos/05-partio-5 v5-rapida --video ID --fari
-  … --short: шорт — только тексты, переводы, дата, «не для детей» (без превью, srt и плейлиста;
+  … --short: шорт — тексты, переводы, дата, «не для детей», превью если есть bildoj/miniaturo.png (без srt и плейлиста;
   «Angla titolo/priskribo» и «Ludlisto» в youtube.md не обязательны)
 
 OAuth-клиент (Desktop app): самый новый ~/keys/client_secret_*.json не из проекта daatan
@@ -103,7 +103,9 @@ def main():
     d = Path(a.dir)
     r = legi(d, a.short)
     srt = {} if a.short else {lg: d / "video" / f"{a.nomo}.{lg}.srt" for lg in ("eo", "en")}
-    bildo = None if a.short else d / "bildoj/miniaturo.png"
+    bildo = d / "bildoj/miniaturo.png"
+    if a.short and not bildo.exists():
+        bildo = None
     for p in [*srt.values(), *([bildo] if bildo else [])]:
         if not p.exists():
             sys.exit(f"mankas {p}")
@@ -142,13 +144,13 @@ def main():
         "localizations": r["loc"],
         "recordingDetails": {"recordingDate": dato}}).execute()
     print("✓ titolo, priskribo, etikedoj, tradukoj, registrodato, ne por infanoj (privateco ne ŝanĝita)")
+    from googleapiclient.http import MediaFileUpload
+    if bildo:
+        yt.thumbnails().set(videoId=a.video, media_body=MediaFileUpload(str(bildo), mimetype="image/png")).execute()
+        print("✓ miniaturo")
     if a.short:
         print("Mane en Studio: ligita video (related video), Publish.")
         return
-
-    from googleapiclient.http import MediaFileUpload
-    yt.thumbnails().set(videoId=a.video, media_body=MediaFileUpload(str(bildo), mimetype="image/png")).execute()
-    print("✓ miniaturo")
 
     ekz = {c["snippet"]["language"]: c["id"] for c in
            yt.captions().list(part="snippet", videoId=a.video).execute()["items"] if c["snippet"]["trackKind"] != "asr"}
