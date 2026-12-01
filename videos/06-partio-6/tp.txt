@@ -1,0 +1,15 @@
+# toki pona tawa musi nanpa 6 — tools/musi_site.py. «tawa | toki». sona li tan analizo.pgn kan bildoj/03-datumbazo*.png.
+0 | musi nanpa 6. jan Kukesi li walo. jan Sintalo li pimeja.
+1... c5 | open «Sicilian».
+2... g6 | nasin «Hyperaccelerated Dragon». lon musi pi jan wawa la, ni li lon 2 % taso. lon utala pi jan nanpa wan la, ona li lon tenpo sike 1969.
+4. Qxd4 | jan Kukesi li moku kepeken ijo wawa. jan mute li moku kepeken 4. Nxd4.
+7. Bd2 | tawa sin mute: lon musi 441 pi jan wawa la, tawa ni li lon 2 taso. taso jan Sintalo li sona e ona tan tomo.
+10. O-O-O | ijo lawa tu li lon poka ante.
+11. exf6 | jan Kukesi li toki insa lon tenpo suli: 24 min.
+13... Rxf3 | pana! jan Sintalo li pana e ijo pi wawa mute, li moku e ijo pi wawa lili. ona li toki insa lon tenpo 13 min.
+14. Qxf3 | jan Kukesi li toki insa lon tenpo suli: 22 min.
+16... Bd5 | ijo sewi li lon nasin suli a8–h1. jan Sintalo li toki insa lon tenpo suli: 22 min.
+21. Qe2 | ike!
+23. Qg4 | ike mute! jan Kukesi li toki insa lon tenpo 10 min. ona li jo e tenpo lili: 9 min tawa tawa 17.
+24... Naxb2 | moku! ijo lawa walo li lon ike.
+25... Qxc4 | jan Kukesi li pini e musi. ijo h1 pi jan walo li tawa ala lon musi ale. jan Sintalo li anpa e jan Kukesi! 0 : 1. 4 : 2.
