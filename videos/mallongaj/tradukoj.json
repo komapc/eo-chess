@@ -1,0 +1,102 @@
+{
+ "_noto": "La angla (titolo kaj priskribo) estas en youtube.md (sekcioj «Angla titolo» kaj «Angla priskribo»). Sen uzbeka. hi ne kontrolis denaska parolanto. La spoiler-kontrolo flagas «draw/remis/empat/nulle/ничь/ड्रॉ»: ĉi tie temas pri historiaj remisoj (1957, 1963), ne pri la rezulto de la matĉo 2026.",
+ "titoloj": {
+  "es": "¿La partida más corta? Récords de los Mundiales de ajedrez 1886–2026 (en esperanto)",
+  "pt": "A partida mais curta? Recordes dos Mundiais de xadrez 1886–2026 (em esperanto)",
+  "fr": "La partie la plus courte ? Records des championnats du monde d'échecs 1886–2026 (en espéranto)",
+  "de": "Die kürzeste Partie? Rekorde der Schach-WM 1886–2026 (auf Esperanto)",
+  "ru": "Самая короткая партия? Рекорды матчей за звание чемпиона мира 1886–2026 (на эсперанто)",
+  "hi": "सबसे छोटी बाज़ी? विश्व शतरंज चैंपियनशिप के रिकॉर्ड 1886–2026 (एस्पेरांतो में)"
+ },
+ "enkonduko": {
+  "es": "La sexta partida del match Gukesh – Sindarov duró solo 25 jugadas. ¿Ha habido alguna vez una partida más corta en un Mundial? Repasamos todos los matches desde 1886: el récord de Anand contra Gelfand (2012), la dama perdida de Zukertort, las victorias más rápidas con negras, las tablas rápidas de los campeones soviéticos — y dos partidas sin ninguna jugada, en 1972 y en 2006.\n\nTodas las partidas con sus posiciones finales (en esperanto): https://eo.chess.lipu.dev/mallongaj/",
+  "pt": "A sexta partida do match Gukesh – Sindarov durou apenas 25 lances. Já houve uma partida mais curta num Mundial? Revimos todos os matches desde 1886: o recorde de Anand contra Gelfand (2012), a dama perdida de Zukertort, as vitórias mais rápidas com as pretas, os empates rápidos dos campeões soviéticos — e duas partidas sem nenhum lance, em 1972 e em 2006.\n\nTodas as partidas com as posições finais (em esperanto): https://eo.chess.lipu.dev/mallongaj/",
+  "fr": "La sixième partie du match Gukesh – Sindarov n'a duré que 25 coups. Y a-t-il déjà eu une partie plus courte dans un championnat du monde ? Nous avons passé en revue tous les matchs depuis 1886 : le record d'Anand contre Gelfand (2012), la dame perdue de Zukertort, les victoires les plus rapides avec les Noirs, les nulles rapides des champions soviétiques — et deux parties sans aucun coup, en 1972 et en 2006.\n\nToutes les parties avec leurs positions finales (en espéranto) : https://eo.chess.lipu.dev/mallongaj/",
+  "de": "Die sechste Partie des Matches Gukesh – Sindarov dauerte nur 25 Züge. Gab es bei einer Weltmeisterschaft je eine kürzere Partie? Wir haben alle Matches seit 1886 durchgesehen: Anands Rekord gegen Gelfand (2012), Zukertorts verlorene Dame, die schnellsten Siege mit Schwarz, die schnellen Remisen der sowjetischen Weltmeister — und zwei Partien ganz ohne Züge, 1972 und 2006.\n\nAlle Partien mit ihren Schlusspositionen (auf Esperanto): https://eo.chess.lipu.dev/mallongaj/",
+  "ru": "Шестая партия матча Гукеш – Синдаров длилась всего 25 ходов. Бывали ли в матчах за звание чемпиона мира партии короче? Мы просмотрели все матчи с 1886 года: рекорд Ананда против Гельфанда (2012), потерянный ферзь Цукерторта, самые быстрые победы чёрными, быстрые ничьи советских чемпионов — и две партии вообще без ходов, в 1972 и 2006 годах.\n\nВсе партии с финальными позициями (на эсперанто): https://eo.chess.lipu.dev/mallongaj/",
+  "hi": "गुकेश – सिंदारोव मैच की छठी बाज़ी सिर्फ़ 25 चालों तक चली। क्या विश्व चैंपियनशिप में कभी इससे छोटी बाज़ी हुई है? हमने 1886 से अब तक के सभी मैच देखे: गेलफ़ैंड के ख़िलाफ़ आनंद का रिकॉर्ड (2012), ज़ुकेर्टोर्ट का गँवाया हुआ वज़ीर, काले मोहरों से सबसे तेज़ जीतें, सोवियत चैंपियनों के तेज़ ड्रॉ — और बिना एक भी चाल की दो बाज़ियाँ, 1972 और 2006 में।\n\nअंतिम स्थितियों के साथ सभी बाज़ियाँ (एस्पेरांतो में): https://eo.chess.lipu.dev/mallongaj/"
+ },
+ "capitroj": {
+  "es": [
+   "La pregunta",
+   "El récord: 17 jugadas",
+   "Con negras — y los campeones",
+   "¿Y las tablas?",
+   "¡Cero jugadas!",
+   "¿Y Gukesh?"
+  ],
+  "pt": [
+   "A pergunta",
+   "O recorde: 17 lances",
+   "Com as pretas — e os campeões",
+   "E os empates?",
+   "Zero lances!",
+   "E Gukesh?"
+  ],
+  "fr": [
+   "La question",
+   "Le record : 17 coups",
+   "Avec les Noirs — et les champions",
+   "Et les nulles ?",
+   "Zéro coup !",
+   "Et Gukesh ?"
+  ],
+  "de": [
+   "Die Frage",
+   "Der Rekord: 17 Züge",
+   "Mit Schwarz — und die Weltmeister",
+   "Und die Remisen?",
+   "Null Züge!",
+   "Und Gukesh?"
+  ],
+  "ru": [
+   "Вопрос",
+   "Рекорд: 17 ходов",
+   "Чёрными — и чемпионы",
+   "А ничьи?",
+   "Ноль ходов!",
+   "А Гукеш?"
+  ],
+  "hi": [
+   "सवाल",
+   "रिकॉर्ड: 17 चालें",
+   "काले मोहरों से — और चैंपियन",
+   "और ड्रॉ?",
+   "शून्य चालें!",
+   "और गुकेश?"
+  ]
+ },
+ "fontoj": "en.wikipedia.org, de.wikipedia.org, 365chess.com, fide.com",
+ "stockfish": false,
+ "etikedoj": [
+  "ŝako",
+  "Esperanto",
+  "ŝakludo",
+  "mondĉampioneco",
+  "plej mallonga partio",
+  "shortest chess game",
+  "shortest World Championship game",
+  "World Chess Championship history",
+  "chess records",
+  "Gukesh",
+  "Sindarov",
+  "Gukesh Sindarov",
+  "World Chess Championship 2026",
+  "WCC 2026",
+  "Anand Gelfand 2012",
+  "Steinitz Zukertort",
+  "Fischer Spassky 1972",
+  "Fischer forfeit",
+  "Kramnik Topalov",
+  "toiletgate",
+  "Botvinnik Petrosian",
+  "Kasparov",
+  "esperanto chess",
+  "chess",
+  "шахматы",
+  "самая короткая партия",
+  "ajedrez",
+  "partida más corta"
+ ],
+ "kradvortoj": "#Esperanto #ŝako #mondĉampioneco #Gukesh #Sindarov"
+}

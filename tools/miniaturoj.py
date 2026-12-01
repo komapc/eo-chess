@@ -1,8 +1,10 @@
 """Превью (миниатюры) 1280×720 для роликов о партиях — без результата партии.
 
 Запуск:  .venv/bin/python -I tools/miniaturoj.py        → videos/0N-partio-N/bildoj/miniaturo.png
+         .venv/bin/python -I tools/miniaturoj.py mallongaj → videos/mallongaj/bildoj/miniaturo.png (фото из data/fotoj)
 Фото — videos/03-partio-3/bildoj/fotoj (авторы и лицензии — fotoj.json; они указаны в описаниях роликов 1–3).
 """
+import json
 import sys
 from pathlib import Path
 
@@ -27,7 +29,7 @@ VIDEOS = {
 
 
 def photo(img, path, x, y, w, h, top=0.12):
-    ph = Image.open(path).convert("RGB")
+    ph = (path if isinstance(path, Image.Image) else Image.open(path)).convert("RGB")
     s = max(w / ph.width, h / ph.height)
     ph = ph.resize((round(ph.width * s), round(ph.height * s)), Image.LANCZOS)
     cx, cy = (ph.width - w) // 2, round((ph.height - h) * top)
@@ -81,6 +83,33 @@ def thumb(n):
     print(out, f"{out.stat().st_size // 1024} KB")
 
 
+def mallongaj():
+    """«Ĉu la plej mallonga partio?»: Фишер и Крамник (партии без ходов), начальная позиция, «0 MOVOJ»."""
+    homoj = json.loads((ROOT / "data/fotoj/homoj.json").read_text(encoding="utf-8"))
+    img, d = canvas((1280, 720))
+    d.rectangle([0, 0, 1280, 10], fill=ACCENT)
+    bp = board_png(chess.Board(), 600)
+    img.paste(bp, (650, 70), bp)
+    d.text((40, 28), "ŜAKA MONDĈAMPIONECO 1886–2026", font=font(32, True), fill=ACCENT)
+    for i, (key, nomo) in enumerate((("fischer72", "FISCHER 1972"), ("kramnik11", "KRAMNIK 2006"))):
+        x, e = 40 + i * 295, homoj[key]
+        ph = Image.open(ROOT / "data/fotoj" / e["dosiero"]).crop(tuple(e["skatolo"]))
+        photo(img, ph, x, 82, 275, 320)
+        d.text((x + 4, 437), nomo, font=fit(d, nomo, 40, 270), fill=TEXT, anchor="lm")
+    d.text((36, 462), "0 MOVOJ", font=font(110, True), fill=TEXT, stroke_width=3, stroke_fill=BG)
+    hook = "LA PLEJ MALLONGA PARTIO?"
+    f = fit(d, hook, 60, 560)
+    w = d.textlength(hook, font=f)
+    d.rounded_rectangle([40, 615, 40 + w + 52, 700], radius=16, fill=ACCENT2)
+    d.text((66, 657), hook, font=f, fill=BG, anchor="lm")
+    out = ROOT / "videos/mallongaj/bildoj/miniaturo.png"
+    img.save(out)
+    print(out, f"{out.stat().st_size // 1024} KB")
+
+
 if __name__ == "__main__":
-    for n in VIDEOS:
-        thumb(n)
+    if sys.argv[1:] == ["mallongaj"]:
+        mallongaj()
+    else:
+        for n in VIDEOS:
+            thumb(n)
