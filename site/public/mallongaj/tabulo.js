@@ -1,8 +1,9 @@
 // La plej mallongaj partioj: alklako sur vico malfermas sub ĝi tabulon kun la fina pozicio.
-// Datumoj: <script type="application/json" id="mallongaj-datumoj"> (faras tools/mallongaj_site.py).
+// Datumoj: <script type="application/json" id="mallongaj-datumoj"> (faras tools/mallongaj_site.py)
+// aŭ id="tcec-datumoj" (tools/tcec_site.py). Ligiloj: p.n — nia paĝo, p.x/p.xl — la tuta partio, p.w/p.wl — fonto.
 (() => {
   'use strict';
-  const D = JSON.parse(document.getElementById('mallongaj-datumoj').textContent);
+  const D = JSON.parse((document.getElementById('mallongaj-datumoj') || document.getElementById('tcec-datumoj')).textContent);
   const PIECE = { K: 'king', Q: 'queen', R: 'rook', B: 'bishop', N: 'knight', P: 'pawn' };
   const defs = D.pieces.join('');
   const sq = (s) => [s.charCodeAt(0) - 97, s.charCodeAt(1) - 49];
@@ -51,9 +52,10 @@
     tr.innerHTML = `<td colspan="${row.children.length}"><div class="poz-kesto">`
       + `<svg class="tabulo" viewBox="0 0 360 360" role="img" aria-label="${titolo}">${svg(p)}</svg>`
       + `<div><p class="poz-tit">${titolo}</p>${p.m ? `<p class="poz-mv">${esc(p.m)}</p>` : ''}<p class="poz-lig">`
-      + (p.n ? `<a href="${p.n}">La partio kun niaj komentoj</a> · ` : '')
-      + (p.x ? `<a href="${p.x}">La tuta partio ĉe lichess.org</a> · ` : '')
-      + `<a href="${p.w}">La matĉo en Vikipedio</a></p></div></div></td>`;
+      + [p.n && `<a href="${p.n}">La partio kun niaj komentoj</a>`,
+        p.x && `<a href="${p.x}">${p.xl || 'La tuta partio ĉe lichess.org'}</a>`,
+        p.w && `<a href="${p.w}">${p.wl || 'La matĉo en Vikipedio'}</a>`].filter(Boolean).join(' · ')
+      + `</p></div></div></td>`;
     row.after(tr);
     btn.setAttribute('aria-expanded', 'true');
   }
