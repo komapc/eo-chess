@@ -52,9 +52,12 @@ def boards(cue, moves, d):
     plies = [int(x) for x in re.findall(r"#(\d+)", cue)] if moves else []
     color = "#d33c" if "ruĝa" in cue else "#23a55acc"
     arrows = []
-    for grp in re.findall(r"sagoj?:?\s+((?:[a-h][1-8][a-h][1-8][ ,]*)+)", cue):
+    for grp in re.findall(r"sagoj?:?\s+([^;\]]+)", cue):
         arrows += [chess.svg.Arrow(chess.parse_square(a[:2]), chess.parse_square(a[2:]), color=color)
                    for a in re.findall(r"[a-h][1-8][a-h][1-8]", grp)]
+    for grp in re.findall(r"vojo:\s+((?:[a-h][1-8]\s+)+[a-h][1-8])", cue):   # путь (короля) — синие стрелки по шагам
+        sq = grp.split()
+        arrows += [chess.svg.Arrow(chess.parse_square(a), chess.parse_square(b), color="#3fa9f5cc") for a, b in zip(sq, sq[1:])]
     fill = {}
     for grp in re.findall(r"kampoj:\s+((?:[a-h][1-8][ ,]*)+)", cue):
         fill.update({chess.parse_square(q): "#e8a33a99" for q in re.findall(r"[a-h][1-8]", grp)})

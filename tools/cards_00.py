@@ -114,10 +114,12 @@ def card_format(out):
     img.save(out / "02-formato.png")
 
 
-def card_calendar(out, fname="03-kalendaro.png"):
+def card_calendar(out, fname="03-kalendaro.png", rez=None, titolo="Kalendaro", hdr=None, sube=None):
+    """Календарь матча. rez — {партия: (строка результата, цвет)} для сыгранных (ролики по ходу матча):
+    сыгранные — с результатом, следующая — в рамке ACCENT2, остальные приглушены; sube — строка внизу вместо примечаний."""
     img, d = canvas()
-    header(d)
-    title(d, "Kalendaro")
+    header(d, *([hdr] if hdr else []))
+    title(d, titolo)
     days = ["lu", "ma", "me", "ĵa", "ve", "sa", "di"]
     # (дата, метка); None = пустая клетка. Неделя 23.11–29.11, 30.11–6.12, 7.12–13.12
     grid = [
@@ -136,16 +138,29 @@ def card_calendar(out, fname="03-kalendaro.png"):
             date, label = cell
             game = label.startswith("P")
             fill = PANEL if game else (22, 29, 25)
+            n = int(label[1:]) if game else 0
+            line = ACCENT if game else None
+            if rez is not None and game and n not in rez:      # ещё не сыграна: следующая — оранжевая рамка, прочие тусклые
+                line = ACCENT2 if n == max(rez) + 1 else MUTED
             d.rounded_rectangle([x, y, x + cw, y + ch], radius=16, fill=fill,
-                                outline=ACCENT if game else None, width=3)
+                                outline=line, width=6 if rez is not None and n == max(rez, default=0) + 1 else 3)
             d.text((x + 18, y + 14), date, font=font(34), fill=MUTED)
             if game:
-                d.text((x + 18, y + 70), "Partio " + label[1:], font=font(44, True), fill=TEXT)
+                played = rez is None or n in rez
+                d.text((x + 18, y + 70), "Partio " + label[1:], font=font(44, True), fill=TEXT if played else MUTED)
+                if rez is not None and n in rez:
+                    d.text((x + 18, y + 128), rez[n][0], font=font(36, True), fill=rez[n][1])
+                elif rez is not None and n == max(rez) + 1:
+                    d.text((x + 18, y + 128), "venonta", font=font(36, True), fill=ACCENT2)
             else:
                 d.text((x + 18, y + 80), label, font=font(36, True),
                        fill=ACCENT2 if label == "tajbreko" else MUTED)
-            if date == "8.12":
+            if date == "8.12" and rez is None:
                 d.text((x + 18, y + 136), "Sindarov 21-jara*", font=font(26), fill=ACCENT2)
+    if sube is not None:
+        sube(d)
+        img.save(out / fname)
+        return
     d.text((96, 975), "Ĉiuj partioj komenciĝas je 15:00 laŭ ĝeneva tempo (14:00 UTC)",
            font=font(38), fill=TEXT)
     d.text((96, 1030), "* La matĉo finiĝas pli frue, se iu atingas 7½ poentojn; tajbreko nur ĉe 7 : 7.",
