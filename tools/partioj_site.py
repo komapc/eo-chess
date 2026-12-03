@@ -47,6 +47,17 @@ FONTOJ = {
         ("Vikipedio (angla): London System", "https://en.wikipedia.org/wiki/London_System"),
         ("Lichess: la partio en la rekta elsendo (horloĝoj)",
          "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-2/L3j03TZq/p6HX9bPF")],
+    7: [("FIDE: la gazetara konferenco (YouTube)", "https://youtu.be/6HNa4phTqq8"),
+        ("FIDE: raporto", "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-7-gukesh-recovers-with-a-confident-draw/"),
+        ("chess.com: raporto", "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-7"),
+        ("ChessBase: raporto", "https://en.chessbase.com/post/world-championship-2026-7"),
+        ("The Guardian: raporto", "https://www.theguardian.com/sport/2026/dec/02/world-chess-championship-2026-game-7-gukesh-sindarov"),
+        ("The Week in Chess: raporto", "https://theweekinchess.com/twic-news-feed/gukesh-steadies-the-ship-with-a-draw-in-game-7"),
+        ("The Indian Express: la gazetara konferenco", "https://indianexpress.com/article/sports/chess/gukesh-sindarov-game-7-positives-world-championship-10989335/"),
+        ("Gazeta.uz: raporto (ruse)", "https://www.gazeta.uz/ru/2026/12/03/sindarov-gukesh-7/"),
+        ("Vikipedio: Franca defendo", "https://eo.wikipedia.org/wiki/Franca_defendo"),
+        ("Lichess: la partio en la rekta elsendo (horloĝoj)",
+         "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-7/OZYNuhhF/sD9adieq")],
 }
 
 NAV = ('<nav class="nav" aria-label="Paĝoj"><a href="/">Matĉo</a><a href="/partioj/"{cur}>Partioj</a>'

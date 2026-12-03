@@ -1,0 +1,671 @@
+[
+ {
+  "ply": 0,
+  "next": "e4",
+  "pos_total": 2997412,
+  "played_count": 1368125,
+  "top": [
+   [
+    "e4",
+    1368125
+   ],
+   [
+    "d4",
+    1070515
+   ],
+   [
+    "Nf3",
+    303299
+   ],
+   [
+    "c4",
+    206316
+   ],
+   [
+    "g3",
+    20769
+   ],
+   [
+    "b3",
+    11637
+   ]
+  ],
+  "games": [],
+  "topGames": [
+   [
+    "Nakamura, Hi",
+    "Carlsen, M.",
+    2025,
+    "black"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    null
+   ],
+   [
+    "Nakamura, Hi",
+    "Carlsen, M.",
+    2025,
+    null
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    "white"
+   ]
+  ]
+ },
+ {
+  "ply": 1,
+  "next": "e6",
+  "pos_total": 1368125,
+  "played_count": 158336,
+  "top": [
+   [
+    "c5",
+    627286
+   ],
+   [
+    "e5",
+    332635
+   ],
+   [
+    "e6",
+    158336
+   ],
+   [
+    "c6",
+    111624
+   ],
+   [
+    "d6",
+    46459
+   ],
+   [
+    "g6",
+    35861
+   ]
+  ],
+  "games": [],
+  "topGames": [
+   [
+    "Nakamura, Hi",
+    "Carlsen, M.",
+    2025,
+    "black"
+   ],
+   [
+    "Nakamura, Hi",
+    "Carlsen, M.",
+    2025,
+    null
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    null
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    "white"
+   ]
+  ]
+ },
+ {
+  "ply": 2,
+  "next": "d4",
+  "pos_total": 158336,
+  "played_count": 141895,
+  "top": [
+   [
+    "d4",
+    141895
+   ],
+   [
+    "d3",
+    9048
+   ],
+   [
+    "Nf3",
+    2577
+   ],
+   [
+    "Qe2",
+    2184
+   ],
+   [
+    "Nc3",
+    1082
+   ],
+   [
+    "b3",
+    750
+   ]
+  ],
+  "games": [],
+  "topGames": [
+   [
+    "Carlsen, M.",
+    "Grischuk, A.",
+    2019,
+    "white"
+   ],
+   [
+    "So, W.",
+    "Carlsen, M.",
+    2017,
+    null
+   ],
+   [
+    "Caruana, F.",
+    "So, W.",
+    2017,
+    "black"
+   ],
+   [
+    "Carlsen, M.",
+    "Rapport, R.",
+    2019,
+    "white"
+   ]
+  ]
+ },
+ {
+  "ply": 3,
+  "next": "d5",
+  "pos_total": 146450,
+  "played_count": 144671,
+  "top": [
+   [
+    "d5",
+    144671
+   ],
+   [
+    "c5",
+    934
+   ],
+   [
+    "b6",
+    624
+   ],
+   [
+    "a6",
+    111
+   ],
+   [
+    "d6",
+    33
+   ],
+   [
+    "Ne7",
+    24
+   ]
+  ],
+  "games": [],
+  "topGames": [
+   [
+    "So, W.",
+    "Carlsen, M.",
+    2017,
+    null
+   ],
+   [
+    "Aronian, L.",
+    "Carlsen, M.",
+    2019,
+    null
+   ],
+   [
+    "Caruana, F.",
+    "So, W.",
+    2017,
+    "black"
+   ],
+   [
+    "Karjakin, Sergey",
+    "Carlsen, M.",
+    2019,
+    "white"
+   ]
+  ]
+ },
+ {
+  "ply": 4,
+  "next": "exd5",
+  "pos_total": 144716,
+  "played_count": 8541,
+  "top": [
+   [
+    "Nc3",
+    72929
+   ],
+   [
+    "Nd2",
+    45317
+   ],
+   [
+    "e5",
+    16495
+   ],
+   [
+    "exd5",
+    8541
+   ],
+   [
+    "Bd3",
+    1375
+   ],
+   [
+    "Be3",
+    31
+   ]
+  ],
+  "games": [],
+  "topGames": [
+   [
+    "Carlsen, M.",
+    "Caruana, F.",
+    2014,
+    "white"
+   ],
+   [
+    "So, W.",
+    "Carlsen, M.",
+    2017,
+    null
+   ],
+   [
+    "Caruana, F.",
+    "So, W.",
+    2017,
+    "black"
+   ],
+   [
+    "Kasparov, Garry",
+    "Anand, Viswanathan",
+    2000,
+    "white"
+   ]
+  ]
+ },
+ {
+  "ply": 5,
+  "next": "exd5",
+  "pos_total": 8542,
+  "played_count": 8498,
+  "top": [
+   [
+    "exd5",
+    8498
+   ],
+   [
+    "Qxd5",
+    42
+   ],
+   [
+    "c5",
+    1
+   ],
+   [
+    "Nf6",
+    1
+   ]
+  ],
+  "games": [],
+  "topGames": [
+   [
+    "Aronian, L..",
+    "Carlsen, M..",
+    2021,
+    "white"
+   ],
+   [
+    "Aronian, L.",
+    "Caruana, F.",
+    2018,
+    null
+   ],
+   [
+    "Nepomniachtchi, I.",
+    "Erigaisi, Arjun",
+    2025,
+    "white"
+   ],
+   [
+    "Nakamura, Hi",
+    "Aronian, L.",
+    2025,
+    "white"
+   ]
+  ]
+ },
+ {
+  "ply": 6,
+  "next": "Nf3",
+  "pos_total": 8526,
+  "played_count": 4778,
+  "top": [
+   [
+    "Nf3",
+    4778
+   ],
+   [
+    "Bd3",
+    2396
+   ],
+   [
+    "c4",
+    871
+   ],
+   [
+    "Bf4",
+    210
+   ],
+   [
+    "Nc3",
+    114
+   ],
+   [
+    "Qf3",
+    77
+   ]
+  ],
+  "games": [],
+  "topGames": [
+   [
+    "Carlsen, M.",
+    "Firouzja, Alireza",
+    2024,
+    "white"
+   ],
+   [
+    "Carlsen, M.",
+    "Erigaisi, Arjun",
+    2024,
+    null
+   ],
+   [
+    "Carlsen, M.",
+    "Grischuk, A.",
+    2017,
+    "black"
+   ],
+   [
+    "Nepomniachtchi, I.",
+    "Erigaisi, Arjun",
+    2025,
+    "white"
+   ]
+  ]
+ },
+ {
+  "ply": 7,
+  "next": "Nc6",
+  "pos_total": 5048,
+  "played_count": 978,
+  "top": [
+   [
+    "Nf6",
+    1939
+   ],
+   [
+    "Bd6",
+    1566
+   ],
+   [
+    "Nc6",
+    978
+   ],
+   [
+    "Bg4",
+    357
+   ],
+   [
+    "c6",
+    85
+   ],
+   [
+    "Bf5",
+    71
+   ]
+  ],
+  "games": [],
+  "topGames": [
+   [
+    "Aronian, L..",
+    "Carlsen, M..",
+    2021,
+    "white"
+   ],
+   [
+    "Carlsen, M.",
+    "Firouzja, Alireza",
+    2024,
+    "white"
+   ],
+   [
+    "Aronian, L.",
+    "Caruana, F.",
+    2018,
+    null
+   ],
+   [
+    "Nepomniachtchi, I.",
+    "Erigaisi, Arjun",
+    2025,
+    "white"
+   ]
+  ]
+ },
+ {
+  "ply": 8,
+  "next": "Nc3",
+  "pos_total": 985,
+  "played_count": 74,
+  "top": [
+   [
+    "Bb5",
+    459
+   ],
+   [
+    "Bd3",
+    183
+   ],
+   [
+    "c3",
+    93
+   ],
+   [
+    "Nc3",
+    74
+   ],
+   [
+    "h3",
+    61
+   ],
+   [
+    "c4",
+    56
+   ]
+  ],
+  "games": [],
+  "topGames": [
+   [
+    "Nepomniachtchi, I.",
+    "Praggnanandhaa, R.",
+    2024,
+    null
+   ],
+   [
+    "Anand, V.",
+    "Praggnanandhaa, R.",
+    2024,
+    null
+   ],
+   [
+    "Tari, A..",
+    "Caruana, F..",
+    2021,
+    null
+   ],
+   [
+    "Maghsoodloo, Parham",
+    "Grischuk, A.",
+    2022,
+    "white"
+   ]
+  ]
+ },
+ {
+  "ply": 9,
+  "next": "Nge7",
+  "pos_total": 90,
+  "played_count": 5,
+  "top": [
+   [
+    "Bb4",
+    37
+   ],
+   [
+    "Nf6",
+    19
+   ],
+   [
+    "Bg4",
+    12
+   ],
+   [
+    "a6",
+    11
+   ],
+   [
+    "Nge7",
+    5
+   ],
+   [
+    "Bf5",
+    5
+   ]
+  ],
+  "games": [],
+  "topGames": [
+   [
+    "Nepomniachtchi, I.",
+    "Praggnanandhaa, R.",
+    2024,
+    null
+   ],
+   [
+    "Warmerdam, Max",
+    "Praggnanandhaa, R.",
+    2025,
+    null
+   ],
+   [
+    "Rapport, R.",
+    "Bluebaum, M.",
+    2018,
+    "white"
+   ],
+   [
+    "Xiong, Jeffery",
+    "Ponkratov, P.",
+    2022,
+    null
+   ]
+  ]
+ },
+ {
+  "ply": 10,
+  "next": "h3",
+  "pos_total": 5,
+  "played_count": 2,
+  "top": [
+   [
+    "h3",
+    2
+   ],
+   [
+    "Bd3",
+    1
+   ],
+   [
+    "a3",
+    1
+   ],
+   [
+    "Be2",
+    1
+   ]
+  ],
+  "games": [],
+  "topGames": [
+   [
+    "Nepomniachtchi, I.",
+    "Praggnanandhaa, R.",
+    2024,
+    null
+   ],
+   [
+    "Yip, Carissa",
+    "Budisavljevic, Luka",
+    2025,
+    "white"
+   ],
+   [
+    "Subhayan, Kundu",
+    "Das, Say",
+    2024,
+    null
+   ],
+   [
+    "Van Foreest, Lucas",
+    "Shubin, Kirill",
+    2018,
+    "white"
+   ]
+  ]
+ },
+ {
+  "ply": 11,
+  "next": "Ng6",
+  "pos_total": 2,
+  "played_count": 0,
+  "top": [
+   [
+    "Bf5",
+    2
+   ]
+  ],
+  "games": [],
+  "topGames": [
+   [
+    "Subhayan, Kundu",
+    "Das, Say",
+    2024,
+    null
+   ],
+   [
+    "Vieth, Martin",
+    "Severins, Jan",
+    2022,
+    null
+   ]
+  ]
+ },
+ {
+  "ply": 12,
+  "next": "a3",
+  "pos_total": 0,
+  "played_count": 0,
+  "top": [],
+  "games": [],
+  "topGames": []
+ }
+]
