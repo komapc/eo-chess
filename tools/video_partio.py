@@ -12,6 +12,7 @@
   … radio: g7 b2 ĉe „diagonalo“ стрела бежит по линии от поля к полю (RADIO с на поле), поля по пути подсвечены
   … ligo: g2 c6 b7 ĉe „ligita“   связка: красный луч от связывающей фигуры к фигуре за связанной, связанное поле
                                   мигает (MARK секунд); своё «ĉe» сразу после полей, остальное «ĉe» подсказки — для sagoj/kampoj
+  … vojo: c8 d8 e8 f7 ĉe „marŝo“ dum 12   путь фигуры синей линией с этого слова (dum — сколько секунд; по умолчанию VOJO)
   … sagoj: a6a6                   стрелка с полем = кружок; «peono a ses», «la peono sur a ses» — кружок сам, если пешка там стоит
   … ekde „ĉevalon do du“         эта доска — с этого слова (а не с начала абзаца): например, вернуться к доске после картинки
   … surskribo: „текст“ (автор)    подпись справа
@@ -617,7 +618,7 @@ class Video:
                     ev.append({"t": t, "k": "tabulo", "n": i, "s": [], **sk})
                 ml = re.search(r"ligo:\s*([a-h][1-8])\s+([a-h][1-8])\s+([a-h][1-8])(?:\s+ĉe\s*„([^“”\"]+)[“”\"]?)?", cue)
                 mr = re.search(r"radio:\s*([a-h][1-8])\s+([a-h][1-8])(?:\s+ĉe\s*„([^“”\"]+)[“”\"]?)?", cue)
-                mv = re.search(r"vojo:\s*((?:[a-h][1-8]\s+)+[a-h][1-8])(?:\s+ĉe\s*„([^“”\"]+)[“”\"]?)?", cue)
+                mv = re.search(r"vojo:\s*((?:[a-h][1-8]\s+)+[a-h][1-8])(?:\s+ĉe\s*„([^“”\"]+)[“”\"]?)?(?:\s+dum\s*([\d.]+))?", cue)
                 rest = cue
                 for mm in (ml, mr, mv):
                     if mm:
@@ -643,7 +644,8 @@ class Video:
                             print(f"  ⚠ {pid}: «{mv.group(2)}» ne troviĝis — la vojo ekde la komenco")
                         else:
                             tl = self.T[hit]
-                    ev.append({"t": tl, "k": "marko", "vojo": mv.group(1).split(), "dum": VOJO})
+                    ev.append({"t": tl, "k": "marko", "vojo": mv.group(1).split(),
+                               "dum": float(mv.group(3)) if mv.group(3) else VOJO})
                 if ml:                                 # «ligo: g2 c6 b7 ĉe „ligita“» — связка на этом слове
                     tl = ts
                     if ml.group(4):

@@ -1,0 +1,76 @@
+Pecoj por registrado — 07-partio-7. Dosiernomo: <peco>-<preno>.wav, ekz. 1.3-a.wav, 1.3-b.wav
+
+
+0. ENKONDUKO
+[0.1]  ~6 s
+Saluton, karaj ŝakemaj geesperantistoj, kaj bonvenon al la kanalo Ŝakludo!
+[0.2]  ~14 s
+Post ses partioj Sindarov gvidas per kvar kontraŭ du: kvar remisoj kaj liaj du venkoj sinsekve, en la kvina kaj en la sesa partioj.
+[0.3]  ~17 s
+En la sepa partio blanke ludis Sindarov, kaj nigre — la mondĉampiono Gukeŝ. Post du malvenkoj Gukeŝ devis ion ŝanĝi. Kaj li ŝanĝis — jam per la unua movo.
+
+1. LA MALFERMO
+[1.1]  ~88 s
+Sindarov komencis per peono e kvar, kaj Gukeŝ respondis per peono e ses — la franca defendo. Sian nomon ĝi ricevis en mil okcent tridek kvar, kiam Londono kaj Parizo ludis per korespondado, kaj la parizanoj elektis ĝuste tiun respondon. La franca defendo estas solida, sed iom malvasta: nigro havas malmulte da spaco, kaj la kuriero sur co ok ofte restas malantaŭ la propraj peonoj. Ĝin ofte ludis Botvinnik, Korĉnoj kaj Petrosjan. En ĉi tiu matĉo ĝi aperis la unuan fojon. En la unua kaj en la tria partioj Gukeŝ elektis la berlinan defendon, sed la berlina defendo ne alportis al li venkon. „La franca ne estas la berlina“, li poste diris, „sed ĝi ankaŭ ne estas dubinda malfermo.“ Unu ĵurnalisto eĉ ŝercis: de la ludejo ĝis la franca limo estas nur dek kvin minutoj — Ĝenevo limas preskaŭ nur kun Francio, do la franca defendo ne devis veturi longe.
+[1.2]  ~30 s
+Sindarov elektis la interŝanĝan varianton: peono prenas peonon sur do kvin, kaj la peonoj staras simetrie. Tio estas trankvila elekto — en la majstra datumbazo de Lichess nur ĉirkaŭ ses procentoj de la partioj iras tiel. Anish Giri resumis la planojn tre simple: Sindarov volas ludi sekure, kaj Gukeŝ volas batalon.
+[1.3]  ~41 s
+Post la partio Sindarov diris, ke la franca defendo estis por li eta surprizo — sed li jam antaŭe decidis: se Gukeŝ ludos la francan, li interŝanĝos la peonojn kaj ludos solidan pozicion. Kaj interese: en matĉoj por la mondĉampioneco la franca defendo aperis jam kvardek ok fojojn, sed tiun interŝanĝon blanko elektis antaŭe nur unufoje — kiam Gukeŝ mem ludis ĝin blanke kontraŭ Ding Liren, en dumil dudek kvar.
+[1.4]  ~32 s
+Sed Gukeŝ ne kopiis la movojn de la kontraŭulo. Ĉevalo al co ses kaj la alia ĉevalo al e sep — post tio la datumbazo konas nur kvin partiojn. Sindarov ŝovis la peonon al ho tri — post ĝi restis nur du partioj. Kaj la respondo de Gukeŝ, ĉevalo al go ses, estas nova.
+[1.5]  ~31 s
+Siajn unuajn movojn Gukeŝ faris en duona minuto, kaj super la sesa li pensis pli ol dek du minutojn. Kaj Sindarov respondis per peono a tri — post dudek minutoj da pensado. Tiu peono ne lasas la nigran ĉevalon salti al bo kvar. Ĉi-foje ne Gukeŝ, sed Sindarov malantaŭis sur la horloĝo.
+[1.6]  ~9 s
+Ambaŭ ludantoj faris longan arokon: ĉi-foje ambaŭ reĝoj staras sur la sama flanko, sur la damflanko.
+
+2. LA MEZLUDO
+[2.1]  ~49 s
+Gukeŝ tuj ekmarŝis per la peono ho al ho kvin. Sindarov proponis interŝanĝi la damojn — damo do tri — sed Gukeŝ rifuzis kaj retiris sian damon. Li pensis pri tio kelkajn minutojn, sed ne volis simpligi la pozicion — li volis batali. Laŭ la komputilo la interŝanĝo favorus neniun. Sed por Sindarov, kiu gvidas per du poentoj, ĉiu simpligo estas bona: malpli da figuroj — malpli da ŝancoj por la kontraŭulo. Kaj tuj poste la peono de Gukeŝ marŝis plu, al ho kvar.
+[2.2]  ~51 s
+Poste Gukeŝ retiris du figurojn: la ĉevalon de go ses al fo ok, kaj la kurieron de fo ses reen al e sep, kiam la blanka ĉevalo atakis ĝin. Tio aspektas pasiva — post la partio oni eĉ demandis lin, ĉu li ne perdis tempon. Sed tio estis regrupigo. La kuriero liberigis la kampon fo ses, por ke la peono povu iri al fo kvin, kaj la ĉevalo celis la kampon e ses. Gukeŝ diris: meti la ĉevalon tien estis pli grave ol unu perdita movo.
+[2.3]  ~49 s
+Ĉe la dek-oka movo Sindarov ŝovis la peonon al fo kvar, Gukeŝ respondis per fo kvin, kaj post kelkaj interŝanĝoj en la centro blanko ricevis fortan peonon sur e kvin. La simetria pozicio fariĝis neegala — kaj la partio multe pli interesa. Post la partio Sindarov diris, ke ĝuste ĉi tie li subtaksis la pozicion. Kaj Gukeŝ jam antaŭvidis tion: lia ĉevalo blokos tiun peonon. Laŭ la komputilo la pozicio restis proksimume egala — sed sur la horloĝo Gukeŝ havis pli da tempo.
+[2.4]  ~31 s
+Ĉe la dudek-tria movo la damoj tamen foriris de la tabulo — ĉi-foje laŭ la invito de Gukeŝ. La komputilo ankoraŭ montris egalecon, sed mi pensas, ke en la finludo Gukeŝ vidis ŝancojn por si. Kaj la batalo ne finiĝis: sur la tabulo restis po du turoj, po kuriero kaj po ĉevalo.
+[2.5]  ~26 s
+Gukeŝ malfermis la ludon per peono co kvin, kaj Sindarov prenis per la peono do. Post la partio li mem nomis tion eta eraro: pli bone estus peono co tri. Kaj post turo do kvin li komprenis, ke lia pozicio fariĝis tre malfacile ludebla.
+[2.6]  ~38 s
+Dek naŭ kaj duonan minutojn li pensis super la dudek-oka movo, kaj poste ŝovis la peonon al e ses — profunde en la tendaron de nigro. „Alie estus vere malagrable“, li klarigis. Laŭ la komputilo, tio estas unu el tri egale bonaj movoj. Sed la prezo estis la tempo: por la sekvaj dek du movoj ĝis la kontrolo al Sindarov restis nur dek kvar minutoj.
+[2.7]  ~44 s
+Poste okazis io amuza. Kelkajn movojn antaŭe la komentistoj ridis pri la proponoj de la komputilo — ĉevalo co tri, peono a ses, reĝo a du. Kaj ĝuste tiuj movoj aperis sur la tabulo. Gukeŝ rakontis, ke ĉiuj figuroj de ambaŭ flankoj staris ideale, kaj ĉiu movo nur malbonigus la pozicion — pri tio li kaj Sindarov konsentis post la partio. Tial Gukeŝ ŝovis la peonon al a ses: „Mi simple volis redoni la movon.“
+[2.8]  ~38 s
+Krome, laŭ Gukeŝ, tiel la peono estas pli sekura. Se li tuj irus per la reĝo al do ok, Sindarov povus ŝovi sian peonon al co ses, kaj post la preno lia kuriero manĝus la peonon sur a sep. Sur a ses la peono staras sur hela kampo, kaj la kuriero de Sindarov iras nur laŭ malhelaj kampoj. Sed tio estis nur kroma kialo.
+[2.9]  ~52 s
+Kaj tiam Gukeŝ komencis kuraĝan marŝon. Lia reĝo forlasis la sekuran angulon kaj iris al la centro: de co ok al do ok, post la ŝako al e ok, kaj poste al fo sep. Kial? Mi pensas, ke tial: sen damoj la reĝo multe malpli timas atakon, kaj en la finludo ĝi fariĝas batalanta figuro. Kaj la batalo estis ĝuste tie — ĉe la blanka peono e ses kaj kontraŭ la turo de Sindarov sur la vertikalo go. Sur fo sep la reĝo gardis sian ĉevalon kaj sian kurieron.
+[2.10]  ~21 s
+Laŭ la komputilo, la reĝo ne eraris eĉ unu fojon. Se post la ŝako ĝi irus al co sep, blanko havus grandan avantaĝon. Kaj la lasta paŝo, al fo sep, estis eĉ la sola bona movo.
+
+3. LA TEMPOMANKO
+[3.1]  ~31 s
+Gukeŝ prenis la peonon e ses kaj poste ankaŭ la peonon ho tri. Sindarov prenis la peonon go ses. Sur la tabulo ĉio restis egala — sed la horloĝoj nun ludis la ĉefan rolon. Jam post la trideka movo al Gukeŝ restis dek sep minutoj, al Sindarov — nur dek, por dek movoj.
+[3.2]  ~16 s
+Sed eĉ kun malmulte da tempo Sindarov trovis fortajn movojn. Ekzemple turon go du, kun nur du minutoj sur la horloĝo — antaŭzorgan movon, kiun laŭdis Anish Giri.
+[3.3]  ~9 s
+Post la tridek-naŭa movo ĉiu el ili havis nur ĉirkaŭ du minutojn. Ĉi-foje tempomanko trafis ambaŭ.
+[3.4]  ~11 s
+Laŭ la komputilo la pozicio estis tute egala — sed kun du minutoj sur la horloĝo ĉio eblas.
+[3.5]  ~16 s
+Kaj Sindarov trovis ĝustan movon: turo go kvar — kiam sur lia horloĝo restis nur ok sekundoj! Post la kvardeka movo ambaŭ ludantoj ricevis pliajn tridek minutojn.
+
+4. FINO
+[4.1]  ~27 s
+Sed Gukeŝ ankoraŭ havis danĝeran liberan peonon: fo tri, kaj poste fo du — nur unu kampon for de la damiĝo. Super tiu movo li pensis dek sep minutojn. Sindarov devis fordoni sian kurieron por la peono. Gukeŝ poste diris: ĝis tiu momento li ankoraŭ esperis.
+[4.2]  ~15 s
+Sindarov prenis la peonon co kvar, interŝanĝis ankoraŭ paron da peonoj, kaj liaj du turoj fariĝis tre aktivaj. Nun estis jam klare, ke remiso estas neevitebla.
+[4.3]  ~31 s
+Post kvardek ok movoj kaj pli ol kvar horoj kaj duono la ludantoj premis la manojn: remiso. Gukeŝ kreis ŝancojn, sed vera avantaĝo neniam aperis. Tamen Gukeŝ meritas laŭdon. Post du sinsekvaj malvenkoj li ne rompiĝis, sed denove ludis bonan, aktivan ŝakon — kaj eĉ per la nigraj figuroj premis ĝis la fino.
+[4.4]  ~25 s
+Gukeŝ estis kontenta pri sia ludo: „Mi sentis min akra ĉe la tabulo. Mi kreis multajn ŝancojn, eĉ kun la nigraj, el seka pozicio.“ Kaj: „Nun mi vidas, ke ĉie estas nuloj, sed dum la partio ŝajnis, ke mi havas seriozajn ŝancojn.“
+[4.5]  ~12 s
+Kaj Sindarov: „Iam mi pensis, ke mi havas etan avantaĝon, sed mi eraris. Sed mi ĝojas, ke mi bone defendis.“
+[4.6]  ~38 s
+La komentistoj admiris lian defendon. La grandmajstro Arturs Neiksans diris: „Sindarov simple neniam eraris en ĉi tiu partio.“ Eĉ la movon, kiun Sindarov mem nomis eta eraro, la komputilo taksas preskaŭ same kiel la plej bonan. Kaj eĉ kun du minutoj, eĉ kun nur ok sekundoj sur la horloĝo li trovis la ĝustajn movojn — kaj restis trankvila ĝuste tiam, kiam tio plej gravis.
+[4.7]  ~74 s
+Duono de la matĉo pasis. Sindarov gvidas per kvar kaj duono kontraŭ du kaj duono. Por venki, li bezonas ankoraŭ tri poentojn el sep partioj — eĉ ses remisoj sufiĉus al li. Peter Leko tamen vidis bonan signon por Gukeŝ: la unuan fojon en la matĉo Sindarov montris ioman malfortecon — do ankoraŭ estas io, por kio ludi. Sindarov diris, ke remiso estas bona rezulto por li — sed se li havos ŝancon, li provos venki. Kaj en kvar el la restantaj sep partioj blanke ludos Gukeŝ. Ĉu eblas ankoraŭ venki, malantaŭante per du poentoj? En mil naŭcent tridek kvin Euwe post la dek-naŭa partio ankoraŭ malantaŭis kontraŭ Aljeĥin per du poentoj — kaj tamen fariĝis mondĉampiono. Sed tiu matĉo havis tridek partiojn, ne dek kvar.
+[4.8]  ~36 s
+La tutan partion kun komentoj vi trovos en mia retejo — la ligilo estas en la priskribo. La oka partio estos ĵaŭdon, la trian de decembro, kaj blanke ludos Gukeŝ. Kion vi pensas, geamikoj: ĉu Gukeŝ nun venkos per la blankaj figuroj? Skribu en la komentoj — prefere en Esperanto! Abonu la kanalon, kaj ĝis la venonta partio — kaj bonan ŝakludon!
