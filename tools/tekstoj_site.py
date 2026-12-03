@@ -377,7 +377,7 @@ def page():
 <title>Tekstoj de la videoj · Esperanto chess video transcripts</title>
 <meta name="description" content="La plenaj tekstoj de la videoj de la kanalo ŝakludo pri la matĉo por la mondĉampioneco 2026 (Gukesh – Sindarov), esperante. Transcripts of the World Chess Championship 2026 videos in Esperanto.">
 <link rel="canonical" href="https://eo.chess.lipu.dev/tekstoj/">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="96x96"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#101613">
 <meta name="color-scheme" content="dark">
 <meta property="og:type" content="website">

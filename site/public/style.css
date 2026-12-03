@@ -40,6 +40,8 @@ p { margin: 0 0 8px; }
 
 .top { padding: 24px 0 8px; }
 .nav { display: flex; flex-wrap: wrap; column-gap: 18px; row-gap: 6px; font-size: 15px; margin-bottom: 14px; }
+.nav::before { content: ""; width: 30px; height: 30px; margin: -5px -6px -5px 0; align-self: center;
+  background: url(/logo.png) center / contain no-repeat; }                    /* логотип ŝakludo (tools/logo.py) */
 .nav a { color: var(--muted); text-decoration: none; padding-bottom: 3px; border-bottom: 2px solid transparent; white-space: nowrap; }
 @media (max-width: 400px) { .nav { column-gap: 12px; } }
 .nav a:hover { color: var(--text); }

@@ -106,7 +106,7 @@ def main():
 <title>La plej mallongaj partioj de la ŝakaj mondĉampionecoj · ŝakludo</title>
 <meta name="description" content="Ĉu la sesa partio Gukeŝ – Sindarov (25 movoj) estas la plej mallonga en la historio de la ŝakaj mondĉampionecoj? Tabelo de la plej mallongaj venkoj kaj remisoj de 1886 ĝis 2026, kaj la partioj sen eĉ unu movo.">
 <link rel="canonical" href="{URL}">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="96x96"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#101613">
 <meta name="color-scheme" content="dark">
 <meta property="og:type" content="article">
