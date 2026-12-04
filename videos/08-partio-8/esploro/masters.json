@@ -1,0 +1,1176 @@
+[
+ {
+  "ply": 0,
+  "next": "1.c4",
+  "pos_total": 2997412,
+  "played_count": 206316,
+  "played_stats": {
+   "white": 68689,
+   "draws": 91659,
+   "black": 45968,
+   "averageRating": 2412
+  },
+  "top": [
+   [
+    "e4",
+    1368125
+   ],
+   [
+    "d4",
+    1070515
+   ],
+   [
+    "Nf3",
+    303299
+   ],
+   [
+    "c4",
+    206316
+   ],
+   [
+    "g3",
+    20769
+   ],
+   [
+    "b3",
+    11637
+   ],
+   [
+    "f4",
+    6904
+   ],
+   [
+    "Nc3",
+    4105
+   ],
+   [
+    "b4",
+    2269
+   ],
+   [
+    "e3",
+    937
+   ],
+   [
+    "a3",
+    875
+   ],
+   [
+    "d3",
+    829
+   ]
+  ],
+  "opening": null,
+  "topGames": [
+   [
+    "Nakamura, Hi",
+    "Carlsen, M.",
+    2025,
+    null,
+    "bjSF8DMw"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    "white",
+    "fdEBFvQj"
+   ],
+   [
+    "Nakamura, Hi",
+    "Carlsen, M.",
+    2025,
+    "black",
+    "zEaZZlau"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    "black",
+    "aRWPtH7a"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    null,
+    "dfYKaW8J"
+   ],
+   [
+    "Nakamura, Hi",
+    "Carlsen, M.",
+    2025,
+    null,
+    "ZbGaixvk"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    null,
+    "dUpyzpF3"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    "white",
+    "SirnWkMC"
+   ]
+  ]
+ },
+ {
+  "ply": 1,
+  "next": "1...c5",
+  "pos_total": 206316,
+  "played_count": 23158,
+  "played_stats": {
+   "white": 7724,
+   "draws": 10674,
+   "black": 4760,
+   "averageRating": 2399
+  },
+  "top": [
+   [
+    "Nf6",
+    57070
+   ],
+   [
+    "e5",
+    51781
+   ],
+   [
+    "e6",
+    32039
+   ],
+   [
+    "c5",
+    23158
+   ],
+   [
+    "c6",
+    16635
+   ],
+   [
+    "g6",
+    15652
+   ],
+   [
+    "f5",
+    4777
+   ],
+   [
+    "b6",
+    3190
+   ],
+   [
+    "d6",
+    1369
+   ],
+   [
+    "Nc6",
+    494
+   ],
+   [
+    "d5",
+    59
+   ],
+   [
+    "g5",
+    39
+   ]
+  ],
+  "opening": {
+   "eco": "A10",
+   "name": "English Opening"
+  },
+  "topGames": [
+   [
+    "Carlsen, Magnus",
+    "Caruana, Fabiano",
+    2020,
+    null,
+    "51EhMpIT"
+   ],
+   [
+    "Carlsen, Magnus",
+    "Caruana, Fabiano",
+    2020,
+    "white",
+    "hhaSI6SI"
+   ],
+   [
+    "Carlsen, M.",
+    "Caruana, F.",
+    2019,
+    null,
+    "1OdQ8CAQ"
+   ],
+   [
+    "Carlsen, M.",
+    "Ding Liren",
+    2019,
+    "white",
+    "4DFmQ2ev"
+   ],
+   [
+    "Ding Liren",
+    "Carlsen, M.",
+    2019,
+    "white",
+    "6znQRbJd"
+   ],
+   [
+    "Carlsen, M.",
+    "Ding Liren",
+    2019,
+    null,
+    "QiWq8KwU"
+   ],
+   [
+    "Carlsen, M.",
+    "Ding Liren",
+    2019,
+    null,
+    "fV925IT4"
+   ],
+   [
+    "Ding Liren",
+    "Carlsen, M.",
+    2022,
+    null,
+    "OrIacCOP"
+   ]
+  ]
+ },
+ {
+  "ply": 2,
+  "next": "2.b3",
+  "pos_total": 23158,
+  "played_count": 220,
+  "played_stats": {
+   "white": 76,
+   "draws": 98,
+   "black": 46,
+   "averageRating": 2442
+  },
+  "top": [
+   [
+    "Nf3",
+    11221
+   ],
+   [
+    "Nc3",
+    6644
+   ],
+   [
+    "g3",
+    5004
+   ],
+   [
+    "b3",
+    220
+   ],
+   [
+    "e3",
+    45
+   ],
+   [
+    "e4",
+    18
+   ],
+   [
+    "a3",
+    4
+   ],
+   [
+    "f4",
+    1
+   ],
+   [
+    "Nh3",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "A30",
+   "name": "English Opening: Symmetrical Variation"
+  },
+  "topGames": [
+   [
+    "Carlsen, Magnus",
+    "Kramnik, Vladimir",
+    2013,
+    null,
+    "X5SOdQhT"
+   ],
+   [
+    "Carlsen, Magnus",
+    "Topalov, Veselin",
+    2013,
+    null,
+    "JNf4bkVj"
+   ],
+   [
+    "Carlsen, M.",
+    "Vachier Lagrave, M.",
+    2019,
+    null,
+    "izDMPoOm"
+   ],
+   [
+    "Carlsen, M.",
+    "Giri, A.",
+    2014,
+    null,
+    "jCCIz3U9"
+   ],
+   [
+    "Carlsen, M.",
+    "Giri, A.",
+    2021,
+    null,
+    "cararhvq"
+   ],
+   [
+    "Aronian, Levon",
+    "Anand, Viswanathan",
+    2011,
+    "white",
+    "JZUXQRuJ"
+   ],
+   [
+    "Carlsen, M.",
+    "Erigaisi, Arjun",
+    2025,
+    "white",
+    "rfgVZMwn"
+   ],
+   [
+    "Kasparov, Garry",
+    "Kramnik, Vladimir",
+    2000,
+    null,
+    "bPraK48i"
+   ]
+  ]
+ },
+ {
+  "ply": 3,
+  "next": "2...b6",
+  "pos_total": 253,
+  "played_count": 27,
+  "played_stats": {
+   "white": 10,
+   "draws": 10,
+   "black": 7,
+   "averageRating": 2371
+  },
+  "top": [
+   [
+    "Nc6",
+    120
+   ],
+   [
+    "Nf6",
+    75
+   ],
+   [
+    "b6",
+    27
+   ],
+   [
+    "e5",
+    13
+   ],
+   [
+    "e6",
+    6
+   ],
+   [
+    "d5",
+    5
+   ],
+   [
+    "d6",
+    4
+   ],
+   [
+    "g6",
+    2
+   ],
+   [
+    "a6",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "A30",
+   "name": "English Opening: Symmetrical Variation"
+  },
+  "topGames": [
+   [
+    "Robson, R.",
+    "Caruana, F.",
+    2022,
+    "black",
+    "bj8Ms9Dw"
+   ],
+   [
+    "Gashimov, Vugar",
+    "Nielsen, Peter Heine",
+    2011,
+    "white",
+    "jQdi4zo4"
+   ],
+   [
+    "Vitiugov, Nikita",
+    "Xiong, Jeffery",
+    2020,
+    null,
+    "lowc4XpI"
+   ],
+   [
+    "Kramnik, Vladimir",
+    "Gelfand, Boris",
+    2020,
+    "white",
+    "ls4EjoK4"
+   ],
+   [
+    "Kramnik, Vladimir",
+    "Leko, Peter",
+    2020,
+    null,
+    "NLSBJPwT"
+   ],
+   [
+    "Savchenko, Boris",
+    "Dominguez Perez, Leinier",
+    2009,
+    null,
+    "sZnJ1rpP"
+   ],
+   [
+    "Savchenko, Boris",
+    "Nisipeanu, Liviu Dieter",
+    2011,
+    null,
+    "Jx7MIVjq"
+   ],
+   [
+    "Adhiban, Baskaran",
+    "Praggnanandhaa, R.",
+    2022,
+    null,
+    "w3vQEwWV"
+   ]
+  ]
+ },
+ {
+  "ply": 4,
+  "next": "3.Bb2",
+  "pos_total": 30,
+  "played_count": 24,
+  "played_stats": {
+   "white": 7,
+   "draws": 11,
+   "black": 6,
+   "averageRating": 2453
+  },
+  "top": [
+   [
+    "Bb2",
+    24
+   ],
+   [
+    "Nf3",
+    6
+   ]
+  ],
+  "opening": {
+   "eco": "A30",
+   "name": "English Opening: Symmetrical Variation"
+  },
+  "topGames": [
+   [
+    "Nyzhnyk, I.",
+    "Gordievsky, D.",
+    2019,
+    "white",
+    "nC9B9aXp"
+   ],
+   [
+    "Savchenko, Boris",
+    "Iturrizaga Bonelli, Eduardo",
+    2013,
+    "white",
+    "r9CWCwTl"
+   ],
+   [
+    "Spraggett, Kevin",
+    "Czebe, Attila",
+    2009,
+    null,
+    "jhX3R7Me"
+   ],
+   [
+    "Petrosian, Tigran V",
+    "Saidy, Anthony Fred",
+    1972,
+    "white",
+    "SpuVRyeT"
+   ],
+   [
+    "Spraggett, Kevin",
+    "Kudrin, Sergey",
+    1985,
+    "black",
+    "7GjCJHKv"
+   ],
+   [
+    "Bischoff, Klaus",
+    "Vogt, Lothar",
+    1994,
+    null,
+    "wubZpVYv"
+   ],
+   [
+    "Petrosian, Tigran V",
+    "Rubinetti, Jorge Alberto",
+    1979,
+    "white",
+    "vPmQwh60"
+   ],
+   [
+    "Panno, Oscar",
+    "Garcia, R.",
+    1977,
+    null,
+    "CKNJFt3i"
+   ]
+  ]
+ },
+ {
+  "ply": 5,
+  "next": "3...Bb7",
+  "pos_total": 32,
+  "played_count": 30,
+  "played_stats": {
+   "white": 8,
+   "draws": 13,
+   "black": 9,
+   "averageRating": 2367
+  },
+  "top": [
+   [
+    "Bb7",
+    30
+   ],
+   [
+    "Nf6",
+    1
+   ],
+   [
+    "e6",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "A30",
+   "name": "English Opening: Symmetrical Variation"
+  },
+  "topGames": [
+   [
+    "Spraggett, Kevin",
+    "Czebe, Attila",
+    2009,
+    null,
+    "jhX3R7Me"
+   ],
+   [
+    "Petrosian, Tigran V",
+    "Saidy, Anthony Fred",
+    1972,
+    "white",
+    "SpuVRyeT"
+   ],
+   [
+    "Spraggett, Kevin",
+    "Kudrin, Sergey",
+    1985,
+    "black",
+    "7GjCJHKv"
+   ],
+   [
+    "Petrosian, Tigran V",
+    "Rubinetti, Jorge Alberto",
+    1979,
+    "white",
+    "vPmQwh60"
+   ],
+   [
+    "Bischoff, Klaus",
+    "Vogt, Lothar",
+    1994,
+    null,
+    "wubZpVYv"
+   ],
+   [
+    "Panno, Oscar",
+    "Garcia, R.",
+    1977,
+    null,
+    "CKNJFt3i"
+   ],
+   [
+    "Donaldson, John W",
+    "Kudrin, Sergey",
+    1994,
+    null,
+    "ay0tc2az"
+   ],
+   [
+    "Ribli, Zoltan",
+    "Sapi, Laszlo",
+    1976,
+    "white",
+    "c2sbNo2D"
+   ]
+  ]
+ },
+ {
+  "ply": 6,
+  "next": "4.Nf3",
+  "pos_total": 43,
+  "played_count": 29,
+  "played_stats": {
+   "white": 9,
+   "draws": 14,
+   "black": 6,
+   "averageRating": 2427
+  },
+  "top": [
+   [
+    "Nf3",
+    29
+   ],
+   [
+    "e3",
+    12
+   ],
+   [
+    "f4",
+    1
+   ],
+   [
+    "d4",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "A30",
+   "name": "English Opening: Symmetrical Variation"
+  },
+  "topGames": [
+   [
+    "Forster, Richard",
+    "Short, Nigel D",
+    2001,
+    "black",
+    "OVqZ4l40"
+   ],
+   [
+    "Spraggett, Kevin",
+    "Czebe, Attila",
+    2009,
+    null,
+    "jhX3R7Me"
+   ],
+   [
+    "Petrosian, Tigran V",
+    "Saidy, Anthony Fred",
+    1972,
+    "white",
+    "SpuVRyeT"
+   ],
+   [
+    "Spraggett, Kevin",
+    "Kudrin, Sergey",
+    1985,
+    "black",
+    "7GjCJHKv"
+   ],
+   [
+    "Petrosian, Tigran V",
+    "Rubinetti, Jorge Alberto",
+    1979,
+    "white",
+    "vPmQwh60"
+   ],
+   [
+    "Bischoff, Klaus",
+    "Vogt, Lothar",
+    1994,
+    null,
+    "wubZpVYv"
+   ],
+   [
+    "Panno, Oscar",
+    "Garcia, R.",
+    1977,
+    null,
+    "CKNJFt3i"
+   ],
+   [
+    "Donaldson, John W",
+    "Kudrin, Sergey",
+    1994,
+    null,
+    "ay0tc2az"
+   ]
+  ]
+ },
+ {
+  "ply": 7,
+  "next": "4...Nf6",
+  "pos_total": 67,
+  "played_count": 36,
+  "played_stats": {
+   "white": 17,
+   "draws": 16,
+   "black": 3,
+   "averageRating": 2446
+  },
+  "top": [
+   [
+    "Nf6",
+    36
+   ],
+   [
+    "e6",
+    21
+   ],
+   [
+    "d6",
+    5
+   ],
+   [
+    "Bxf3",
+    3
+   ],
+   [
+    "Nc6",
+    2
+   ]
+  ],
+  "opening": {
+   "eco": "A30",
+   "name": "English Opening: Symmetrical Variation"
+  },
+  "topGames": [
+   [
+    "So, W.",
+    "Vachier Lagrave, M.",
+    2017,
+    null,
+    "bXgpc78Y"
+   ],
+   [
+    "So, W.",
+    "Vachier Lagrave, M.",
+    2018,
+    "white",
+    "mitCRaUR"
+   ],
+   [
+    "So, W.",
+    "Vachier Lagrave, M.",
+    2018,
+    null,
+    "imjMftzF"
+   ],
+   [
+    "Karjakin, Sergey",
+    "Dubov, Daniil",
+    2018,
+    null,
+    "y2n8UweH"
+   ],
+   [
+    "Nyzhnyk, I.",
+    "Iturrizaga, E.",
+    2020,
+    "white",
+    "Sp3CT31G"
+   ],
+   [
+    "Nyzhnyk, I.",
+    "Gordievsky, D.",
+    2019,
+    "white",
+    "nC9B9aXp"
+   ],
+   [
+    "Savchenko, Boris",
+    "Iturrizaga Bonelli, Eduardo",
+    2013,
+    "white",
+    "r9CWCwTl"
+   ],
+   [
+    "Granda Zuniga, Julio E",
+    "Iturrizaga Bonelli, Eduardo",
+    2011,
+    null,
+    "Puqxy4j7"
+   ]
+  ]
+ },
+ {
+  "ply": 8,
+  "next": "5.g3",
+  "pos_total": 72,
+  "played_count": 25,
+  "played_stats": {
+   "white": 11,
+   "draws": 12,
+   "black": 2,
+   "averageRating": 2478
+  },
+  "top": [
+   [
+    "e3",
+    37
+   ],
+   [
+    "g3",
+    25
+   ],
+   [
+    "Nc3",
+    4
+   ],
+   [
+    "Bxf6",
+    4
+   ],
+   [
+    "d3",
+    2
+   ]
+  ],
+  "opening": {
+   "eco": "A30",
+   "name": "English Opening: Symmetrical Variation"
+  },
+  "topGames": [
+   [
+    "So, W.",
+    "Vachier Lagrave, M.",
+    2017,
+    null,
+    "bXgpc78Y"
+   ],
+   [
+    "So, W.",
+    "Vachier Lagrave, M.",
+    2018,
+    "white",
+    "mitCRaUR"
+   ],
+   [
+    "So, W.",
+    "Vachier Lagrave, M.",
+    2018,
+    null,
+    "imjMftzF"
+   ],
+   [
+    "Duda, J.",
+    "Vachier Lagrave, M.",
+    2019,
+    "white",
+    "Kl7UVk6I"
+   ],
+   [
+    "Karjakin, Sergey",
+    "Dubov, Daniil",
+    2018,
+    null,
+    "y2n8UweH"
+   ],
+   [
+    "Savchenko, Boris",
+    "Iturrizaga Bonelli, Eduardo",
+    2013,
+    "white",
+    "r9CWCwTl"
+   ],
+   [
+    "Salgado Lopez, I.",
+    "Grigoriants, S RUS.",
+    2019,
+    null,
+    "lzhj8ImI"
+   ],
+   [
+    "Pigusov, Evgeny",
+    "Zvjaginsev, Vadim",
+    1996,
+    null,
+    "bg7obsQj"
+   ]
+  ]
+ },
+ {
+  "ply": 9,
+  "next": "5...Bxf3",
+  "pos_total": 29,
+  "played_count": 2,
+  "played_stats": {
+   "white": 1,
+   "draws": 1,
+   "black": 0,
+   "averageRating": 2561
+  },
+  "top": [
+   [
+    "e6",
+    13
+   ],
+   [
+    "g6",
+    13
+   ],
+   [
+    "Bxf3",
+    2
+   ],
+   [
+    "Nc6",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "A30",
+   "name": "English Opening: Symmetrical Variation"
+  },
+  "topGames": [
+   [
+    "So, W.",
+    "Vachier Lagrave, M.",
+    2017,
+    null,
+    "bXgpc78Y"
+   ],
+   [
+    "So, W.",
+    "Vachier Lagrave, M.",
+    2018,
+    "white",
+    "mitCRaUR"
+   ],
+   [
+    "So, W.",
+    "Vachier Lagrave, M.",
+    2018,
+    null,
+    "imjMftzF"
+   ],
+   [
+    "Duda, J.",
+    "Vachier Lagrave, M.",
+    2019,
+    "white",
+    "Kl7UVk6I"
+   ],
+   [
+    "Karjakin, Sergey",
+    "Dubov, Daniil",
+    2018,
+    null,
+    "y2n8UweH"
+   ],
+   [
+    "Savchenko, Boris",
+    "Iturrizaga Bonelli, Eduardo",
+    2013,
+    "white",
+    "r9CWCwTl"
+   ],
+   [
+    "Salgado Lopez, I.",
+    "Grigoriants, S RUS.",
+    2019,
+    null,
+    "lzhj8ImI"
+   ],
+   [
+    "Szekely, Peter",
+    "Csom, Istvan",
+    1993,
+    null,
+    "vruJVVRS"
+   ]
+  ]
+ },
+ {
+  "ply": 10,
+  "next": "6.exf3",
+  "pos_total": 2,
+  "played_count": 2,
+  "played_stats": {
+   "white": 1,
+   "draws": 1,
+   "black": 0,
+   "averageRating": 2514
+  },
+  "top": [
+   [
+    "exf3",
+    2
+   ]
+  ],
+  "opening": {
+   "eco": "A30",
+   "name": "English Opening: Symmetrical Variation"
+  },
+  "topGames": [
+   [
+    "Savchenko, Boris",
+    "Iturrizaga Bonelli, Eduardo",
+    2013,
+    "white",
+    "r9CWCwTl"
+   ],
+   [
+    "Bricard, Emmanuel",
+    "Sharif, Mershad",
+    2002,
+    null,
+    "3EKorBUd"
+   ]
+  ]
+ },
+ {
+  "ply": 11,
+  "next": "6...Nc6",
+  "pos_total": 2,
+  "played_count": 2,
+  "played_stats": {
+   "white": 1,
+   "draws": 1,
+   "black": 0,
+   "averageRating": 2561
+  },
+  "top": [
+   [
+    "Nc6",
+    2
+   ]
+  ],
+  "opening": {
+   "eco": "A30",
+   "name": "English Opening: Symmetrical Variation"
+  },
+  "topGames": [
+   [
+    "Savchenko, Boris",
+    "Iturrizaga Bonelli, Eduardo",
+    2013,
+    "white",
+    "r9CWCwTl"
+   ],
+   [
+    "Bricard, Emmanuel",
+    "Sharif, Mershad",
+    2002,
+    null,
+    "3EKorBUd"
+   ]
+  ]
+ },
+ {
+  "ply": 12,
+  "next": "7.Bg2",
+  "pos_total": 2,
+  "played_count": 1,
+  "played_stats": {
+   "white": 0,
+   "draws": 1,
+   "black": 0,
+   "averageRating": 2443
+  },
+  "top": [
+   [
+    "Bg2",
+    1
+   ],
+   [
+    "Nc3",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "A30",
+   "name": "English Opening: Symmetrical Variation"
+  },
+  "topGames": [
+   [
+    "Savchenko, Boris",
+    "Iturrizaga Bonelli, Eduardo",
+    2013,
+    "white",
+    "r9CWCwTl"
+   ],
+   [
+    "Bricard, Emmanuel",
+    "Sharif, Mershad",
+    2002,
+    null,
+    "3EKorBUd"
+   ]
+  ]
+ },
+ {
+  "ply": 13,
+  "next": "7...g6",
+  "pos_total": 1,
+  "played_count": 0,
+  "played_stats": null,
+  "top": [
+   [
+    "e6",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "A30",
+   "name": "English Opening: Symmetrical Variation"
+  },
+  "topGames": [
+   [
+    "Bricard, Emmanuel",
+    "Sharif, Mershad",
+    2002,
+    null,
+    "3EKorBUd"
+   ]
+  ]
+ },
+ {
+  "ply": 14,
+  "next": "8.Na3",
+  "pos_total": 0,
+  "played_count": 0,
+  "played_stats": null,
+  "top": [],
+  "opening": {
+   "eco": "A30",
+   "name": "English Opening: Symmetrical Variation"
+  },
+  "topGames": []
+ }
+]
