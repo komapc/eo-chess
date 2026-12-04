@@ -1,0 +1,22 @@
+# toki pona tawa musi nanpa 8 — tools/musi_site.py. «tawa | toki». sona li tan analizo.pgn kan bildoj/03-datumbazo.png.
+0 | musi nanpa 8. jan Kukesi li walo. jan Sintalo li pimeja.
+1. c4 | open «English». lon utala ni la, ni li lon tenpo nanpa wan.
+2. b3 | lon musi pi jan wawa la, tawa ni li lon 220 lon 23 158 taso. jan Sintalo li toki insa lon tenpo 4 min.
+5... Bxf3 | jan Sintalo li pana e ijo sewi tawa soweli. ijo lili tu pi jan walo li lon linja f. lon musi pi jan wawa la, ni li lon 2 lon 29 taso.
+7... g6 | tawa sin!
+8. Na3 | jan Kukesi li toki insa lon tenpo 12 min.
+13. cxd5 | jan Kukesi li toki insa lon tenpo suli: 22 min.
+14. O-O-O | ijo lawa walo li tawa poka ante. linja c li open.
+15... Rfd8 | jan Sintalo li toki insa lon tenpo 6 s taso. 15... Qa8 li pona mute.
+15... Qa8 | pona! ijo wawa pimeja li lon nasin suli a8–h1.
+16. Qxd5 | ijo wawa tu li weka.
+18... Bxc3 | ijo sewi walo li lon leko walo taso. ijo sewi pimeja li lon leko pimeja taso.
+20. Bf3 | ike lili. jan Kukesi li toki insa lon tenpo 45 s.
+20. Rxd8+ | ni li pona: tomo tu li weka, musi li kama sama.
+20... e6 | jan Sintalo li toki insa lon tenpo 37 s. 20... Bd2 li pona mute!
+20... Bd2 | pona mute! ijo sewi li lon insa pi tomo tu. tomo walo li ken ala tawa. jan Sintalo: «tawa ni li kama ala lon lawa mi.»
+24. Rxd8+ | jan Kukesi li toki insa lon tenpo 9 min.
+31. Rxc5 | tomo ale li weka.
+33... Bxf2 | jan Sintalo li moku e ijo lili. taso ni li lili: ijo sewi tu li jo e kule ante.
+40. Bxh7 | ike! 40... Kg7 la, ijo sewi walo li ken ala tawa.
+41. Bg8 | musi li pini. jan ala li anpa. ½ : ½. 5 : 3.

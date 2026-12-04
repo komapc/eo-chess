@@ -1,0 +1,141 @@
+[White "Gukesh D"]
+[Black "Sindarov, Javokhir"]
+[Round "8"]
+[Date "2026.12.03"]
+[Site "Cologny (Ĝenevo), Svislando"]
+[Result "1/2-1/2"]
+[Annotator "Ŝakludo (eo.chess.lipu.dev)"]
+
+{Partio 8 de la matĉo por la mondĉampioneco 2026 (Ĝenevo, 3.12.2026).
+Blanke ludas la mondĉampiono Gukesh, kiu post sep partioj malantaŭas
+2½:4½; nigre — la defianto Sindarov. Komentoj: laŭ FIDE, ChessBase,
+ChessBase India kaj la gazetara konferenco post la partio. Tempoj: laŭ la
+elsendo de Lichess; malnovaj partioj: laŭ la majstra datumbazo de Lichess;
+taksoj: la nubo de Lichess.}
+1. c4
+{Angla malfermo — la unuan fojon en la matĉo. Blanke Gukesh jam provis
+1. d4 (partio 2) kaj 1. e4 (partioj 4 kaj 6). La simbolan unuan movon por
+li faris Tatiana Valovaja, ĝenerala direktoro de la Oficejo de UN en
+Ĝenevo (FIDE).}
+1... c5
+{Nigro respondas simetrie.}
+2. b3
+{Malofta movo: en la majstra datumbazo post 1. c4 c5 ĝi aperas en 220 el
+23 158 partioj (multe pli ofte 2. Nf3, 2. Nc3 aŭ 2. g3). Blanko preparas
+Bb2 — la kuriero iros al la longa diagonalo a1–h8. Sindarov pensis 4
+minutojn: „2. b3 estis eta surprizo por mi. Kompreneble li simple volis
+batalon sen akraj malfermoj.“ (gazetara konferenco) Laŭ ChessBase oni
+elektas tian movon por „ricevi ludon“ — freŝan, ne tro konatan pozicion —
+ne por tuja avantaĝo el la malfermo.}
+2... b6 3. Bb2 Bb7
+{Sindarov daŭre kopias: ankaŭ lia kuriero iras al la longa diagonalo. 2...
+b6 li nomis „tre solida“.}
+4. Nf3 Nf6 5. g3 Bxf3
+{Grava decido, 6 minutoj da pensado. Nigro mem fordonas sian kurieron
+kontraŭ la ĉevalo — do blanko restas kun du kurieroj kontraŭ kuriero kaj
+ĉevalo. Sed post 6. exf3 blanko havas du peonojn sur la linio f, kaj ĝi
+malpli regas la kampon d4 (FIDE). En la majstra datumbazo post 5. g3 tio
+aperas nur en 2 el 29 partioj (pli ofte 5... e6 kaj 5... g6). ChessBase
+mencias tri partiojn de fortaj ludantoj kun 5... Bxf3, kiujn venkis blanko
+(Savĉenko, Warmerdam, Demirbaş), sed laŭ la nubo de Lichess 5... Bxf3 estas
+eĉ la unua elekto. Sindarov konis la strukturon el propra sperto: „Antaŭ
+kelkaj monatoj mi ludis ĉi tiun pozicion kontraŭ Fabi [Caruana] en Saint
+Louis, en Clutch Chess. Mi ricevis la saman pozicion blanke, sed kompreneble li havis pli da
+tempo sur la horloĝo, kaj li tute superludis min. Do kiam mi prenis sur f3, mi pensis, ke
+ĝi estu tre solida elekto.“ (gazetara konferenco)}
+6. exf3
+{Natura repreno: la kuriero f1 kaj la damo ne atingas f3, kaj gxf3
+difektus la reĝan flankon ankoraŭ pli.}
+6... Nc6 7. Bg2
+{Gukesh post la partio: „Mi pensis, ke la strukturo estas iom pli agrabla
+por mi. Sed eble post 6... Nc6 anstataŭ 7. Bg2 mi devis ludi Na3.“
+(gazetara konferenco) La ĉevalo iras tra a3 al c2, por subteni d4; se ĝi
+ekirus je unu movo pli frue, blanko ludus d4 antaŭ ol nigro pretus por ...d5.}
+(7. Na3)
+7... g6
+{Nova movo laŭ la majstra datumbazo de Lichess (la sola antaŭa partio,
+Bricard – Sharif 2002, daŭris per 7... e6). Nigro preparas Bg7: la kuriero
+staros kontraŭ la blanka kuriero b2.}
+8. Na3
+{Preskaŭ 12 minutoj da pensado. La ĉevalo iras al c2, de kie ĝi subtenos
+la peonon d4.}
+8... Bg7 9. Nc2 O-O 10. d4 cxd4 11. Nxd4 Nxd4 12. Qxd4 d5
+{Nigro liberigas sin per ...d5 kaj malfermas la centron — ĝuste tion
+Gukesh volis eviti (vidu 7. Bg2). Post la interŝanĝoj nigro egaligis sen
+problemoj.}
+13. cxd5
+{La plej longa pensado en la partio: 22 minutoj.}
+13... Qxd5 14. O-O-O
+{Gukesh rokas al la longa flanko — kaj la blanka reĝo staros apud la
+malfermita linio c. FIDE nomis la movon „iom riska“; laŭ ChessBase la
+mallonga rokado estis pli natura, sed Gukesh volis almenaŭ iom da
+streĉo. Gukesh: „Mi pensis pri io kiel ...Qf5 Qd3 aŭ ...Qc5 Kb1 […]. Mi
+pensis, ke estas iom da ludo, sed mi vere ne certas.“ (gazetara
+konferenco)}
+14... Rac8+ 15. Kb1 Rfd8
+{Ludita post 6 sekundoj. Pli forta estis 15... Qa8! — la damo restas sur
+la tabulo kaj de a8 premas laŭ la longa diagonalo al f3 kaj g2; laŭ la
+nubo de Lichess nigro tiam havas etan avantaĝon (−0,35). Sindarov: „Mi vere
+ne pensis pri la movo 15... Qa8. Kompreneble, se mi vidus ĝin, mi provus
+batali ĉi tie. […] Nun mi komprenas, ke ĝi estas vere tre forta.“
+(gazetara konferenco)}
+(15... Qa8 16. Rc1 Rfd8)
+16. Qxd5
+{Interŝanĝo de damoj. Objektive la pozicio restas egala (nubo: 0,00), sed
+praktike ĝi helpas al Sindarov: kiu gvidas per du poentoj, tiu ĝojas pri
+ĉiu trankvila remiso.}
+16... Nxd5 17. f4 Nc3+ 18. Bxc3 Bxc3
+{Restas turoj kaj malsamkoloraj kurieroj: la blanka iras sur la blankaj
+kampoj, la nigra — sur la nigraj. Tiaj pozicioj ofte finiĝas per remiso
+(kiel la tria partio de la matĉo), sed dum la turoj restas, oni ankoraŭ
+povas premi. Laŭ ChessBase nur nigro povis esperi pri avantaĝo: ĝiaj
+peonoj estas pli bonaj, kaj la blankaj peonoj f2 kaj f4 staras sur nigraj
+kampoj — celoj por la nigra kuriero.}
+19. Bb7 Rb8 20. Bf3
+{Neprecize (45 sekundoj). Pli simple estis 20. Rxd8+ Rxd8 21. Kc2 kaj
+poste Rd1 — interŝanĝi turojn kaj facile remisi (FIDE).}
+(20. Rxd8+ Rxd8 21. Kc2)
+20... e6
+{Ludita post 37 sekundoj. Sindarov maltrafis 20... Bd2! — la kuriero staras inter la turoj sur
+la linio d kaj regas ankaŭ c1 kaj e1, do la blankaj turoj ne povas eniri
+la ludon; nigro dominas kaj povas ekataki per la peonoj b kaj a kontraŭ
+la blanka reĝo (nubo: 21. Be2 b5 22. Rhg1 a6, −0,53). Jan Nepomnjaŝĉij:
+„Ludi ĉi tie per la blankaj estas tre malagrable.“
+Sindarov: „La dua ŝanco min pli malĝojigas: kial mi ne trovis 20... Bd2?
+Ĝi simple ne venis en mian kapon. […] Mi ricevas la saman pozicion, sed
+kun multaj tempoj pli. Praktike ĝi aspektas tre danĝera por blanko. 20...
+Bd2 estas vere bela.“ Gukesh: „Ne, mi tute maltrafis ĝin. Nun ĝi aspektas
+vere malagrabla.“ (gazetara konferenco)}
+(20... Bd2 21. Be2 b5 22. Rhg1 a6)
+21. Kc2 Bd4 22. Rd2 Rbc8+ 23. Kb1 Bc3 24. Rxd8+
+{Post 9 minutoj da pensado blanko tamen interŝanĝas paron da turoj.}
+24... Rxd8 25. Rc1 Bb4 26. Rc2 Ba3 27. Re2 Rc8 28. Rc2 Rc5 29. h3 Kg7 30.
+g4 f5 31. Rxc5 Bxc5
+{Ankaŭ la lastaj turoj for: restas nur malsamkoloraj kurieroj. Por tio
+Gukesh fordonas peonon (FIDE): post 32. gxf5 exf5 33. Kc2 nigro prenas f2.}
+32. gxf5 exf5 33. Kc2 Bxf2 34. Kd3 Bc5 35. Bd5 b5 36. a4 b4 37. Ke2 Bd6 38.
+Kf3 Kf6 39. Bg8
+{La kuriero atakas la peonon h7 — sed nigro ne gardas ĝin.}
+39... a5 40. Bc4
+(40. Bxh7? Kg7
+{Nun la kuriero estas kaptita: g8 gardas la reĝo, kaj g6 — peono.}
+41. Bxg6 Kxg6
+{Kuriero por du peonoj — kaj nigro venkas (nubo: −15,3).})
+40... Bc7 41. Bg8
+{Remiso post 41 movoj. Nigro havas peonon pli, sed kun malsamkoloraj
+kurieroj tio ne sufiĉas: la blanka kuriero gardas la blankajn kampojn, kaj
+la blanka reĝo staras antaŭ la nigraj peonoj (nubo: 0,00). La blankaj peonoj
+a4, b3 kaj h3 staras sur blankaj kampoj, kie la nigra kuriero neniam povas
+ataki ilin. Proponi remison
+oni rajtas nur post la 40-a movo de nigro. Gukesh: „Kompreneble ĉi tiu
+partio ne iris kiel mi volis. Sed mi provas. Ni vidu.“ Kaj: „Estas tute
+klare, ke mi devas provi ion akiri en ĉiu partio. […] Mi ne devus malŝpari
+tiajn partiojn, sed restas ses partioj — ses provoj.“ Sindarov: „Ŝako estas
+tre egala ludo. Foje oni devas ludi enuajn poziciojn, sed kompreneble ne
+ĉiam.“ (gazetara konferenco) Peter Svidler nomis la partion „neinspira“
+(ChessBase). Fabiano Caruana jam post la sesa partio diris: „Se mi gvidus
+per du poentoj kontraŭ iu ajn en klasika matĉo, mi simple gajnus la
+matĉon.“ (ChessBase, podkasto C-Squared) Nun Sindarov gvidas 5:3. Al li
+sufiĉas 2½ poentoj el la lastaj ses partioj; Gukesh bezonas 4 el 6 por
+egaligi 7:7 (tiam sekvus rapidaj partioj) kaj 4½ por venki.}
+1/2-1/2

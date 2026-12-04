@@ -27,6 +27,7 @@ VIDEOS = {
     5: ("sindarov", "gukesh", "KOJNO SUR HO SES", 49, None),   # после 25.h6 (пешка-клин; без результата)
     6: ("gukesh", "sindarov", "KVALITA OFERO!", 26, None),     # после 13…Rxf3 (без результата)
     7: ("sindarov", "gukesh", "KURAĜA REĜO!", 74, None),       # после 37…Kf7 — король дошёл c8–d8–e8–f7
+    8: ("gukesh", "sindarov", "KAŜITA MOVO!", 39, None),       # после 20.Bf3: у чёрных 20…Bd2! (никто не увидел)
 }
 VOJOJ = {7: "c8 d8 e8 f7"}                                       # путь фигуры на доске — синие стрелки по шагам
 

@@ -19,6 +19,12 @@ python3 -I aup3_struct.py "$B" "$S/projekto/struct.json" "$R/tools/sono" > /dev/
 if [ "${4:-}" != "--sen-asr" ]; then
   rm -rf "$S/klipoj"
   "$R/.venv/bin/python" -I rec_clips.py "$B" "$S/projekto/struct.json" "$S/klipoj" > /dev/null
+  # Дубли, пропавшие из проекта (Undo, перезапись): sono/rezervo*/k9N.wav + segs.json со своими номерами — добавить к клипам.
+  for d in "$S"/rezervo*/; do
+    [ -f "$d/segs.json" ] || continue
+    cp "$d"/k*.wav "$S/klipoj/"
+    python3 -I -c 'import json,sys; p=sys.argv[1]; s=json.load(open(p)); s["segs"]+=json.load(open(sys.argv[2]))["segs"]; json.dump(s,open(p,"w"),ensure_ascii=False)' "$S/klipoj/segs.json" "$d/segs.json"
+  done
   echo "rekonado…"
   HF_HUB_OFFLINE=1 "$R/.venv/bin/python" -I asr_mms.py "$S/klipoj" > "$S/asr.log" 2>&1
 fi
