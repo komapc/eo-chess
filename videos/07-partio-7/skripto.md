@@ -87,12 +87,14 @@ Poste Gukeŝ retiris du figurojn: la ĉevalon de go ses al fo ok, kaj la kuriero
 
 Ĉe la dudek-tria movo la damoj tamen foriris de la tabulo — ĉi-foje laŭ la invito de Gukeŝ. La komputilo ankoraŭ montris egalecon, sed mi pensas, ke en la finludo Gukeŝ vidis ŝancojn por si. Kaj la batalo ne finiĝis: sur la tabulo restis po du turoj, po kuriero kaj po ĉevalo.
 
-[EKRANO: tabulo #52 → #54 — 26… c5 27. dxc5 Rd5; sagoj: c2c3 ĉe „peono co tri“]
+[EKRANO: tabulo #52 → #53 — 26… c5 27. dxc5]
+[EKRANO: tabulo #100 — 27. c3 (varianto); ekde „pli bone estus“; surskribo: „Sindarov: pli bone estus 27. c3“ (gazetara konferenco)]
+[EKRANO: tabulo #53 → #54 — 27… Rd5; ekde „li komprenis“]
 
 Gukeŝ malfermis la ludon per peono co kvin, kaj Sindarov prenis per la peono do. Post la partio li mem nomis tion eta eraro: pli bone estus peono co tri. Kaj post turo do kvin li komprenis, ke lia pozicio fariĝis tre malfacile ludebla.
 
 [EKRANO: tabulo #55 — 28. e6; surskribo: „19,5 min“]
-[EKRANO: jaro 12 „movoj — 14 min“ ĉe „dek du movoj“ dum 3]
+[EKRANO: jaro 12 „movoj — 14 min“ ĉe „dek du movoj“ dum 7.5]
 
 Dek naŭ kaj duonan minutojn li pensis super la dudek-oka movo, kaj poste ŝovis la peonon al e ses — profunde en la tendaron de nigro. „Alie estus vere malagrable“, li klarigis. Laŭ la komputilo, tio estas unu el tri egale bonaj movoj. Sed la prezo estis la tempo: por la sekvaj dek du movoj ĝis la kontrolo al Sindarov restis nur dek kvar minutoj.
 
