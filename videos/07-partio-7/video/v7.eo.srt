@@ -1,0 +1,845 @@
+1
+00:00:00,950 --> 00:00:06,250
+Saluton, karaj ŝakemaj geesperantistoj,
+kaj bonvenon al la kanalo Ŝakludo!
+
+2
+00:00:06,510 --> 00:00:10,250
+Post ses partioj Sindarov
+gvidas per kvar kontraŭ du:
+
+3
+00:00:10,330 --> 00:00:17,270
+kvar remisoj kaj liaj du venkoj sinsekve,
+en la kvina kaj en la sesa partioj.
+
+4
+00:00:17,660 --> 00:00:23,960
+En la sepa partio blanke ludis Sindarov,
+kaj nigre — la mondĉampiono Gukeŝ.
+
+5
+00:00:24,080 --> 00:00:27,400
+Post du malvenkoj Gukeŝ devis ion ŝanĝi.
+
+6
+00:00:27,500 --> 00:00:31,280
+Kaj li ŝanĝis — jam per la unua movo.
+
+7
+00:00:32,560 --> 00:00:35,540
+Sindarov komencis per peono e kvar,
+
+8
+00:00:35,620 --> 00:00:42,150
+kaj Gukeŝ respondis per peono e ses —
+la franca defendo.
+
+9
+00:00:42,230 --> 00:00:49,190
+Sian nomon ĝi ricevis en 1834,
+kiam Londono kaj Parizo ludis
+
+10
+00:00:49,270 --> 00:00:55,070
+per korespondado, kaj la parizanoj
+elektis ĝuste tiun respondon.
+
+11
+00:00:55,150 --> 00:01:01,570
+La franca defendo estas solida, sed iom
+malvasta: nigro havas malmulte da spaco,
+
+12
+00:01:01,650 --> 00:01:08,750
+kaj la kuriero sur co ok ofte
+restas malantaŭ la propraj peonoj.
+
+13
+00:01:08,830 --> 00:01:13,450
+Ĝin ofte ludis Botvinnik,
+Korĉnoj kaj Petrosjan.
+
+14
+00:01:13,670 --> 00:01:17,350
+En ĉi tiu matĉo ĝi aperis la unuan fojon.
+
+15
+00:01:17,510 --> 00:01:23,190
+En la unua kaj en la tria partioj
+Gukeŝ elektis la berlinan defendon,
+
+16
+00:01:23,530 --> 00:01:28,180
+sed la berlina defendo
+ne alportis al li venkon.
+
+17
+00:01:28,260 --> 00:01:31,680
+„La franca ne estas la berlina“,
+li poste diris,
+
+18
+00:01:31,760 --> 00:01:38,180
+„sed ĝi ankaŭ ne estas dubinda
+malfermo.“ Unu ĵurnalisto eĉ ŝercis:
+
+19
+00:01:38,260 --> 00:01:43,820
+de la ludejo ĝis la franca
+limo estas nur 15 minutoj —
+
+20
+00:01:43,900 --> 00:01:51,400
+Ĝenevo limas preskaŭ nur kun Francio, do
+la franca defendo ne devis veturi longe.
+
+21
+00:01:51,770 --> 00:01:56,450
+Sindarov elektis la interŝanĝan varianton:
+peono prenas peonon sur do kvin,
+
+22
+00:01:56,530 --> 00:01:59,350
+kaj la peonoj staras simetrie.
+
+23
+00:01:59,430 --> 00:02:06,050
+Tio estas trankvila elekto — en la majstra
+datumbazo de Lichess nur ĉirkaŭ ses
+
+24
+00:02:06,130 --> 00:02:10,930
+procentoj de la partioj iras tiel.
+
+25
+00:02:11,090 --> 00:02:16,150
+Anish Giri resumis la planojn tre simple:
+Sindarov volas ludi sekure,
+
+26
+00:02:16,230 --> 00:02:18,410
+kaj Gukeŝ volas batalon.
+
+27
+00:02:18,660 --> 00:02:25,310
+Post la partio Sindarov diris, ke la
+franca defendo estis por li eta surprizo
+
+28
+00:02:25,390 --> 00:02:31,700
+— sed li jam antaŭe decidis:
+se Gukeŝ ludos la francan,
+
+29
+00:02:31,780 --> 00:02:37,970
+li interŝanĝos la peonojn
+kaj ludos solidan pozicion.
+
+30
+00:02:38,050 --> 00:02:44,190
+Kaj interese: en matĉoj por la mondĉampioneco
+la franca defendo aperis jam 48
+
+31
+00:02:44,270 --> 00:02:50,350
+fojojn, sed tiun interŝanĝon
+blanko elektis antaŭe
+
+32
+00:02:50,430 --> 00:02:57,590
+nur unufoje — kiam Gukeŝ mem ludis
+ĝin blanke kontraŭ Ding Liren,
+
+33
+00:02:57,670 --> 00:03:01,370
+en 2024.
+
+34
+00:03:01,760 --> 00:03:06,060
+Sed Gukeŝ ne kopiis
+la movojn de la kontraŭulo.
+
+35
+00:03:06,140 --> 00:03:11,980
+Ĉevalo al co ses kaj la alia
+ĉevalo al e sep —
+
+36
+00:03:12,060 --> 00:03:15,660
+post tio la datumbazo
+konas nur kvin partiojn.
+
+37
+00:03:16,990 --> 00:03:22,950
+Sindarov ŝovis la peonon al ho tri —
+post ĝi restis nur du partioj.
+
+38
+00:03:23,030 --> 00:03:27,850
+Kaj la respondo de Gukeŝ,
+ĉevalo al go ses, estas nova.
+
+39
+00:03:28,280 --> 00:03:33,260
+Siajn unuajn movojn Gukeŝ
+faris en duona minuto,
+
+40
+00:03:33,340 --> 00:03:38,610
+kaj super la sesa li
+pensis pli ol 12 minutojn.
+
+41
+00:03:38,690 --> 00:03:44,690
+Kaj Sindarov respondis per peono a tri —
+post 20 minutoj da pensado.
+
+42
+00:03:44,770 --> 00:03:50,030
+Tiu peono ne lasas la nigran
+ĉevalon salti al bo kvar.
+
+43
+00:03:50,110 --> 00:03:56,130
+Ĉi-foje ne Gukeŝ,
+sed Sindarov malantaŭis sur la horloĝo.
+
+44
+00:03:56,540 --> 00:04:00,120
+Ambaŭ ludantoj faris longan arokon:
+
+45
+00:04:00,700 --> 00:04:07,120
+ĉi-foje ambaŭ reĝoj staras
+sur la sama flanko, sur la damflanko.
+
+46
+00:04:08,120 --> 00:04:14,550
+Gukeŝ tuj ekmarŝis
+per la peono ho al ho kvin.
+
+47
+00:04:14,630 --> 00:04:18,890
+Sindarov proponis interŝanĝi
+la damojn — damo do tri —
+
+48
+00:04:18,970 --> 00:04:22,710
+sed Gukeŝ rifuzis kaj retiris sian damon.
+
+49
+00:04:22,830 --> 00:04:29,310
+Li pensis pri tio kelkajn minutojn,
+sed ne volis simpligi la pozicion —
+
+50
+00:04:29,390 --> 00:04:31,050
+li volis batali.
+
+51
+00:04:31,880 --> 00:04:36,440
+Laŭ la komputilo
+la interŝanĝo favorus neniun.
+
+52
+00:04:36,740 --> 00:04:40,880
+Sed por Sindarov,
+kiu gvidas per du poentoj,
+
+53
+00:04:40,960 --> 00:04:45,240
+ĉiu simpligo estas bona:
+malpli da figuroj —
+
+54
+00:04:45,320 --> 00:04:48,840
+malpli da ŝancoj por la kontraŭulo.
+
+55
+00:04:48,940 --> 00:04:53,880
+Kaj tuj poste la peono de Gukeŝ
+marŝis plu, al ho kvar.
+
+56
+00:04:54,210 --> 00:05:00,950
+Poste Gukeŝ retiris du figurojn:
+la ĉevalon de go ses al fo ok,
+
+57
+00:05:01,030 --> 00:05:06,870
+kaj la kurieron de fo ses reen al e sep,
+
+58
+00:05:07,070 --> 00:05:09,790
+kiam la blanka ĉevalo atakis ĝin.
+
+59
+00:05:09,930 --> 00:05:17,410
+Tio aspektas pasiva — post la partio oni
+eĉ demandis lin, ĉu li ne perdis tempon.
+
+60
+00:05:17,490 --> 00:05:20,370
+Sed tio estis regrupigo.
+
+61
+00:05:20,570 --> 00:05:24,430
+La kuriero liberigis la kampon fo ses,
+
+62
+00:05:24,510 --> 00:05:29,370
+por ke la peono povu iri al fo kvin,
+
+63
+00:05:29,450 --> 00:05:32,810
+kaj la ĉevalo celis la kampon e ses.
+
+64
+00:05:33,010 --> 00:05:40,370
+Gukeŝ diris: meti la ĉevalon tien
+estis pli grave ol unu perdita movo.
+
+65
+00:05:40,800 --> 00:05:45,820
+Ĉe la 18-a movo Sindarov
+ŝovis la peonon al fo kvar,
+
+66
+00:05:46,300 --> 00:05:52,960
+Gukeŝ respondis per fo kvin, kaj post
+kelkaj interŝanĝoj en la centro blanko
+
+67
+00:05:53,040 --> 00:05:56,000
+ricevis fortan peonon sur e kvin.
+
+68
+00:05:56,080 --> 00:06:00,700
+La simetria pozicio fariĝis neegala —
+
+69
+00:06:00,780 --> 00:06:04,500
+kaj la partio multe pli interesa.
+
+70
+00:06:04,640 --> 00:06:11,100
+Post la partio Sindarov diris,
+ke ĝuste ĉi tie li subtaksis la pozicion.
+
+71
+00:06:11,180 --> 00:06:17,920
+Kaj Gukeŝ jam antaŭvidis tion:
+lia ĉevalo blokos tiun peonon.
+
+72
+00:06:18,000 --> 00:06:22,660
+Laŭ la komputilo la pozicio
+restis proksimume egala —
+
+73
+00:06:22,740 --> 00:06:27,160
+sed sur la horloĝo Gukeŝ
+havis pli da tempo.
+
+74
+00:06:27,550 --> 00:06:31,950
+Ĉe la 23-a movo la damoj
+tamen foriris de la tabulo —
+
+75
+00:06:32,030 --> 00:06:35,510
+ĉi-foje laŭ la invito de Gukeŝ.
+
+76
+00:06:35,590 --> 00:06:39,650
+La komputilo ankoraŭ montris
+egalecon, sed mi pensas,
+
+77
+00:06:39,730 --> 00:06:44,470
+ke en la finludo Gukeŝ
+vidis ŝancojn por si.
+
+78
+00:06:44,590 --> 00:06:49,870
+Kaj la batalo ne finiĝis:
+sur la tabulo restis po du turoj,
+
+79
+00:06:49,950 --> 00:06:52,830
+po kuriero kaj po ĉevalo.
+
+80
+00:06:53,180 --> 00:07:00,460
+Gukeŝ malfermis la ludon per peono co
+kvin, kaj Sindarov prenis per la peono do.
+
+81
+00:07:00,600 --> 00:07:07,740
+Post la partio li mem nomis tion eta
+eraro: pli bone estus peono co tri.
+
+82
+00:07:07,820 --> 00:07:10,860
+Kaj post turo do kvin li komprenis,
+
+83
+00:07:11,860 --> 00:07:16,680
+ke lia pozicio fariĝis
+tre malfacile ludebla.
+
+84
+00:07:17,850 --> 00:07:23,870
+19 kaj duonan minutojn li
+pensis super la 28-a movo,
+
+85
+00:07:23,990 --> 00:07:31,250
+kaj poste ŝovis la peonon al e ses —
+profunde en la tendaron de nigro.
+
+86
+00:07:31,490 --> 00:07:36,010
+„Alie estus vere malagrable“, li klarigis.
+
+87
+00:07:36,210 --> 00:07:40,550
+Laŭ la komputilo,
+tio estas unu el tri egale bonaj movoj.
+
+88
+00:07:40,770 --> 00:07:46,890
+Sed la prezo estis la tempo:
+por la sekvaj 12 movoj
+
+89
+00:07:47,170 --> 00:07:52,510
+ĝis la kontrolo al Sindarov
+restis nur 14 minutoj.
+
+90
+00:07:52,860 --> 00:07:55,300
+Poste okazis io amuza.
+
+91
+00:07:55,380 --> 00:08:02,070
+Kelkajn movojn antaŭe la komentistoj
+ridis pri la proponoj de la komputilo
+
+92
+00:08:02,150 --> 00:08:06,920
+— ĉevalo co tri, peono a ses, reĝo a du.
+
+93
+00:08:07,300 --> 00:08:11,340
+Kaj ĝuste tiuj movoj aperis sur la tabulo.
+
+94
+00:08:11,420 --> 00:08:16,920
+Gukeŝ rakontis, ke ĉiuj figuroj
+de ambaŭ flankoj staris ideale,
+
+95
+00:08:17,000 --> 00:08:20,620
+kaj ĉiu movo nur malbonigus la pozicion —
+
+96
+00:08:20,700 --> 00:08:25,660
+pri tio li kaj Sindarov
+konsentis post la partio.
+
+97
+00:08:25,740 --> 00:08:32,800
+Tial Gukeŝ ŝovis la peonon al a ses:
+„Mi simple volis redoni la movon.“
+
+98
+00:08:33,150 --> 00:08:37,970
+Krome, laŭ Gukeŝ,
+tiel la peono estas pli sekura.
+
+99
+00:08:38,310 --> 00:08:41,730
+Se li tuj irus per la reĝo al do ok,
+
+100
+00:08:41,810 --> 00:08:45,670
+Sindarov povus ŝovi sian peonon al co ses,
+
+101
+00:08:45,750 --> 00:08:50,290
+kaj post la preno lia kuriero
+manĝus la peonon sur a sep.
+
+102
+00:08:50,370 --> 00:08:53,630
+Sur a ses la peono staras sur hela kampo,
+
+103
+00:08:53,710 --> 00:08:59,250
+kaj la kuriero de Sindarov
+iras nur laŭ malhelaj kampoj.
+
+104
+00:08:59,390 --> 00:09:03,010
+Sed tio estis nur kroma kialo.
+
+105
+00:09:03,840 --> 00:09:07,240
+Kaj tiam Gukeŝ komencis kuraĝan marŝon.
+
+106
+00:09:07,420 --> 00:09:12,800
+Lia reĝo forlasis la sekuran
+angulon kaj iris al la centro:
+
+107
+00:09:13,020 --> 00:09:20,140
+de co ok al do ok, post la ŝako al e ok,
+kaj poste al fo sep.
+
+108
+00:09:20,320 --> 00:09:20,740
+Kial?
+
+109
+00:09:20,820 --> 00:09:26,700
+Mi pensas, ke tial: sen damoj
+la reĝo multe malpli timas atakon,
+
+110
+00:09:26,780 --> 00:09:32,100
+kaj en la finludo ĝi
+fariĝas batalanta figuro.
+
+111
+00:09:32,180 --> 00:09:39,000
+Kaj la batalo estis ĝuste tie — ĉe la
+blanka peono e ses kaj kontraŭ la turo
+
+112
+00:09:39,080 --> 00:09:42,120
+de Sindarov sur la vertikalo go.
+
+113
+00:09:42,200 --> 00:09:47,260
+Sur fo sep la reĝo gardis sian
+ĉevalon kaj sian kurieron.
+
+114
+00:09:47,650 --> 00:09:52,670
+Laŭ la komputilo,
+la reĝo ne eraris eĉ unu fojon.
+
+115
+00:09:52,950 --> 00:10:00,370
+Se post la ŝako ĝi irus al co sep,
+blanko havus grandan avantaĝon.
+
+116
+00:10:00,470 --> 00:10:06,450
+Kaj la lasta paŝo, al fo sep,
+estis eĉ la sola bona movo.
+
+117
+00:10:07,330 --> 00:10:13,010
+Gukeŝ prenis la peonon e ses
+kaj poste ankaŭ la peonon ho tri.
+
+118
+00:10:13,310 --> 00:10:16,270
+Sindarov prenis la peonon go ses.
+
+119
+00:10:16,510 --> 00:10:23,990
+Sur la tabulo ĉio restis egala —
+sed la horloĝoj nun ludis la ĉefan rolon.
+
+120
+00:10:24,170 --> 00:10:30,030
+Jam post la 30-a movo al Gukeŝ
+restis 17 minutoj, al Sindarov —
+
+121
+00:10:30,110 --> 00:10:33,650
+nur 10, por 10 movoj.
+
+122
+00:10:34,340 --> 00:10:39,600
+Sed eĉ kun malmulte da tempo
+Sindarov trovis fortajn movojn.
+
+123
+00:10:39,680 --> 00:10:45,460
+Ekzemple turon go du, kun nur du minutoj
+
+124
+00:10:45,660 --> 00:10:51,940
+sur la horloĝo — antaŭzorgan movon,
+kiun laŭdis Anish Giri.
+
+125
+00:10:52,270 --> 00:10:58,810
+Post la 39-a movo ĉiu el ili
+havis nur ĉirkaŭ du minutojn.
+
+126
+00:10:59,010 --> 00:11:03,070
+Ĉi-foje tempomanko trafis ambaŭ.
+
+127
+00:11:03,820 --> 00:11:07,360
+Laŭ la komputilo la pozicio
+estis tute egala —
+
+128
+00:11:07,440 --> 00:11:12,520
+sed kun du minutoj
+sur la horloĝo ĉio eblas.
+
+129
+00:11:13,130 --> 00:11:17,530
+Kaj Sindarov trovis ĝustan movon:
+turo go kvar —
+
+130
+00:11:17,610 --> 00:11:22,010
+kiam sur lia horloĝo
+restis nur ok sekundoj!
+
+131
+00:11:22,170 --> 00:11:28,790
+Post la 40-a movo ambaŭ ludantoj
+ricevis pliajn 30 minutojn.
+
+132
+00:11:29,950 --> 00:11:36,530
+Sed Gukeŝ ankoraŭ havis danĝeran
+liberan peonon: fo tri, kaj poste fo du
+
+133
+00:11:36,610 --> 00:11:40,990
+— nur unu kampon for de la damiĝo.
+
+134
+00:11:41,210 --> 00:11:45,730
+Super tiu movo li pensis 17 minutojn.
+
+135
+00:11:46,310 --> 00:11:51,010
+Sindarov devis fordoni sian
+kurieron por la peono.
+
+136
+00:11:51,090 --> 00:11:56,710
+Gukeŝ poste diris:
+ĝis tiu momento li ankoraŭ esperis.
+
+137
+00:11:57,160 --> 00:12:03,680
+Sindarov prenis la peonon co kvar,
+interŝanĝis ankoraŭ paron da peonoj,
+
+138
+00:12:03,860 --> 00:12:09,080
+kaj liaj du turoj fariĝis tre aktivaj.
+
+139
+00:12:09,160 --> 00:12:14,040
+Nun estis jam klare,
+ke remiso estas neevitebla.
+
+140
+00:12:14,650 --> 00:12:21,370
+Post 48 movoj kaj pli ol kvar
+horoj kaj duono la ludantoj premis
+
+141
+00:12:21,450 --> 00:12:24,210
+la manojn: remiso.
+
+142
+00:12:24,390 --> 00:12:30,950
+Gukeŝ kreis ŝancojn,
+sed vera avantaĝo neniam aperis.
+
+143
+00:12:31,100 --> 00:12:33,720
+Tamen Gukeŝ meritas laŭdon.
+
+144
+00:12:33,800 --> 00:12:39,520
+Post du sinsekvaj malvenkoj li
+ne rompiĝis, sed denove ludis bonan,
+
+145
+00:12:39,600 --> 00:12:45,940
+aktivan ŝakon —
+kaj eĉ per la nigraj figuroj premis
+
+146
+00:12:46,020 --> 00:12:47,620
+ĝis la fino.
+
+147
+00:12:47,970 --> 00:12:55,510
+Gukeŝ estis kontenta pri sia ludo:
+„Mi sentis min akra ĉe la tabulo.
+
+148
+00:12:55,630 --> 00:13:00,190
+Mi kreis multajn ŝancojn,
+eĉ kun la nigraj,
+
+149
+00:13:00,270 --> 00:13:05,210
+el seka pozicio.“ Kaj: „Nun mi vidas,
+
+150
+00:13:05,290 --> 00:13:12,970
+ke ĉie estas nuloj, sed dum la partio
+ŝajnis, ke mi havas seriozajn ŝancojn.“
+
+151
+00:13:13,340 --> 00:13:20,140
+Kaj Sindarov: „Iam mi pensis,
+ke mi havas etan avantaĝon, sed mi eraris.
+
+152
+00:13:20,260 --> 00:13:23,540
+Sed mi ĝojas, ke mi bone defendis.“
+
+153
+00:13:24,230 --> 00:13:27,630
+La komentistoj admiris lian defendon.
+
+154
+00:13:27,820 --> 00:13:32,580
+La grandmajstro Arturs Neiksans diris:
+
+155
+00:13:32,680 --> 00:13:38,920
+„Sindarov simple neniam eraris
+en ĉi tiu partio.“ Eĉ la movon,
+
+156
+00:13:39,000 --> 00:13:42,180
+kiun Sindarov mem nomis eta eraro,
+
+157
+00:13:42,260 --> 00:13:47,340
+la komputilo taksas preskaŭ
+same kiel la plej bonan.
+
+158
+00:13:47,420 --> 00:13:54,260
+Kaj eĉ kun du minutoj, eĉ kun nur ok
+sekundoj sur la horloĝo li trovis la ĝustajn
+
+159
+00:13:54,340 --> 00:14:01,180
+movojn — kaj restis trankvila ĝuste tiam,
+kiam tio plej gravis.
+
+160
+00:14:01,710 --> 00:14:04,010
+Duono de la matĉo pasis.
+
+161
+00:14:04,170 --> 00:14:09,670
+Sindarov gvidas per kvar
+kaj duono kontraŭ du kaj duono.
+
+162
+00:14:10,110 --> 00:14:16,230
+Por venki, li bezonas ankoraŭ
+tri poentojn el sep partioj —
+
+163
+00:14:16,310 --> 00:14:19,130
+eĉ ses remisoj sufiĉus al li.
+
+164
+00:14:19,520 --> 00:14:23,180
+Peter Leko tamen vidis
+bonan signon por Gukeŝ:
+
+165
+00:14:23,640 --> 00:14:29,800
+la unuan fojon en la matĉo Sindarov
+montris ioman malfortecon —
+
+166
+00:14:29,880 --> 00:14:33,200
+do ankoraŭ estas io, por kio ludi.
+
+167
+00:14:33,640 --> 00:14:39,840
+Sindarov diris, ke remiso estas bona
+rezulto por li — sed se li havos ŝancon,
+
+168
+00:14:39,920 --> 00:14:42,080
+li provos venki.
+
+169
+00:14:42,160 --> 00:14:49,280
+Kaj en kvar el la restantaj sep
+partioj blanke ludos Gukeŝ.
+
+170
+00:14:49,450 --> 00:14:55,830
+Ĉu eblas ankoraŭ venki,
+malantaŭante per du poentoj?
+
+171
+00:14:55,930 --> 00:15:02,330
+En 1935 Euwe post la 19-a partio ankoraŭ
+
+172
+00:15:02,410 --> 00:15:08,790
+malantaŭis kontraŭ Aljeĥin
+per du poentoj —
+
+173
+00:15:08,870 --> 00:15:12,090
+kaj tamen fariĝis mondĉampiono.
+
+174
+00:15:12,390 --> 00:15:17,590
+Sed tiu matĉo havis 30 partiojn, ne 14.
+
+175
+00:15:18,320 --> 00:15:24,640
+La tutan partion kun komentoj
+vi trovos en mia retejo —
+
+176
+00:15:24,720 --> 00:15:27,800
+la ligilo estas en la priskribo.
+
+177
+00:15:28,480 --> 00:15:33,360
+La oka partio estos ĵaŭdon,
+la 3-an de decembro,
+
+178
+00:15:33,440 --> 00:15:36,260
+kaj blanke ludos Gukeŝ.
+
+179
+00:15:36,340 --> 00:15:42,380
+Kion vi pensas, geamikoj: ĉu Gukeŝ
+nun venkos per la blankaj figuroj?
+
+180
+00:15:42,720 --> 00:15:45,940
+Skribu en la komentoj —
+prefere en Esperanto!
+
+181
+00:15:46,020 --> 00:15:52,060
+Abonu la kanalon, kaj ĝis la venonta
+partio — kaj bonan ŝakludon!
+

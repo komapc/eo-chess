@@ -83,6 +83,8 @@ FOTOJ_EN = [
     ("La berlina muro", "Berlin Wall"),
     ("Nepomnjaŝĉij", "Nepomniachtchi"),
     ("Petrosjan", "Petrosian"),
+    ("Miĥail Botvinnik", "Mikhail Botvinnik"),
+    ("Viktor Korĉnoj", "Viktor Korchnoi"),
     ("Aljeĥin", "Alekhine"),
     ("Ekrankopioj de Vikipedio en Esperanto", "Screenshots of the Esperanto Wikipedia"),
     ("Kadro el elsendo de Hikaru Nakamura", "Frame from Hikaru Nakamura's stream"),

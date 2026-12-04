@@ -8,4 +8,4 @@ set -euo pipefail
 R=$(cd "$(dirname "$0")/../.." && pwd)
 cd "$R"
 .venv/bin/python -I tools/cards_07.py videos/07-partio-7/bildoj
-tools/sono/v_build.sh videos/07-partio-7 videos/07-partio-7/partio7.aup4 v7 "$@"
+tools/sono/v_build.sh videos/07-partio-7 videos/07-partio-7/partio-7.aup4 v7 "$@"

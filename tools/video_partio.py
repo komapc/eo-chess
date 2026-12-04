@@ -919,6 +919,7 @@ class Video:
                     for j in range(n):
                         u = j / n
                         a = {"t": t + j / FPS, "k": "tabulo", "n": c, "c": e.get("c", ""), "anim": [ch, round(u * u * (3 - 2 * u), 3)]}
+                        a.update({x: e[x] for x in ("j", "vojo") if x in e})   # наклейка и путь не мигают на ходу фигуры
                         res.append((a["t"], self.frame(a), a))
                     t = t + n / FPS
             res.append((t, f, e))

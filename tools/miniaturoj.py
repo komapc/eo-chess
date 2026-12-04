@@ -9,6 +9,7 @@ import sys
 from pathlib import Path
 
 import chess.pgn
+import chess.svg
 from PIL import Image, ImageDraw
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -25,7 +26,9 @@ VIDEOS = {
     4: ("gukesh", "sindarov", "DAMO BO UNU!", 17, "7 s"),       # после 9.Qb1 (сыгран за 7 секунд)
     5: ("sindarov", "gukesh", "KOJNO SUR HO SES", 49, None),   # после 25.h6 (пешка-клин; без результата)
     6: ("gukesh", "sindarov", "KVALITA OFERO!", 26, None),     # после 13…Rxf3 (без результата)
+    7: ("sindarov", "gukesh", "KURAĜA REĜO!", 74, None),       # после 37…Kf7 — король дошёл c8–d8–e8–f7
 }
+VOJOJ = {7: "c8 d8 e8 f7"}                                       # путь фигуры на доске — синие стрелки по шагам
 
 
 def photo(img, path, x, y, w, h, top=0.12):
@@ -56,7 +59,9 @@ def thumb(n):
 
     img, d = canvas((1280, 720))
     d.rectangle([0, 0, 1280, 10], fill=ACCENT)
-    bp = board_png(b, 600, lastmove=moves[-1])
+    sq = VOJOJ.get(n, "").split()
+    arrows = [chess.svg.Arrow(chess.parse_square(a), chess.parse_square(z), color="#3fa9f5dd") for a, z in zip(sq, sq[1:])]
+    bp = board_png(b, 600, arrows=arrows, lastmove=None if arrows else moves[-1])
     img.paste(bp, (650, 70), bp)
     if badge:
         bx, by = 650 + 600 - 250, 70 + 6

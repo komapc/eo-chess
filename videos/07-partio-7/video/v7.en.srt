@@ -1,0 +1,845 @@
+1
+00:00:00,950 --> 00:00:06,250
+Hello, dear chess-loving Esperantists, and
+welcome to the Ŝakludo channel!
+
+2
+00:00:06,510 --> 00:00:10,250
+After six games Sindarov leads four to
+two:
+
+3
+00:00:10,330 --> 00:00:17,270
+four draws and his two wins in a row, in
+games five and six.
+
+4
+00:00:17,660 --> 00:00:23,960
+In game seven Sindarov had White, and
+Black was world champion Gukesh.
+
+5
+00:00:24,080 --> 00:00:27,400
+After two losses Gukesh had to change
+something.
+
+6
+00:00:27,500 --> 00:00:31,280
+And he did — already with the first move.
+
+7
+00:00:32,560 --> 00:00:35,540
+Sindarov opened with pawn to e4,
+
+8
+00:00:35,620 --> 00:00:42,150
+and Gukesh replied with pawn to e6 — the
+French Defence.
+
+9
+00:00:42,230 --> 00:00:49,190
+It got its name in 1834, when London and
+Paris played
+
+10
+00:00:49,270 --> 00:00:55,070
+by correspondence, and the Parisians chose
+exactly this reply.
+
+11
+00:00:55,150 --> 00:01:01,570
+The French Defence is solid but a bit
+cramped: Black has little space,
+
+12
+00:01:01,650 --> 00:01:08,750
+and the bishop on c8 often stays behind
+its own pawns.
+
+13
+00:01:08,830 --> 00:01:13,450
+Botvinnik, Korchnoi and Petrosian often
+played it.
+
+14
+00:01:13,670 --> 00:01:17,350
+In this match it appeared for the first
+time.
+
+15
+00:01:17,510 --> 00:01:23,190
+In games one and three Gukesh chose the
+Berlin Defence,
+
+16
+00:01:23,530 --> 00:01:28,180
+but the Berlin did not bring him a win.
+
+17
+00:01:28,260 --> 00:01:31,680
+"The French is not the Berlin," he said
+later,
+
+18
+00:01:31,760 --> 00:01:38,180
+"but it is not a dubious opening either."
+One journalist even joked:
+
+19
+00:01:38,260 --> 00:01:43,820
+from the venue to the French border it is
+only 15 minutes —
+
+20
+00:01:43,900 --> 00:01:51,400
+Geneva borders almost only on France, so the
+French Defence didn't have to travel far.
+
+21
+00:01:51,770 --> 00:01:56,450
+Sindarov chose the Exchange Variation:
+pawn takes pawn on d5,
+
+22
+00:01:56,530 --> 00:01:59,350
+and the pawns stand symmetrically.
+
+23
+00:01:59,430 --> 00:02:06,050
+It is a quiet choice — in the Lichess
+masters database only about six
+
+24
+00:02:06,130 --> 00:02:10,930
+percent of games go this way.
+
+25
+00:02:11,090 --> 00:02:16,150
+Anish Giri summed up the plans very
+simply: Sindarov wants to play safe,
+
+26
+00:02:16,230 --> 00:02:18,410
+and Gukesh wants a fight.
+
+27
+00:02:18,660 --> 00:02:25,310
+After the game Sindarov said the French
+was a small surprise for him
+
+28
+00:02:25,390 --> 00:02:31,700
+— but he had decided in advance: if Gukesh
+played the French,
+
+29
+00:02:31,780 --> 00:02:37,970
+he would exchange the pawns and play a
+solid position.
+
+30
+00:02:38,050 --> 00:02:44,190
+And interestingly: in world championship
+matches the French has appeared 48
+
+31
+00:02:44,270 --> 00:02:50,350
+times, but White chose this exchange
+before
+
+32
+00:02:50,430 --> 00:02:57,590
+only once — when Gukesh himself played it
+with White against Ding Liren,
+
+33
+00:02:57,670 --> 00:03:01,370
+in 2024.
+
+34
+00:03:01,760 --> 00:03:06,060
+But Gukesh did not copy his opponent's
+moves.
+
+35
+00:03:06,140 --> 00:03:11,980
+Knight to c6 and the other knight to e7 —
+
+36
+00:03:12,060 --> 00:03:15,660
+after that the database knows only five
+games.
+
+37
+00:03:16,990 --> 00:03:22,950
+Sindarov pushed the pawn to h3 — after
+that only two games remained.
+
+38
+00:03:23,030 --> 00:03:27,850
+And Gukesh's reply, knight to g6, is new.
+
+39
+00:03:28,280 --> 00:03:33,260
+Gukesh made his first moves in half a
+minute,
+
+40
+00:03:33,340 --> 00:03:38,610
+and over the sixth he thought for more
+than 12 minutes.
+
+41
+00:03:38,690 --> 00:03:44,690
+And Sindarov answered with pawn to a3 —
+after 20 minutes of thought.
+
+42
+00:03:44,770 --> 00:03:50,030
+That pawn stops the black knight from
+jumping to b4.
+
+43
+00:03:50,110 --> 00:03:56,130
+This time it was not Gukesh but Sindarov
+who was behind on the clock.
+
+44
+00:03:56,540 --> 00:04:00,120
+Both players castled long:
+
+45
+00:04:00,700 --> 00:04:07,120
+this time both kings stand on the same
+side, on the queenside.
+
+46
+00:04:08,120 --> 00:04:14,550
+Gukesh immediately marched his h-pawn to
+h5.
+
+47
+00:04:14,630 --> 00:04:18,890
+Sindarov offered a queen trade — queen to
+d3 —
+
+48
+00:04:18,970 --> 00:04:22,710
+but Gukesh declined and retreated his
+queen.
+
+49
+00:04:22,830 --> 00:04:29,310
+He thought about it for a few minutes, but
+didn't want to simplify —
+
+50
+00:04:29,390 --> 00:04:31,050
+he wanted to fight.
+
+51
+00:04:31,880 --> 00:04:36,440
+According to the computer, the trade would
+favour no one.
+
+52
+00:04:36,740 --> 00:04:40,880
+But for Sindarov, who leads by two points,
+
+53
+00:04:40,960 --> 00:04:45,240
+every simplification is good: fewer pieces
+—
+
+54
+00:04:45,320 --> 00:04:48,840
+fewer chances for the opponent.
+
+55
+00:04:48,940 --> 00:04:53,880
+And right after that Gukesh's pawn marched
+on, to h4.
+
+56
+00:04:54,210 --> 00:05:00,950
+Then Gukesh retreated two pieces: the
+knight from g6 to f8,
+
+57
+00:05:01,030 --> 00:05:06,870
+and the bishop from f6 back to e7,
+
+58
+00:05:07,070 --> 00:05:09,790
+when the white knight attacked it.
+
+59
+00:05:09,930 --> 00:05:17,410
+It looks passive — after the game he was
+even asked whether he had lost time.
+
+60
+00:05:17,490 --> 00:05:20,370
+But it was a regrouping.
+
+61
+00:05:20,570 --> 00:05:24,430
+The bishop freed the f6 square,
+
+62
+00:05:24,510 --> 00:05:29,370
+so that the pawn could go to f5,
+
+63
+00:05:29,450 --> 00:05:32,810
+and the knight was heading for e6.
+
+64
+00:05:33,010 --> 00:05:40,370
+Gukesh said: putting the knight there
+mattered more than one lost tempo.
+
+65
+00:05:40,800 --> 00:05:45,820
+On move 18 Sindarov pushed the pawn to f4,
+
+66
+00:05:46,300 --> 00:05:52,960
+Gukesh replied with f5, and after some
+exchanges in the centre White
+
+67
+00:05:53,040 --> 00:05:56,000
+got a strong pawn on e5.
+
+68
+00:05:56,080 --> 00:06:00,700
+The symmetrical position became unbalanced
+—
+
+69
+00:06:00,780 --> 00:06:04,500
+and the game much more interesting.
+
+70
+00:06:04,640 --> 00:06:11,100
+After the game Sindarov said that it was exactly
+here that he underestimated the position.
+
+71
+00:06:11,180 --> 00:06:17,920
+And Gukesh had foreseen it: his knight
+would blockade that pawn.
+
+72
+00:06:18,000 --> 00:06:22,660
+According to the computer the position
+stayed roughly equal —
+
+73
+00:06:22,740 --> 00:06:27,160
+but on the clock Gukesh had more time.
+
+74
+00:06:27,550 --> 00:06:31,950
+On move 23 the queens did leave the board
+after all —
+
+75
+00:06:32,030 --> 00:06:35,510
+this time at Gukesh's invitation.
+
+76
+00:06:35,590 --> 00:06:39,650
+The computer still showed equality, but I
+think
+
+77
+00:06:39,730 --> 00:06:44,470
+that in the endgame Gukesh saw chances for
+himself.
+
+78
+00:06:44,590 --> 00:06:49,870
+And the fight was not over: each side
+still had two rooks,
+
+79
+00:06:49,950 --> 00:06:52,830
+a bishop and a knight.
+
+80
+00:06:53,180 --> 00:07:00,460
+Gukesh opened the game with pawn to c5,
+and Sindarov took with the d-pawn.
+
+81
+00:07:00,600 --> 00:07:07,740
+After the game he himself called it a small
+mistake: pawn to c3 would have been better.
+
+82
+00:07:07,820 --> 00:07:10,860
+And after rook to d5 he realised
+
+83
+00:07:11,860 --> 00:07:16,680
+that his position had become very hard to
+play.
+
+84
+00:07:17,850 --> 00:07:23,870
+He spent 19 and a half minutes on move 28,
+
+85
+00:07:23,990 --> 00:07:31,250
+and then pushed the pawn to e6 — deep into
+Black's camp.
+
+86
+00:07:31,490 --> 00:07:36,010
+"Otherwise it would be really unpleasant,"
+he explained.
+
+87
+00:07:36,210 --> 00:07:40,550
+According to the computer, it is one of
+three equally good moves.
+
+88
+00:07:40,770 --> 00:07:46,890
+But the price was time: for the next 12
+moves
+
+89
+00:07:47,170 --> 00:07:52,510
+until the time control Sindarov had only
+14 minutes.
+
+90
+00:07:52,860 --> 00:07:55,300
+Then something funny happened.
+
+91
+00:07:55,380 --> 00:08:02,070
+A few moves earlier the commentators had
+laughed at the computer's suggestions
+
+92
+00:08:02,150 --> 00:08:06,920
+— knight to c3, pawn to a6, king to a2.
+
+93
+00:08:07,300 --> 00:08:11,340
+And exactly those moves appeared on the
+board.
+
+94
+00:08:11,420 --> 00:08:16,920
+Gukesh said that all the pieces on both
+sides stood ideally,
+
+95
+00:08:17,000 --> 00:08:20,620
+and every move would only spoil the
+position —
+
+96
+00:08:20,700 --> 00:08:25,660
+he and Sindarov agreed on that after the
+game.
+
+97
+00:08:25,740 --> 00:08:32,800
+So Gukesh pushed the pawn to a6: "I just
+wanted to give the move back."
+
+98
+00:08:33,150 --> 00:08:37,970
+Also, according to Gukesh, the pawn is
+safer that way.
+
+99
+00:08:38,310 --> 00:08:41,730
+If he had gone with the king to d8 at
+once,
+
+100
+00:08:41,810 --> 00:08:45,670
+Sindarov could push his pawn to c6,
+
+101
+00:08:45,750 --> 00:08:50,290
+and after the capture his bishop would eat
+the pawn on a7.
+
+102
+00:08:50,370 --> 00:08:53,630
+On a6 the pawn stands on a light square,
+
+103
+00:08:53,710 --> 00:08:59,250
+and Sindarov's bishop moves only on dark
+squares.
+
+104
+00:08:59,390 --> 00:09:03,010
+But that was only an extra reason.
+
+105
+00:09:03,840 --> 00:09:07,240
+And then Gukesh began a brave march.
+
+106
+00:09:07,420 --> 00:09:12,800
+His king left the safe corner and walked
+to the centre:
+
+107
+00:09:13,020 --> 00:09:20,140
+from c8 to d8, after the check to e8, and
+then to f7.
+
+108
+00:09:20,320 --> 00:09:20,740
+Why?
+
+109
+00:09:20,820 --> 00:09:26,700
+I think this is why: without queens the
+king fears an attack much less,
+
+110
+00:09:26,780 --> 00:09:32,100
+and in the endgame it becomes a fighting
+piece.
+
+111
+00:09:32,180 --> 00:09:39,000
+And the fight was exactly there — at the white
+pawn on e6 and against Sindarov's rook
+
+112
+00:09:39,080 --> 00:09:42,120
+on the g-file.
+
+113
+00:09:42,200 --> 00:09:47,260
+On f7 the king guarded its knight and its
+bishop.
+
+114
+00:09:47,650 --> 00:09:52,670
+According to the computer, the king did
+not make a single mistake.
+
+115
+00:09:52,950 --> 00:10:00,370
+If after the check it had gone to c7,
+White would have a big advantage.
+
+116
+00:10:00,470 --> 00:10:06,450
+And the last step, to f7, was even the
+only good move.
+
+117
+00:10:07,330 --> 00:10:13,010
+Gukesh took the e6 pawn and then the h3
+pawn as well.
+
+118
+00:10:13,310 --> 00:10:16,270
+Sindarov took the g6 pawn.
+
+119
+00:10:16,510 --> 00:10:23,990
+On the board everything stayed equal — but
+now the clocks played the main role.
+
+120
+00:10:24,170 --> 00:10:30,030
+Already after move 30 Gukesh had 17
+minutes left, and Sindarov —
+
+121
+00:10:30,110 --> 00:10:33,650
+only 10, for 10 moves.
+
+122
+00:10:34,340 --> 00:10:39,600
+But even short of time Sindarov found
+strong moves.
+
+123
+00:10:39,680 --> 00:10:45,460
+For example rook to g2, with only two
+minutes
+
+124
+00:10:45,660 --> 00:10:51,940
+on the clock — a prophylactic move praised
+by Anish Giri.
+
+125
+00:10:52,270 --> 00:10:58,810
+After move 39 each of them had only about
+two minutes.
+
+126
+00:10:59,010 --> 00:11:03,070
+This time both were in time trouble.
+
+127
+00:11:03,820 --> 00:11:07,360
+According to the computer the position was
+completely equal —
+
+128
+00:11:07,440 --> 00:11:12,520
+but with two minutes on the clock anything
+can happen.
+
+129
+00:11:13,130 --> 00:11:17,530
+And Sindarov found the right move: rook to
+g4 —
+
+130
+00:11:17,610 --> 00:11:22,010
+with only eight seconds left on his clock!
+
+131
+00:11:22,170 --> 00:11:28,790
+After move 40 both players received
+another 30 minutes.
+
+132
+00:11:29,950 --> 00:11:36,530
+But Gukesh still had a dangerous passed
+pawn: f3, and then f2
+
+133
+00:11:36,610 --> 00:11:40,990
+— just one square from promotion.
+
+134
+00:11:41,210 --> 00:11:45,730
+He thought over that move for 17 minutes.
+
+135
+00:11:46,310 --> 00:11:51,010
+Sindarov had to give up his bishop for the
+pawn.
+
+136
+00:11:51,090 --> 00:11:56,710
+Gukesh said later: until that moment he
+still had hopes.
+
+137
+00:11:57,160 --> 00:12:03,680
+Sindarov took the c4 pawn, traded another
+pair of pawns,
+
+138
+00:12:03,860 --> 00:12:09,080
+and his two rooks became very active.
+
+139
+00:12:09,160 --> 00:12:14,040
+By now it was clear that a draw was
+inevitable.
+
+140
+00:12:14,650 --> 00:12:21,370
+After 48 moves and more than four and a
+half hours the players shook
+
+141
+00:12:21,450 --> 00:12:24,210
+hands: a draw.
+
+142
+00:12:24,390 --> 00:12:30,950
+Gukesh created chances, but a real
+advantage never appeared.
+
+143
+00:12:31,100 --> 00:12:33,720
+Still, Gukesh deserves praise.
+
+144
+00:12:33,800 --> 00:12:39,520
+After two losses in a row he did not
+break, but again played good,
+
+145
+00:12:39,600 --> 00:12:45,940
+active chess — and even with the black
+pieces kept pressing
+
+146
+00:12:46,020 --> 00:12:47,620
+until the end.
+
+147
+00:12:47,970 --> 00:12:55,510
+Gukesh was happy with his play: "I felt
+sharp at the board.
+
+148
+00:12:55,630 --> 00:13:00,190
+I created a lot of chances, even with
+Black,
+
+149
+00:13:00,270 --> 00:13:05,210
+from a dry position." And: "Now I see
+
+150
+00:13:05,290 --> 00:13:12,970
+that it's all zeros, but during the game
+it felt like I had serious chances."
+
+151
+00:13:13,340 --> 00:13:20,140
+And Sindarov: "At some point I thought I
+had a slight edge, but I was wrong.
+
+152
+00:13:20,260 --> 00:13:23,540
+But I'm happy that I defended well."
+
+153
+00:13:24,230 --> 00:13:27,630
+The commentators admired his defence.
+
+154
+00:13:27,820 --> 00:13:32,580
+Grandmaster Arturs Neiksans said:
+
+155
+00:13:32,680 --> 00:13:38,920
+"Sindarov simply never made a mistake in
+this game." Even the move
+
+156
+00:13:39,000 --> 00:13:42,180
+that Sindarov himself called a small
+mistake,
+
+157
+00:13:42,260 --> 00:13:47,340
+the computer rates almost the same as the
+best one.
+
+158
+00:13:47,420 --> 00:13:54,260
+And even with two minutes, even with only eight
+seconds on the clock he found the right
+
+159
+00:13:54,340 --> 00:14:01,180
+moves — and stayed calm exactly when it
+mattered most.
+
+160
+00:14:01,710 --> 00:14:04,010
+Half of the match is over.
+
+161
+00:14:04,170 --> 00:14:09,670
+Sindarov leads four and a half to two and
+a half.
+
+162
+00:14:10,110 --> 00:14:16,230
+To win, he needs three more points from
+seven games —
+
+163
+00:14:16,310 --> 00:14:19,130
+even six draws would be enough for him.
+
+164
+00:14:19,520 --> 00:14:23,180
+Peter Leko, however, saw a good sign for
+Gukesh:
+
+165
+00:14:23,640 --> 00:14:29,800
+for the first time in the match Sindarov
+showed some weakness —
+
+166
+00:14:29,880 --> 00:14:33,200
+so there is still something to play for.
+
+167
+00:14:33,640 --> 00:14:39,840
+Sindarov said that a draw is a good result
+for him — but if he gets a chance,
+
+168
+00:14:39,920 --> 00:14:42,080
+he will try to win.
+
+169
+00:14:42,160 --> 00:14:49,280
+And in four of the remaining seven games
+Gukesh will have White.
+
+170
+00:14:49,450 --> 00:14:55,830
+Is it still possible to win when two
+points behind?
+
+171
+00:14:55,930 --> 00:15:02,330
+In 1935, after game 19, Euwe was still
+
+172
+00:15:02,410 --> 00:15:08,790
+two points behind Alekhine —
+
+173
+00:15:08,870 --> 00:15:12,090
+and yet he became world champion.
+
+174
+00:15:12,390 --> 00:15:17,590
+But that match had 30 games, not 14.
+
+175
+00:15:18,320 --> 00:15:24,640
+You will find the whole game with comments
+on my website —
+
+176
+00:15:24,720 --> 00:15:27,800
+the link is in the description.
+
+177
+00:15:28,480 --> 00:15:33,360
+Game eight will be on Thursday, December
+3,
+
+178
+00:15:33,440 --> 00:15:36,260
+and Gukesh will have White.
+
+179
+00:15:36,340 --> 00:15:42,380
+What do you think, friends: will Gukesh
+now win with the white pieces?
+
+180
+00:15:42,720 --> 00:15:45,940
+Write in the comments — preferably in
+Esperanto!
+
+181
+00:15:46,020 --> 00:15:52,060
+Subscribe to the channel, and see you at
+the next game — and good chess!
