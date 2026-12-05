@@ -1,0 +1,176 @@
+[White "Sindarov, Javokhir"]
+[Black "Gukesh D"]
+[Round "9"]
+[Date "2026.12.04"]
+[Site "Cologny (Ĝenevo), Svislando"]
+[Result "1/2-1/2"]
+[Annotator "Ŝakludo (eo.chess.lipu.dev)"]
+
+{Partio 9 de la matĉo por la mondĉampioneco 2026 (Ĝenevo, 4.12.2026).
+Blanke ludas la defianto Sindarov, kiu post ok partioj gvidas 5:3; nigre —
+la mondĉampiono Gukesh, kiu nepre bezonas venkojn. Komentoj: laŭ FIDE,
+Chess.com kaj la gazetara konferenco post la partio. Tempoj: laŭ la elsendo de
+Lichess; malnovaj partioj: laŭ la majstra datumbazo de Lichess; taksoj: la
+nubo de Lichess kaj Sesse (analysis.sesse.net).}
+1. e4 g6
+{Moderna defendo — kontraŭ 1. e4, la ŝatata unua movo de Sindarov
+(FIDE). Laŭ Chess.com neniu antaŭe respondis 1. e4 per 1... g6
+en matĉo por la mondĉampioneco. Nigro ne okupas la centron per peonoj: ĝi
+lasas la centron al blanko kaj poste atakas ĝin de la flankoj. Tiajn
+malfermojn — la Modernan kaj la parencan defendon Pirc (1... d6) —
+grandmajstroj elektas, kiam ili nepre devas venki nigre (Chess.com).
+Gukesh: „Kompreneble 1... g6 ne estas ĉefa malfermo.“ (gazetara
+konferenco) Laŭ FIDE neniu el la du ludantoj havas multe da sperto kun ĝi.}
+2. d4 d6 3. Nc3 a6
+{Nigro preparas ...b5. La sistemo kun ...g6, ...Bg7, ...a6 kaj ...b5
+nomiĝas „Tiger Modern“ — laŭ la sveda grandmajstro Tiger Hillarp Persson
+(Chess.com). En la majstra datumbazo 3... a6 aperas en 244 el 6 928
+partioj; multe pli ofte nigro ludas 3... Bg7.}
+4. Be3 Bg7 5. Qd2
+{Tiger Hillarp Persson mem sendis demandon al la gazetara konferenco: ĉu
+Sindarov pripensis 5. h4? Tiun movon Hillarp Persson nomis „kritika“.
+Sindarov: „Ne, fakte mi ne pripensis ĉi tiun movon.“ Gukesh: „h4 estas unu
+el la ĉefaj movoj en ĉi tiu pozicio. Kompreneble ĝi estis parto de mia
+preparo, sed hodiaŭ mi provis iom vigligi la ludon.“}
+(5. h4)
+5... b5 6. f3
+{Blanko konstruas la tipan aranĝon: Be3, Qd2 kaj f3, kaj preparas
+atakon per la peonoj g kaj h.}
+6... Nd7 7. h4 h6 8. g4
+{Blanko kaptas spacon sur la reĝa flanko. En la majstra datumbazo 8. g4
+aperas nur en 11 el 98 partioj (pli ofte 8. O-O-O).}
+8... Bb7 9. Nge2 c5 10. a3
+{Nova movo laŭ la majstra datumbazo (antaŭe oni ludis 10. Ng3, 10. dxc5
+aŭ 10. h5). La komentisto Arturs Neiksans: „Mi pensas, ke rilate al la
+malfermo ĉi tiu pozicio estas plena sukceso por Gukesh. Li volis batalan
+pozicion — kaj li ricevis ĝin!“ (Chess.com)}
+10... Ngf6
+{26 minutoj da pensado — la plej longa en la partio.}
+11. Rh3
+{22 minutoj da pensado. La ideo: poste blanko puŝos g4–g5, kaj tiam la
+turo sur h3 estos gardata. La komentisto Robert Hess nomis la movon
+„ridinda trovaĵo“ — angle tio estas laŭdo: tiel neatendita, ke oni
+apenaŭ kredas ĝin (Chess.com).}
+11... Nb6
+{18 minutoj. Laŭ la nubo nun 12. g5! estis la logika daŭrigo de 11. Rh3.
+Sed Sindarov ne puŝis g5: laŭ Chess.com li „vidis fantomojn“ — timis
+danĝerojn, kiuj ne ekzistis.}
+(11... Nb6 12. g5 hxg5 13. hxg5 Nfd7 14. Rxh8+ Bxh8)
+12. Ng3 Qc7 13. O-O-O
+{La blanka reĝo iras al la damflanko — ĝuste tie, kie nigro jam puŝis
+...b5.}
+13... b4
+{Sindarov: „Post ...b4 mi komencis timi, ke mi eble staras tre malbone.“
+(gazetara konferenco)}
+14. axb4 cxb4 15. Na2 a5 16. h5
+{Laŭ Sindarov — lia sola ŝanco por aktiva ludo (FIDE).}
+16... Ba6
+{Bona movo (FIDE): nigro interŝanĝas la blankkampajn kurierojn, kaj la
+ĉevalo ricevas la kampon c4.}
+17. Bxa6 Rxa6 18. Qd3 Nc4
+{Nigro atakas sur la damflanko, kie staras la blanka reĝo.}
+19. Kb1
+{Sindarov volis ludi 19. hxg6, sed vidis la respondon 19... b3!? — laŭ
+li „freneza movo“: Gukesh tiam „ĉion riskus, atakus kaj puŝus tiom
+multe“. Tial li ludis 19. Kb1. Gukesh konsentis: „Certe ekzistis ia
+komputila defendo, sed por blanko ĝi aspektis tiel malfacila. ...b3 estas
+tia bela ideo.“ (gazetara konferenco)}
+(19. hxg6 b3)
+19... a4
+{Laŭ la nubo pli forta estis 19... Nxe3 20. Qxe3 g5! — nigro fermas la
+reĝan flankon, kaj la atako de blanko haltas. Gukesh: „Mi vidis, ke tio
+eblas, sed mi simple ne povis kredi je ĝi. Unue fordoni la ĉevalon c4,
+poste ludi g5 kaj permesi Nf5 — tio estas tiel nehoma.“ Kaj poste: lia
+atako „dependis de tiaj nehomaj movoj, kiel Nxe3 kaj g5 — aŭ mi vidas
+ilin, aŭ ne“. (gazetara konferenco)}
+(19... Nxe3 20. Qxe3 g5)
+20. Rc1
+{La turo gardas la peonon c2. Sindarov: „Mi vidis Rc1 — tre bela. Nun li
+ne povas preni sur e3, li ne povas movi iun peonon. Mi pensis, ke ĝi estas
+tre bona movo. Ankaŭ per la damo li nenion povas fari.“ (gazetara
+konferenco)}
+20... Kd7
+{Al Gukesh restis 15 minutoj por 20 movoj. La reĝo forlasas la linion e,
+por ke ankaŭ la turo h8 povu eniri la atakon. Neiksans: „Tio estas
+mojosa!“ (Chess.com) Gukesh: „Mi preteratentis hxg6 kaj g5 — ĝi simple
+mortigis ĉiujn miajn atakojn. Sed krom tio mi ne vidis, kion alian fari.“
+(gazetara konferenco) Per si mem la movo ne estas granda eraro (Sesse:
++0,33).}
+21. hxg6 fxg6
+{La vera eraro. Necesis 21... Rc8! (nubo: +0,10). Post 21... fxg6 blanko
+malfermas la linion h kaj interŝanĝas ĝuste la turon h8 — tiun, kiu devis
+ataki.}
+(21... Rc8 22. g5 Qb7)
+22. g5 hxg5 23. Rxh8 Bxh8
+{Sindarov: „Post la interŝanĝo de unu paro da turoj la nigra atako estas
+tute morta. Estas malfacile ataki, ĉar la ĉevalo sur f6 estas blokita kaj
+la kuriero ne ludas. Per tri pecoj oni neniam povas matigi ĉi tie.“
+Gukesh: „Mi sciis, ke post la interŝanĝo de la turoj mi verŝajne perdas,
+aŭ eble jam perdis. Sed bone, ni ambaŭ havis malmulte da tempo, kaj mi
+pensis: jen la tempo por trukoj.“ (gazetara konferenco) Laŭ Sesse blanko
+nun havas preskaŭ +4.}
+24. Nf1
+{Pli forta estis 24. Nxb4! (nubo: +3,48): blanko prenas la peonon kaj
+forigas la nigrajn atakantojn. Sindarov: „Mi ludis Nf1, ĉar ĝi aspektis
+por mi tre simpla kaj tre facila movo.“ Li ankaŭ provis ludi iom pli
+rapide, por ke Gukesh havu ankoraŭ malpli da tempo. (gazetara konferenco)}
+(24. Nxb4 Rb6 25. c3 Nxe3 26. Qxe3 Qc4 27. Nf1)
+24... Ra5 25. Bd2
+{Denove 25. Nxb4! estis forta (nubo: +2,15; Sesse: +2,77). Sindarov: „Mi
+rapide ludis Bd2, kaj verŝajne tio estis mia eraro.“ Kaj: „Mia eraro — mi
+neniam kredis, ke Nxb4 estas bona movo.“ (gazetara konferenco) Nun la
+pozicio estas egala.}
+(25. Nxb4 Ke8)
+25... Nh5 26. Bxb4
+{13½ minutoj da pensado: Sindarov kalkulis, ke tio kondukas al egala
+finaĵo (FIDE). Al li restis 7 minutoj por 14 movoj.}
+26... Ra8
+{Gukesh rifuzas la remisan 26... Nf4 kaj riskas (FIDE).}
+(26... Nf4 27. Bxa5 Nxd3 28. Bxc7 Nxc1)
+27. Nd2
+{Sindarov: „Mi pensis: nun almenaŭ mia pozicio estas tre solida — tio
+estis pli grava por mi, ĉar mi havis nur ses minutojn por la venontaj 13
+movoj.“ (gazetara konferenco)}
+27... Nxd2+
+{Nova eraro. Necesis 27... Rc8 (nubo: +0,05). Post la interŝanĝo la
+blanka kuriero venas al d2, de kie ĝi gardas la reĝon, kaj la nigra atako
+ne plu ekzistas. Sindarov: „Mi ne atendis tiun movon. Jam de la komenco ĝi
+aspektis por mi tre malbela — ĉi tie blanko devus tute venki.“ (gazetara
+konferenco)}
+(27... Rc8 28. b3 Nxd2+ 29. Bxd2 Qb6)
+28. Bxd2 Qb6 29. c3 a3 30. b4 e5
+{Gukesh: „Mi ĝojas, ke mi almenaŭ trovis ĉi tiun ideon kun ...a3 kaj ...e5,
+kiu simple kreas ĥaoson, kiam al li mankas tempo. Alie mi simple malrapide
+perdus.“ (gazetara konferenco)}
+31. Bxg5 exd4
+{Laŭ Sesse blanko havas +4,4. Sed al Sindarov restis malpli ol 4 minutoj
+por 9 movoj.}
+32. e5
+{La kulmino de la partio. Pli forta estis 32. Qc4! (nubo: +4,09), ekzemple
+32... d3 33. Qf7+ Kc8 34. Qd5. Post 32. e5 blanko simple fordonas peonon,
+kaj la avantaĝo malaperas: Sindarov preteratentis, ke post 32... dxe5 la
+sesa horizontalo malfermiĝas, kaj la nigra damo b6 gardas la peonon g6
+(FIDE). Sindarov: „Li agis ĝuste — li ludis tre rapide,
+ĉar se mi havus pli da tempo, mi trovus tion.“ (gazetara konferenco)}
+(32. Qc4 d3 33. Qf7+ Kc8 34. Qd5)
+32... dxe5
+{La sola movo. Ekzemple post 32... Bxe5? 33. Qxg6 blanko venkas.}
+(32... Bxe5 33. Qxg6)
+33. Qc4 Qe6
+{Denove la sola movo: Gukesh mem proponas interŝanĝi la damojn — ĝuste
+tion li evitis dum la lastaj 20 movoj (Chess.com). Post 33... Rf8? aŭ 33...
+Bf6? blanko venkus. Gukesh: „Mi estis iom malĝoja, ke mi devis interŝanĝi la
+damojn. Sed mi sciis: mi bruligis multajn pontojn, kaj mi ĝojas, ke mi ne
+perdis.“ (gazetara konferenco)}
+(33... Bf6 34. Qf7+)
+34. Qb5+ Qc6 35. Qxc6+ Kxc6 36. cxd4+ Kd6 37. dxe5+ Bxe5 38. Kc2 Ng7 39.
+Be3 Ne6 40. Rd1+ Ke7 41. Rd3
+{Remiso post 41 movoj: Sindarov proponis ĝin kune kun sia 41-a movo.
+Gukesh: „Ĉi tiu partio estis tre amuza!“ Sindarov: „Ni faris tiom da
+eraroj. Mi ne fieras pri ĉi tiu partio, sed la pozicio estis tre
+malfacila. Verŝajne estis mia eraro iri al ĉi tiu pozicio. Sed entute mi
+ĝojas, ke mi ne perdis — tre streĉa partio.“ Kaj: „Mi devas labori pri mi
+mem.“ (gazetara konferenco) Nun Sindarov gvidas 5½:3½. Al li sufiĉas 2
+poentoj el la lastaj kvin partioj; Gukesh bezonas 3½ el 5 por egaligi 7:7
+(tiam sekvus rapidaj partioj) kaj 4 por venki.}
+1/2-1/2

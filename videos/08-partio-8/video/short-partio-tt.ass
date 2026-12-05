@@ -1,0 +1,33 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: SubT,Noto Sans,48,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,1,0,0,0,100,100,0,0,3,10,0,5,390,150,0,1
+Style: SubK,Noto Sans,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,1,0,0,0,100,100,0,0,3,10,0,5,60,160,0,1
+Style: Titolo,Noto Sans,52,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,50,170,265,1
+Style: Kanalo,Noto Sans,40,&H0062BF3A,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,50,170,210,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:01:00.36,Titolo,,0,0,0,,La movo, kiun ambaŭ ne vidis
+Dialogue: 0,0:00:00.00,0:01:00.36,Kanalo,,0,0,0,,Mondĉampioneco 2026 · partio 8
+Dialogue: 0,0:00:00.20,0:00:05.16,SubK,,0,0,0,,{\an5\pos(480,1448)}Post sep partioj Sindarov gvidas per kvar kaj duono kontraŭ du kaj duono.
+Dialogue: 0,0:00:05.23,0:00:08.05,SubK,,0,0,0,,{\an5\pos(480,1448)}Al la mondĉampiono Gukeŝ restas nur sep partioj —
+Dialogue: 0,0:00:08.11,0:00:10.93,SubK,,0,0,0,,{\an5\pos(480,1448)}kaj en la oka li ludis per la blankaj figuroj.
+Dialogue: 0,0:00:10.99,0:00:12.63,SubK,,0,0,0,,{\an5\pos(480,1448)}Do li devis provi venki.
+Dialogue: 0,0:00:12.90,0:00:15.91,SubT,,0,0,0,,{\an5\pos(660,1407)}Kaj ĉi tie venis la plej interesa momento de la partio.
+Dialogue: 0,0:00:15.97,0:00:18.93,SubT,,0,0,0,,{\an5\pos(660,1407)}Gukeŝ povis simple interŝanĝi paron da turoj,
+Dialogue: 0,0:00:19.08,0:00:22.38,SubT,,0,0,0,,{\an5\pos(660,1407)}meti la reĝon al c2 kaj facile remisi.
+Dialogue: 0,0:00:22.46,0:00:27.56,SubT,,0,0,0,,{\an5\pos(660,1407)}Sed post 45 sekundoj li elektis alian movon: kuriero al f3.
+Dialogue: 0,0:00:27.63,0:00:29.43,SubT,,0,0,0,,{\an5\pos(660,1407)}Tio estis neprecize.
+Dialogue: 0,0:00:29.72,0:00:33.60,SubT,,0,0,0,,{\an5\pos(660,1407)}Nun nigro havis belan movon: kuriero al d2!
+Dialogue: 0,0:00:33.75,0:00:38.51,SubT,,0,0,0,,{\an5\pos(660,1407)}Do la blankaj turoj ne povas eniri la ludon — kaj nigro dominas.
+Dialogue: 0,0:00:38.81,0:00:43.49,SubK,,0,0,0,,{\an5\pos(490,1150)}Sed Sindarov pensis nur 37 sekundojn kaj ŝovis la peonon al e6.
+Dialogue: 0,0:00:43.55,0:00:46.90,SubT,,0,0,0,,{\an5\pos(660,1407)}Kaj post la reĝo al c2 la ŝanco malaperis.
+Dialogue: 0,0:00:47.16,0:00:50.77,SubT,,0,0,0,,{\an5\pos(660,1407)}Gukeŝ honeste konfesis: „Ne, mi tute maltrafis ĝin.
+Dialogue: 0,0:00:51.07,0:00:55.90,SubT,,0,0,0,,{\an5\pos(660,1407)}Nun ĝi aspektas vere malagrabla.“ Do ambaŭ ludantoj ne vidis la saman movon.
+Dialogue: 0,0:00:56.11,0:01:00.31,SubT,,0,0,0,,{\an5\pos(660,1407)}Post 41 movoj la ludantoj konsentis pri remiso.

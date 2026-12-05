@@ -58,6 +58,14 @@ FONTOJ = {
         ("Vikipedio: Franca defendo", "https://eo.wikipedia.org/wiki/Franca_defendo"),
         ("Lichess: la partio en la rekta elsendo (horloĝoj)",
          "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-7/OZYNuhhF/sD9adieq")],
+    9: [("FIDE: la gazetara konferenco (YouTube)", "https://youtu.be/YwTBt-z5Oes"),
+        ("FIDE: raporto", "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-9-roller-coaster-game-ends-in-a-draw/"),
+        ("chess.com: raporto", "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-9"),
+        ("Gazeta.uz: raporto (ruse)", "https://www.gazeta.uz/ru/2026/12/04/sindarov-gukesh-9/"),
+        ("Vikipedio: Moderna defendo", "https://eo.wikipedia.org/wiki/Moderna_malfermo"),
+        ("Sesse: taksoj de Stockfish", "https://analysis.sesse.net/"),
+        ("Lichess: la partio en la rekta elsendo (horloĝoj)",
+         "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-9/gBI5kKDi/ACwXN5MX")],
 }
 
 NAV = ('<nav class="nav" aria-label="Paĝoj"><a href="/">Matĉo</a><a href="/partioj/"{cur}>Partioj</a>'

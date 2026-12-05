@@ -1,0 +1,77 @@
+{
+ "r2qk2b/1b1npp2/pn1p2p1/1pp3P1/3PP3/P1N1BP2/1PPQN3/R3KB2 w Qq -": {
+  "depth": 40,
+  "cp": 0,
+  "mate": null,
+  "pv": "b2b3 d8c7 e1a1 d6d5 e3f4 e7e5 d4e5 d5d4 e5e6 d7e5"
+ },
+ "4k2r/2q1ppb1/r2p1nPp/p7/2nPP1P1/1p1QBPNR/NPP5/2KR4 w k -": {
+  "depth": 36,
+  "cp": 0,
+  "mate": null,
+  "pv": "a2c3 a5a4 c3b5 c7c6 b5a3 b3c2 d1h1 c4a3 d3a3 e8d7"
+ },
+ "4k2r/2q1ppb1/r2p1n1p/p5pP/1p1PP1P1/4QPNR/NPP5/1K1R4 w k -": {
+  "depth": 27,
+  "cp": -57,
+  "mate": null,
+  "pv": "f3f4 f6h7 g3f5 e8h8 e4e5 g5f4 e5d6 c7d6 e3d3 d6f6"
+ },
+ "2r5/1q1kpPb1/r4n2/3p2p1/ppnPP3/3QBPN1/NPP4R/1KR5 w - -": {
+  "http": 404
+ },
+ "7b/3kp3/1r1p1np1/6p1/pNqPP3/2P1QP2/1P6/1KR2N2 b - -": {
+  "depth": 23,
+  "cp": 238,
+  "mate": null,
+  "pv": "c4b5 c1e1 d7e8 f1d2 h8g7 e1g1 f6d7 b1c2 b6b8 e3d3"
+ },
+ "7b/2q1pk2/3p1np1/r5p1/pNnPP3/3Q1P2/1PPB4/1KR2N2 w - -": {
+  "http": 404
+ },
+ "2r4b/3kp3/1q1p2p1/6pn/p2PP3/1P1Q1P2/N1PB4/1KR5 w - -": {
+  "depth": 32,
+  "cp": 7,
+  "mate": null,
+  "pv": "e4e5 d6e5 d4e5 d7e8 b3b4 h8e5 d2g5 e5f4 c1d1 b6c6"
+ },
+ "r1k4b/8/1q1p2p1/3Q2Bn/1P2P3/p1Pp1P2/N7/1KR5 b - -": {
+  "depth": 44,
+  "cp": 454,
+  "mate": null,
+  "pv": "c8b8 d5d3 h8e5 g5e3 b6c7 d3b5 c7b7 b5c4 b7c8 c4f7"
+ },
+ "r7/3k4/1q1p2Q1/4b1Bn/1P1p4/p1P2P2/N7/1KR5 b - -": {
+  "http": 404
+ },
+ "r2k4/8/1q3bp1/3Qp1Bn/1P1p4/p1P2P2/N7/1KR5 b - -": {
+  "http": 404
+ },
+ "2r5/1q1kppb1/r2p1nPp/6P1/ppnPP3/3QBPNR/NPP5/1KR5 w - -": {
+  "depth": 20,
+  "cp": 0,
+  "mate": null,
+  "pv": "h3h2 h6g5 g6f7 d6d5 b2b3 c4a3 b1b2 a3c4 b2b1"
+ },
+ "4k2b/2q1p3/3p1np1/r5p1/pNnPP3/3QBP2/1PP5/1KR2N2 w - -": {
+  "depth": 20,
+  "cp": 220,
+  "mate": null,
+  "pv": "e3d2 c4d2 f1d2 c7b7 c2c3 f6h5 b1a2 e8f8 a2a3 h5f4"
+ },
+ "r7/3k1Q2/1q3bp1/4p1Bn/1P1p4/p1P2P2/N7/1KR5 b - -": {
+  "http": 404
+ },
+ "rnbqk1nr/1pp1ppbp/p2p2p1/8/3PP2P/2N1B3/PPP2PP1/R2QKBNR b KQkq -": {
+  "depth": 36,
+  "cp": 70,
+  "mate": null,
+  "pv": "h7h5 g1h3 g8f6 f2f3 b7b5 e4e5 f6g8 h3g5 d6e5 d4e5"
+ },
+ "7b/2Bkp3/3p2p1/6p1/p1nPP3/5P2/NPP5/1Kn2N2 w - -": {
+  "depth": 48,
+  "cp": 0,
+  "mate": null,
+  "pv": "a2c1 d7c7 c2c3 g5g4 f3g4 e7e5 d4d5 h8f6 c1d3 f6g5"
+ }
+}

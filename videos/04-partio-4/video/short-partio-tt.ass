@@ -1,0 +1,32 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: SubT,Noto Sans,48,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,1,0,0,0,100,100,0,0,3,10,0,5,390,150,0,1
+Style: SubK,Noto Sans,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,1,0,0,0,100,100,0,0,3,10,0,5,60,160,0,1
+Style: Titolo,Noto Sans,52,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,50,170,265,1
+Style: Kanalo,Noto Sans,40,&H0062BF3A,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,50,170,210,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:55.60,Titolo,,0,0,0,,La damo, kiu atakas nenion
+Dialogue: 0,0:00:00.00,0:00:55.60,Kanalo,,0,0,0,,Mondĉampioneco 2026 · partio 4
+Dialogue: 0,0:00:00.10,0:00:03.93,SubK,,0,0,0,,{\an5\pos(480,1384)}Ĝis nun en la matĉo por la mondĉampioneco estis tri partioj,
+Dialogue: 0,0:00:03.99,0:00:06.07,SubK,,0,0,0,,{\an5\pos(480,1384)}kaj ĉiuj tri finiĝis per remiso.
+Dialogue: 0,0:00:06.13,0:00:09.94,SubK,,0,0,0,,{\an5\pos(480,1384)}Do la poentaro estas unu kaj duono kontraŭ unu kaj duono.
+Dialogue: 0,0:00:10.01,0:00:14.06,SubT,,0,0,0,,{\an5\pos(660,1407)}Kaj jen la plej bela movo de la partio: damo b1.
+Dialogue: 0,0:00:14.21,0:00:18.86,SubT,,0,0,0,,{\an5\pos(660,1407)}Gukeŝ ludis ĝin en sep sekundoj — tio estis hejma preparo.
+Dialogue: 0,0:00:18.98,0:00:23.75,SubT,,0,0,0,,{\an5\pos(660,1407)}Unuavide la damo atakas nenion: antaŭ ĝi staras la propraj peonoj
+Dialogue: 0,0:00:23.81,0:00:25.79,SubT,,0,0,0,,{\an5\pos(660,1407)}sur b2 kaj c2.
+Dialogue: 0,0:00:26.15,0:00:28.96,SubT,,0,0,0,,{\an5\pos(660,1407)}Sed sufiĉas, ke unu el ili ekmovu,
+Dialogue: 0,0:00:29.02,0:00:33.60,SubT,,0,0,0,,{\an5\pos(660,1407)}kaj la damo atakos la peonon sur b7 aŭ la nigran ĉevalon
+Dialogue: 0,0:00:33.66,0:00:34.74,SubT,,0,0,0,,{\an5\pos(660,1407)}sur e4.
+Dialogue: 0,0:00:34.80,0:00:39.44,SubT,,0,0,0,,{\an5\pos(660,1407)}Post la partio Gukeŝ diris: „Ĝi estis simple tro bela — mi esperis,
+Dialogue: 0,0:00:39.50,0:00:41.10,SubT,,0,0,0,,{\an5\pos(660,1407)}ke mi povos ludi ĝin.“
+Dialogue: 0,0:00:41.15,0:00:46.67,SubK,,0,0,0,,{\an5\pos(480,1040)}Jam la kvara remiso sinsekve, kaj la poentaro estas du kontraŭ du.
+Dialogue: 0,0:00:46.79,0:00:52.01,SubK,,0,0,0,,{\an5\pos(480,1250)}Kaj Sindarov resumis tiel: „Ĝenerale ŝako estas egala ludo:
+Dialogue: 0,0:00:52.19,0:00:55.60,SubK,,0,0,0,,{\an5\pos(480,1250)}se ambaŭ ludas bone, ĉiam estos remiso.“

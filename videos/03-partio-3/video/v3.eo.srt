@@ -339,11 +339,11 @@ Sed ĉi tie estis kaptilo.
 75
 00:05:55,944 --> 00:06:03,044
 Se blanko ne reprenus la turon
-kaj irus antaŭen per peono fo
+kaj irus antaŭen per peono fo sep,
 
 76
 00:06:03,124 --> 00:06:09,784
-sep, nigro ŝakus per la turo kaj poste
+nigro ŝakus per la turo kaj poste
 haltigus la peonon — kaj venkus.
 
 77
