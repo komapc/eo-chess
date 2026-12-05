@@ -1,0 +1,32 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: SubT,Noto Sans,48,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,1,0,0,0,100,100,0,0,3,10,0,5,390,150,0,1
+Style: SubK,Noto Sans,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,1,0,0,0,100,100,0,0,3,10,0,5,60,160,0,1
+Style: Titolo,Noto Sans,52,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,50,170,265,1
+Style: Kanalo,Noto Sans,40,&H0062BF3A,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,50,170,210,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:58.50,Titolo,,0,0,0,,Ok sekundoj por la ĝusta movo
+Dialogue: 0,0:00:00.00,0:00:58.50,Kanalo,,0,0,0,,Mondĉampioneco 2026 · partio 7
+Dialogue: 0,0:00:00.09,0:00:02.92,SubK,,0,0,0,,{\an5\pos(480,1412)}Post ses partioj Sindarov gvidas per kvar kontraŭ du:
+Dialogue: 0,0:00:02.98,0:00:08.24,SubK,,0,0,0,,{\an5\pos(480,1412)}kvar remisoj kaj liaj du venkoj sinsekve, en la kvina kaj en la sesa partioj.
+Dialogue: 0,0:00:08.33,0:00:13.10,SubK,,0,0,0,,{\an5\pos(480,1418)}En la sepa partio blanke ludis Sindarov, kaj nigre — la mondĉampiono Gukeŝ.
+Dialogue: 0,0:00:13.51,0:00:16.08,SubT,,0,0,0,,{\an5\pos(660,1407)}Kaj tiam Gukeŝ komencis kuraĝan marŝon.
+Dialogue: 0,0:00:16.22,0:00:20.30,SubT,,0,0,0,,{\an5\pos(660,1407)}Lia reĝo forlasis la sekuran angulon kaj iris al la centro:
+Dialogue: 0,0:00:20.46,0:00:25.86,SubT,,0,0,0,,{\an5\pos(660,1407)}de c8 al d8, post la ŝako al e8, kaj poste al f7.
+Dialogue: 0,0:00:25.92,0:00:30.45,SubT,,0,0,0,,{\an5\pos(660,1407)}Kaj la lasta paŝo, al f7, estis eĉ la sola bona movo.
+Dialogue: 0,0:00:30.54,0:00:33.88,SubT,,0,0,0,,{\an5\pos(660,1407)}Kaj Sindarov trovis ĝustan movon: turo g4 —
+Dialogue: 0,0:00:33.94,0:00:37.27,SubT,,0,0,0,,{\an5\pos(660,1407)}kiam sur lia horloĝo restis nur ok sekundoj!
+Dialogue: 0,0:00:37.37,0:00:42.46,SubT,,0,0,0,,{\an5\pos(660,1407)}Post 48 movoj kaj pli ol kvar horoj kaj duono la ludantoj premis
+Dialogue: 0,0:00:42.52,0:00:44.61,SubT,,0,0,0,,{\an5\pos(660,1407)}la manojn: remiso.
+Dialogue: 0,0:00:44.67,0:00:49.82,SubK,,0,0,0,,{\an5\pos(480,1356)}Kaj Sindarov: „Iam mi pensis, ke mi havas etan avantaĝon, sed mi eraris.
+Dialogue: 0,0:00:49.91,0:00:52.39,SubT,,0,0,0,,{\an5\pos(660,1407)}Sed mi ĝojas, ke mi bone defendis.“
+Dialogue: 0,0:00:52.47,0:00:54.21,SubK,,0,0,0,,{\an5\pos(480,1148)}Duono de la matĉo pasis.
+Dialogue: 0,0:00:54.34,0:00:58.50,SubK,,0,0,0,,{\an5\pos(480,1148)}Sindarov gvidas per kvar kaj duono kontraŭ du kaj duono.

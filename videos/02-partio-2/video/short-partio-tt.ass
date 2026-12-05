@@ -1,0 +1,31 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: SubT,Noto Sans,48,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,1,0,0,0,100,100,0,0,3,10,0,5,390,150,0,1
+Style: SubK,Noto Sans,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,1,0,0,0,100,100,0,0,3,10,0,5,60,160,0,1
+Style: Titolo,Noto Sans,52,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,50,170,265,1
+Style: Kanalo,Noto Sans,40,&H0062BF3A,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,50,170,210,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:58.93,Titolo,,0,0,0,,La plano, kiun Gukeŝ subtaksis
+Dialogue: 0,0:00:00.00,0:00:58.93,Kanalo,,0,0,0,,Mondĉampioneco 2026 · partio 2
+Dialogue: 0,0:00:00.16,0:00:05.19,SubK,,0,0,0,,{\an5\pos(480,1428)}En la dua partio de la matĉo por la mondĉampioneco blanke ludis la mondĉampiono,
+Dialogue: 0,0:00:05.24,0:00:10.27,SubK,,0,0,0,,{\an5\pos(480,1428)}Gukeŝ el Barato, kaj nigre — la defianto, Javokhir Sindarov el Uzbekio.
+Dialogue: 0,0:00:10.36,0:00:14.52,SubT,,0,0,0,,{\an5\pos(660,1407)}En la sepa movo la blanka ĉevalo saltis al e5,
+Dialogue: 0,0:00:14.58,0:00:17.11,SubT,,0,0,0,,{\an5\pos(660,1407)}kaj Sindarov respondis: damo b6.
+Dialogue: 0,0:00:17.22,0:00:20.42,SubT,,0,0,0,,{\an5\pos(660,1407)}Kaj jen lia plano: la damo revenas al d8,
+Dialogue: 0,0:00:20.48,0:00:24.39,SubT,,0,0,0,,{\an5\pos(660,1407)}la kuriero iras al e8, la ĉevalo al d7 —
+Dialogue: 0,0:00:24.45,0:00:27.83,SubT,,0,0,0,,{\an5\pos(660,1407)}kaj fine la peono al f5.
+Dialogue: 0,0:00:27.94,0:00:32.00,SubT,,0,0,0,,{\an5\pos(660,1407)}Gukeŝ poste konfesis, ke li subtaksis ĉi tiun planon.
+Dialogue: 0,0:00:32.61,0:00:37.10,SubT,,0,0,0,,{\an5\pos(660,1407)}Ĉi tie Gukeŝ pensis preskaŭ 30 minutojn — kaj ludis peonon f3.
+Dialogue: 0,0:00:37.23,0:00:41.63,SubT,,0,0,0,,{\an5\pos(660,1407)}Gukeŝ klarigis: li ne trovis manieron krei verajn problemojn por nigro,
+Dialogue: 0,0:00:41.69,0:00:45.54,SubT,,0,0,0,,{\an5\pos(660,1407)}kaj se li riskus, li same facile povus mem havi problemojn.
+Dialogue: 0,0:00:45.59,0:00:48.97,SubT,,0,0,0,,{\an5\pos(660,1407)}Post la 20-a movo la sama pozicio aperis la trian fojon.
+Dialogue: 0,0:00:49.03,0:00:53.33,SubT,,0,0,0,,{\an5\pos(660,1407)}Sindarov vokis la arbitracianton kaj postulis remison.
+Dialogue: 0,0:00:53.39,0:00:58.93,SubT,,0,0,0,,{\an5\pos(660,1407)}Po duona poento — kaj la poentaro de la matĉo estas unu kontraŭ unu.

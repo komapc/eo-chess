@@ -1,0 +1,2127 @@
+[
+ {
+  "ply": 0,
+  "next": "1.e4",
+  "pos_total": 2997412,
+  "played_count": 1368125,
+  "played_stats": {
+   "white": 431551,
+   "draws": 610338,
+   "black": 326236,
+   "averageRating": 2390
+  },
+  "top": [
+   [
+    "e4",
+    1368125
+   ],
+   [
+    "d4",
+    1070515
+   ],
+   [
+    "Nf3",
+    303299
+   ],
+   [
+    "c4",
+    206316
+   ],
+   [
+    "g3",
+    20769
+   ],
+   [
+    "b3",
+    11637
+   ],
+   [
+    "f4",
+    6904
+   ],
+   [
+    "Nc3",
+    4105
+   ],
+   [
+    "b4",
+    2269
+   ],
+   [
+    "e3",
+    937
+   ],
+   [
+    "a3",
+    875
+   ],
+   [
+    "d3",
+    829
+   ]
+  ],
+  "opening": null,
+  "topGames": [
+   [
+    "Nakamura, Hi",
+    "Carlsen, M.",
+    2025,
+    null,
+    "bjSF8DMw"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    "white",
+    "fdEBFvQj"
+   ],
+   [
+    "Nakamura, Hi",
+    "Carlsen, M.",
+    2025,
+    "black",
+    "zEaZZlau"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    "black",
+    "aRWPtH7a"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    null,
+    "dfYKaW8J"
+   ],
+   [
+    "Nakamura, Hi",
+    "Carlsen, M.",
+    2025,
+    null,
+    "ZbGaixvk"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    null,
+    "dUpyzpF3"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    "white",
+    "SirnWkMC"
+   ]
+  ]
+ },
+ {
+  "ply": 1,
+  "next": "1...g6",
+  "pos_total": 1368125,
+  "played_count": 35861,
+  "played_stats": {
+   "white": 13014,
+   "draws": 11809,
+   "black": 11038,
+   "averageRating": 2392
+  },
+  "top": [
+   [
+    "c5",
+    627286
+   ],
+   [
+    "e5",
+    332635
+   ],
+   [
+    "e6",
+    158336
+   ],
+   [
+    "c6",
+    111624
+   ],
+   [
+    "d6",
+    46459
+   ],
+   [
+    "g6",
+    35861
+   ],
+   [
+    "d5",
+    24938
+   ],
+   [
+    "Nf6",
+    21866
+   ],
+   [
+    "Nc6",
+    6513
+   ],
+   [
+    "b6",
+    2015
+   ],
+   [
+    "a6",
+    482
+   ],
+   [
+    "g5",
+    42
+   ]
+  ],
+  "opening": {
+   "eco": "B00",
+   "name": "King's Pawn Game"
+  },
+  "topGames": [
+   [
+    "Nakamura, Hi",
+    "Carlsen, M.",
+    2025,
+    null,
+    "MjziHYV7"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    "white",
+    "fdEBFvQj"
+   ],
+   [
+    "Nakamura, Hi",
+    "Carlsen, M.",
+    2025,
+    "black",
+    "zEaZZlau"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    null,
+    "dfYKaW8J"
+   ],
+   [
+    "Nakamura, Hi",
+    "Carlsen, M.",
+    2025,
+    null,
+    "bjSF8DMw"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    null,
+    "dUpyzpF3"
+   ],
+   [
+    "Nakamura, Hi",
+    "Carlsen, M.",
+    2025,
+    null,
+    "ZbGaixvk"
+   ],
+   [
+    "Carlsen, M.",
+    "Nakamura, Hi",
+    2025,
+    "white",
+    "SirnWkMC"
+   ]
+  ]
+ },
+ {
+  "ply": 2,
+  "next": "2.d4",
+  "pos_total": 35861,
+  "played_count": 34079,
+  "played_stats": {
+   "white": 12460,
+   "draws": 11279,
+   "black": 10340,
+   "averageRating": 2368
+  },
+  "top": [
+   [
+    "d4",
+    34079
+   ],
+   [
+    "Nc3",
+    897
+   ],
+   [
+    "Nf3",
+    281
+   ],
+   [
+    "h4",
+    179
+   ],
+   [
+    "g3",
+    116
+   ],
+   [
+    "f4",
+    113
+   ],
+   [
+    "c4",
+    70
+   ],
+   [
+    "Bc4",
+    56
+   ],
+   [
+    "d3",
+    54
+   ],
+   [
+    "c3",
+    9
+   ],
+   [
+    "b3",
+    2
+   ],
+   [
+    "Ne2",
+    2
+   ]
+  ],
+  "opening": {
+   "eco": "B06",
+   "name": "Modern Defense"
+  },
+  "topGames": [
+   [
+    "Caruana, F.",
+    "Carlsen, M.",
+    2019,
+    "black",
+    "Fp7E1XuI"
+   ],
+   [
+    "So, W.",
+    "Carlsen, M.",
+    2017,
+    "black",
+    "YHMDum3F"
+   ],
+   [
+    "Vachier Lagrave, Maxime",
+    "Nakamura, Hi",
+    2016,
+    null,
+    "ZJZTUj6t"
+   ],
+   [
+    "Carlsen, Magnus",
+    "Nakamura, Hikaru",
+    2020,
+    "white",
+    "wNtdZkmY"
+   ],
+   [
+    "Carlsen, M.",
+    "Firouzja, Alireza",
+    2024,
+    "white",
+    "Eqe3EkQ6"
+   ],
+   [
+    "Caruana, F.",
+    "Aronian, L.",
+    2018,
+    "white",
+    "lNDQpeRl"
+   ],
+   [
+    "Caruana, F.",
+    "Rapport, R.",
+    2019,
+    "black",
+    "GNKHQkcV"
+   ],
+   [
+    "Niemann, Hans Moke",
+    "Carlsen, M.",
+    2024,
+    "black",
+    "2lVtSobS"
+   ]
+  ]
+ },
+ {
+  "ply": 3,
+  "next": "2...d6",
+  "pos_total": 42417,
+  "played_count": 2947,
+  "played_stats": {
+   "white": 1035,
+   "draws": 1052,
+   "black": 860,
+   "averageRating": 2410
+  },
+  "top": [
+   [
+    "Bg7",
+    37719
+   ],
+   [
+    "d6",
+    2947
+   ],
+   [
+    "c6",
+    1374
+   ],
+   [
+    "Nf6",
+    257
+   ],
+   [
+    "c5",
+    75
+   ],
+   [
+    "d5",
+    31
+   ],
+   [
+    "a6",
+    5
+   ],
+   [
+    "b6",
+    3
+   ],
+   [
+    "Nh6",
+    2
+   ],
+   [
+    "e6",
+    2
+   ],
+   [
+    "h5",
+    1
+   ],
+   [
+    "g5",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "B06",
+   "name": "Modern Defense"
+  },
+  "topGames": [
+   [
+    "Caruana, F.",
+    "Carlsen, M.",
+    2019,
+    "black",
+    "Fp7E1XuI"
+   ],
+   [
+    "Topalov, V.",
+    "Carlsen, M.",
+    2015,
+    "black",
+    "Mb1UgkP3"
+   ],
+   [
+    "So, W.",
+    "Carlsen, M.",
+    2017,
+    "black",
+    "YHMDum3F"
+   ],
+   [
+    "Anand, V.",
+    "Carlsen, M.",
+    2019,
+    "black",
+    "bGO35uRV"
+   ],
+   [
+    "Aronian, L.",
+    "Carlsen, M.",
+    2019,
+    "white",
+    "g7ynvwFH"
+   ],
+   [
+    "Giri, A.",
+    "Carlsen, M.",
+    2022,
+    null,
+    "lDqJtaDt"
+   ],
+   [
+    "Radjabov, T.",
+    "Carlsen, M.",
+    2021,
+    "white",
+    "DKozWtV2"
+   ],
+   [
+    "Nakamura, Hi",
+    "Carlsen, M.",
+    2018,
+    null,
+    "MLjh5iXs"
+   ]
+  ]
+ },
+ {
+  "ply": 4,
+  "next": "3.Nc3",
+  "pos_total": 10300,
+  "played_count": 6740,
+  "played_stats": {
+   "white": 2535,
+   "draws": 2259,
+   "black": 1946,
+   "averageRating": 2378
+  },
+  "top": [
+   [
+    "Nc3",
+    6740
+   ],
+   [
+    "Nf3",
+    1461
+   ],
+   [
+    "c4",
+    925
+   ],
+   [
+    "c3",
+    244
+   ],
+   [
+    "f4",
+    218
+   ],
+   [
+    "Be3",
+    188
+   ],
+   [
+    "Bc4",
+    165
+   ],
+   [
+    "g3",
+    165
+   ],
+   [
+    "Bd3",
+    56
+   ],
+   [
+    "h4",
+    48
+   ],
+   [
+    "Bg5",
+    28
+   ],
+   [
+    "Be2",
+    23
+   ]
+  ],
+  "opening": {
+   "eco": "B06",
+   "name": "Modern Defense"
+  },
+  "topGames": [
+   [
+    "Carlsen, Magnus",
+    "Nepomniachtchi, Ian",
+    2020,
+    "black",
+    "w08LUMdN"
+   ],
+   [
+    "Carlsen, Magnus",
+    "Nepomniachtchi, Ian",
+    2020,
+    null,
+    "uACcqN10"
+   ],
+   [
+    "Giri, A.",
+    "Carlsen, M.",
+    2022,
+    null,
+    "aBYuKgb1"
+   ],
+   [
+    "Radjabov, T.",
+    "Carlsen, M.",
+    2021,
+    "white",
+    "DKozWtV2"
+   ],
+   [
+    "Carlsen, Magnus",
+    "Nakamura, Hikaru",
+    2020,
+    "white",
+    "wNtdZkmY"
+   ],
+   [
+    "Erigaisi, Arjun",
+    "Carlsen, M.",
+    2022,
+    "black",
+    "luk1CnSN"
+   ],
+   [
+    "Aronian, Levon",
+    "Svidler, Peter",
+    2013,
+    "black",
+    "slzkZF3J"
+   ],
+   [
+    "Abdusattorov, Nodirbek",
+    "Carlsen, M.",
+    2022,
+    null,
+    "K0boTOfD"
+   ]
+  ]
+ },
+ {
+  "ply": 5,
+  "next": "3...a6",
+  "pos_total": 6928,
+  "played_count": 244,
+  "played_stats": {
+   "white": 86,
+   "draws": 63,
+   "black": 95,
+   "averageRating": 2434
+  },
+  "top": [
+   [
+    "Bg7",
+    5346
+   ],
+   [
+    "c6",
+    932
+   ],
+   [
+    "Nf6",
+    383
+   ],
+   [
+    "a6",
+    244
+   ],
+   [
+    "Nd7",
+    16
+   ],
+   [
+    "e5",
+    6
+   ],
+   [
+    "Nc6",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "B06",
+   "name": "Modern Defense"
+  },
+  "topGames": [
+   [
+    "Anand, V.",
+    "Caruana, F.",
+    2014,
+    "black",
+    "1C9eJZeC"
+   ],
+   [
+    "Nakamura, Hi",
+    "Carlsen, M.",
+    2018,
+    null,
+    "MLjh5iXs"
+   ],
+   [
+    "Anand, V.",
+    "Caruana, F.",
+    2015,
+    "white",
+    "fBimDwsx"
+   ],
+   [
+    "Erigaisi, Arjun",
+    "Carlsen, M.",
+    2022,
+    "black",
+    "luk1CnSN"
+   ],
+   [
+    "Abdusattorov, Nodirbek",
+    "Carlsen, M.",
+    2022,
+    null,
+    "K0boTOfD"
+   ],
+   [
+    "Niemann, Hans Moke",
+    "Carlsen, M.",
+    2024,
+    "black",
+    "2lVtSobS"
+   ],
+   [
+    "Tomashevsky, E.",
+    "Carlsen, M.",
+    2022,
+    "black",
+    "CiQfUSBT"
+   ],
+   [
+    "Van Foreest, Jorden",
+    "Carlsen, M.",
+    2021,
+    null,
+    "zE1gUS4p"
+   ]
+  ]
+ },
+ {
+  "ply": 6,
+  "next": "4.Be3",
+  "pos_total": 246,
+  "played_count": 79,
+  "played_stats": {
+   "white": 25,
+   "draws": 17,
+   "black": 37,
+   "averageRating": 2372
+  },
+  "top": [
+   [
+    "Be3",
+    79
+   ],
+   [
+    "f4",
+    59
+   ],
+   [
+    "a4",
+    53
+   ],
+   [
+    "Nf3",
+    23
+   ],
+   [
+    "g3",
+    10
+   ],
+   [
+    "h4",
+    8
+   ],
+   [
+    "Bg5",
+    7
+   ],
+   [
+    "Bd3",
+    2
+   ],
+   [
+    "h3",
+    1
+   ],
+   [
+    "Qf3",
+    1
+   ],
+   [
+    "Bc4",
+    1
+   ],
+   [
+    "Bf4",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "B06",
+   "name": "Modern Defense"
+  },
+  "topGames": [
+   [
+    "Wei Yi",
+    "Yu Yangyi",
+    2015,
+    null,
+    "dFloXGEd"
+   ],
+   [
+    "Naiditsch, Arkadij",
+    "Petrosian, Tigran L",
+    2012,
+    null,
+    "aGs2C86Y"
+   ],
+   [
+    "Perunovic, Mil",
+    "Bacrot, E.",
+    2015,
+    "white",
+    "rRBCtGiJ"
+   ],
+   [
+    "Lahno, Kateryna",
+    "Nakamura, Hikaru",
+    2011,
+    "black",
+    "dgwwWNYi"
+   ],
+   [
+    "Ponkratov, P.",
+    "Bacrot, E.",
+    2015,
+    null,
+    "8C7EjM6S"
+   ],
+   [
+    "Borisek, J.",
+    "Bacrot, E.",
+    2018,
+    "black",
+    "5kD03tqT"
+   ],
+   [
+    "Kollars, Dmitrij",
+    "Bacrot, E.",
+    2019,
+    null,
+    "iWSdF3Hq"
+   ],
+   [
+    "Lie, Kjetil A",
+    "Nakamura, Hikaru",
+    2009,
+    null,
+    "SRUm4qzX"
+   ]
+  ]
+ },
+ {
+  "ply": 7,
+  "next": "4...Bg7",
+  "pos_total": 79,
+  "played_count": 17,
+  "played_stats": {
+   "white": 4,
+   "draws": 5,
+   "black": 8,
+   "averageRating": 2423
+  },
+  "top": [
+   [
+    "b5",
+    47
+   ],
+   [
+    "Bg7",
+    17
+   ],
+   [
+    "Nf6",
+    9
+   ],
+   [
+    "Nd7",
+    6
+   ]
+  ],
+  "opening": {
+   "eco": "B06",
+   "name": "Modern Defense"
+  },
+  "topGames": [
+   [
+    "Naiditsch, Arkadij",
+    "Petrosian, Tigran L",
+    2012,
+    null,
+    "aGs2C86Y"
+   ],
+   [
+    "Perunovic, Mil",
+    "Bacrot, E.",
+    2015,
+    "white",
+    "rRBCtGiJ"
+   ],
+   [
+    "Lahno, Kateryna",
+    "Nakamura, Hikaru",
+    2011,
+    "black",
+    "dgwwWNYi"
+   ],
+   [
+    "Hansen, Eric",
+    "Perez Ponsa, F.",
+    2017,
+    null,
+    "2myVK1a2"
+   ],
+   [
+    "Predke, A.",
+    "Matinian, N.",
+    2021,
+    "white",
+    "cC56ytbi"
+   ],
+   [
+    "Fargere, Francois",
+    "Petrosian, Tigran L",
+    2012,
+    "black",
+    "4RoQ87qE"
+   ],
+   [
+    "Hamdouchi, Hicham",
+    "Movsziszian, Karen",
+    2006,
+    "black",
+    "xn5bksQ8"
+   ],
+   [
+    "Kozionov, Kirill",
+    "Khismatullin, D.",
+    2016,
+    "black",
+    "v4TeE5Bp"
+   ]
+  ]
+ },
+ {
+  "ply": 8,
+  "next": "5.Qd2",
+  "pos_total": 4917,
+  "played_count": 2313,
+  "played_stats": {
+   "white": 794,
+   "draws": 747,
+   "black": 772,
+   "averageRating": 2364
+  },
+  "top": [
+   [
+    "Qd2",
+    2313
+   ],
+   [
+    "a4",
+    804
+   ],
+   [
+    "f4",
+    529
+   ],
+   [
+    "h4",
+    466
+   ],
+   [
+    "Nf3",
+    362
+   ],
+   [
+    "g4",
+    143
+   ],
+   [
+    "f3",
+    80
+   ],
+   [
+    "h3",
+    61
+   ],
+   [
+    "Bd3",
+    55
+   ],
+   [
+    "g3",
+    46
+   ],
+   [
+    "Be2",
+    27
+   ],
+   [
+    "Bc4",
+    24
+   ]
+  ],
+  "opening": {
+   "eco": "B06",
+   "name": "Modern Defense"
+  },
+  "topGames": [
+   [
+    "So, W.",
+    "Carlsen, M.",
+    2017,
+    "black",
+    "YHMDum3F"
+   ],
+   [
+    "Erigaisi, Arjun",
+    "Carlsen, M.",
+    2022,
+    "black",
+    "luk1CnSN"
+   ],
+   [
+    "Abdusattorov, Nodirbek",
+    "Carlsen, M.",
+    2022,
+    null,
+    "K0boTOfD"
+   ],
+   [
+    "So, W..",
+    "Nepomniachtchi, I..",
+    2021,
+    "black",
+    "nVzgoIw7"
+   ],
+   [
+    "Praggnanandhaa, R.",
+    "Carlsen, M.",
+    2022,
+    null,
+    "LwBDC2P8"
+   ],
+   [
+    "Jones, G.",
+    "Carlsen, M.",
+    2022,
+    "black",
+    "ObHb7gtQ"
+   ],
+   [
+    "Caruana, F.",
+    "Aronian, L.",
+    2023,
+    "black",
+    "dH8uqtGB"
+   ],
+   [
+    "So, W.",
+    "Artemiev, V.",
+    2021,
+    null,
+    "AagYAiEb"
+   ]
+  ]
+ },
+ {
+  "ply": 9,
+  "next": "5...b5",
+  "pos_total": 2318,
+  "played_count": 1508,
+  "played_stats": {
+   "white": 516,
+   "draws": 487,
+   "black": 505,
+   "averageRating": 2402
+  },
+  "top": [
+   [
+    "b5",
+    1508
+   ],
+   [
+    "Nd7",
+    782
+   ],
+   [
+    "Nc6",
+    9
+   ],
+   [
+    "Nf6",
+    9
+   ],
+   [
+    "e6",
+    4
+   ],
+   [
+    "h6",
+    3
+   ],
+   [
+    "b6",
+    2
+   ],
+   [
+    "c6",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "B06",
+   "name": "Modern Defense"
+  },
+  "topGames": [
+   [
+    "Erigaisi, Arjun",
+    "Carlsen, M.",
+    2022,
+    "black",
+    "luk1CnSN"
+   ],
+   [
+    "Abdusattorov, Nodirbek",
+    "Carlsen, M.",
+    2022,
+    null,
+    "K0boTOfD"
+   ],
+   [
+    "So, W..",
+    "Nepomniachtchi, I..",
+    2021,
+    "black",
+    "nVzgoIw7"
+   ],
+   [
+    "Jones, G.",
+    "Carlsen, M.",
+    2022,
+    "black",
+    "ObHb7gtQ"
+   ],
+   [
+    "So, W.",
+    "Artemiev, V.",
+    2021,
+    null,
+    "AagYAiEb"
+   ],
+   [
+    "So, W.",
+    "Nihal, Sarin",
+    2022,
+    "white",
+    "uJtgWOjB"
+   ],
+   [
+    "Harikrishna, Pentala",
+    "Xiong, Jeffery",
+    2020,
+    "white",
+    "rMdp9rKH"
+   ],
+   [
+    "Mishra, Abhimanyu",
+    "Nakamura, Hi",
+    2025,
+    "black",
+    "vlhVTHX3"
+   ]
+  ]
+ },
+ {
+  "ply": 10,
+  "next": "6.f3",
+  "pos_total": 1524,
+  "played_count": 468,
+  "played_stats": {
+   "white": 141,
+   "draws": 156,
+   "black": 171,
+   "averageRating": 2364
+  },
+  "top": [
+   [
+    "f3",
+    468
+   ],
+   [
+    "h4",
+    324
+   ],
+   [
+    "a4",
+    266
+   ],
+   [
+    "O-O-O",
+    218
+   ],
+   [
+    "Bd3",
+    161
+   ],
+   [
+    "a3",
+    43
+   ],
+   [
+    "Nf3",
+    29
+   ],
+   [
+    "Nge2",
+    10
+   ],
+   [
+    "h3",
+    1
+   ],
+   [
+    "Rd1",
+    1
+   ],
+   [
+    "Nce2",
+    1
+   ],
+   [
+    "g3",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "B06",
+   "name": "Modern Defense"
+  },
+  "topGames": [
+   [
+    "Erigaisi, Arjun",
+    "Carlsen, M.",
+    2022,
+    "black",
+    "luk1CnSN"
+   ],
+   [
+    "Abdusattorov, Nodirbek",
+    "Carlsen, M.",
+    2022,
+    null,
+    "K0boTOfD"
+   ],
+   [
+    "So, W..",
+    "Nepomniachtchi, I..",
+    2021,
+    "black",
+    "nVzgoIw7"
+   ],
+   [
+    "Jones, G.",
+    "Carlsen, M.",
+    2022,
+    "black",
+    "ObHb7gtQ"
+   ],
+   [
+    "So, W.",
+    "Artemiev, V.",
+    2021,
+    null,
+    "AagYAiEb"
+   ],
+   [
+    "Harikrishna, Pentala",
+    "Xiong, Jeffery",
+    2020,
+    "white",
+    "rMdp9rKH"
+   ],
+   [
+    "Dominguez Perez, L.",
+    "Ponomariov, R.",
+    2014,
+    "white",
+    "3msGUBRp"
+   ],
+   [
+    "Grischuk, A.",
+    "Petrosian, TL.",
+    2015,
+    "black",
+    "E9jztmyR"
+   ]
+  ]
+ },
+ {
+  "ply": 11,
+  "next": "6...Nd7",
+  "pos_total": 511,
+  "played_count": 379,
+  "played_stats": {
+   "white": 119,
+   "draws": 126,
+   "black": 134,
+   "averageRating": 2412
+  },
+  "top": [
+   [
+    "Nd7",
+    379
+   ],
+   [
+    "Bb7",
+    99
+   ],
+   [
+    "Nf6",
+    17
+   ],
+   [
+    "c6",
+    13
+   ],
+   [
+    "Nc6",
+    2
+   ],
+   [
+    "e6",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "B06",
+   "name": "Modern Defense"
+  },
+  "topGames": [
+   [
+    "Erigaisi, Arjun",
+    "Carlsen, M.",
+    2022,
+    "black",
+    "luk1CnSN"
+   ],
+   [
+    "Abdusattorov, Nodirbek",
+    "Carlsen, M.",
+    2022,
+    null,
+    "K0boTOfD"
+   ],
+   [
+    "Grischuk, A.",
+    "Petrosian, TL.",
+    2015,
+    "black",
+    "E9jztmyR"
+   ],
+   [
+    "Grischuk, A.",
+    "Dubov, Daniil",
+    2016,
+    null,
+    "cFYHnWbl"
+   ],
+   [
+    "Dubov, Daniil",
+    "Malakhov, V.",
+    2015,
+    "white",
+    "0dwSHrKq"
+   ],
+   [
+    "Morozevich, Alexander",
+    "Korotylev, Alexey",
+    2007,
+    "white",
+    "s0XGLk5s"
+   ],
+   [
+    "Volokitin, And",
+    "Mamedov, Rau",
+    2016,
+    "black",
+    "WmsMGNTM"
+   ],
+   [
+    "Jussupow, Artur",
+    "Ehlvest, Jaan",
+    1997,
+    null,
+    "KYgvhNWg"
+   ]
+  ]
+ },
+ {
+  "ply": 12,
+  "next": "7.h4",
+  "pos_total": 530,
+  "played_count": 217,
+  "played_stats": {
+   "white": 74,
+   "draws": 65,
+   "black": 78,
+   "averageRating": 2373
+  },
+  "top": [
+   [
+    "h4",
+    217
+   ],
+   [
+    "a4",
+    93
+   ],
+   [
+    "g4",
+    63
+   ],
+   [
+    "Nh3",
+    55
+   ],
+   [
+    "O-O-O",
+    50
+   ],
+   [
+    "Nge2",
+    38
+   ],
+   [
+    "Rd1",
+    4
+   ],
+   [
+    "Nd1",
+    4
+   ],
+   [
+    "d5",
+    3
+   ],
+   [
+    "a3",
+    2
+   ],
+   [
+    "Bd3",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "B06",
+   "name": "Modern Defense"
+  },
+  "topGames": [
+   [
+    "Erigaisi, Arjun",
+    "Carlsen, M.",
+    2022,
+    "black",
+    "luk1CnSN"
+   ],
+   [
+    "Amin, B.",
+    "Svidler, P.",
+    2014,
+    "white",
+    "jKuNdWSy"
+   ],
+   [
+    "Morozevich, Alexander",
+    "Korotylev, Alexey",
+    2007,
+    "white",
+    "s0XGLk5s"
+   ],
+   [
+    "Dubov, Daniil",
+    "Malakhov, V.",
+    2015,
+    "white",
+    "0dwSHrKq"
+   ],
+   [
+    "Volokitin, And",
+    "Mamedov, Rau",
+    2016,
+    "black",
+    "WmsMGNTM"
+   ],
+   [
+    "Jussupow, Artur",
+    "Ehlvest, Jaan",
+    1997,
+    null,
+    "KYgvhNWg"
+   ],
+   [
+    "Kryvoruchko, Y.",
+    "Petrosian, TL.",
+    2017,
+    "black",
+    "15P5mY6G"
+   ],
+   [
+    "Ponkratov, P.",
+    "Petrosian, TL.",
+    2015,
+    "white",
+    "CeEOzMYi"
+   ]
+  ]
+ },
+ {
+  "ply": 13,
+  "next": "7...h6",
+  "pos_total": 220,
+  "played_count": 64,
+  "played_stats": {
+   "white": 22,
+   "draws": 17,
+   "black": 25,
+   "averageRating": 2425
+  },
+  "top": [
+   [
+    "h5",
+    120
+   ],
+   [
+    "h6",
+    64
+   ],
+   [
+    "Ngf6",
+    30
+   ],
+   [
+    "c5",
+    3
+   ],
+   [
+    "Bb7",
+    2
+   ],
+   [
+    "Rb8",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "B06",
+   "name": "Modern Defense"
+  },
+  "topGames": [
+   [
+    "Erigaisi, Arjun",
+    "Carlsen, M.",
+    2022,
+    "black",
+    "luk1CnSN"
+   ],
+   [
+    "Dubov, Daniil",
+    "Malakhov, V.",
+    2015,
+    "white",
+    "0dwSHrKq"
+   ],
+   [
+    "Volokitin, And",
+    "Mamedov, Rau",
+    2016,
+    "black",
+    "WmsMGNTM"
+   ],
+   [
+    "Kryvoruchko, Y.",
+    "Petrosian, TL.",
+    2017,
+    "black",
+    "15P5mY6G"
+   ],
+   [
+    "Cheparinov, Ivan",
+    "Sakaev, Konstantin",
+    2007,
+    "white",
+    "Egc2BoCD"
+   ],
+   [
+    "Sjugirov, S.",
+    "Chigaev, M.",
+    2018,
+    "white",
+    "H3HuvVMc"
+   ],
+   [
+    "Pichot, A.",
+    "Mamedov, Rau",
+    2016,
+    "black",
+    "V2HSm0iM"
+   ],
+   [
+    "Shimanov, Aleksandr",
+    "Shtembuliak, Evgeny",
+    2020,
+    "white",
+    "tZMRRQQw"
+   ]
+  ]
+ },
+ {
+  "ply": 14,
+  "next": "8.g4",
+  "pos_total": 98,
+  "played_count": 11,
+  "played_stats": {
+   "white": 2,
+   "draws": 5,
+   "black": 4,
+   "averageRating": 2341
+  },
+  "top": [
+   [
+    "O-O-O",
+    29
+   ],
+   [
+    "Nge2",
+    16
+   ],
+   [
+    "a4",
+    16
+   ],
+   [
+    "Nh3",
+    15
+   ],
+   [
+    "g4",
+    11
+   ],
+   [
+    "h5",
+    4
+   ],
+   [
+    "a3",
+    2
+   ],
+   [
+    "d5",
+    2
+   ],
+   [
+    "f4",
+    1
+   ],
+   [
+    "Nce2",
+    1
+   ],
+   [
+    "Rd1",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "B06",
+   "name": "Modern Defense"
+  },
+  "topGames": [
+   [
+    "Naiditsch, Arkadij",
+    "Svidler, Peter",
+    2009,
+    "black",
+    "0E0JuNjy"
+   ],
+   [
+    "Volokitin, And",
+    "Svidler, P.",
+    2014,
+    "black",
+    "DCm7xbnf"
+   ],
+   [
+    "Adams, Mi",
+    "McShane, L.",
+    2019,
+    null,
+    "mcekI0Es"
+   ],
+   [
+    "Dubov, Daniil",
+    "Malakhov, V.",
+    2015,
+    "white",
+    "0dwSHrKq"
+   ],
+   [
+    "Kryvoruchko, Y.",
+    "Petrosian, TL.",
+    2017,
+    "black",
+    "15P5mY6G"
+   ],
+   [
+    "Horvath, Ad1",
+    "Rapport, R.",
+    2017,
+    null,
+    "jPHnZGMk"
+   ],
+   [
+    "Koziak, Vitali",
+    "Svidler, Peter",
+    1999,
+    "black",
+    "VL4NFg71"
+   ],
+   [
+    "Hansen, Eric",
+    "Perez Ponsa, F.",
+    2017,
+    null,
+    "2myVK1a2"
+   ]
+  ]
+ },
+ {
+  "ply": 15,
+  "next": "8...Bb7",
+  "pos_total": 14,
+  "played_count": 3,
+  "played_stats": {
+   "white": 0,
+   "draws": 2,
+   "black": 1,
+   "averageRating": 2273
+  },
+  "top": [
+   [
+    "h5",
+    5
+   ],
+   [
+    "Bb7",
+    3
+   ],
+   [
+    "Ngf6",
+    2
+   ],
+   [
+    "Nb6",
+    2
+   ],
+   [
+    "c5",
+    1
+   ],
+   [
+    "e6",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "B06",
+   "name": "Modern Defense"
+  },
+  "topGames": [
+   [
+    "Xie, Jun",
+    "Gurevich, Mikhail",
+    1997,
+    "black",
+    "L9FCG8cU"
+   ],
+   [
+    "Ohme, Melanie",
+    "Fridman, Daniel",
+    2012,
+    "black",
+    "BqVSKAre"
+   ],
+   [
+    "Sedina, Elena",
+    "Pavlovic, Milos",
+    1999,
+    "white",
+    "D9cPE89S"
+   ],
+   [
+    "Sherman, Raem",
+    "Kulaots, K.",
+    2024,
+    "white",
+    "lY3owaY4"
+   ],
+   [
+    "Kriventsov, Stanislav G",
+    "Burnett, Ronald",
+    2004,
+    null,
+    "MSagIpKY"
+   ],
+   [
+    "Kuipers, Eelco",
+    "Gurevich, Mikhail",
+    1997,
+    "black",
+    "blIIDfV0"
+   ],
+   [
+    "Ubiennykh, E.",
+    "Bodnaruk, A.",
+    2017,
+    null,
+    "7L21FIkz"
+   ],
+   [
+    "Bjerre, Jonas Buhl",
+    "Schmidt, Kr",
+    2019,
+    null,
+    "lT81PThj"
+   ]
+  ]
+ },
+ {
+  "ply": 16,
+  "next": "9.Nge2",
+  "pos_total": 12,
+  "played_count": 4,
+  "played_stats": {
+   "white": 0,
+   "draws": 2,
+   "black": 2,
+   "averageRating": 2297
+  },
+  "top": [
+   [
+    "Nge2",
+    4
+   ],
+   [
+    "Nh3",
+    3
+   ],
+   [
+    "O-O-O",
+    2
+   ],
+   [
+    "Nce2",
+    1
+   ],
+   [
+    "h5",
+    1
+   ],
+   [
+    "Bg2",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "B06",
+   "name": "Modern Defense"
+  },
+  "topGames": [
+   [
+    "Kulkarni, R.",
+    "Demchenko, A.",
+    2018,
+    "black",
+    "glBtfYLu"
+   ],
+   [
+    "Karolyi, Tibor Jr",
+    "Kantsler, Boris",
+    1999,
+    null,
+    "C5LveDol"
+   ],
+   [
+    "Vokhidov, Shamsiddin",
+    "Kekelidze, M.",
+    2022,
+    "white",
+    "aOwDf2s4"
+   ],
+   [
+    "Ribshtein, Nati",
+    "Avrukh, Boris",
+    1999,
+    "black",
+    "sZtDwxtv"
+   ],
+   [
+    "Fargere, Francois",
+    "Howell, David",
+    2006,
+    null,
+    "Hww1LdI2"
+   ],
+   [
+    "Kotek, Daniel",
+    "Pastircak, Milan",
+    1998,
+    null,
+    "CTIfgNNa"
+   ],
+   [
+    "Tamas, Norbert",
+    "Barlov, Dragan",
+    1994,
+    null,
+    "VYzPIEIf"
+   ],
+   [
+    "Kirillov, Dmitry1",
+    "Gaifullin, Artur",
+    2020,
+    null,
+    "in06hSak"
+   ]
+  ]
+ },
+ {
+  "ply": 17,
+  "next": "9...c5",
+  "pos_total": 8,
+  "played_count": 3,
+  "played_stats": {
+   "white": 1,
+   "draws": 1,
+   "black": 1,
+   "averageRating": 2494
+  },
+  "top": [
+   [
+    "c5",
+    3
+   ],
+   [
+    "Ngf6",
+    2
+   ],
+   [
+    "Nb6",
+    2
+   ],
+   [
+    "b4",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "B06",
+   "name": "Modern Defense"
+  },
+  "topGames": [
+   [
+    "Bartel, Mat",
+    "Afanasiev, Nikita",
+    2019,
+    "white",
+    "LSKbe76I"
+   ],
+   [
+    "Horvath, Adam",
+    "Jakobsen, Ole",
+    2001,
+    "white",
+    "pZ80k0UT"
+   ],
+   [
+    "Ribshtein, Nati",
+    "Avrukh, Boris",
+    1999,
+    "black",
+    "sZtDwxtv"
+   ],
+   [
+    "Xie, Jun",
+    "Gaprindashvili, Nona",
+    1994,
+    null,
+    "Fxf58A27"
+   ],
+   [
+    "Fargere, Francois",
+    "Howell, David",
+    2006,
+    null,
+    "Hww1LdI2"
+   ],
+   [
+    "Kotek, Daniel",
+    "Pastircak, Milan",
+    1998,
+    null,
+    "CTIfgNNa"
+   ],
+   [
+    "Sylvan, Jacob",
+    "Jakobsen, Ole",
+    1999,
+    null,
+    "bVXUgCAr"
+   ],
+   [
+    "Murashova, Ekaterina",
+    "Makhmutov, R.",
+    2019,
+    "black",
+    "LzsUcZLy"
+   ]
+  ]
+ },
+ {
+  "ply": 18,
+  "next": "10.a3",
+  "pos_total": 8,
+  "played_count": 0,
+  "played_stats": null,
+  "top": [
+   [
+    "Ng3",
+    3
+   ],
+   [
+    "dxc5",
+    3
+   ],
+   [
+    "h5",
+    1
+   ],
+   [
+    "O-O-O",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "B06",
+   "name": "Modern Defense"
+  },
+  "topGames": [
+   [
+    "Shabalov, Alexander",
+    "Benjamin, Joel",
+    2000,
+    "white",
+    "cVjG4Pzp"
+   ],
+   [
+    "Bartel, Mat",
+    "Afanasiev, Nikita",
+    2019,
+    "white",
+    "LSKbe76I"
+   ],
+   [
+    "Ribshtein, Nati",
+    "Avrukh, Boris",
+    1999,
+    "black",
+    "sZtDwxtv"
+   ],
+   [
+    "Xie, Jun",
+    "Gaprindashvili, Nona",
+    1994,
+    null,
+    "Fxf58A27"
+   ],
+   [
+    "Kriventsov, Stanislav G",
+    "Chase, Christopher",
+    2004,
+    "white",
+    "cK7KELLB"
+   ],
+   [
+    "Socko, Bartosz",
+    "Szymczak, Zbigniew",
+    1994,
+    null,
+    "67Tep0Z8"
+   ],
+   [
+    "Ward, Richard",
+    "Ruggieri, Oliviero",
+    2007,
+    "black",
+    "q89d3ipa"
+   ],
+   [
+    "Salazar, Fa",
+    "Machin Rivera, M.",
+    2016,
+    "black",
+    "jIzFpNbW"
+   ]
+  ]
+ },
+ {
+  "ply": 19,
+  "next": "10...Ngf6",
+  "pos_total": 0,
+  "played_count": 0,
+  "played_stats": null,
+  "top": [],
+  "opening": {
+   "eco": "B06",
+   "name": "Modern Defense"
+  },
+  "topGames": []
+ }
+]
