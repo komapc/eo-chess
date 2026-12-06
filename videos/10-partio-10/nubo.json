@@ -1,0 +1,14 @@
+{
+ "4rk2/ppp2p2/2np1q2/6p1/P7/2PB3Q/1PP2PP1/1K5R b - -": {
+  "depth": 36,
+  "cp": 13,
+  "mate": null,
+  "pv": "c6e5 d3f5 f8e7 g2g3 d6d5 g3g4 e5c4 h3d3 f6e5 b2b3"
+ },
+ "3nrk2/pBp2p2/3p4/4q1p1/P7/2P2Q2/1PP2PP1/1K5R b - -": {
+  "depth": 28,
+  "cp": 132,
+  "mate": null,
+  "pv": "g5g4 f3d5 e5d5 b7d5 e8e5 d5c4 e5f5 h1f1 d8c6 c4e2"
+ }
+}
