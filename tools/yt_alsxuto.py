@@ -88,7 +88,9 @@ def legi(d, short=False):
 
 def registrodato(d):
     """День записи звука — по времени файлов sono/klipoj/ (правило 25 в videos/README.md)."""
-    ds = collections.Counter(datetime.date.fromtimestamp(p.stat().st_mtime) for p in (d / "sono/klipoj").iterdir())
+    kl = d / "sono/klipoj"                       # шорт без своих дублей (pesilo) — по его wav в sono/
+    fs = kl.iterdir() if kl.exists() else (d / "sono").glob("*.wav")
+    ds = collections.Counter(datetime.date.fromtimestamp(p.stat().st_mtime) for p in fs)
     return ds.most_common(1)[0][0].isoformat() + "T00:00:00Z"
 
 

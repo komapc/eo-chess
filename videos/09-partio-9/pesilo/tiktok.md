@@ -1,6 +1,7 @@
 # TikTok / YouTube Shorts — Partio 9: la pesilo
 
 Dosiero: `../video/short-pesilo-tt.mp4` (48,6 s, 1080×1920).
+TikTok @sxakludo: publikigita 6.12.2026 20:33 (tuj, ne planita); unua sceno — kunteksta lumbildo (matĉo, ludantoj, 5 : 3).
 
 ## Priskribo
 
