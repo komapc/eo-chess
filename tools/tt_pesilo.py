@@ -9,6 +9,8 @@ scenoj.json: {"partio": 9, "nomo": "pesilo", "titolo": "…", "scenoj": [
     {"peco": "2.3", "nodo": 42, "noto": "21… fxg6?", "noto2": "…", "takso": 3.3, "fonto": "Sesse",
      "sagoj": ["c4e3"], "krono": true}, …]}
   nodo — номер узла analizo.pgn (как в tabulo #N); takso/fonto — если не из evals.json; krono — корона над Синдаровым.
+  konteksto — вместо доски слайд с контекстом: {"supro", "loko", "antaux", "maldekstre": [nomo, pri],
+  "dekstre": [nomo, pri], "poentoj", "sube"} (матч, игроки, счёт — для зрителя, который о матче не слышал).
   Последний ход — подсветка клеток + стрелка (если у сцены нет своих «sagoj»).
   Необязательно: "sono": "pesilo-ss.wav" — другой файл звука в sono/ (напр. без вдохов, tools/sono/spiroj.py);
   "rapido": 1.5 — ускорить речь (atempo, высота голоса та же) и все тайминги.
@@ -145,9 +147,31 @@ def render_bg(out, sc, title, board, credit):
     ev = sc["takso"]
     lbl = f"{ev:+.2f}".replace(".", ",").replace("+0,00", "0,00").replace("-", "–")
     d.text((CX, BOX[3] + 18), f"takso {lbl} · {sc['fonto']}", font=font(24), fill=MUTED, anchor="mm")
-    bp = board_png(board, BOARD, arrows=sc.get("arrows", ()), lastmove=sc.get("last"))
-    img.paste(bp, ((W - BOARD) // 2, BOARD_Y), bp)
+    if sc.get("konteksto"):
+        draw_konteksto(d, sc["konteksto"])
+    else:
+        bp = board_png(board, BOARD, arrows=sc.get("arrows", ()), lastmove=sc.get("last"))
+        img.paste(bp, ((W - BOARD) // 2, BOARD_Y), bp)
     img.save(out)
+
+
+def draw_konteksto(d, k):
+    """Слайд с контекстом на месте доски: матч, игроки, счёт (для зрителя, который о матче не знает)."""
+    x0, x1, y0 = (W - BOARD) // 2, (W + BOARD) // 2, BOARD_Y
+    d.rounded_rectangle([x0, y0, x1, y0 + BOARD], radius=24, fill=PANEL, outline=MUTED, width=3)
+    sz = 50
+    while d.textlength(k["supro"], font=font(sz, True)) > BOARD - 70:   # заголовок — во всю ширину рамки, не шире
+        sz -= 2
+    d.text((CX, y0 + 80), k["supro"], font=font(sz, True), fill=ACCENT, anchor="mm")
+    d.text((CX, y0 + 145), k["loko"], font=font(38), fill=TEXT, anchor="mm")
+    d.line([x0 + 60, y0 + 205, x1 - 60, y0 + 205], fill=MUTED, width=2)
+    d.text((CX, y0 + 260), k["antaux"], font=font(34), fill=MUTED, anchor="mm")
+    for cx, (nomo, pri) in ((CX - 190, k["maldekstre"]), (CX + 190, k["dekstre"])):
+        d.text((cx, y0 + 335), nomo, font=font(54, True), fill=TEXT, anchor="mm")
+        d.text((cx, y0 + 392), pri, font=font(28), fill=MUTED, anchor="mm")
+    d.text((CX, y0 + 510), k["poentoj"], font=font(120, True), fill=ACCENT2, anchor="mm")
+    d.line([x0 + 60, y0 + 610, x1 - 60, y0 + 610], fill=MUTED, width=2)
+    d.text((CX, y0 + 670), k["sube"], font=font(38, True), fill=TEXT, anchor="mm")
 
 
 def read_pecoj(p):
@@ -257,7 +281,8 @@ def main(args):
     bg_files = []
     for sc in scenes:
         key = h("fono", cfg["titolo"], credit, sc["nodo"], sc.get("noto"), sc.get("noto2"), sc["takso"],
-                sc["fonto"], sc.get("sagoj"), bool(sc.get("krono")), boards[sc["nodo"]].fen())
+                sc["fonto"], sc.get("sagoj"), bool(sc.get("krono")), boards[sc["nodo"]].fen(),
+                json.dumps(sc.get("konteksto"), ensure_ascii=False, sort_keys=True))
         f = kas / "fonoj" / f"{key}.png"
         if not f.exists():
             render_bg(f, sc, cfg["titolo"], boards[sc["nodo"]], credit)

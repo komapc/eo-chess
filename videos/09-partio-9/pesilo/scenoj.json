@@ -6,7 +6,10 @@
   "sono": "pesilo-ss.wav",
   "rapido": 1.5,
   "scenoj": [
-    {"peco": "1.1", "nodo": 0, "noto": "Partio 9", "noto2": "Sindarov – Gukeŝ"},
+    {"peco": "1.1", "nodo": 0, "noto": "Partio 9", "noto2": "Sindarov – Gukeŝ",
+     "konteksto": {"supro": "ŜAKA MONDĈAMPIONECO 2026", "loko": "Ĝenevo · 14 partioj", "antaux": "post 8 partioj",
+                   "maldekstre": ["SINDAROV", "Uzbekio · defianto"], "dekstre": ["GUKEŜ", "Barato · mondĉampiono"],
+                   "poentoj": "5 : 3", "sube": "Por venki la matĉon: 7½ poentoj"}},
     {"peco": "2.1", "nodo": 2, "noto": "1… g6", "noto2": "Sindarov 5 : 3 Gukeŝ"},
     {"peco": "2.2", "nodo": 37, "noto": "19… Nxe3!? … g5", "noto2": "ne ludita", "takso": -0.57, "fonto": "nubo de Lichess", "sagoj": ["c4e3", "g6g5"]},
     {"peco": "2.3", "nodo": 42, "noto": "21… fxg6?"},
