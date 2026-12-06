@@ -1,6 +1,6 @@
 """Превью (миниатюры) 1280×720 для роликов о партиях — без результата партии.
 
-Запуск:  .venv/bin/python -I tools/miniaturoj.py        → videos/0N-partio-N/bildoj/miniaturo.png
+Запуск:  .venv/bin/python -I tools/miniaturoj.py [N]    → videos/0N-partio-N/bildoj/miniaturo.png (все или только N)
          .venv/bin/python -I tools/miniaturoj.py mallongaj → videos/mallongaj/bildoj/miniaturo.png (фото из data/fotoj)
 Фото — videos/03-partio-3/bildoj/fotoj (авторы и лицензии — fotoj.json; они указаны в описаниях роликов 1–3).
 """
@@ -28,7 +28,10 @@ VIDEOS = {
     6: ("gukesh", "sindarov", "KVALITA OFERO!", 26, None),     # после 13…Rxf3 (без результата)
     7: ("sindarov", "gukesh", "KURAĜA REĜO!", 74, None),       # после 37…Kf7 — король дошёл c8–d8–e8–f7
     8: ("gukesh", "sindarov", "KAŜITA MOVO!", 39, None),       # после 20.Bf3: у чёрных 20…Bd2! (никто не увидел)
+    9: ("sindarov", "gukesh", "FRENEZA MOVO!", 36, "b3!?"),    # вариант 19.hxg6 b3!? — «insane move» (Синдаров, ПК), как в тизере
 }
+VARIANTOJ = {9: ["hxg6", "b3"]}
+SUBE = {9}                                                       # значок в правом нижнем углу доски                                  # несыгранные ходы поверх позиции (SAN)
 VOJOJ = {7: "c8 d8 e8 f7"}                                       # путь фигуры на доске — синие стрелки по шагам
 
 
@@ -57,6 +60,8 @@ def thumb(n):
     moves = list(g.mainline_moves())[:ply]
     for m in moves:
         b.push(m)
+    for san in VARIANTOJ.get(n, []):
+        moves.append(b.push_san(san))
 
     img, d = canvas((1280, 720))
     d.rectangle([0, 0, 1280, 10], fill=ACCENT)
@@ -65,7 +70,7 @@ def thumb(n):
     bp = board_png(b, 600, arrows=arrows, lastmove=None if arrows else moves[-1])
     img.paste(bp, (650, 70), bp)
     if badge:
-        bx, by = 650 + 600 - 250, 70 + 6
+        bx, by = 650 + 600 - 250, (70 + 600 - 84) if n in SUBE else (70 + 6)   # внизу — если наверху фигуры
         d.rounded_rectangle([bx, by, bx + 220, by + 76], radius=16, fill=RED, outline=TEXT, width=4)
         f = font(62, True)
         d.text((bx + 110, by + 38), badge, font=f, fill=TEXT, anchor="mm")
@@ -148,5 +153,5 @@ if __name__ == "__main__":
     elif sys.argv[1:] == ["mallongaj-short"]:
         mallongaj_short()
     else:
-        for n in VIDEOS:
+        for n in ([int(sys.argv[1])] if sys.argv[1:] else VIDEOS):
             thumb(n)

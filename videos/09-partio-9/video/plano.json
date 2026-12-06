@@ -1,0 +1,3887 @@
+[
+{
+"t": 0.0,
+"kadro": "69544c93e117.png",
+"k": "bildo",
+"f": "bildoj/00a-unu-movo.png"
+},
+{
+"t": 4.75,
+"kadro": "243da0b87b9a.png",
+"k": "bildo",
+"f": "bildoj/00b-freneza.png"
+},
+{
+"t": 8.77,
+"kadro": "09eccb7336e4.png",
+"k": "bildo",
+"f": "bildoj/00c-kvar-minutoj.png"
+},
+{
+"t": 19.27,
+"kadro": "672fc681a147.png",
+"k": "bildo",
+"f": "bildoj/01-ludantoj.png"
+},
+{
+"t": 25.04,
+"kadro": "f878181e387c.png",
+"k": "bildo",
+"f": "bildoj/02-partioj-1-8.png"
+},
+{
+"t": 47.25,
+"kadro": "5c162c5804e2.png",
+"k": "tabulo",
+"n": 0,
+"s": [],
+"f": [],
+"c": "La plej freneza partio ĝis nun. (Maurice Ashley, laŭ World Chess)"
+},
+{
+"t": 58.66,
+"kadro": "bd19bf61cca1.png",
+"k": "tabulo",
+"n": 0,
+"s": [],
+"f": [],
+"c": "La plej freneza partio ĝis nun. (Maurice Ashley, laŭ World Chess)",
+"r": {
+"dosiero": "kramnik11-commons.jpg",
+"skatolo": [
+98,
+66,
+1016,
+1213
+],
+"nomo": "Vladimir Kramnik (2011)",
+"foto": "Foto: Stefan64 · CC BY-SA 3.0",
+"cit": "Unu el la plej malbonaj partioj de mondĉampionecaj matĉoj de multaj jaroj."
+}
+},
+{
+"t": 73.03,
+"kadro": "5c162c5804e2.png",
+"k": "tabulo",
+"n": 0,
+"s": [],
+"f": [],
+"c": "La plej freneza partio ĝis nun. (Maurice Ashley, laŭ World Chess)"
+},
+{
+"t": 73.45,
+"kadro": "86051d0d6934.png",
+"k": "tabulo",
+"n": 0,
+"s": []
+},
+{
+"t": 77.48,
+"kadro": "a13e75b32dc5.png",
+"k": "tabulo",
+"n": 1,
+"s": []
+},
+{
+"t": 82.18,
+"kadro": "ee8c50cbe768.png",
+"k": "tabulo",
+"n": 2,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 86.27,
+"kadro": "d9ec5afc9e71.png",
+"k": "tabulo",
+"n": 2,
+"s": []
+},
+{
+"t": 87.85,
+"kadro": "3b866bde6149.png",
+"k": "tabulo",
+"n": 2,
+"s": [],
+"f": [
+"d4",
+"d5",
+"e4",
+"e5"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 90.85,
+"kadro": "d9ec5afc9e71.png",
+"k": "tabulo",
+"n": 2,
+"s": []
+},
+{
+"t": 102.13,
+"kadro": "53be431216fb.png",
+"k": "tabulo",
+"n": 2,
+"s": [
+"g6g6"
+],
+"f": [
+"g6"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 105.13,
+"kadro": "d9ec5afc9e71.png",
+"k": "tabulo",
+"n": 2,
+"s": []
+},
+{
+"t": 112.09,
+"kadro": "98cff8c4afc4.png",
+"k": "tabulo",
+"n": 2,
+"s": [],
+"f": [
+"g6"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 114.12,
+"kadro": "674775fce5be.png",
+"k": "tabulo",
+"n": 2,
+"s": [],
+"r": {
+"dosiero": "gukesh-commons.jpg",
+"skatolo": [
+180,
+0,
+640,
+575
+],
+"nomo": "Gukeŝ",
+"foto": "Foto: Frans Peeters · CC BY-SA 2.0",
+"cit": "Kompreneble 1… g6 ne estas ĉefa malfermo."
+},
+"f": [
+"g6"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 114.59,
+"kadro": "9a48c64c6b3a.png",
+"k": "tabulo",
+"n": 2,
+"s": [],
+"r": {
+"dosiero": "gukesh-commons.jpg",
+"skatolo": [
+180,
+0,
+640,
+575
+],
+"nomo": "Gukeŝ",
+"foto": "Foto: Frans Peeters · CC BY-SA 2.0",
+"cit": "Kompreneble 1… g6 ne estas ĉefa malfermo."
+}
+},
+{
+"t": 122.58,
+"kadro": "d9ec5afc9e71.png",
+"k": "tabulo",
+"n": 2,
+"s": []
+},
+{
+"t": 123.98,
+"kadro": "a742ba3d6182.png",
+"k": "tabulo",
+"n": 3,
+"s": []
+},
+{
+"t": 124.91,
+"kadro": "b78387646742.png",
+"k": "tabulo",
+"n": 4,
+"s": []
+},
+{
+"t": 126.22,
+"kadro": "f61e01ae999b.png",
+"k": "tabulo",
+"n": 5,
+"s": []
+},
+{
+"t": 130.93,
+"kadro": "b76f9c47d79b.png",
+"k": "tabulo",
+"n": 6,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 139.92,
+"kadro": "1d9d5ca1dade.png",
+"k": "tabulo",
+"n": 6,
+"s": [],
+"f": [],
+"c": "",
+"j": {
+"k": "jaro",
+"a": "244",
+"sub": "el 6 928 partioj"
+}
+},
+{
+"t": 143.82,
+"kadro": "b76f9c47d79b.png",
+"k": "tabulo",
+"n": 6,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 144.63,
+"kadro": "d8dd8bb25fc8.png",
+"k": "tabulo",
+"n": 6,
+"s": []
+},
+{
+"t": 147.04,
+"kadro": "9ba96831e99f.png",
+"k": "tabulo",
+"n": 6,
+"s": [
+"b7b5"
+],
+"f": [
+"b5"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 149.54,
+"kadro": "d8dd8bb25fc8.png",
+"k": "tabulo",
+"n": 6,
+"s": []
+},
+{
+"t": 162.64,
+"kadro": "bc7abe02c3c3.png",
+"k": "tabulo",
+"n": 7,
+"s": []
+},
+{
+"t": 163.14,
+"kadro": "0e596c1c9310.png",
+"k": "tabulo",
+"n": 8,
+"s": []
+},
+{
+"t": 163.64,
+"kadro": "a9b84142063d.png",
+"k": "tabulo",
+"n": 9,
+"s": []
+},
+{
+"t": 176.05,
+"kadro": "0fb9605219ee.png",
+"k": "tabulo",
+"n": 9,
+"s": [
+"h2h4"
+],
+"f": [
+"h4"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 177.6,
+"kadro": "828caf97e14b.png",
+"k": "tabulo",
+"n": 9,
+"s": [
+"h2h4"
+],
+"j": {
+"k": "jaro",
+"a": "5",
+"sub": "5. h4"
+},
+"f": [
+"h4"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 178.55,
+"kadro": "53ac33162d64.png",
+"k": "tabulo",
+"n": 9,
+"s": [
+"h2h4"
+],
+"j": {
+"k": "jaro",
+"a": "5",
+"sub": "5. h4"
+},
+"f": [],
+"fa": [],
+"fl": []
+},
+{
+"t": 180.05,
+"kadro": "194a2af334e7.png",
+"k": "tabulo",
+"n": 9,
+"s": [],
+"j": {
+"k": "jaro",
+"a": "5",
+"sub": "5. h4"
+}
+},
+{
+"t": 180.6,
+"kadro": "a9b84142063d.png",
+"k": "tabulo",
+"n": 9,
+"s": []
+},
+{
+"t": 185.74,
+"kadro": "fa10caebaf64.png",
+"k": "tabulo",
+"n": 9,
+"s": [],
+"r": {
+"dosiero": "sindarov-commons.jpg",
+"skatolo": [
+330,
+40,
+850,
+690
+],
+"nomo": "Javoĥir Sindarov",
+"foto": "Foto: MiroJP · CC BY-SA 4.0",
+"cit": "Ne, fakte mi ne pripensis ĉi tiun movon."
+}
+},
+{
+"t": 188.74,
+"kadro": "a9b84142063d.png",
+"k": "tabulo",
+"n": 9,
+"s": []
+},
+{
+"t": 189.35,
+"kadro": "e8098f00bcad.png",
+"k": "tabulo",
+"n": 9,
+"s": [],
+"r": {
+"dosiero": "gukesh-commons.jpg",
+"skatolo": [
+180,
+0,
+640,
+575
+],
+"nomo": "Gukeŝ",
+"foto": "Foto: Frans Peeters · CC BY-SA 2.0",
+"cit": "h4 estas unu el la ĉefaj movoj. Ĝi estis parto de mia preparo, sed hodiaŭ mi provis iom vigligi la ludon."
+}
+},
+{
+"t": 190.58,
+"kadro": "b71a0a052835.png",
+"k": "tabulo",
+"n": 9,
+"s": [],
+"r": {
+"dosiero": "gukesh-commons.jpg",
+"skatolo": [
+180,
+0,
+640,
+575
+],
+"nomo": "Gukeŝ",
+"foto": "Foto: Frans Peeters · CC BY-SA 2.0",
+"cit": "h4 estas unu el la ĉefaj movoj. Ĝi estis parto de mia preparo, sed hodiaŭ mi provis iom vigligi la ludon."
+},
+"f": [
+"h4"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 193.08,
+"kadro": "e8098f00bcad.png",
+"k": "tabulo",
+"n": 9,
+"s": [],
+"r": {
+"dosiero": "gukesh-commons.jpg",
+"skatolo": [
+180,
+0,
+640,
+575
+],
+"nomo": "Gukeŝ",
+"foto": "Foto: Frans Peeters · CC BY-SA 2.0",
+"cit": "h4 estas unu el la ĉefaj movoj. Ĝi estis parto de mia preparo, sed hodiaŭ mi provis iom vigligi la ludon."
+}
+},
+{
+"t": 201.87,
+"kadro": "a9b84142063d.png",
+"k": "tabulo",
+"n": 9,
+"s": []
+},
+{
+"t": 205.69,
+"kadro": "813a04111f5f.png",
+"k": "tabulo",
+"n": 10,
+"s": []
+},
+{
+"t": 210.86,
+"kadro": "6c5e353c8d8d.png",
+"k": "tabulo",
+"n": 11,
+"s": []
+},
+{
+"t": 213.11,
+"kadro": "af7202ba22d7.png",
+"k": "tabulo",
+"n": 12,
+"s": []
+},
+{
+"t": 219.91,
+"kadro": "9ae247ecd404.png",
+"k": "tabulo",
+"n": 13,
+"s": []
+},
+{
+"t": 222.22,
+"kadro": "823e3264c79b.png",
+"k": "tabulo",
+"n": 14,
+"s": []
+},
+{
+"t": 223.37,
+"kadro": "d75290519a8b.png",
+"k": "tabulo",
+"n": 15,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 224.52,
+"kadro": "663dd2fa8da7.png",
+"k": "tabulo",
+"n": 15,
+"s": [],
+"f": [
+"g4"
+],
+"c": "",
+"fa": [],
+"fl": []
+},
+{
+"t": 227.02,
+"kadro": "d75290519a8b.png",
+"k": "tabulo",
+"n": 15,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 228.53,
+"kadro": "0452831d9e40.png",
+"k": "tabulo",
+"n": 15,
+"s": [],
+"f": [],
+"c": "",
+"j": {
+"k": "jaro",
+"a": "11",
+"sub": "el 98 partioj"
+}
+},
+{
+"t": 231.53,
+"kadro": "d75290519a8b.png",
+"k": "tabulo",
+"n": 15,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 232.76,
+"kadro": "80389d183554.png",
+"k": "tabulo",
+"n": 15,
+"s": []
+},
+{
+"t": 233.06,
+"kadro": "ea08b7c30d21.png",
+"k": "tabulo",
+"n": 16,
+"s": []
+},
+{
+"t": 234.08,
+"kadro": "cfe0af0812e4.png",
+"k": "tabulo",
+"n": 17,
+"s": []
+},
+{
+"t": 235.5,
+"kadro": "f16be539a41d.png",
+"k": "tabulo",
+"n": 18,
+"s": []
+},
+{
+"t": 239.23,
+"kadro": "4cd8a01133da.png",
+"k": "tabulo",
+"n": 19,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 243.14,
+"kadro": "1e0d3fb6c2a4.png",
+"k": "bildo",
+"f": "bildoj/03-datumbazo.png"
+},
+{
+"t": 248.61,
+"kadro": "ffc40fe41c6b.png",
+"k": "tabulo",
+"n": 19,
+"s": [],
+"f": [],
+"c": "Rilate al la malfermo ĉi tiu pozicio estas plena sukceso por Gukeŝ. Li volis batalan pozicion — kaj li ricevis ĝin! (Arturs Neiksans, Chess.com)"
+},
+{
+"t": 263.5,
+"kadro": "e4c5f0fae7ea.png",
+"k": "tabulo",
+"n": 19,
+"s": []
+},
+{
+"t": 268.17,
+"kadro": "0060979bec2b.png",
+"k": "tabulo",
+"n": 20,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 270.98,
+"kadro": "e483f7b6c41e.png",
+"k": "tabulo",
+"n": 20,
+"s": [],
+"f": [],
+"c": "",
+"j": {
+"k": "jaro",
+"a": "26",
+"sub": "minutoj"
+}
+},
+{
+"t": 273.98,
+"kadro": "0060979bec2b.png",
+"k": "tabulo",
+"n": 20,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 278.32,
+"kadro": "787f6e031615.png",
+"k": "tabulo",
+"n": 20,
+"s": []
+},
+{
+"t": 282.92,
+"kadro": "8453b4024a95.png",
+"k": "tabulo",
+"n": 20,
+"s": [],
+"j": {
+"k": "jaro",
+"a": "22",
+"sub": "minutoj"
+}
+},
+{
+"t": 285.92,
+"kadro": "787f6e031615.png",
+"k": "tabulo",
+"n": 20,
+"s": []
+},
+{
+"t": 286.49,
+"kadro": "0ca0908658a7.png",
+"k": "tabulo",
+"n": 21,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 300.62,
+"kadro": "89caa16d45e7.png",
+"k": "tabulo",
+"n": 21,
+"s": [
+"h3h3"
+],
+"f": [
+"h3"
+],
+"c": "",
+"fa": [],
+"fl": []
+},
+{
+"t": 303.12,
+"kadro": "0ca0908658a7.png",
+"k": "tabulo",
+"n": 21,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 304.59,
+"kadro": "1e906b01a13c.png",
+"k": "tabulo",
+"n": 21,
+"s": []
+},
+{
+"t": 308.02,
+"kadro": "75284e54477f.png",
+"k": "tabulo",
+"n": 21,
+"s": [
+"g4g5"
+],
+"f": [
+"g5"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 310.52,
+"kadro": "1e906b01a13c.png",
+"k": "tabulo",
+"n": 21,
+"s": []
+},
+{
+"t": 312.06,
+"kadro": "cfcbdc4dfac3.png",
+"k": "tabulo",
+"n": 21,
+"s": [],
+"f": [
+"h1",
+"h2",
+"h3",
+"h4",
+"h5",
+"h6",
+"h7",
+"h8"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 314.56,
+"kadro": "4f02ad046068.png",
+"k": "tabulo",
+"n": 21,
+"s": [],
+"f": [
+"h1"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 315.95,
+"kadro": "1e906b01a13c.png",
+"k": "tabulo",
+"n": 21,
+"s": []
+},
+{
+"t": 325.01,
+"kadro": "6eef93f8128b.png",
+"k": "tabulo",
+"n": 21,
+"s": [],
+"f": [
+"h3"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 327.51,
+"kadro": "1e906b01a13c.png",
+"k": "tabulo",
+"n": 21,
+"s": []
+},
+{
+"t": 327.63,
+"kadro": "21d53a5b769e.png",
+"k": "tabulo",
+"n": 21,
+"s": [],
+"strelo": [
+"f1",
+"h3",
+0.0
+]
+},
+{
+"t": 327.68,
+"kadro": "1981fda2301a.png",
+"k": "tabulo",
+"n": 21,
+"s": [],
+"strelo": [
+"f1",
+"h3",
+0.167
+]
+},
+{
+"t": 327.73,
+"kadro": "1c9160c57d78.png",
+"k": "tabulo",
+"n": 21,
+"s": [],
+"strelo": [
+"f1",
+"h3",
+0.333
+]
+},
+{
+"t": 327.78,
+"kadro": "4c527ec585eb.png",
+"k": "tabulo",
+"n": 21,
+"s": [],
+"strelo": [
+"f1",
+"h3",
+0.5
+],
+"f": [
+"g2"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 327.83,
+"kadro": "533e0afe8953.png",
+"k": "tabulo",
+"n": 21,
+"s": [],
+"strelo": [
+"f1",
+"h3",
+0.667
+],
+"f": [
+"g2"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 327.85,
+"kadro": "9c343e7933df.png",
+"k": "tabulo",
+"n": 21,
+"s": [
+"f1f1"
+],
+"strelo": [
+"f1",
+"h3",
+0.733
+],
+"f": [
+"f1",
+"g2"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 327.88,
+"kadro": "29dc21c26ac6.png",
+"k": "tabulo",
+"n": 21,
+"s": [
+"f1f1"
+],
+"strelo": [
+"f1",
+"h3",
+0.833
+],
+"f": [
+"f1",
+"g2"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 327.93,
+"kadro": "51c4190e7463.png",
+"k": "tabulo",
+"n": 21,
+"s": [
+"f1f1"
+],
+"strelo": [
+"f1",
+"h3",
+1.0
+],
+"f": [
+"f1",
+"g2",
+"h3"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 330.35,
+"kadro": "ee8b13a10b08.png",
+"k": "tabulo",
+"n": 21,
+"s": [],
+"strelo": [
+"f1",
+"h3",
+1.0
+],
+"f": [
+"g2",
+"h3"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 330.43,
+"kadro": "1e906b01a13c.png",
+"k": "tabulo",
+"n": 21,
+"s": []
+},
+{
+"t": 342.41,
+"kadro": "b86536fd3539.png",
+"k": "bildo",
+"f": "bildoj/04-horlogxo.png"
+},
+{
+"t": 346.41,
+"kadro": "2ddb0ad07e49.png",
+"k": "tabulo",
+"n": 22,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 348.06,
+"kadro": "37ef158571e6.png",
+"k": "tabulo",
+"n": 22,
+"s": []
+},
+{
+"t": 350.4,
+"kadro": "1b08621eaebd.png",
+"k": "tabulo",
+"n": 22,
+"s": [
+"g4g5"
+],
+"f": [
+"g5"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 352.9,
+"kadro": "31d3cf9c995a.png",
+"k": "tabulo",
+"n": 22,
+"s": [
+"g4g5"
+],
+"f": [],
+"fa": [],
+"fl": []
+},
+{
+"t": 354.4,
+"kadro": "37ef158571e6.png",
+"k": "tabulo",
+"n": 22,
+"s": []
+},
+{
+"t": 355.01,
+"kadro": "7472e079182f.png",
+"k": "tabulo",
+"n": 22,
+"s": [
+"h3h3"
+],
+"f": [
+"h3"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 357.51,
+"kadro": "37ef158571e6.png",
+"k": "tabulo",
+"n": 22,
+"s": []
+},
+{
+"t": 369.81,
+"kadro": "1be1c6c1a954.png",
+"k": "tabulo",
+"n": 23,
+"s": []
+},
+{
+"t": 370.97,
+"kadro": "46c7caeab5bf.png",
+"k": "tabulo",
+"n": 24,
+"s": []
+},
+{
+"t": 371.67,
+"kadro": "a4cebe3dffe5.png",
+"k": "tabulo",
+"n": 25,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 386.35,
+"kadro": "33898682a8f5.png",
+"k": "tabulo",
+"n": 25,
+"s": [
+"b5b5"
+],
+"f": [
+"b5"
+],
+"c": "",
+"fa": [],
+"fl": []
+},
+{
+"t": 387.72,
+"kadro": "970d1f10eeed.png",
+"k": "tabulo",
+"n": 25,
+"s": []
+},
+{
+"t": 389.78,
+"kadro": "1e8cd7918ba8.png",
+"k": "tabulo",
+"n": 25,
+"s": [],
+"f": [
+"c1",
+"e8"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 392.28,
+"kadro": "970d1f10eeed.png",
+"k": "tabulo",
+"n": 25,
+"s": []
+},
+{
+"t": 412.53,
+"kadro": "40a1887b8ac0.png",
+"k": "tabulo",
+"n": 25,
+"s": [
+"g4g5",
+"h4h5"
+],
+"f": [],
+"fa": [],
+"fl": []
+},
+{
+"t": 415.03,
+"kadro": "970d1f10eeed.png",
+"k": "tabulo",
+"n": 25,
+"s": []
+},
+{
+"t": 421.76,
+"kadro": "f8d1041ae985.png",
+"k": "tabulo",
+"n": 25,
+"s": [
+"a6a5",
+"b5b4"
+],
+"f": [],
+"fa": [],
+"fl": []
+},
+{
+"t": 424.26,
+"kadro": "970d1f10eeed.png",
+"k": "tabulo",
+"n": 25,
+"s": []
+},
+{
+"t": 444.44,
+"kadro": "21b95e545cd2.png",
+"k": "tabulo",
+"n": 26,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 445.99,
+"kadro": "c3bddea8a69a.png",
+"k": "tabulo",
+"n": 26,
+"s": [],
+"f": [],
+"c": "",
+"r": {
+"dosiero": "sindarov-commons.jpg",
+"skatolo": [
+330,
+40,
+850,
+690
+],
+"nomo": "Javoĥir Sindarov",
+"foto": "Foto: MiroJP · CC BY-SA 4.0",
+"cit": "Post …b4 mi komencis timi, ke mi eble staras tre malbone."
+}
+},
+{
+"t": 448.87,
+"kadro": "49737a86775d.png",
+"k": "tabulo",
+"n": 26,
+"s": [],
+"f": [
+"b4"
+],
+"c": "",
+"r": {
+"dosiero": "sindarov-commons.jpg",
+"skatolo": [
+330,
+40,
+850,
+690
+],
+"nomo": "Javoĥir Sindarov",
+"foto": "Foto: MiroJP · CC BY-SA 4.0",
+"cit": "Post …b4 mi komencis timi, ke mi eble staras tre malbone."
+},
+"fa": [],
+"fl": []
+},
+{
+"t": 451.37,
+"kadro": "c3bddea8a69a.png",
+"k": "tabulo",
+"n": 26,
+"s": [],
+"f": [],
+"c": "",
+"r": {
+"dosiero": "sindarov-commons.jpg",
+"skatolo": [
+330,
+40,
+850,
+690
+],
+"nomo": "Javoĥir Sindarov",
+"foto": "Foto: MiroJP · CC BY-SA 4.0",
+"cit": "Post …b4 mi komencis timi, ke mi eble staras tre malbone."
+}
+},
+{
+"t": 453.74,
+"kadro": "21b95e545cd2.png",
+"k": "tabulo",
+"n": 26,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 453.84,
+"kadro": "68cf950da97e.png",
+"k": "tabulo",
+"n": 27,
+"s": []
+},
+{
+"t": 454.34,
+"kadro": "aee9fc6a14bf.png",
+"k": "tabulo",
+"n": 28,
+"s": []
+},
+{
+"t": 456.53,
+"kadro": "096a16dfb8b7.png",
+"k": "tabulo",
+"n": 28,
+"s": [],
+"f": [
+"b4"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 459.03,
+"kadro": "aee9fc6a14bf.png",
+"k": "tabulo",
+"n": 28,
+"s": []
+},
+{
+"t": 460.56,
+"kadro": "a5c9def91b89.png",
+"k": "tabulo",
+"n": 29,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 464.88,
+"kadro": "2e8104d292b3.png",
+"k": "tabulo",
+"n": 29,
+"s": []
+},
+{
+"t": 468.88,
+"kadro": "2782b5a7e0c7.png",
+"k": "tabulo",
+"n": 29,
+"s": [
+"b4b3"
+],
+"f": [
+"b3"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 471.38,
+"kadro": "2e8104d292b3.png",
+"k": "tabulo",
+"n": 29,
+"s": []
+},
+{
+"t": 474.67,
+"kadro": "dea97dc600db.png",
+"k": "tabulo",
+"n": 29,
+"s": [],
+"f": [
+"c1",
+"c2",
+"c3",
+"c4",
+"c5",
+"c6",
+"c7",
+"c8"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 477.17,
+"kadro": "2e8104d292b3.png",
+"k": "tabulo",
+"n": 29,
+"s": []
+},
+{
+"t": 482.52,
+"kadro": "f39fee2d0a1a.png",
+"k": "tabulo",
+"n": 29,
+"s": [
+"h6h5"
+],
+"f": [
+"h5"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 485.02,
+"kadro": "2e8104d292b3.png",
+"k": "tabulo",
+"n": 29,
+"s": []
+},
+{
+"t": 490.23,
+"kadro": "d545622d96a8.png",
+"k": "tabulo",
+"n": 29,
+"s": [],
+"f": [
+"h5"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 491.64,
+"kadro": "2e8104d292b3.png",
+"k": "tabulo",
+"n": 29,
+"s": []
+},
+{
+"t": 495.6,
+"kadro": "cdc79906350d.png",
+"k": "tabulo",
+"n": 30,
+"s": [],
+"f": [],
+"c": "La evidenta movo, kiun oni ludas en kvin sekundoj. (Hikaru Nakamura)"
+},
+{
+"t": 500.51,
+"kadro": "51e2e0268467.png",
+"k": "tabulo",
+"n": 30,
+"s": [
+"b4b4"
+],
+"f": [
+"b4"
+],
+"c": "La evidenta movo, kiun oni ludas en kvin sekundoj. (Hikaru Nakamura)",
+"fa": [],
+"fl": []
+},
+{
+"t": 503.01,
+"kadro": "cdc79906350d.png",
+"k": "tabulo",
+"n": 30,
+"s": [],
+"f": [],
+"c": "La evidenta movo, kiun oni ludas en kvin sekundoj. (Hikaru Nakamura)"
+},
+{
+"t": 516.4,
+"kadro": "f743726f7a58.png",
+"k": "tabulo",
+"n": 30,
+"s": []
+},
+{
+"t": 520.44,
+"kadro": "476aab78a8a5.png",
+"k": "tabulo",
+"n": 31,
+"s": []
+},
+{
+"t": 526.94,
+"kadro": "d1c44febfc2a.png",
+"k": "tabulo",
+"n": 31,
+"s": [],
+"f": [
+"h5"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 528.74,
+"kadro": "491b58bf5ca7.png",
+"k": "tabulo",
+"n": 31,
+"s": [],
+"f": [
+"h5",
+"h6"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 531.24,
+"kadro": "476aab78a8a5.png",
+"k": "tabulo",
+"n": 31,
+"s": []
+},
+{
+"t": 533.86,
+"kadro": "d7c55afc3b54.png",
+"k": "tabulo",
+"n": 31,
+"s": [],
+"f": [
+"h1",
+"h2",
+"h3",
+"h4",
+"h5",
+"h6",
+"h7",
+"h8"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 536.19,
+"kadro": "e0c9bfb852f0.png",
+"k": "tabulo",
+"n": 31,
+"s": [],
+"f": [
+"g6",
+"h1",
+"h2",
+"h3",
+"h4",
+"h5",
+"h6",
+"h7",
+"h8"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 536.36,
+"kadro": "e2219cd7174a.png",
+"k": "tabulo",
+"n": 31,
+"s": [],
+"f": [
+"g6"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 537.54,
+"kadro": "476aab78a8a5.png",
+"k": "tabulo",
+"n": 31,
+"s": []
+},
+{
+"t": 540.76,
+"kadro": "d1d58936d699.png",
+"k": "tabulo",
+"n": 32,
+"s": []
+},
+{
+"t": 547.87,
+"kadro": "4be6aed7db3f.png",
+"k": "tabulo",
+"n": 33,
+"s": []
+},
+{
+"t": 548.37,
+"kadro": "6ccea2871697.png",
+"k": "tabulo",
+"n": 34,
+"s": []
+},
+{
+"t": 548.87,
+"kadro": "cfe3038d9485.png",
+"k": "tabulo",
+"n": 35,
+"s": []
+},
+{
+"t": 554.45,
+"kadro": "a919576d1dea.png",
+"k": "tabulo",
+"n": 36,
+"s": [],
+"f": [
+"c4"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 557.45,
+"kadro": "f09090f93416.png",
+"k": "tabulo",
+"n": 36,
+"s": []
+},
+{
+"t": 562.86,
+"kadro": "20284df3290a.png",
+"k": "tabulo",
+"n": 116,
+"s": []
+},
+{
+"t": 565.57,
+"kadro": "9c06fce37fb1.png",
+"k": "tabulo",
+"n": 117,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 580.27,
+"kadro": "0dafb4abfc36.png",
+"k": "tabulo",
+"n": 117,
+"s": [],
+"f": [],
+"c": "",
+"r": {
+"dosiero": "gukesh-commons.jpg",
+"skatolo": [
+180,
+0,
+640,
+575
+],
+"nomo": "Gukeŝ",
+"foto": "Foto: Frans Peeters · CC BY-SA 2.0",
+"cit": "Certe ekzistis ia komputila defendo, sed por blanko ĝi aspektis tiel malfacila. …b3 estas tia bela ideo."
+}
+},
+{
+"t": 592.23,
+"kadro": "78157762f498.png",
+"k": "tabulo",
+"n": 117,
+"s": [],
+"f": [
+"b3"
+],
+"c": "",
+"r": {
+"dosiero": "gukesh-commons.jpg",
+"skatolo": [
+180,
+0,
+640,
+575
+],
+"nomo": "Gukeŝ",
+"foto": "Foto: Frans Peeters · CC BY-SA 2.0",
+"cit": "Certe ekzistis ia komputila defendo, sed por blanko ĝi aspektis tiel malfacila. …b3 estas tia bela ideo."
+},
+"fa": [],
+"fl": []
+},
+{
+"t": 594.73,
+"kadro": "0dafb4abfc36.png",
+"k": "tabulo",
+"n": 117,
+"s": [],
+"f": [],
+"c": "",
+"r": {
+"dosiero": "gukesh-commons.jpg",
+"skatolo": [
+180,
+0,
+640,
+575
+],
+"nomo": "Gukeŝ",
+"foto": "Foto: Frans Peeters · CC BY-SA 2.0",
+"cit": "Certe ekzistis ia komputila defendo, sed por blanko ĝi aspektis tiel malfacila. …b3 estas tia bela ideo."
+}
+},
+{
+"t": 594.87,
+"kadro": "9c06fce37fb1.png",
+"k": "tabulo",
+"n": 117,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 595.7,
+"kadro": "f09090f93416.png",
+"k": "tabulo",
+"n": 36,
+"s": []
+},
+{
+"t": 600.62,
+"kadro": "4fc678650f91.png",
+"k": "tabulo",
+"n": 37,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 603.09,
+"kadro": "e8baf6d12cea.png",
+"k": "tabulo",
+"n": 37,
+"s": []
+},
+{
+"t": 612.56,
+"kadro": "316caa421ba5.png",
+"k": "tabulo",
+"n": 113,
+"s": []
+},
+{
+"t": 616.23,
+"kadro": "7b2f806ae4c4.png",
+"k": "tabulo",
+"n": 114,
+"s": []
+},
+{
+"t": 616.73,
+"kadro": "519033dc0260.png",
+"k": "tabulo",
+"n": 115,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 627.66,
+"kadro": "3391bc1d75a4.png",
+"k": "tabulo",
+"n": 115,
+"s": [],
+"f": [],
+"c": "",
+"r": {
+"dosiero": "gukesh-commons.jpg",
+"skatolo": [
+180,
+0,
+640,
+575
+],
+"nomo": "Gukeŝ",
+"foto": "Foto: Frans Peeters · CC BY-SA 2.0",
+"cit": "Mi vidis, ke tio eblas, sed mi simple ne povis kredi je ĝi. Unue fordoni la ĉevalon c4, poste ludi g5 — tio estas tiel nehoma."
+}
+},
+{
+"t": 634.74,
+"kadro": "99c59fa776d7.png",
+"k": "tabulo",
+"n": 115,
+"s": [],
+"f": [
+"g5"
+],
+"c": "",
+"r": {
+"dosiero": "gukesh-commons.jpg",
+"skatolo": [
+180,
+0,
+640,
+575
+],
+"nomo": "Gukeŝ",
+"foto": "Foto: Frans Peeters · CC BY-SA 2.0",
+"cit": "Mi vidis, ke tio eblas, sed mi simple ne povis kredi je ĝi. Unue fordoni la ĉevalon c4, poste ludi g5 — tio estas tiel nehoma."
+},
+"fa": [],
+"fl": []
+},
+{
+"t": 637.24,
+"kadro": "3391bc1d75a4.png",
+"k": "tabulo",
+"n": 115,
+"s": [],
+"f": [],
+"c": "",
+"r": {
+"dosiero": "gukesh-commons.jpg",
+"skatolo": [
+180,
+0,
+640,
+575
+],
+"nomo": "Gukeŝ",
+"foto": "Foto: Frans Peeters · CC BY-SA 2.0",
+"cit": "Mi vidis, ke tio eblas, sed mi simple ne povis kredi je ĝi. Unue fordoni la ĉevalon c4, poste ludi g5 — tio estas tiel nehoma."
+}
+},
+{
+"t": 637.46,
+"kadro": "519033dc0260.png",
+"k": "tabulo",
+"n": 115,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 637.65,
+"kadro": "3c2ec33dc0a3.png",
+"k": "tabulo",
+"n": 115,
+"s": []
+},
+{
+"t": 640.54,
+"kadro": "60b3c5a5e741.png",
+"k": "tabulo",
+"n": 115,
+"s": [],
+"f": [
+"g5"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 643.04,
+"kadro": "3c2ec33dc0a3.png",
+"k": "tabulo",
+"n": 115,
+"s": []
+},
+{
+"t": 643.45,
+"kadro": "a7524983fbbf.png",
+"k": "tabulo",
+"n": 115,
+"s": [
+"g3f5"
+],
+"f": [
+"f5"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 645.95,
+"kadro": "3c2ec33dc0a3.png",
+"k": "tabulo",
+"n": 115,
+"s": []
+},
+{
+"t": 651.42,
+"kadro": "e8baf6d12cea.png",
+"k": "tabulo",
+"n": 37,
+"s": []
+},
+{
+"t": 654.52,
+"kadro": "61b7cc92eeec.png",
+"k": "tabulo",
+"n": 38,
+"s": []
+},
+{
+"t": 659.77,
+"kadro": "bbf7d7a69085.png",
+"k": "tabulo",
+"n": 39,
+"s": []
+},
+{
+"t": 664.67,
+"kadro": "5e64049273d6.png",
+"k": "tabulo",
+"n": 39,
+"s": [
+"c2c2"
+],
+"f": [
+"c2"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 667.17,
+"kadro": "9d01fa6d740a.png",
+"k": "tabulo",
+"n": 39,
+"s": [],
+"f": [
+"c2"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 667.67,
+"kadro": "bbf7d7a69085.png",
+"k": "tabulo",
+"n": 39,
+"s": []
+},
+{
+"t": 669.06,
+"kadro": "e42ab12d523a.png",
+"k": "tabulo",
+"n": 39,
+"s": [],
+"f": [
+"e3"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 671.56,
+"kadro": "bbf7d7a69085.png",
+"k": "tabulo",
+"n": 39,
+"s": []
+},
+{
+"t": 675.11,
+"kadro": "20872548312f.png",
+"k": "tabulo",
+"n": 39,
+"s": [
+"a6a6"
+],
+"f": [
+"a6"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 677.04,
+"kadro": "55a6e2cf4e65.png",
+"k": "tabulo",
+"n": 39,
+"s": [
+"a6a6"
+],
+"r": {
+"dosiero": "sindarov-commons.jpg",
+"skatolo": [
+330,
+40,
+850,
+690
+],
+"nomo": "Javoĥir Sindarov",
+"foto": "Foto: MiroJP · CC BY-SA 4.0",
+"cit": "Nun li ne povas preni sur e3, li ne povas movi iun ajn peonon. Ankaŭ per la damo li nenion povas fari."
+},
+"f": [
+"a6"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 677.61,
+"kadro": "fd5d0d43c5f0.png",
+"k": "tabulo",
+"n": 39,
+"s": [],
+"r": {
+"dosiero": "sindarov-commons.jpg",
+"skatolo": [
+330,
+40,
+850,
+690
+],
+"nomo": "Javoĥir Sindarov",
+"foto": "Foto: MiroJP · CC BY-SA 4.0",
+"cit": "Nun li ne povas preni sur e3, li ne povas movi iun ajn peonon. Ankaŭ per la damo li nenion povas fari."
+}
+},
+{
+"t": 681.83,
+"kadro": "d370cc67c474.png",
+"k": "tabulo",
+"n": 39,
+"s": [],
+"r": {
+"dosiero": "sindarov-commons.jpg",
+"skatolo": [
+330,
+40,
+850,
+690
+],
+"nomo": "Javoĥir Sindarov",
+"foto": "Foto: MiroJP · CC BY-SA 4.0",
+"cit": "Nun li ne povas preni sur e3, li ne povas movi iun ajn peonon. Ankaŭ per la damo li nenion povas fari."
+},
+"f": [
+"e3"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 684.33,
+"kadro": "fd5d0d43c5f0.png",
+"k": "tabulo",
+"n": 39,
+"s": [],
+"r": {
+"dosiero": "sindarov-commons.jpg",
+"skatolo": [
+330,
+40,
+850,
+690
+],
+"nomo": "Javoĥir Sindarov",
+"foto": "Foto: MiroJP · CC BY-SA 4.0",
+"cit": "Nun li ne povas preni sur e3, li ne povas movi iun ajn peonon. Ankaŭ per la damo li nenion povas fari."
+}
+},
+{
+"t": 689.04,
+"kadro": "bbf7d7a69085.png",
+"k": "tabulo",
+"n": 39,
+"s": []
+},
+{
+"t": 694.33,
+"kadro": "1e0835a2278a.png",
+"k": "tabulo",
+"n": 40,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 697.26,
+"kadro": "a00470d61ede.png",
+"k": "tabulo",
+"n": 40,
+"s": [],
+"f": [],
+"c": "",
+"j": {
+"k": "jaro",
+"a": "15",
+"sub": "minutoj por 20 movoj"
+}
+},
+{
+"t": 700.26,
+"kadro": "1e0835a2278a.png",
+"k": "tabulo",
+"n": 40,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 704.17,
+"kadro": "78842c43dfae.png",
+"k": "tabulo",
+"n": 40,
+"s": [],
+"f": [
+"e1",
+"e2",
+"e3",
+"e4",
+"e5",
+"e6",
+"e7",
+"e8"
+],
+"c": "",
+"fa": [],
+"fl": []
+},
+{
+"t": 706.1,
+"kadro": "4af4c6b03744.png",
+"k": "tabulo",
+"n": 40,
+"s": [],
+"f": [
+"e1",
+"e2",
+"e3",
+"e4",
+"e5",
+"e6",
+"e7",
+"e8"
+],
+"c": "",
+"vojo": [
+"h8",
+"g8",
+"f8",
+"e8",
+"d8",
+"c8",
+"b8",
+"a8"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 706.66,
+"kadro": "bb97b88e5e89.png",
+"k": "tabulo",
+"n": 40,
+"s": [
+"h8h8"
+],
+"f": [
+"e1",
+"e2",
+"e3",
+"e4",
+"e5",
+"e6",
+"e7",
+"e8",
+"h8"
+],
+"c": "",
+"vojo": [
+"h8",
+"g8",
+"f8",
+"e8",
+"d8",
+"c8",
+"b8",
+"a8"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 706.67,
+"kadro": "ce8f88a50c1b.png",
+"k": "tabulo",
+"n": 40,
+"s": [
+"h8h8"
+],
+"f": [
+"h8"
+],
+"c": "",
+"vojo": [
+"h8",
+"g8",
+"f8",
+"e8",
+"d8",
+"c8",
+"b8",
+"a8"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 709.16,
+"kadro": "5492bf099ced.png",
+"k": "tabulo",
+"n": 40,
+"s": [],
+"f": [],
+"c": "",
+"vojo": [
+"h8",
+"g8",
+"f8",
+"e8",
+"d8",
+"c8",
+"b8",
+"a8"
+]
+},
+{
+"t": 710.1,
+"kadro": "1e0835a2278a.png",
+"k": "tabulo",
+"n": 40,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 710.51,
+"kadro": "b30d95b02439.png",
+"k": "tabulo",
+"n": 40,
+"s": [],
+"f": [],
+"c": "Tio estas mojosa! (Arturs Neiksans, Chess.com)"
+},
+{
+"t": 743.19,
+"kadro": "3e7643404547.png",
+"k": "tabulo",
+"n": 40,
+"s": []
+},
+{
+"t": 745.34,
+"kadro": "9ec438870c55.png",
+"k": "tabulo",
+"n": 41,
+"s": []
+},
+{
+"t": 747.27,
+"kadro": "e5bb2df77d58.png",
+"k": "tabulo",
+"n": 42,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 753.11,
+"kadro": "9ec438870c55.png",
+"k": "tabulo",
+"n": 41,
+"s": []
+},
+{
+"t": 754.01,
+"kadro": "cd6bf6b551f8.png",
+"k": "tabulo",
+"n": 110,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 763.96,
+"kadro": "9ec438870c55.png",
+"k": "tabulo",
+"n": 41,
+"s": []
+},
+{
+"t": 764.7,
+"kadro": "7ba1fe36ceff.png",
+"k": "tabulo",
+"n": 42,
+"s": []
+},
+{
+"t": 769.3,
+"kadro": "edd8465c3d9b.png",
+"k": "tabulo",
+"n": 43,
+"s": []
+},
+{
+"t": 771.75,
+"kadro": "2c1ed3e4b0a3.png",
+"k": "tabulo",
+"n": 43,
+"s": [],
+"f": [
+"h1",
+"h2",
+"h3",
+"h4",
+"h5",
+"h6",
+"h7",
+"h8"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 774.25,
+"kadro": "edd8465c3d9b.png",
+"k": "tabulo",
+"n": 43,
+"s": []
+},
+{
+"t": 776.39,
+"kadro": "1b72cac85b9c.png",
+"k": "tabulo",
+"n": 44,
+"s": []
+},
+{
+"t": 776.56,
+"kadro": "dbea4bec04e0.png",
+"k": "tabulo",
+"n": 44,
+"s": [],
+"f": [
+"h8"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 776.89,
+"kadro": "668b803d6731.png",
+"k": "tabulo",
+"n": 45,
+"s": []
+},
+{
+"t": 777.59,
+"kadro": "18b0070ff42d.png",
+"k": "tabulo",
+"n": 46,
+"s": []
+},
+{
+"t": 793.06,
+"kadro": "2ccf474642ce.png",
+"k": "tabulo",
+"n": 46,
+"s": [],
+"r": {
+"dosiero": "sindarov-commons.jpg",
+"skatolo": [
+330,
+40,
+850,
+690
+],
+"nomo": "Javoĥir Sindarov",
+"foto": "Foto: MiroJP · CC BY-SA 4.0",
+"cit": "Post la interŝanĝo de unu paro da turoj la nigra atako estas tute morta. Per tri pecoj oni neniam povas matigi ĉi tie."
+}
+},
+{
+"t": 807.22,
+"kadro": "24f67e04d004.png",
+"k": "tabulo",
+"n": 46,
+"s": [],
+"r": {
+"dosiero": "gukesh-commons.jpg",
+"skatolo": [
+180,
+0,
+640,
+575
+],
+"nomo": "Gukeŝ",
+"foto": "Foto: Frans Peeters · CC BY-SA 2.0",
+"cit": "Mi sciis, ke post la interŝanĝo de la turoj mi verŝajne perdas, aŭ eble jam perdis. Sed ni ambaŭ havis malmulte da tempo, kaj mi pensis: jen la tempo por trukoj."
+}
+},
+{
+"t": 824.51,
+"kadro": "18b0070ff42d.png",
+"k": "tabulo",
+"n": 46,
+"s": []
+},
+{
+"t": 833.33,
+"kadro": "04ddb71b1798.png",
+"k": "tabulo",
+"n": 103,
+"s": [],
+"f": [
+"b4"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 836.33,
+"kadro": "03c454af5201.png",
+"k": "tabulo",
+"n": 103,
+"s": []
+},
+{
+"t": 842.44,
+"kadro": "18b0070ff42d.png",
+"k": "tabulo",
+"n": 46,
+"s": []
+},
+{
+"t": 852.59,
+"kadro": "ead4b9361690.png",
+"k": "tabulo",
+"n": 47,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 862.78,
+"kadro": "ded3d01c7c50.png",
+"k": "tabulo",
+"n": 47,
+"s": []
+},
+{
+"t": 866.82,
+"kadro": "df5439346792.png",
+"k": "tabulo",
+"n": 48,
+"s": []
+},
+{
+"t": 868.9,
+"kadro": "65abc6dec3f2.png",
+"k": "tabulo",
+"n": 48,
+"s": [],
+"f": [
+"b4"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 871.4,
+"kadro": "df5439346792.png",
+"k": "tabulo",
+"n": 48,
+"s": []
+},
+{
+"t": 871.96,
+"kadro": "36561af284a0.png",
+"k": "tabulo",
+"n": 48,
+"s": [],
+"f": [
+"b6"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 874.46,
+"kadro": "df5439346792.png",
+"k": "tabulo",
+"n": 48,
+"s": []
+},
+{
+"t": 874.76,
+"kadro": "e91a13066906.png",
+"k": "tabulo",
+"n": 48,
+"s": [
+"a2b4"
+],
+"f": [],
+"fa": [],
+"fl": []
+},
+{
+"t": 877.33,
+"kadro": "cfb6885314ec.png",
+"k": "tabulo",
+"n": 48,
+"s": [
+"a2b4"
+],
+"f": [
+"b4"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 878.76,
+"kadro": "65abc6dec3f2.png",
+"k": "tabulo",
+"n": 48,
+"s": [],
+"f": [
+"b4"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 879.83,
+"kadro": "df5439346792.png",
+"k": "tabulo",
+"n": 48,
+"s": []
+},
+{
+"t": 881.16,
+"kadro": "93bd5cd88369.png",
+"k": "tabulo",
+"n": 49,
+"s": []
+},
+{
+"t": 891.35,
+"kadro": "431f48d62eb1.png",
+"k": "tabulo",
+"n": 49,
+"s": [],
+"r": {
+"dosiero": "sindarov-commons.jpg",
+"skatolo": [
+330,
+40,
+850,
+690
+],
+"nomo": "Javoĥir Sindarov",
+"foto": "Foto: MiroJP · CC BY-SA 4.0",
+"cit": "Mi rapide ludis Bd2, kaj verŝajne tio estis mia eraro. Mi neniam kredis, ke Nxb4 estas bona movo."
+}
+},
+{
+"t": 898.92,
+"kadro": "d5aa26ef72e7.png",
+"k": "tabulo",
+"n": 49,
+"s": [],
+"r": {
+"dosiero": "sindarov-commons.jpg",
+"skatolo": [
+330,
+40,
+850,
+690
+],
+"nomo": "Javoĥir Sindarov",
+"foto": "Foto: MiroJP · CC BY-SA 4.0",
+"cit": "Mi rapide ludis Bd2, kaj verŝajne tio estis mia eraro. Mi neniam kredis, ke Nxb4 estas bona movo."
+},
+"f": [
+"b4"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 901.35,
+"kadro": "4a025342537e.png",
+"k": "tabulo",
+"n": 49,
+"s": [],
+"f": [
+"b4"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 901.42,
+"kadro": "93bd5cd88369.png",
+"k": "tabulo",
+"n": 49,
+"s": []
+},
+{
+"t": 902.82,
+"kadro": "1cbef5e9fecb.png",
+"k": "tabulo",
+"n": 50,
+"s": []
+},
+{
+"t": 910.26,
+"kadro": "4002749cbe21.png",
+"k": "tabulo",
+"n": 51,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 919.52,
+"kadro": "a9d7aaa87188.png",
+"k": "tabulo",
+"n": 51,
+"s": [],
+"f": [],
+"c": "",
+"j": {
+"k": "jaro",
+"a": "7",
+"sub": "minutoj por 14 movoj"
+}
+},
+{
+"t": 922.52,
+"kadro": "4002749cbe21.png",
+"k": "tabulo",
+"n": 51,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 922.59,
+"kadro": "26c0f00d3305.png",
+"k": "tabulo",
+"n": 51,
+"s": []
+},
+{
+"t": 927.69,
+"kadro": "cfa0405cdf94.png",
+"k": "tabulo",
+"n": 96,
+"s": []
+},
+{
+"t": 928.39,
+"kadro": "4da03cee56ed.png",
+"k": "tabulo",
+"n": 97,
+"s": []
+},
+{
+"t": 928.89,
+"kadro": "4a2d4fd102b8.png",
+"k": "tabulo",
+"n": 98,
+"s": []
+},
+{
+"t": 929.39,
+"kadro": "c043c75bac8c.png",
+"k": "tabulo",
+"n": 99,
+"s": []
+},
+{
+"t": 929.89,
+"kadro": "837c0b209593.png",
+"k": "tabulo",
+"n": 100,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 933.58,
+"kadro": "26c0f00d3305.png",
+"k": "tabulo",
+"n": 51,
+"s": []
+},
+{
+"t": 937.97,
+"kadro": "66ea8807d9a6.png",
+"k": "tabulo",
+"n": 52,
+"s": []
+},
+{
+"t": 943.31,
+"kadro": "03c5e0525f03.png",
+"k": "tabulo",
+"n": 53,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 949.15,
+"kadro": "796495c5d459.png",
+"k": "tabulo",
+"n": 53,
+"s": []
+},
+{
+"t": 951.58,
+"kadro": "437e9eee4647.png",
+"k": "tabulo",
+"n": 54,
+"s": []
+},
+{
+"t": 952.28,
+"kadro": "27a04d992861.png",
+"k": "tabulo",
+"n": 55,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 975.8,
+"kadro": "0dcc32e12765.png",
+"k": "tabulo",
+"n": 55,
+"s": [],
+"f": [
+"d2"
+],
+"c": "",
+"fa": [],
+"fl": []
+},
+{
+"t": 978.3,
+"kadro": "27a04d992861.png",
+"k": "tabulo",
+"n": 55,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 983.49,
+"kadro": "ef9d38641a70.png",
+"k": "tabulo",
+"n": 55,
+"s": [],
+"f": [],
+"c": "",
+"r": {
+"dosiero": "sindarov-commons.jpg",
+"skatolo": [
+330,
+40,
+850,
+690
+],
+"nomo": "Javoĥir Sindarov",
+"foto": "Foto: MiroJP · CC BY-SA 4.0",
+"cit": "Mi ne atendis tiun movon. Jam de la komenco ĝi aspektis por mi tre malbela — ĉi tie blanko devus tute venki."
+}
+},
+{
+"t": 993.91,
+"kadro": "27a04d992861.png",
+"k": "tabulo",
+"n": 55,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 994.0,
+"kadro": "fcafbd50826b.png",
+"k": "tabulo",
+"n": 55,
+"s": []
+},
+{
+"t": 998.26,
+"kadro": "1857dc5b33d6.png",
+"k": "tabulo",
+"n": 56,
+"s": []
+},
+{
+"t": 999.16,
+"kadro": "e31f66e97b8d.png",
+"k": "tabulo",
+"n": 57,
+"s": []
+},
+{
+"t": 999.66,
+"kadro": "93c326686a9b.png",
+"k": "tabulo",
+"n": 58,
+"s": []
+},
+{
+"t": 1004.11,
+"kadro": "f0741fe557bf.png",
+"k": "tabulo",
+"n": 59,
+"s": []
+},
+{
+"t": 1006.32,
+"kadro": "9fe8e77be690.png",
+"k": "tabulo",
+"n": 60,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 1008.71,
+"kadro": "6ba6b4b184b2.png",
+"k": "tabulo",
+"n": 60,
+"s": [],
+"f": [],
+"c": "",
+"r": {
+"dosiero": "gukesh-commons.jpg",
+"skatolo": [
+180,
+0,
+640,
+575
+],
+"nomo": "Gukeŝ",
+"foto": "Foto: Frans Peeters · CC BY-SA 2.0",
+"cit": "Mi ĝojas, ke mi almenaŭ trovis ĉi tiun ideon kun …a3 kaj …e5, kiu simple kreas ĥaoson, kiam al li mankas tempo. Alie mi simple malrapide perdus."
+}
+},
+{
+"t": 1015.96,
+"kadro": "a1c232ad5063.png",
+"k": "tabulo",
+"n": 60,
+"s": [],
+"f": [
+"a3"
+],
+"c": "",
+"r": {
+"dosiero": "gukesh-commons.jpg",
+"skatolo": [
+180,
+0,
+640,
+575
+],
+"nomo": "Gukeŝ",
+"foto": "Foto: Frans Peeters · CC BY-SA 2.0",
+"cit": "Mi ĝojas, ke mi almenaŭ trovis ĉi tiun ideon kun …a3 kaj …e5, kiu simple kreas ĥaoson, kiam al li mankas tempo. Alie mi simple malrapide perdus."
+},
+"fa": [],
+"fl": []
+},
+{
+"t": 1017.12,
+"kadro": "340043c9667b.png",
+"k": "tabulo",
+"n": 60,
+"s": [],
+"f": [
+"a3",
+"e5"
+],
+"c": "",
+"r": {
+"dosiero": "gukesh-commons.jpg",
+"skatolo": [
+180,
+0,
+640,
+575
+],
+"nomo": "Gukeŝ",
+"foto": "Foto: Frans Peeters · CC BY-SA 2.0",
+"cit": "Mi ĝojas, ke mi almenaŭ trovis ĉi tiun ideon kun …a3 kaj …e5, kiu simple kreas ĥaoson, kiam al li mankas tempo. Alie mi simple malrapide perdus."
+},
+"fa": [],
+"fl": []
+},
+{
+"t": 1018.46,
+"kadro": "38252d3dbc4b.png",
+"k": "tabulo",
+"n": 60,
+"s": [],
+"f": [
+"e5"
+],
+"c": "",
+"r": {
+"dosiero": "gukesh-commons.jpg",
+"skatolo": [
+180,
+0,
+640,
+575
+],
+"nomo": "Gukeŝ",
+"foto": "Foto: Frans Peeters · CC BY-SA 2.0",
+"cit": "Mi ĝojas, ke mi almenaŭ trovis ĉi tiun ideon kun …a3 kaj …e5, kiu simple kreas ĥaoson, kiam al li mankas tempo. Alie mi simple malrapide perdus."
+},
+"fa": [],
+"fl": []
+},
+{
+"t": 1019.62,
+"kadro": "6ba6b4b184b2.png",
+"k": "tabulo",
+"n": 60,
+"s": [],
+"f": [],
+"c": "",
+"r": {
+"dosiero": "gukesh-commons.jpg",
+"skatolo": [
+180,
+0,
+640,
+575
+],
+"nomo": "Gukeŝ",
+"foto": "Foto: Frans Peeters · CC BY-SA 2.0",
+"cit": "Mi ĝojas, ke mi almenaŭ trovis ĉi tiun ideon kun …a3 kaj …e5, kiu simple kreas ĥaoson, kiam al li mankas tempo. Alie mi simple malrapide perdus."
+}
+},
+{
+"t": 1026.12,
+"kadro": "9fe8e77be690.png",
+"k": "tabulo",
+"n": 60,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 1027.95,
+"kadro": "74bb24a209df.png",
+"k": "tabulo",
+"n": 60,
+"s": []
+},
+{
+"t": 1034.65,
+"kadro": "f637b144bda5.png",
+"k": "tabulo",
+"n": 61,
+"s": []
+},
+{
+"t": 1035.35,
+"kadro": "58b6df88b011.png",
+"k": "tabulo",
+"n": 62,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 1038.38,
+"kadro": "ad430ae42256.png",
+"k": "tabulo",
+"n": 62,
+"s": [],
+"f": [
+"d4"
+],
+"c": "",
+"fa": [],
+"fl": []
+},
+{
+"t": 1040.88,
+"kadro": "58b6df88b011.png",
+"k": "tabulo",
+"n": 62,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 1045.67,
+"kadro": "af3642a072ce.png",
+"k": "tabulo",
+"n": 62,
+"s": [],
+"f": [],
+"c": "",
+"j": {
+"k": "jaro",
+"a": "4",
+"sub": "minutoj por 9 movoj"
+}
+},
+{
+"t": 1048.67,
+"kadro": "58b6df88b011.png",
+"k": "tabulo",
+"n": 62,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 1048.94,
+"kadro": "3d3babd333ee.png",
+"k": "tabulo",
+"n": 62,
+"s": []
+},
+{
+"t": 1053.53,
+"kadro": "056cc5fa9aff.png",
+"k": "tabulo",
+"n": 62,
+"s": [],
+"j": {
+"k": "jaro",
+"a": "10",
+"sub": "sekundoj"
+}
+},
+{
+"t": 1056.53,
+"kadro": "3d3babd333ee.png",
+"k": "tabulo",
+"n": 62,
+"s": []
+},
+{
+"t": 1056.61,
+"kadro": "f8ea2ed27e3c.png",
+"k": "tabulo",
+"n": 63,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 1058.4,
+"kadro": "3d3babd333ee.png",
+"k": "tabulo",
+"n": 62,
+"s": []
+},
+{
+"t": 1060.08,
+"kadro": "9a056f6c5ee3.png",
+"k": "tabulo",
+"n": 86,
+"s": []
+},
+{
+"t": 1063.13,
+"kadro": "7f2c164b9c60.png",
+"k": "tabulo",
+"n": 87,
+"s": []
+},
+{
+"t": 1065.26,
+"kadro": "f1e6e380dbd3.png",
+"k": "tabulo",
+"n": 88,
+"s": []
+},
+{
+"t": 1065.96,
+"kadro": "f0fb5f16956b.png",
+"k": "tabulo",
+"n": 89,
+"s": []
+},
+{
+"t": 1066.46,
+"kadro": "301430883f25.png",
+"k": "tabulo",
+"n": 90,
+"s": [],
+"f": [],
+"c": "32. Qc4 eble preskaŭ decidus la matĉon. (FIDE)"
+},
+{
+"t": 1081.28,
+"kadro": "928b81a0360b.png",
+"k": "tabulo",
+"n": 90,
+"s": [],
+"f": [
+"e5"
+],
+"c": "32. Qc4 eble preskaŭ decidus la matĉon. (FIDE)",
+"fa": [],
+"fl": []
+},
+{
+"t": 1083.78,
+"kadro": "301430883f25.png",
+"k": "tabulo",
+"n": 90,
+"s": [],
+"f": [],
+"c": "32. Qc4 eble preskaŭ decidus la matĉon. (FIDE)"
+},
+{
+"t": 1085.61,
+"kadro": "a48f318c3178.png",
+"k": "tabulo",
+"n": 90,
+"s": [],
+"f": [],
+"c": "32. Qc4 eble preskaŭ decidus la matĉon. (FIDE)",
+"j": {
+"k": "jaro",
+"a": "15",
+"sub": "plej bona movo, proksimume (Mark Crowther, TWIC)"
+}
+},
+{
+"t": 1087.95,
+"kadro": "1f1a7a1f2db6.png",
+"k": "tabulo",
+"n": 62,
+"s": [],
+"j": {
+"k": "jaro",
+"a": "15",
+"sub": "plej bona movo, proksimume (Mark Crowther, TWIC)"
+}
+},
+{
+"t": 1088.51,
+"kadro": "887a18e32b88.png",
+"k": "tabulo",
+"n": 63,
+"s": [],
+"j": {
+"k": "jaro",
+"a": "15",
+"sub": "plej bona movo, proksimume (Mark Crowther, TWIC)"
+}
+},
+{
+"t": 1088.61,
+"kadro": "1e75ebd11dcf.png",
+"k": "tabulo",
+"n": 63,
+"s": []
+},
+{
+"t": 1095.94,
+"kadro": "c994575fbb26.png",
+"k": "tabulo",
+"n": 64,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 1097.26,
+"kadro": "ea0660c2a4db.png",
+"k": "tabulo",
+"n": 64,
+"s": [],
+"f": [],
+"c": "",
+"strelo": [
+"b6",
+"g6",
+0.0
+]
+},
+{
+"t": 1097.31,
+"kadro": "f04f69b4d85a.png",
+"k": "tabulo",
+"n": 64,
+"s": [],
+"f": [],
+"c": "",
+"strelo": [
+"b6",
+"g6",
+0.067
+]
+},
+{
+"t": 1097.36,
+"kadro": "61601606897f.png",
+"k": "tabulo",
+"n": 64,
+"s": [],
+"f": [],
+"c": "",
+"strelo": [
+"b6",
+"g6",
+0.133
+]
+},
+{
+"t": 1097.41,
+"kadro": "f11c5b00a587.png",
+"k": "tabulo",
+"n": 64,
+"s": [],
+"f": [
+"c6"
+],
+"c": "",
+"strelo": [
+"b6",
+"g6",
+0.2
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 1097.46,
+"kadro": "2e0b5d727c47.png",
+"k": "tabulo",
+"n": 64,
+"s": [],
+"f": [
+"c6"
+],
+"c": "",
+"strelo": [
+"b6",
+"g6",
+0.267
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 1097.51,
+"kadro": "06e6b7991702.png",
+"k": "tabulo",
+"n": 64,
+"s": [],
+"f": [
+"c6"
+],
+"c": "",
+"strelo": [
+"b6",
+"g6",
+0.333
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 1097.56,
+"kadro": "9cb376eec858.png",
+"k": "tabulo",
+"n": 64,
+"s": [],
+"f": [
+"c6",
+"d6"
+],
+"c": "",
+"strelo": [
+"b6",
+"g6",
+0.4
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 1097.58,
+"kadro": "9096f0fb21c1.png",
+"k": "tabulo",
+"n": 64,
+"s": [],
+"f": [
+"a6",
+"b6",
+"c6",
+"d6",
+"e6",
+"f6",
+"g6",
+"h6"
+],
+"c": "",
+"strelo": [
+"b6",
+"g6",
+0.427
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 1097.61,
+"kadro": "589f286e4ed2.png",
+"k": "tabulo",
+"n": 64,
+"s": [],
+"f": [
+"a6",
+"b6",
+"c6",
+"d6",
+"e6",
+"f6",
+"g6",
+"h6"
+],
+"c": "",
+"strelo": [
+"b6",
+"g6",
+0.467
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 1097.66,
+"kadro": "76c6363ae614.png",
+"k": "tabulo",
+"n": 64,
+"s": [],
+"f": [
+"a6",
+"b6",
+"c6",
+"d6",
+"e6",
+"f6",
+"g6",
+"h6"
+],
+"c": "",
+"strelo": [
+"b6",
+"g6",
+0.533
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 1097.71,
+"kadro": "919d326812cc.png",
+"k": "tabulo",
+"n": 64,
+"s": [],
+"f": [
+"a6",
+"b6",
+"c6",
+"d6",
+"e6",
+"f6",
+"g6",
+"h6"
+],
+"c": "",
+"strelo": [
+"b6",
+"g6",
+0.6
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 1097.76,
+"kadro": "e4ab32425424.png",
+"k": "tabulo",
+"n": 64,
+"s": [],
+"f": [
+"a6",
+"b6",
+"c6",
+"d6",
+"e6",
+"f6",
+"g6",
+"h6"
+],
+"c": "",
+"strelo": [
+"b6",
+"g6",
+0.667
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 1097.81,
+"kadro": "cc99f7b0e1a7.png",
+"k": "tabulo",
+"n": 64,
+"s": [],
+"f": [
+"a6",
+"b6",
+"c6",
+"d6",
+"e6",
+"f6",
+"g6",
+"h6"
+],
+"c": "",
+"strelo": [
+"b6",
+"g6",
+0.733
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 1097.86,
+"kadro": "62c5480752f5.png",
+"k": "tabulo",
+"n": 64,
+"s": [],
+"f": [
+"a6",
+"b6",
+"c6",
+"d6",
+"e6",
+"f6",
+"g6",
+"h6"
+],
+"c": "",
+"strelo": [
+"b6",
+"g6",
+0.8
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 1097.91,
+"kadro": "efa76932e773.png",
+"k": "tabulo",
+"n": 64,
+"s": [],
+"f": [
+"a6",
+"b6",
+"c6",
+"d6",
+"e6",
+"f6",
+"g6",
+"h6"
+],
+"c": "",
+"strelo": [
+"b6",
+"g6",
+0.867
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 1097.96,
+"kadro": "d2b9557a83e8.png",
+"k": "tabulo",
+"n": 64,
+"s": [],
+"f": [
+"a6",
+"b6",
+"c6",
+"d6",
+"e6",
+"f6",
+"g6",
+"h6"
+],
+"c": "",
+"strelo": [
+"b6",
+"g6",
+0.933
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 1098.01,
+"kadro": "b3caae40b0bd.png",
+"k": "tabulo",
+"n": 64,
+"s": [],
+"f": [
+"a6",
+"b6",
+"c6",
+"d6",
+"e6",
+"f6",
+"g6",
+"h6"
+],
+"c": "",
+"strelo": [
+"b6",
+"g6",
+1.0
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 1100.08,
+"kadro": "3f21cd64ff04.png",
+"k": "tabulo",
+"n": 64,
+"s": [],
+"f": [
+"c6",
+"d6",
+"e6",
+"f6",
+"g6"
+],
+"c": "",
+"strelo": [
+"b6",
+"g6",
+1.0
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 1100.51,
+"kadro": "c994575fbb26.png",
+"k": "tabulo",
+"n": 64,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 1102.07,
+"kadro": "6b2d905a210f.png",
+"k": "tabulo",
+"n": 64,
+"s": [
+"b6b6"
+],
+"f": [
+"b6"
+],
+"c": "",
+"fa": [],
+"fl": []
+},
+{
+"t": 1104.57,
+"kadro": "c994575fbb26.png",
+"k": "tabulo",
+"n": 64,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 1105.22,
+"kadro": "611029387452.png",
+"k": "tabulo",
+"n": 64,
+"s": [
+"g6g6"
+],
+"f": [
+"g6"
+],
+"c": "",
+"fa": [],
+"fl": []
+},
+{
+"t": 1107.72,
+"kadro": "c994575fbb26.png",
+"k": "tabulo",
+"n": 64,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 1119.16,
+"kadro": "9ca186079261.png",
+"k": "tabulo",
+"n": 64,
+"s": [],
+"f": [],
+"c": "",
+"r": {
+"dosiero": "sindarov-commons.jpg",
+"skatolo": [
+330,
+40,
+850,
+690
+],
+"nomo": "Javoĥir Sindarov",
+"foto": "Foto: MiroJP · CC BY-SA 4.0",
+"cit": "Li agis ĝuste — li ludis tre rapide, ĉar se mi havus pli da tempo, mi trovus tion."
+}
+},
+{
+"t": 1133.08,
+"kadro": "1e75ebd11dcf.png",
+"k": "tabulo",
+"n": 63,
+"s": []
+},
+{
+"t": 1134.53,
+"kadro": "69f5189696b9.png",
+"k": "tabulo",
+"n": 84,
+"s": []
+},
+{
+"t": 1139.27,
+"kadro": "ab684b5fa190.png",
+"k": "tabulo",
+"n": 85,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 1146.82,
+"kadro": "1e75ebd11dcf.png",
+"k": "tabulo",
+"n": 63,
+"s": []
+},
+{
+"t": 1150.12,
+"kadro": "432d135cf5b0.png",
+"k": "tabulo",
+"n": 64,
+"s": []
+},
+{
+"t": 1150.62,
+"kadro": "ac9ef1471fe7.png",
+"k": "tabulo",
+"n": 65,
+"s": []
+},
+{
+"t": 1153.4,
+"kadro": "c7de13786e63.png",
+"k": "tabulo",
+"n": 65,
+"s": [
+"c4f7"
+],
+"f": [
+"f7"
+],
+"fa": [],
+"fl": []
+},
+{
+"t": 1155.9,
+"kadro": "7cbfb1ed9d2c.png",
+"k": "tabulo",
+"n": 65,
+"s": [
+"c4f7"
+],
+"f": [],
+"fa": [],
+"fl": []
+},
+{
+"t": 1156.4,
+"kadro": "ac9ef1471fe7.png",
+"k": "tabulo",
+"n": 65,
+"s": []
+},
+{
+"t": 1163.69,
+"kadro": "4fb3254ca30d.png",
+"k": "tabulo",
+"n": 66,
+"s": []
+},
+{
+"t": 1168.92,
+"kadro": "9bcfb65c079b.png",
+"k": "tabulo",
+"n": 66,
+"s": [
+"e6c4"
+],
+"f": [],
+"fa": [],
+"fl": []
+},
+{
+"t": 1171.42,
+"kadro": "4fb3254ca30d.png",
+"k": "tabulo",
+"n": 66,
+"s": []
+},
+{
+"t": 1177.75,
+"kadro": "3e23ad4ddb12.png",
+"k": "tabulo",
+"n": 66,
+"s": [],
+"r": {
+"dosiero": "gukesh-commons.jpg",
+"skatolo": [
+180,
+0,
+640,
+575
+],
+"nomo": "Gukeŝ",
+"foto": "Foto: Frans Peeters · CC BY-SA 2.0",
+"cit": "Mi estis iom malĝoja, ke mi devis interŝanĝi la damojn. Sed mi sciis: mi bruligis multajn pontojn, kaj mi ĝojas, ke mi ne perdis."
+}
+},
+{
+"t": 1190.95,
+"kadro": "4fb3254ca30d.png",
+"k": "tabulo",
+"n": 66,
+"s": []
+},
+{
+"t": 1192.33,
+"kadro": "28c7fdac819e.png",
+"k": "tabulo",
+"n": 73,
+"s": [],
+"skip": 7
+},
+{
+"t": 1196.61,
+"kadro": "81c42cdd25a2.png",
+"k": "tabulo",
+"n": 74,
+"s": []
+},
+{
+"t": 1197.11,
+"kadro": "a4778c2bc317.png",
+"k": "tabulo",
+"n": 75,
+"s": []
+},
+{
+"t": 1197.61,
+"kadro": "ab40c352b77c.png",
+"k": "tabulo",
+"n": 76,
+"s": []
+},
+{
+"t": 1197.93,
+"kadro": "1a5384b45a6e.png",
+"k": "tabulo",
+"n": 76,
+"s": [],
+"j": {
+"k": "jaro",
+"a": "41",
+"sub": "movoj"
+}
+},
+{
+"t": 1198.11,
+"kadro": "4b8786928862.png",
+"k": "tabulo",
+"n": 77,
+"s": [],
+"j": {
+"k": "jaro",
+"a": "41",
+"sub": "movoj"
+}
+},
+{
+"t": 1198.61,
+"kadro": "d68bebfcdbea.png",
+"k": "tabulo",
+"n": 78,
+"s": [],
+"j": {
+"k": "jaro",
+"a": "41",
+"sub": "movoj"
+}
+},
+{
+"t": 1199.11,
+"kadro": "af2c0830879e.png",
+"k": "tabulo",
+"n": 79,
+"s": [],
+"j": {
+"k": "jaro",
+"a": "41",
+"sub": "movoj"
+}
+},
+{
+"t": 1199.61,
+"kadro": "3b35a2c1f7ed.png",
+"k": "tabulo",
+"n": 80,
+"s": [],
+"j": {
+"k": "jaro",
+"a": "41",
+"sub": "movoj"
+}
+},
+{
+"t": 1200.11,
+"kadro": "c36c2de53da8.png",
+"k": "tabulo",
+"n": 81,
+"s": [],
+"f": [],
+"c": "",
+"j": {
+"k": "jaro",
+"a": "41",
+"sub": "movoj"
+}
+},
+{
+"t": 1200.93,
+"kadro": "3f313c0d94ec.png",
+"k": "tabulo",
+"n": 81,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 1206.34,
+"kadro": "e09f89af56a3.png",
+"k": "tabulo",
+"n": 81,
+"s": [],
+"f": [],
+"c": "",
+"r": {
+"dosiero": "sindarov-commons.jpg",
+"skatolo": [
+330,
+40,
+850,
+690
+],
+"nomo": "Javoĥir Sindarov",
+"foto": "Foto: MiroJP · CC BY-SA 4.0",
+"cit": "Ni faris tiom da eraroj. Mi ne fieras pri ĉi tiu partio, sed la pozicio estis tre malfacila."
+}
+},
+{
+"t": 1218.54,
+"kadro": "3f313c0d94ec.png",
+"k": "tabulo",
+"n": 81,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 1219.45,
+"kadro": "c3dc1acc2e58.png",
+"k": "tabulo",
+"n": 81,
+"s": [],
+"f": [],
+"c": "",
+"r": {
+"dosiero": "gukesh-commons.jpg",
+"skatolo": [
+180,
+0,
+640,
+575
+],
+"nomo": "Gukeŝ",
+"foto": "Foto: Frans Peeters · CC BY-SA 2.0",
+"cit": "Ĉi tiu partio estis tre amuza! Amuziĝi estas parto de mia plano en Ĝenevo."
+}
+},
+{
+"t": 1230.52,
+"kadro": "3f313c0d94ec.png",
+"k": "tabulo",
+"n": 81,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 1233.37,
+"kadro": "c8a15e75e0dd.png",
+"k": "bildo",
+"f": "bildoj/08-pesilo.png"
+},
+{
+"t": 1297.88,
+"kadro": "10f3fd25e363.png",
+"k": "bildo",
+"f": "bildoj/06-poentaro.png"
+},
+{
+"t": 1307.1,
+"kadro": "87a4911c73fd.png",
+"k": "bildo",
+"f": "bildoj/07-bezonas.png"
+},
+{
+"t": 1318.5,
+"kadro": "0be56a58175a.png",
+"k": "fino"
+}
+]

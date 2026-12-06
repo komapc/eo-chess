@@ -1,0 +1,22 @@
+{
+  "partio": 9,
+  "nomo": "pesilo",
+  "titolo": "200 000 $ por ĉiu venko",
+  "start_angulo": -7,
+  "sono": "pesilo-ss.wav",
+  "rapido": 1.5,
+  "scenoj": [
+    {"peco": "1.1", "nodo": 0, "noto": "Partio 9", "noto2": "Sindarov – Gukeŝ"},
+    {"peco": "2.1", "nodo": 2, "noto": "1… g6", "noto2": "Sindarov 5 : 3 Gukeŝ"},
+    {"peco": "2.2", "nodo": 37, "noto": "19… Nxe3!? … g5", "noto2": "ne ludita", "takso": -0.57, "fonto": "nubo de Lichess", "sagoj": ["c4e3", "g6g5"]},
+    {"peco": "2.3", "nodo": 42, "noto": "21… fxg6?"},
+    {"peco": "2.4", "nodo": 47, "noto": "24. Nf1?"},
+    {"peco": "2.5", "nodo": 48, "noto": "24… Ra5?"},
+    {"peco": "2.6", "nodo": 49, "noto": "25. Bd2?"},
+    {"peco": "2.7", "nodo": 54, "noto": "27… Nxd2+?"},
+    {"peco": "2.8", "nodo": 62, "noto": "31… exd4", "noto2": "4 min · 9 movoj", "krono": true},
+    {"peco": "2.9", "nodo": 63, "noto": "32. e5?", "noto2": "10 sekundoj"},
+    {"peco": "3.1", "nodo": 81, "noto": "½ – ½", "noto2": "Sindarov 5½ : 3½ Gukeŝ"},
+    {"peco": "3.2", "nodo": 81, "noto": "½ – ½", "noto2": "plej malbona aŭ plej bona?"}
+  ]
+}

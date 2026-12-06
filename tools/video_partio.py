@@ -15,9 +15,13 @@
   … vojo: c8 d8 e8 f7 ĉe „marŝo“ dum 12   путь фигуры синей линией с этого слова (dum — сколько секунд; по умолчанию VOJO)
   … sagoj: a6a6                   стрелка с полем = кружок; «peono a ses», «la peono sur a ses» — кружок сам, если пешка там стоит
   … ekde „ĉevalon do du“         эта доска — с этого слова (а не с начала абзаца): например, вернуться к доске после картинки
+  … salto                         к первому #N — сразу, без прогона ходов по пути (тизер, обзор): дальше по стрелкам — ходами
+  … marko: g6 ĉe „neniu respondis“ dum 3   подсветка поля (с пешкой — кружок) на своём слове, отдельно от sagoj/kampoj
+  Сами: «peono a ses» — поле/кружок; «la linio(n) ho», «vertikalo co» — вертикаль; «la sesa horizontalo» — горизонталь.
+  … sen: e4                       не подсвечивать само названное в абзаце поле (напр. «al peono e kvar», а показать надо g6)
   … surskribo: „текст“ (автор)    подпись справа
   [EKRANO: bildoj/02-….png]       карточка;   [EKRANO: retejo …] — финальный кадр с адресом сайта
-  [EKRANO: jaro 1901 „Duz-Ĥotimirskij“ ĉe „mil naŭcent unu“ dum 2.5]   год крупно справа (доска видна)
+  [EKRANO: jaro 1901 „Duz-Ĥotimirskij“ ĉe „mil naŭcent unu“ dum 2.5]   год крупно справа (доска видна); dum fino — до конца абзаца
   [EKRANO: reago svidler „Vi povas simple atendi senfine.“ ĉe „Peter Svidler“ dum 0.5]
                                   фото, имя и реплика поверх правой панели на dum с (по умолчанию 0,5) с этого слова;
                                   люди (файл, кадрирование, автор фото) — data/fotoj/homoj.json
@@ -65,6 +69,7 @@ BLINK = 0.3                                  # связка (ligo): полупе
 VOJO = 4.0                                   # путь короля (vojo): сколько секунд линия на доске
 RADIO = 0.15                                 # стрела по линии (radio): секунд на поле; потом горит MARK секунд
 SQW = {v: k for k, v in FILES.items()}, {v: k for k, v in RANKS.items()}
+ORDO = dict(zip(["unua", "dua", "tria", "kvara", "kvina", "sesa", "sepa", "oka"], "12345678"))
 ATAK = {"atakas", "atakos", "atakis", "atakante", "minacas", "minacos", "minacis"}
 TARGET = {"turon": "r", "turojn": "r", "reĝon": "k", "damon": "q", "kurieron": "b", "kurierojn": "b",
           "ĉevalon": "n", "ĉevalojn": "n", "peonon": "p", "peonojn": "p"}
@@ -562,8 +567,9 @@ class Video:
                             print(f"  ⚠ {pid}: «{m.group(1)}» ne troviĝis — la jaro ekde la komenco")
                         else:
                             t = self.T[hit]
-                    md = re.search(r"dum\s*([\d.]+)", cue)
-                    ev.append({"t": t, "k": "marko", "dum": float(md.group(1)) if md else JARO,
+                    md = re.search(r"dum\s*([\d.]+|fino)", cue)             # «dum fino» — до конца абзаца
+                    dum = (max(JARO, te - t) if md.group(1) == "fino" else float(md.group(1))) if md else JARO
+                    ev.append({"t": t, "k": "marko", "dum": dum,
                                "jaro": {"k": kind, "a": yr, "sub": qs[0] if qs and not (m and qs[0] == m.group(1)) else ""}})
                     continue
                 if cue.startswith("retejo"):
@@ -587,10 +593,14 @@ class Video:
                     else:
                         ts, ptr = max(ts, self.T[hit] - 0.2), hit
                 ekde = bool(m)                         # с «ekde» можно вернуться назад по партии
+                salto = re.search(r"\bsalto\b", cue) is not None
                 steps = []
                 start_node = cur
                 for wi, w in enumerate(int(x) for x in re.findall(r"#(\d+)", cue)):
-                    st = self.path(cur, w, wi == 0 and not ekde)
+                    if salto and wi == 0:
+                        st = [("jump", w)] if w != cur else []
+                    else:
+                        st = self.path(cur, w, wi == 0 and not ekde)
                     steps += st
                     if st:
                         cur = w
@@ -619,10 +629,20 @@ class Video:
                 ml = re.search(r"ligo:\s*([a-h][1-8])\s+([a-h][1-8])\s+([a-h][1-8])(?:\s+ĉe\s*„([^“”\"]+)[“”\"]?)?", cue)
                 mr = re.search(r"radio:\s*([a-h][1-8])\s+([a-h][1-8])(?:\s+ĉe\s*„([^“”\"]+)[“”\"]?)?", cue)
                 mv = re.search(r"vojo:\s*((?:[a-h][1-8]\s+)+[a-h][1-8])(?:\s+ĉe\s*„([^“”\"]+)[“”\"]?)?(?:\s+dum\s*([\d.]+))?", cue)
+                mk = re.search(r"marko:\s*((?:[a-h][1-8]\s+)+)ĉe\s*„([^“”\"]+)[“”\"]?(?:\s+dum\s*([\d.]+))?", cue)
                 rest = cue
-                for mm in (ml, mr, mv):
+                for mm in (ml, mr, mv, mk):
                     if mm:
                         rest = rest.replace(mm.group(0), "")
+                if mk:                                 # «marko: g6 ĉe „neniu respondis“ dum 3»
+                    q = norm(mk.group(2)).split()
+                    hit = next((i for i in range(a, z + 1) if ws[i:i + len(q)] == q), None)
+                    if hit is None:
+                        print(f"  ⚠ {pid}: «{mk.group(2)}» ne troviĝis — marko preterlasita")
+                    else:
+                        ev.append({"t": self.T[hit], "k": "marko", "sq": mk.group(1).split(),       # поле + кружок
+                                   "sagoj": [x * 2 for x in mk.group(1).split()],
+                                   **({"dum": float(mk.group(3))} if mk.group(3) else {})})
                 m = re.search(r"ĉe\s*„([^“”\"]+)", rest)   # «kampoj: d2 d1 ĉe „du kampojn“» — поля подсвечиваются на этом слове
                 if m and (fills or arrows):
                     q = norm(m.group(1)).split()
@@ -668,16 +688,25 @@ class Video:
                     vojo = radio_path(mr.group(1), mr.group(2))
                     ev.append({"t": tl, "k": "marko", "radio": [mr.group(1)] + vojo, "dum": len(vojo) * RADIO + MARK})
                 ts = ts0
+            sen = {x for c in self.cues.get(pid, []) for m in [re.search(r"\bsen:\s*([a-h1-8 ,]+)", c)] if m
+                   for x in re.findall(r"[a-h][1-8]", m.group(1))}
+            celoj = {x[2:] for c in self.cues.get(pid, []) for m in re.finditer(r"sagoj:\s*([a-h1-8 ,]+)", c)
+                     for x in re.findall(r"[a-h][1-8][a-h][1-8]", m.group(1))}   # поля, куда уже ведут стрелки сценария
             for k in range(a, z + 1):                          # названные поля, вертикали, «atakas la turon»
                 if k in used or k in self.unspoken:
                     continue
                 w, nx = ws[k], ws[k + 1] if k < z else ""
-                if w in SQW[0] and (k > a and ws[k - 1].startswith("vertikal") or nx.startswith("vertikal")):   # «vertikalo co» и «co-vertikalo»
+                if w in SQW[0] and (k > a and ws[k - 1].startswith(("vertikal", "lini")) or nx.startswith("vertikal")):
+                    # «vertikalo co», «co-vertikalo», «la linio(n) ho» — вся вертикаль
                     ev.append({"t": self.T[k], "k": "marko", "sq": [SQW[0][w] + r for r in "12345678"]})
-                elif w in SQW[0] and nx in SQW[1]:
+                elif w.startswith("horizontal") and k > a and ws[k - 1] in ORDO:     # «la sesa horizontalo» — вся горизонталь
+                    ev.append({"t": self.T[k], "k": "marko", "sq": [f + ORDO[ws[k - 1]] for f in "abcdefgh"]})
+                elif w in SQW[0] and nx in SQW[1] and SQW[0][w] + SQW[1][nx] not in sen:
                     pv = ws[k - 1] if k > a else ""
                     pw = ws[k - 2] if k - 2 >= a and pv in ("al", "sur") else pv
                     mv = {("loko" if pv == "sur" else "movo"): PECO[pw]} if pw in PECO else {}
+                    if "movo" in mv and SQW[0][w] + SQW[1][nx] in celoj:
+                        mv = {}                        # стрелка сценария уже есть — вторую (угаданную) не рисуем
                     if "movo" in mv:               # чей ход: ближайшее слово «blanko/nigro» или имя игрока перед ним
                         cw = next((c for x in reversed(ws[max(a, k - 8):k]) for c in [self.color_word(x)] if c is not None), None)
                         if cw is not None:
@@ -730,9 +759,11 @@ class Video:
                 step = min(STEP, (hi - lo) / (j - i + 1))
                 for q in range(i, j):
                     out[q] = hi - step * (j - q)
-            else:
-                step = STEP
-                start = lo + (1.0 if i and times[i - 1][0] == "j" else 0.7)
+            else:                             # хвост без названных ходов — успеть до конца абзаца (te),
+                start = lo + (1.0 if i and times[i - 1][0] == "j" else 0.7)   # иначе наложится на следующую доску
+                if start + STEP * (j - i) > te - 0.3:
+                    start = min(start, lo + 0.3)
+                step = max(0.15, min(STEP, (te - 0.3 - start) / (j - i)))
                 for q in range(i, j):
                     out[q] = start + step * (q - i)
             i = j
@@ -864,10 +895,14 @@ class Video:
                 d.text((rx, 160), r["nomo"], font=font(56, True), fill=TEXT)
                 img.paste(ph.resize((560, 700), Image.LANCZOS), (1205, 250))
                 d.text((1205, 960), r["foto"], font=font(20), fill=MUTED)
-            if r.get("cit"):
-                lines = wrap(d, f"„{r['cit']}“", font(56, True), W - 90 - rx)
-                for j, ln in enumerate(lines[:5]):
-                    d.text((rx, 640 + j * 70), ln, font=font(56, True), fill=ACCENT2)
+            if r.get("cit"):                 # длинная реплика — шрифт мельче, чтобы влезла целиком (y 640…1000)
+                for size in (56, 50, 44, 40, 36):
+                    lines = wrap(d, f"„{r['cit']}“", font(size, True), W - 90 - rx)
+                    lh = round(size * 1.25)
+                    if len(lines) * lh <= 360:
+                        break
+                for j, ln in enumerate(lines):
+                    d.text((rx, 640 + j * lh), ln, font=font(size, True), fill=ACCENT2)
         if e.get("j"):                       # год / наклейка поверх правой панели (доска остаётся видна)
             sticker(img, d, (rx - 30, 130, W - 50, 1010), e["j"])
         img.save(p, compress_level=1)
@@ -1016,47 +1051,67 @@ class Video:
     def encode(self, out, mp4):
         """Видео по кускам: кадры выровнены по сетке 1/FPS с, куски режутся по самим кадрам (граница — кадр,
         у чьего имени хэш делится на 6, не чаще чем раз в 10 с), поэтому правка в одном месте меняет 1–2 куска.
-        Готовые куски лежат в video/segmentoj/ под хэшем списка кадров и склеиваются без перекодирования."""
+        Кусок = «тело» (все кадры, кроме последнего, длительности — от начала куска) + «хвост» (последний кадр,
+        держится до следующего куска). Сдвиг по времени (вставили или убрали абзац раньше) тело не меняет —
+        перекодируется только хвост из одного кадра (6.12: раньше любой сдвиг = все куски после него, 11 мин).
+        Готовые части лежат в video/segmentoj/ под хэшем своего содержимого и склеиваются без перекодирования."""
         q = []
         for t, f, _ in out:                                     # сетка 1/FPS с: кадр, не доживший до своего шага, выпадает
             tq = round(t * FPS)
             if q and q[-1][0] == tq:
-                q[-1] = (tq, f)
+                q[-1] = (tq, f, t)
             else:
-                q.append((tq, f))
+                q.append((tq, f, t))
         end = round(self.dur * FPS)
-        rows = [(f, nx - tq) for (tq, f), nx in zip(q, [x[0] for x in q[1:]] + [end]) if nx > tq]
+        rows = [(f, nx - tq, t) for (tq, f, t), nx in zip(q, [x[0] for x in q[1:]] + [end]) if nx > tq]
         chunks, cur, dur = [], [], 0
-        for f, n in rows:
+        for f, n, t in rows:
             if cur and dur >= 10 * FPS and int(f.stem[:4], 16) % 6 == 0:
                 chunks.append(cur)
                 cur, dur = [], 0
-            cur.append((f, n))
+            cur.append((f, n, t))
             dur += n
         if cur:
             chunks.append(cur)
         sd = self.d / "video" / "segmentoj"
         sd.mkdir(exist_ok=True)
         todo, parts = [], []
-        for ch in chunks:
-            txt = "ffconcat version 1.0\n" + "".join(f"file '{f.resolve()}'\nduration {n / FPS:.3f}\n" for f, n in ch) \
-                + f"file '{ch[-1][0].resolve()}'\n"
-            key = hashlib.sha1(txt.encode()).hexdigest()[:12]
+
+        def part(kind, body, n):
+            key = hashlib.sha1((kind + body).encode()).hexdigest()[:12]
             seg = sd / f"{key}.mp4"
             parts.append(seg)
-            if not seg.exists():
-                todo.append((txt, seg, sum(n for _, n in ch)))
+            if not seg.exists() and all(j[1] != seg for j in todo):
+                todo.append((kind, seg, body, n))
+
+        for ch in chunks:
+            total = sum(n for _, n, _ in ch)
+            rel = [round((t - ch[0][2]) * FPS) for _, _, t in ch]
+            body = [(f, rel[j + 1] - rel[j]) for j, (f, _, _) in enumerate(ch[:-1])]
+            tail = total - rel[-1]
+            if tail < 1 or any(n < 1 for _, n in body):           # редкий край округления — по абсолютной сетке
+                body, tail = [(f, n) for f, n, _ in ch[:-1]], ch[-1][1]
+            if body:
+                part("concat", "ffconcat version 1.0\n" + "".join(f"file '{f.resolve()}'\nduration {n / FPS:.3f}\n"
+                                                                     for f, n in body) + f"file '{body[-1][0].resolve()}'\n",
+                     sum(n for _, n in body))
+            part("loop", str(ch[-1][0].resolve()) + f"|{tail}", tail)
 
         def enc(job):
-            txt, seg, n = job
-            lst = seg.with_suffix(".txt")
-            lst.write_text(txt)
+            kind, seg, body, n = job
             tmp = seg.with_suffix(".tmp.mp4")
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
+            if kind == "concat":
+                lst = seg.with_suffix(".txt")
+                lst.write_text(body)
+                src = ["-f", "concat", "-safe", "0", "-i", str(lst)]
+            else:
+                src = ["-loop", "1", "-framerate", str(FPS), "-i", body.rsplit("|", 1)[0]]
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *src,
                             "-vf", f"fps={FPS},format=yuv420p", "-frames:v", str(n), "-an", "-c:v", "libx264", "-preset", "veryfast",
                             "-tune", "stillimage", "-crf", "20", "-threads", "2", str(tmp)], check=True)
             tmp.rename(seg)
-            lst.unlink()
+            if kind == "concat":
+                lst.unlink()
 
         with ThreadPoolExecutor(max_workers=4) as ex:
             list(ex.map(enc, todo))

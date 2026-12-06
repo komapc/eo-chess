@@ -70,7 +70,7 @@
 - «Tiger Modern» (Chess.com): …g6, …Bg7, …a6, …b5 — по имени шведского гроссмейстера Tiger Hillarp Persson.
 - 3…a6: 244 из 6 928 партий после 1.e4 g6 2.d4 d6 3.Nc3 (3…Bg7 5 346).
 - 8.g4: 11 из 98 (чаще 8.O-O-O — 29); 8…Bb7 — 3 из 14; 9.Nge2 — 4 из 12; 9…c5 — 3 из 8.
-- 10.a3 — новинка по базе мастеров (до неё 8 партий: 10.Ng3 3, 10.dxc5 3, 10.h5 1).
+- 10.a3 — 0 из 8 в базе мастеров (10.Ng3 3, 10.dxc5 3, 10.h5 1, 10.O-O-O 1). ⚠ Не «новинка»: позиция после 10…Ngf6 была в 2015 г. (TWIC), новинка — 11.Rh3 (см. «Новые разборы»).
 
 ## Sesse (esploro/sesse.json)
 
@@ -139,3 +139,39 @@
   - 23:03 Гукеш о размене ферзей: «bit of both… anything can happen in two minutes… little sad that I had to trade the queens… I was burning a lot of bridges and I'm happy not to lose»; после 32…dxe5 без 33.Qc4 «it might get a little tricky for him».
   - 24:14 Синдаров ждёт «well-prepared Gukesh».
 - Интервью после партии — youtu.be/z1TDcOH1SsE (1:20): Синдаров «very stressful game… I'm just completely winning but didn't manage… in time trouble»; Гукеш «it was just a time scramble. I was just gambling… luckily I didn't lose».
+
+## evals.json (5.12)
+
+- Главное продолжение — Sesse (`esploro/sesse.json`, читает `tools/evals.py`). Пропуски Sesse: 33, 53, 66, 68–70, 73 — локальный Stockfish (глубина 20); 44 = облако Lichess +3,25 (d44), 59 = облако +3,00 (d32), 45 = значение 46 (+4,12, после вынужденного 23…Bxh8) — локальный давал там +1,5…+1,9 (ложный провал на шкале).
+- Варианты #82, #85–#125 — облако Lichess (api/cloud-eval, глубина 20–48); #83, #84 — локально. Правки вписаны прямо в evals.json: `v_build.sh` пересчитывает его, только если файла нет — НЕ удалять.
+
+## Новые разборы (6.12) — учтены в analizo.pgn, skripto.md, tp.txt, карточке 03
+
+- ChessBase — Carlos Alberto Colodro, «World Championship Game 9: Gukesh muddies the waters, Sindarov misses winning chances», en.chessbase.com/post/world-championship-2026-9 (5.12); партия с примечаниями Stefan Liebig — en.chessbase.com/portals/all/2026/11/WCC%20Gukesh-Sindarov/09/sl-Sindarov-Gukesh.pgn:
+  - первый 1…g6 на 1.e4 за 140 лет матчей; Modern другим порядком: Ботвинник – Смыслов 1958/6 (1.c4 g6 2.e4), Петросян – Спасский 1966/12 (1.Nf3 g6 2.c4) и 1966/16 (1.d4 g6 2.e4) — Спасский оба раза проигрывал в счёте, обе ничьи;
+  - 11.Rh3: идея — ладья защищена слоном f1 после g4–g5; Свидлер: «the most questionable move Sindarov has played in the match so far. It isn't really bad, but it is very committal»; Эшли — понимающе; Лéко про 11…Nb6: «you could think for a whole week…»;
+  - 15…h5 вместо 15…a5?!; 19.Kb1? (19.hxg6 b3 20.Nc3 a4 21.Nb5 Qc6 22.Na3 bxc2 23.Rdh1 Nxa3 24.Qxa3 =); 19…a4 (19…Nxe3! 20.Qxa6? Qxc2+ −+); 20.Rc1! — c2 защищена, после …Nxe3 висит ладья a6; 20…Kd7? (20…Nd7, 20…d5 =; в отчёте — 20…g5); 21…fxg6? (21…Rc8 =); после 23…Bxh8 у Синдарова 24 мин, у Гукеша 14, 17 ходов до контроля;
+  - 24.Nf1? и 25.Bd2? (Nxb4); 24…Ra5? (почему не …Rb6); 25…Nh5?! (25…Nxd2+); 26.Bxb4 — 13+ мин, 7:06 / 9:39, «Svidler could not understand this use of time», Nxb4 чуть лучше; 27…Nxd2+?? (27…Rc8 =) — «Black's knight was more useful in defence than its white counterpart was in attack»; 32.e5? — сильнее 32.Qc4, но и 32.c4 / 32.f4 сохраняли явный перевес; 33…Qe6! единственный;
+  - секунданты: у Синдарова Никита Витюгов, у Гукеша Гжегож Гаевский.
+- TWIC — Mark Crowther, «Gukesh survives to fight another day after a wild game 9», theweekinchess.com/twic-news-feed/gukesh-survives-to-fight-another-day-after-a-wild-game-9 (4.12); примечания — theweekinchess.com/assets/files/pgn/wch26_9.pgn (curl только с браузерными заголовками и Referer):
+  - 11.Rh3 $146 (11.Ng3 — Alanic (2271) – Stany (2385), Liffre 2015); 11…Nb6 — 18 мин на ход, который можно было сыграть сразу; 12…h5! — первый из нескольких отказов от …h5; 20…Kd7? (20…d5); 21…Rc8 «absolutely must be played»; 24…Rb6; 25…Nh5? (25…Nxd2!); 27…Nxd2?; 32.e5? — «something like the 15th best move» (лучше 32.Qc4, 32.f4, 32.c4);
+  - ⚠ «Tiger… didn't get an answer» про 5.h4 — противоречит записи ПК (Синдаров ответил). Не использовать.
+- Dennis Monokroussos, «2026 World Championship, Games 7-9», thechessmind.substack.com/p/2026-world-championship-games-7-9 (5.12); примечания — share.chessbase.com (ссылка в статье): 9.Nh3 лучше 9.Nge2 (коню c3 нужно e2 после …b4); 10…e6!; 11.Rh3 N; 12…h5!; 13.O-O-O?! (13.h5); 19.Kb1?! (19.hxg6 b3 20.Nc3! … =); 20…Kd7? (20…Rb6!); 21…fxg6? (21…Rc8!); 24.Nf1?!; 24…Ra5? (24…Rb6); 25.Bd2? 25…Nh5?!; 26…Ra8?! (26…Nf4!); 27.Nd2?! (27.Ne3!); 27…Nxd2+?; 32.e5?? — 32.Qc4 «probably would have won».
+- World Chess — «The Torture Continues…», worldchess.com/news/gukesh-sindarov-world-championship-game-9-chaos: Ласкер 1921, Каспаров 2000, Ананд 2013 потеряли титул без единой победы; Гукеш: «I'm in a situation where it's a lot of fun, because I get to create; I get to fight.»
+- World Chess — «The World Championship finally got a thriller. Vladimir Kramnik says it was also a terrible game.», worldchess.com/news/kramnik-gukesh-sindarov-world-championship-game-9-quiet-horror: Крамник — «one of the worst of all world championship match games in many years», «Just quiet horror»; щадит игроков (усталость, нервы, «happens to everyone, himself included»); Эшли — «craziest game so far». ⚠ ESPN про «lowest accuracy» — только пересказ, не использовать.
+- ChessBase — видео Daniel King (en.chessbase.com/post/world-championship-2026-analysis-daniel-king-8) — не смотрел.
+- Проверено облаком Lichess (6.12): после 21.hxg6 — 21…Rc8 +0,10, следующий 21…Rb8 +2,06 (единственный ход); после 24.Nf1 — 24…Rb6 +1,07, 24…Ra5 +2,05 (d28); после 31…exd4 — Qc4 +4,09, c4 +3,59, f4 +3,49 (d44), e5 не в первой пятёрке; после 20.Rc1 Nxe3 21.Qxa6 …Qxc2+ проигрывает ферзя (c2 защищена).
+
+## Накамура (6.12) — youtu.be/-HwFe97SwOM, «INSANE ROLLERCOASTER GAME 9…» (21:33; расшифровка whisper medium.en в scratchpad hik/; ⚠ цитаты сверить на слух)
+- 0:38 1…g6 — «big surprise… Gukesh is ready to go all in from the start». 1:31–1:50 этот Tiger Modern Хикару сыграл «many hundreds of games… in Titled Tuesday»: «He's playing a Titled Tuesday opening. Bro thinks he's Hikaru… This is a world championship.» Но при −2 — понятно.
+- 3:39 9.Nge2 и 10.a3 неточны: компьютер — сразу O-O-O, на …c5 — dxc5. 4:04 Rh3 — чтобы g5 не вешал ладью.
+- 4:20–6:45 дебют «dubious», Гукеш не «universal player», мало опыта в таких структурах (дракон/«драгдорф»); 11…Nb6 — хороший ход, но 18 мин: Карлсен или сам Синдаров сыграли бы за 1–2 мин по интуиции — «will come back to bite».
+- 6:53, 8:06 12…Qc7 и после 13.O-O-O компьютер «screaming» …h5; после O-O-O «a dream position for Gukesh… everything and then some».
+- 8:43 13…b4 (8 мин) — «a move I really don't like»: снимает напряжение в центре. 10:03 вместо 15…a5 — 15…b3 или …h5.
+- 11:43 к 18-му ходу у обоих по 32 мин; «no added time» (⚠ проверить контроль). 12:04 19.Kb1 — ошибка; 12:33 19…Nxe3 + …g5 — у чёрных «serious advantage».
+- 13:26 20.Rc1 быстро; компьютер — 20.Nxb4 Rb6 c3, чёрные «in all kinds of trouble»; на стриме: …Rb6 до …a4.
+- 14:16 20…Kd7 — ошибка по компьютеру, «but I completely understand it» (рокировать нельзя). 14:38 21…Rc8 — «no shot in a million years» для человека, разве что знаешь, что проигрываешь.
+- 15:14 «we cannot be super critical of the moves by either player because there's immense pressure»; победа = «95% plus» титул. 15:32 24.Nf1 быстро — давить на часы Гукеша (13 мин до контроля). 15:49 25.Bd2 — надо брать на b4.
+- 16:20 26…Nf4 — ничья, Гукеш не хотел сдвоенных пешек. 16:58 27…Nxd2 — «huge error»; гипотеза: ждал Ne3.
+- 18:10 32.e5 — «very serious error»; 32.Qc4 — «the game is over… would immediately become world champion»; не заметил, что после dxe5 ферзь защищает g6.
+- 20:02 «a game that Sindarov definitely should have won»; Гукеш, будь «more universal», мог бы давить с другой стороны. 21:03 10-я партия — «last opportunity» для Гукеша; ничья — матч фактически окончен.
