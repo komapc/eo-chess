@@ -1,0 +1,47 @@
+# TikTok @sxakludo — vico
+
+7.12.2026: planitaj afiŝoj ricevis 0 spektojn (Kaptilo 30 h, Ofero 12 h), tuja afiŝo «pesilo» — 43 en 4 h.
+Tial ĉiuj planitaj kaj la du nulaj estas forigitaj; ekde nun unu filmeto tage, afiŝata tuj («Now»), laŭ ordono.
+
+| # | dosiero | stato |
+|---|---|---|
+| 1 | `videos/mallongaj/short/video/short-tt.mp4` | afiŝita 7.12 ~00:55 (Now) |
+| 2 | `videos/01-partio-1/video/short-kaptilo-tt.mp4` | |
+| 3 | `videos/02-partio-2/video/short-partio-tt.mp4` | |
+| 4 | `videos/03-partio-3/video/short-partio-tt.mp4` | |
+| 5 | `videos/04-partio-4/video/short-partio-tt.mp4` | |
+| 6 | `videos/05-partio-5/video/short-partio-tt.mp4` | |
+| 7 | `videos/06-partio-6/video/short-ofero-tt.mp4` | |
+| 8 | `videos/07-partio-7/video/short-partio-tt.mp4` | |
+| 9 | `videos/08-partio-8/video/short-partio-tt.mp4` | |
+
+Afiŝita jam: `videos/09-partio-9/video/short-pesilo-tt.mp4` (6.12 20:33).
+
+## Tekstoj
+
+### 1 — 0 movoj
+Partio de nul movoj, eĉ dufoje! Fischer 1972, Kramnik 2006. A World Championship game with zero moves, and it happened twice. In Esperanto. #esperanto #chess #ŝako #fischer #kramnik #chesstok
+
+### 2 — Kaptilo (partio 1)
+Kaptilo: ĉu vi prenus la ĉevalon? ♞ Sindarov – Gukeŝ, la unua partio de la ŝaka mondĉampioneco 2026. A trap from game 1 of the 2026 World Chess Championship: would you take the knight? Commentary in Esperanto. #esperanto #chess #ŝako #gukesh #sindarov #chesstok
+
+### 3 — partio 2
+Hejma preparo, duonhoro da pensado — kaj remiso post nur 20 movoj. Gukeŝ – Sindarov, la dua partio de la ŝaka mondĉampioneco 2026. Sindarov's home preparation neutralises Gukesh's London System, and game 2 of the 2026 World Chess Championship ends in a 20-move draw by repetition. Commentary in Esperanto. #esperanto #chess #ŝako #gukesh #sindarov #chesstok
+
+### 4 — partio 3
+Poentaro 1:1 — kaj ĉi-foje Gukeŝ ne antaŭvidis f4, dum Sindarov preskaŭ falis en kaŝitan kaptilon. Sindarov – Gukeŝ, la tria partio de la ŝaka mondĉampioneco 2026. Gukesh missed f4, and Sindarov nearly walked into a hidden trap in a "dead drawn" ending — game 3 of the 2026 World Chess Championship. Commentary in Esperanto. #esperanto #chess #ŝako #gukesh #sindarov #chesstok
+
+### 5 — partio 4
+Damo sur b1, kiu unuavide atakas nenion – kaj Gukeŝ ludis ĝin en sep sekundoj. Gukeŝ – Sindarov, la kvara partio de la ŝaka mondĉampioneco 2026. Gukesh's home-prepared 9.Qb1 – a queen move that seems to attack nothing – in game 4 of the 2026 World Chess Championship against Sindarov. Commentary in Esperanto. #esperanto #chess #ŝako #gukesh #sindarov #chesstok
+
+### 6 — partio 5
+Post kvar remisoj Gukeŝ proponis interŝanĝi la damojn – kaj tio estis grava eraro. Sindarov – Gukeŝ, la kvina partio de la ŝaka mondĉampioneco 2026. After four draws, Gukesh offers a queen trade in time trouble and Sindarov calculates his way to the first win in game 5 of the 2026 World Chess Championship. Commentary in Esperanto. #esperanto #chess #ŝako #gukesh #sindarov #chesstok
+
+### 7 — Ofero (partio 6)
+Sindarov donas turon kontraŭ ĉevalo sur f3: la unua kvalita ofero en la matĉo! Sindarov gives up a rook for a knight in game 6 of the 2026 World Chess Championship. In Esperanto. #esperanto #chess #ŝako #gukesh #sindarov #chesstok
+
+### 8 — partio 7
+La reĝo de Gukeŝ marŝas al la centro, kaj Sindarov trovas la ĝustan movon kun nur ok sekundoj sur la horloĝo. Sindarov – Gukeŝ, la sepa partio de la ŝaka mondĉampioneco 2026. Gukesh marches his king to the centre, but Sindarov finds the right move with only eight seconds on his clock – game 7 of the 2026 World Chess Championship ends in a draw. Commentary in Esperanto. #esperanto #chess #ŝako #gukesh #sindarov #chesstok
+
+### 9 — partio 8
+La movo, kiun ambaŭ ne vidis: 20…Bd2! Gukeŝ – Sindarov, la oka partio de la ŝaka mondĉampioneco 2026. One strong move that both players missed in game 8 of the 2026 World Chess Championship. Commentary in Esperanto. #esperanto #chess #ŝako #gukesh #sindarov #chesstok
