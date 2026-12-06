@@ -4,9 +4,8 @@
 3... a6 | lon musi pi jan wawa la, tawa ni li lon 244 lon 6 928 taso.
 5. h4 | jan Tike (nimi pi open ni li tan ona) li toki: tawa ni li suli. jan Sintalo li lukin ala e ni.
 8. g4 | jan Sintalo li kama jo e ma mute lon poka pi ijo lawa.
-10. a3 | tawa sin!
 10... Ngf6 | jan Kukesi li toki insa lon tenpo suli: 26 min.
-11. Rh3 | jan Sintalo li toki insa lon tenpo 22 min.
+11. Rh3 | tawa sin! jan Sintalo li toki insa lon tenpo 22 min.
 13. O-O-O | ijo lawa walo li tawa poka ante — lon poka ni, ijo lili pimeja li kama.
 19. Kb1 | 19. hxg6 la, 19... b3 li ken. jan Sintalo: «b3 li nasa a!»
 20... Kd7 | jan Kukesi li jo e tenpo 15 min taso tawa tawa 20. ijo lawa pimeja li tawa d7 la, tomo h8 li ken utala.
@@ -15,6 +14,7 @@
 23. Rxh8 | tomo tu li weka. utala pimeja li pini. jan Kukesi: «mi sona e ni: mi anpa. taso tenpo li lili tawa mi tu. tenpo ni la, mi o musi nasa!»
 24. Nf1 | 24. Nxb4 li pona mute. jan Sintalo: «mi pilin ala e ni: Nxb4 li pona.»
 24. Nxb4 | pona mute! walo li moku e ijo lili, li pini e utala pimeja.
+24... Ra5 | ike. 24... Rb6 li pona.
 25. Bd2 | ike. 25. Nxb4 li pona mute kin. musi li kama sama.
 27... Nxd2+ | ike! 27... Rc8 li pona. jan Sintalo: «tawa ni li jaki a!»
 31... exd4 | walo li ken anpa e pimeja. taso jan Sintalo li jo e tenpo 4 min taso tawa tawa 9.
