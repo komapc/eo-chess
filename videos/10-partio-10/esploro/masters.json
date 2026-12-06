@@ -1,0 +1,784 @@
+[
+ {
+  "ply": 0,
+  "next": "1.e4",
+  "pos_total": 2997412,
+  "played_count": 1368125,
+  "played_stats": {
+   "white": 431551,
+   "draws": 610338,
+   "black": 326236,
+   "averageRating": 2390
+  },
+  "top": [
+   [
+    "e4",
+    1368125
+   ],
+   [
+    "d4",
+    1070515
+   ],
+   [
+    "Nf3",
+    303299
+   ],
+   [
+    "c4",
+    206316
+   ],
+   [
+    "g3",
+    20769
+   ],
+   [
+    "b3",
+    11637
+   ],
+   [
+    "f4",
+    6904
+   ],
+   [
+    "Nc3",
+    4105
+   ],
+   [
+    "b4",
+    2269
+   ],
+   [
+    "e3",
+    937
+   ],
+   [
+    "a3",
+    875
+   ],
+   [
+    "d3",
+    829
+   ]
+  ],
+  "opening": null
+ },
+ {
+  "ply": 1,
+  "next": "1...e5",
+  "pos_total": 1368125,
+  "played_count": 332635,
+  "played_stats": {
+   "white": 94478,
+   "draws": 172904,
+   "black": 65253,
+   "averageRating": 2405
+  },
+  "top": [
+   [
+    "c5",
+    627286
+   ],
+   [
+    "e5",
+    332635
+   ],
+   [
+    "e6",
+    158336
+   ],
+   [
+    "c6",
+    111624
+   ],
+   [
+    "d6",
+    46459
+   ],
+   [
+    "g6",
+    35861
+   ],
+   [
+    "d5",
+    24938
+   ],
+   [
+    "Nf6",
+    21866
+   ],
+   [
+    "Nc6",
+    6513
+   ],
+   [
+    "b6",
+    2015
+   ],
+   [
+    "a6",
+    482
+   ],
+   [
+    "g5",
+    42
+   ]
+  ],
+  "opening": {
+   "eco": "B00",
+   "name": "King's Pawn Game"
+  }
+ },
+ {
+  "ply": 2,
+  "next": "2.Nf3",
+  "pos_total": 332635,
+  "played_count": 307179,
+  "played_stats": {
+   "white": 86453,
+   "draws": 162376,
+   "black": 58350,
+   "averageRating": 2411
+  },
+  "top": [
+   [
+    "Nf3",
+    307179
+   ],
+   [
+    "Bc4",
+    9627
+   ],
+   [
+    "Nc3",
+    8496
+   ],
+   [
+    "f4",
+    4989
+   ],
+   [
+    "d4",
+    1963
+   ],
+   [
+    "Ne2",
+    67
+   ],
+   [
+    "Bb5",
+    66
+   ],
+   [
+    "d3",
+    66
+   ],
+   [
+    "Qh5",
+    49
+   ],
+   [
+    "c4",
+    39
+   ],
+   [
+    "a3",
+    30
+   ],
+   [
+    "c3",
+    19
+   ]
+  ],
+  "opening": {
+   "eco": "C20",
+   "name": "King's Pawn Game"
+  }
+ },
+ {
+  "ply": 3,
+  "next": "2...Nf6",
+  "pos_total": 307183,
+  "played_count": 36196,
+  "played_stats": {
+   "white": 9501,
+   "draws": 22439,
+   "black": 4256,
+   "averageRating": 2399
+  },
+  "top": [
+   [
+    "Nc6",
+    263422
+   ],
+   [
+    "Nf6",
+    36196
+   ],
+   [
+    "d6",
+    6576
+   ],
+   [
+    "f5",
+    375
+   ],
+   [
+    "Qe7",
+    304
+   ],
+   [
+    "d5",
+    288
+   ],
+   [
+    "c6",
+    9
+   ],
+   [
+    "Bc5",
+    6
+   ],
+   [
+    "f6",
+    5
+   ],
+   [
+    "g6",
+    1
+   ],
+   [
+    "b6",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "C40",
+   "name": "King's Knight Opening"
+  }
+ },
+ {
+  "ply": 4,
+  "next": "3.Nxe5",
+  "pos_total": 36198,
+  "played_count": 24693,
+  "played_stats": {
+   "white": 6016,
+   "draws": 16047,
+   "black": 2630,
+   "averageRating": 2430
+  },
+  "top": [
+   [
+    "Nxe5",
+    24693
+   ],
+   [
+    "d4",
+    6743
+   ],
+   [
+    "Nc3",
+    3985
+   ],
+   [
+    "d3",
+    572
+   ],
+   [
+    "Bc4",
+    143
+   ],
+   [
+    "Qe2",
+    33
+   ],
+   [
+    "Bb5",
+    15
+   ],
+   [
+    "h3",
+    11
+   ],
+   [
+    "g3",
+    2
+   ],
+   [
+    "c3",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "C42",
+   "name": "Petrov's Defense"
+  }
+ },
+ {
+  "ply": 5,
+  "next": "3...d6",
+  "pos_total": 24693,
+  "played_count": 24192,
+  "played_stats": {
+   "white": 5846,
+   "draws": 15788,
+   "black": 2558,
+   "averageRating": 2405
+  },
+  "top": [
+   [
+    "d6",
+    24192
+   ],
+   [
+    "Nxe4",
+    395
+   ],
+   [
+    "Qe7",
+    78
+   ],
+   [
+    "Nc6",
+    14
+   ],
+   [
+    "d5",
+    14
+   ]
+  ],
+  "opening": {
+   "eco": "C42",
+   "name": "Petrov's Defense"
+  }
+ },
+ {
+  "ply": 6,
+  "next": "4.Nf3",
+  "pos_total": 24192,
+  "played_count": 23199,
+  "played_stats": {
+   "white": 5534,
+   "draws": 15328,
+   "black": 2337,
+   "averageRating": 2430
+  },
+  "top": [
+   [
+    "Nf3",
+    23199
+   ],
+   [
+    "Nc4",
+    534
+   ],
+   [
+    "Nd3",
+    278
+   ],
+   [
+    "Nxf7",
+    181
+   ]
+  ],
+  "opening": {
+   "eco": "C42",
+   "name": "Petrov's Defense"
+  }
+ },
+ {
+  "ply": 7,
+  "next": "4...Nxe4",
+  "pos_total": 23199,
+  "played_count": 23195,
+  "played_stats": {
+   "white": 5530,
+   "draws": 15328,
+   "black": 2337,
+   "averageRating": 2405
+  },
+  "top": [
+   [
+    "Nxe4",
+    23195
+   ],
+   [
+    "Be7",
+    1
+   ],
+   [
+    "g6",
+    1
+   ],
+   [
+    "Nc6",
+    1
+   ],
+   [
+    "Qe7",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "C42",
+   "name": "Petrov's Defense"
+  }
+ },
+ {
+  "ply": 8,
+  "next": "5.Nc3",
+  "pos_total": 23196,
+  "played_count": 5920,
+  "played_stats": {
+   "white": 1579,
+   "draws": 3667,
+   "black": 674,
+   "averageRating": 2432
+  },
+  "top": [
+   [
+    "d4",
+    12863
+   ],
+   [
+    "Nc3",
+    5920
+   ],
+   [
+    "Qe2",
+    2152
+   ],
+   [
+    "d3",
+    836
+   ],
+   [
+    "c4",
+    735
+   ],
+   [
+    "Bd3",
+    677
+   ],
+   [
+    "Be2",
+    7
+   ],
+   [
+    "h3",
+    3
+   ],
+   [
+    "c3",
+    1
+   ],
+   [
+    "Bb5+",
+    1
+   ],
+   [
+    "Bc4",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "C42",
+   "name": "Petrov's Defense"
+  }
+ },
+ {
+  "ply": 9,
+  "next": "5...Nxc3",
+  "pos_total": 5920,
+  "played_count": 5087,
+  "played_stats": {
+   "white": 1281,
+   "draws": 3247,
+   "black": 559,
+   "averageRating": 2402
+  },
+  "top": [
+   [
+    "Nxc3",
+    5087
+   ],
+   [
+    "Nf6",
+    821
+   ],
+   [
+    "d5",
+    11
+   ],
+   [
+    "Bf5",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "C42",
+   "name": "Petrov's Defense: Nimzowitsch Attack"
+  }
+ },
+ {
+  "ply": 10,
+  "next": "6.dxc3",
+  "pos_total": 5088,
+  "played_count": 5078,
+  "played_stats": {
+   "white": 1280,
+   "draws": 3241,
+   "black": 557,
+   "averageRating": 2431
+  },
+  "top": [
+   [
+    "dxc3",
+    5078
+   ],
+   [
+    "bxc3",
+    10
+   ]
+  ],
+  "opening": {
+   "eco": "C42",
+   "name": "Petrov's Defense: Nimzowitsch Attack"
+  }
+ },
+ {
+  "ply": 11,
+  "next": "6...Be7",
+  "pos_total": 5077,
+  "played_count": 4785,
+  "played_stats": {
+   "white": 1196,
+   "draws": 3072,
+   "black": 517,
+   "averageRating": 2402
+  },
+  "top": [
+   [
+    "Be7",
+    4785
+   ],
+   [
+    "Nc6",
+    225
+   ],
+   [
+    "Nd7",
+    46
+   ],
+   [
+    "Bg4",
+    7
+   ],
+   [
+    "Be6",
+    6
+   ],
+   [
+    "Bf5",
+    4
+   ],
+   [
+    "h6",
+    2
+   ],
+   [
+    "d5",
+    1
+   ],
+   [
+    "Ke7",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "C42",
+   "name": "Petrov's Defense: Nimzowitsch Attack"
+  }
+ },
+ {
+  "ply": 12,
+  "next": "7.Be3",
+  "pos_total": 4785,
+  "played_count": 3389,
+  "played_stats": {
+   "white": 786,
+   "draws": 2270,
+   "black": 333,
+   "averageRating": 2435
+  },
+  "top": [
+   [
+    "Be3",
+    3389
+   ],
+   [
+    "Bf4",
+    1269
+   ],
+   [
+    "Bd3",
+    84
+   ],
+   [
+    "Qd4",
+    19
+   ],
+   [
+    "Bc4",
+    10
+   ],
+   [
+    "Be2",
+    8
+   ],
+   [
+    "h3",
+    3
+   ],
+   [
+    "g3",
+    2
+   ],
+   [
+    "h4",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "C42",
+   "name": "Petrov's Defense: Nimzowitsch Attack"
+  }
+ },
+ {
+  "ply": 13,
+  "next": "7...Nc6",
+  "pos_total": 3389,
+  "played_count": 1439,
+  "played_stats": {
+   "white": 348,
+   "draws": 964,
+   "black": 127,
+   "averageRating": 2420
+  },
+  "top": [
+   [
+    "O-O",
+    1621
+   ],
+   [
+    "Nc6",
+    1439
+   ],
+   [
+    "Nd7",
+    299
+   ],
+   [
+    "Be6",
+    11
+   ],
+   [
+    "c6",
+    6
+   ],
+   [
+    "Bg4",
+    4
+   ],
+   [
+    "Bf5",
+    2
+   ],
+   [
+    "h6",
+    2
+   ],
+   [
+    "c5",
+    2
+   ],
+   [
+    "Bf6",
+    2
+   ],
+   [
+    "d5",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "C42",
+   "name": "Petrov's Defense: Nimzowitsch Attack"
+  }
+ },
+ {
+  "ply": 14,
+  "next": "8.Qe2",
+  "pos_total": 1546,
+  "played_count": 0,
+  "played_stats": null,
+  "top": [
+   [
+    "Qd2",
+    1428
+   ],
+   [
+    "Bd3",
+    84
+   ],
+   [
+    "Bc4",
+    15
+   ],
+   [
+    "Qd5",
+    5
+   ],
+   [
+    "Qd3",
+    4
+   ],
+   [
+    "Be2",
+    4
+   ],
+   [
+    "Bb5",
+    3
+   ],
+   [
+    "h3",
+    1
+   ],
+   [
+    "Bf4",
+    1
+   ],
+   [
+    "Ke2",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "C42",
+   "name": "Petrov's Defense: Nimzowitsch Attack"
+  }
+ },
+ {
+  "ply": 15,
+  "next": "8...O-O",
+  "pos_total": 0,
+  "played_count": 0,
+  "played_stats": null,
+  "top": [],
+  "opening": {
+   "eco": "C42",
+   "name": "Petrov's Defense: Nimzowitsch Attack"
+  }
+ }
+]
