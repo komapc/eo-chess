@@ -30,6 +30,8 @@ import re
 import sys
 from pathlib import Path
 
+from PIL import Image
+
 KEYS = Path.home() / "keys"
 TOKEN = KEYS / "yt-token-sxakludo.json"
 SCOPES = ["https://www.googleapis.com/auth/youtube.force-ssl"]
@@ -113,8 +115,8 @@ def main():
     r = legi(d, a.short, a.nomo)
     srt = {} if a.short else {lg: d / "video" / f"{a.nomo}.{lg}.srt" for lg in ("eo", "en")}
     bildo = d / "bildoj/miniaturo.png"
-    if a.short and not bildo.exists():
-        bildo = None
+    if a.short and not (bildo.exists() and Image.open(bildo).height > Image.open(bildo).width):
+        bildo = None                             # шорту — только вертикальное превью (не превью длинного ролика)
     for p in [*srt.values(), *([bildo] if bildo else [])]:
         if not p.exists():
             sys.exit(f"mankas {p}")

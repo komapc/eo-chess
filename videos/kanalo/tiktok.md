@@ -4,6 +4,7 @@
 Tial ĉiuj planitaj kaj la du nulaj estas forigitaj; ekde nun unu filmeto tage, afiŝata tuj («Now»), laŭ ordono.
 
 Ordo ekde 8.12 (7.12, user): unue la filmetoj de partio 10, dum ili estas aktualaj — 11, 12, 13, 14; poste 3–9.
+Ekde 8.12: afiŝi la version kun kovrilo-hoko `*-k.mp4` (`tools/kovrilo.py`), kie ĝi ekzistas.
 
 | # | dosiero | stato |
 |---|---|---|
@@ -13,14 +14,14 @@ Ordo ekde 8.12 (7.12, user): unue la filmetoj de partio 10, dum ili estas aktual
 | 4 | `videos/03-partio-3/video/short-partio-tt.mp4` | |
 | 5 | `videos/04-partio-4/video/short-partio-tt.mp4` | |
 | 6 | `videos/05-partio-5/video/short-partio-tt.mp4` | |
-| 7 | `videos/06-partio-6/video/short-ofero-tt.mp4` | |
+| 7 | `videos/06-partio-6/video/short-ofero-tt-k.mp4` | |
 | 8 | `videos/07-partio-7/video/short-partio-tt.mp4` | |
 | 9 | `videos/08-partio-8/video/short-partio-tt.mp4` | |
 | 10 | `videos/10-partio-10/video/short-sola-tt.mp4` | afiŝita 7.12 23:19 (Now; tekstoj: `videos/10-partio-10/mallongaj/tiktok.md`) |
-| 11 | `videos/10-partio-10/video/short-kaptilo-tt.mp4` | partio 10, aktuala (tekstoj: `videos/10-partio-10/mallongaj/tiktok.md`) |
-| 12 | `videos/10-partio-10/video/short-kvalito-tt.mp4` | partio 10, aktuala (tekstoj: `videos/10-partio-10/mallongaj/tiktok.md`) |
-| 13 | `videos/10-partio-10/video/short-nulo-tt.mp4` | partio 10, aktuala (tekstoj: `videos/10-partio-10/mallongaj/tiktok.md`) |
-| 14 | `videos/10-partio-10/video/short-damoj-tt.mp4` | partio 10, aktuala (tekstoj: `videos/10-partio-10/mallongaj/tiktok.md`) |
+| 11 | `videos/10-partio-10/video/short-kaptilo-tt-k.mp4` | partio 10, aktuala (tekstoj: `videos/10-partio-10/mallongaj/tiktok.md`) |
+| 12 | `videos/10-partio-10/video/short-kvalito-tt-k.mp4` | partio 10, aktuala (tekstoj: `videos/10-partio-10/mallongaj/tiktok.md`) |
+| 13 | `videos/10-partio-10/video/short-nulo-tt-k.mp4` | partio 10, aktuala (tekstoj: `videos/10-partio-10/mallongaj/tiktok.md`) |
+| 14 | `videos/10-partio-10/video/short-damoj-tt-k.mp4` | partio 10, aktuala (tekstoj: `videos/10-partio-10/mallongaj/tiktok.md`) |
 
 Afiŝita jam: `videos/09-partio-9/video/short-pesilo-tt.mp4` (6.12 20:33).
 

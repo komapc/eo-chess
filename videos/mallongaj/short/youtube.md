@@ -2,6 +2,8 @@
 
 Alŝutita 2.12.2026: https://youtube.com/shorts/WMI1_6RkOx8 (tekstoj per `tools/yt_alsxuto.py videos/mallongaj/short short --short --video WMI1_6RkOx8 --fari`).
 
+Nova versio kun kovrilo-hoko (`video/short-k.mp4`, `tools/kovrilo.py`): alŝutita 8.12.2026 per API, privata: https://youtube.com/shorts/UTIcjJROc58; miniaturo, ligita video taWSNyFS0fA — farita 8.12. Mankas: Publish (kaj tiam kaŝi WMI1_6RkOx8).
+
 Dosiero: `video/short.mp4` (1080×1920, 47,9 s; rapidigita ×1,35; subtekstoj en la bildo). Propra sono: nova komenco [0.1]
 (registrita fine de `videos/mallongaj/mallonga.aup4`) + la prenoj de la longa video por 5.2–6.2 (sen „Ho jes:“ kaj sen
 „Nun Sindarov gvidas kvar kontraŭ du“ — do la video ne malaktualiĝas post la 7-a partio).
