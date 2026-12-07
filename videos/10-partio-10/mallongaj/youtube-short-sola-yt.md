@@ -1,6 +1,6 @@
 # YouTube Short — Partio 10: Nur unu movo savas — kion vi ludus? (kanalo ŝakludo)
 
-Dosiero: `../video/short-sola-yt.mp4` (1080×1920; rapidigita ×1,4; subtekstoj en la bildo). Alŝutita 7.12.2026 per API (`--alsxuti`), privata: https://youtube.com/shorts/tTUnkRw-wQ0; ligita video v10 — farita 7.12 (Studio). Mankas: Publish.
+Dosiero: `../video/short-sola-yt.mp4` (1080×1920; rapidigita ×1,4; subtekstoj en la bildo). Alŝutita 7.12.2026 per API (`--alsxuti`), privata: https://youtube.com/shorts/tTUnkRw-wQ0; ligita video v10 — farita 7.12 (Studio). Publika ekde 7.12 23:58.
 Tekstoj en Studio: `.venv/bin/python -I tools/yt_alsxuto.py videos/10-partio-10/mallongaj short-sola-yt --short --video=ID --fari`.
 
 ## Titolo (≤100 signoj)
