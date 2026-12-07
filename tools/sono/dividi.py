@@ -29,7 +29,8 @@ def main(args):
     for ln in (d / f"{pref}-pecoj-tempoj.txt").read_text(encoding="utf-8").splitlines():
         if "\t" in ln:
             ts, pid = ln.split("\t")[:2]
-            rows.append((sec(ts), pid.split()[0]))
+            if " " not in pid.strip():               # «6.8 (gluo inter du prenoj)» — склейка, не начало куска
+                rows.append((sec(ts), pid.strip()))
     wav = d / f"{pref}-provo.wav"
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                                 str(wav)], capture_output=True, text=True).stdout)
