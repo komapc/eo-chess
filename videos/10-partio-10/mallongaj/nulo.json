@@ -1,0 +1,132 @@
+{
+ "titolo": "0 el 3 milionoj · partio 10",
+ "rapido": 1.4,
+ "scenoj": [
+  {
+   "peco": "2.1",
+   "ply": 0,
+   "sinsekvo": [
+    {
+     "grande": "2 997 412",
+     "grande2": "majstraj partioj · Lichess"
+    },
+    {
+     "grande": "0",
+     "ruga": true,
+     "grande2": "post 8 movoj"
+    }
+   ]
+  },
+  {
+   "peco": "2.2",
+   "ply": 4,
+   "linio": "2… Nf6 — rusa defendo",
+   "grande": "36 198",
+   "grande2": "majstraj partioj · Lichess"
+  },
+  {
+   "peco": "2.3",
+   "sinsekvo": [
+    {
+     "ply": 5,
+     "linio": "3. Nxe5",
+     "grande": "24 693",
+     "grande2": "majstraj partioj · Lichess"
+    },
+    {
+     "ply": 6,
+     "linio": "3… d6",
+     "grande": "24 192",
+     "grande2": "majstraj partioj · Lichess"
+    },
+    {
+     "ply": 7,
+     "linio": "4. Nf3",
+     "grande": "23 199",
+     "grande2": "majstraj partioj · Lichess"
+    },
+    {
+     "ply": 8,
+     "linio": "4… Nxe4",
+     "grande": "23 196",
+     "grande2": "majstraj partioj · Lichess"
+    },
+    {
+     "ply": 9,
+     "linio": "5. Nc3",
+     "grande": "5 920",
+     "grande2": "majstraj partioj · Lichess"
+    },
+    {
+     "ply": 10,
+     "linio": "5… Nxc3",
+     "grande": "5 088",
+     "grande2": "majstraj partioj · Lichess"
+    },
+    {
+     "ply": 11,
+     "linio": "6. dxc3",
+     "grande": "5 077",
+     "grande2": "majstraj partioj · Lichess"
+    },
+    {
+     "ply": 12,
+     "linio": "6… Be7",
+     "grande": "4 785",
+     "grande2": "majstraj partioj · Lichess"
+    },
+    {
+     "ply": 13,
+     "linio": "7. Be3",
+     "grande": "3 389",
+     "grande2": "majstraj partioj · Lichess"
+    },
+    {
+     "ply": 14,
+     "linio": "7… Nc6",
+     "grande": "1 546",
+     "grande2": "majstraj partioj · Lichess"
+    }
+   ]
+  },
+  {
+   "peco": "2.4",
+   "ply": 15,
+   "linio": "8. Qe2!?",
+   "grande": "0",
+   "ruga": true,
+   "grande2": "partioj kun 8. Qe2 — neniu antaŭe"
+  },
+  {
+   "peco": "2.5",
+   "ply": 15,
+   "linio": "8. Qe2!?",
+   "lumoj": [
+    "f1"
+   ],
+   "foto": "sindarov",
+   "grande": "„Ĝi iom surprizis min.“",
+   "grando": 80,
+   "grande2": "— Sindarov"
+  },
+  {
+   "peco": "2.6",
+   "ply": 15,
+   "linio": "8. Qe2!?",
+   "foto": "gukesh",
+   "grande": "„Mi venas por batali en ĉiu partio.“",
+   "grando": 80,
+   "grande2": "— Gukeŝ"
+  },
+  {
+   "peco": "2.7",
+   "ply": 33,
+   "linio": "17. Ng5!",
+   "sagoj": [
+    "h5d1:r"
+   ],
+   "grande": "„Enua“?",
+   "grande2": "la tuta partio — en la longa video"
+  }
+ ]
+}

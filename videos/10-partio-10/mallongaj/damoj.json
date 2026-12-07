@@ -1,0 +1,265 @@
+{
+ "titolo": "La danco de la damoj · partio 10",
+ "rapido": 1.4,
+ "scenoj": [
+  {
+   "peco": "4.1",
+   "damoj": {
+    "blanka": 0,
+    "nigra": 0
+   },
+   "grande": "28 / 85",
+   "grande2": "movoj de damoj"
+  },
+  {
+   "peco": "4.2",
+   "sinsekvo": [
+    {
+     "damoj": {
+      "blanka": 1
+     },
+     "grande": "1",
+     "grande2": "movoj de la blanka damo"
+    },
+    {
+     "damoj": {
+      "blanka": 2
+     },
+     "grande": "2",
+     "grande2": "movoj de la blanka damo"
+    },
+    {
+     "damoj": {
+      "blanka": 3
+     },
+     "grande": "3",
+     "grande2": "movoj de la blanka damo"
+    },
+    {
+     "damoj": {
+      "blanka": 4
+     },
+     "grande": "4",
+     "grande2": "movoj de la blanka damo"
+    },
+    {
+     "damoj": {
+      "blanka": 5
+     },
+     "grande": "5",
+     "grande2": "movoj de la blanka damo"
+    },
+    {
+     "damoj": {
+      "blanka": 6
+     },
+     "grande": "6",
+     "grande2": "movoj de la blanka damo"
+    },
+    {
+     "damoj": {
+      "blanka": 7
+     },
+     "grande": "7",
+     "grande2": "movoj de la blanka damo"
+    },
+    {
+     "damoj": {
+      "blanka": 8
+     },
+     "grande": "8",
+     "grande2": "movoj de la blanka damo"
+    },
+    {
+     "damoj": {
+      "blanka": 9
+     },
+     "grande": "9",
+     "grande2": "movoj de la blanka damo"
+    },
+    {
+     "damoj": {
+      "blanka": 10
+     },
+     "grande": "10",
+     "grande2": "movoj de la blanka damo"
+    },
+    {
+     "damoj": {
+      "blanka": 11
+     },
+     "grande": "11",
+     "grande2": "movoj de la blanka damo"
+    },
+    {
+     "damoj": {
+      "blanka": 12
+     },
+     "grande": "12",
+     "grande2": "movoj de la blanka damo"
+    },
+    {
+     "damoj": {
+      "blanka": 13
+     },
+     "grande": "13",
+     "grande2": "movoj de la blanka damo"
+    },
+    {
+     "damoj": {
+      "blanka": 14
+     },
+     "grande": "14",
+     "grande2": "movoj de la blanka damo"
+    },
+    {
+     "damoj": {
+      "blanka": 15
+     },
+     "grande": "15",
+     "grande2": "movoj de la blanka damo"
+    }
+   ]
+  },
+  {
+   "peco": "4.3",
+   "sinsekvo": [
+    {
+     "damoj": {
+      "blanka": 15,
+      "nigra": 1
+     },
+     "grande": "1",
+     "grande2": "movoj de la nigra damo"
+    },
+    {
+     "damoj": {
+      "blanka": 15,
+      "nigra": 2
+     },
+     "grande": "2",
+     "grande2": "movoj de la nigra damo"
+    },
+    {
+     "damoj": {
+      "blanka": 15,
+      "nigra": 3
+     },
+     "grande": "3",
+     "grande2": "movoj de la nigra damo"
+    },
+    {
+     "damoj": {
+      "blanka": 15,
+      "nigra": 4
+     },
+     "grande": "4",
+     "grande2": "movoj de la nigra damo"
+    },
+    {
+     "damoj": {
+      "blanka": 15,
+      "nigra": 5
+     },
+     "grande": "5",
+     "grande2": "movoj de la nigra damo"
+    },
+    {
+     "damoj": {
+      "blanka": 15,
+      "nigra": 6
+     },
+     "grande": "6",
+     "grande2": "movoj de la nigra damo"
+    },
+    {
+     "damoj": {
+      "blanka": 15,
+      "nigra": 7
+     },
+     "grande": "7",
+     "grande2": "movoj de la nigra damo"
+    },
+    {
+     "damoj": {
+      "blanka": 15,
+      "nigra": 8
+     },
+     "grande": "8",
+     "grande2": "movoj de la nigra damo"
+    },
+    {
+     "damoj": {
+      "blanka": 15,
+      "nigra": 9
+     },
+     "grande": "9",
+     "grande2": "movoj de la nigra damo"
+    },
+    {
+     "damoj": {
+      "blanka": 15,
+      "nigra": 10
+     },
+     "grande": "10",
+     "grande2": "movoj de la nigra damo"
+    },
+    {
+     "damoj": {
+      "blanka": 15,
+      "nigra": 11
+     },
+     "grande": "11",
+     "grande2": "movoj de la nigra damo"
+    },
+    {
+     "damoj": {
+      "blanka": 15,
+      "nigra": 12
+     },
+     "grande": "12",
+     "grande2": "movoj de la nigra damo"
+    },
+    {
+     "damoj": {
+      "blanka": 15,
+      "nigra": 13
+     },
+     "grande": "13",
+     "grande2": "movoj de la nigra damo"
+    }
+   ]
+  },
+  {
+   "peco": "4.4",
+   "damoj": {
+    "blanka": 15,
+    "nigra": 13
+   },
+   "grande": "Ĉu ankaŭ ekster la tabulo estas iu „damo“?",
+   "grando": 80,
+   "grande2": "demando de ĵurnalisto"
+  },
+  {
+   "peco": "4.5",
+   "damoj": {
+    "blanka": 15,
+    "nigra": 13
+   },
+   "foto": "gukesh",
+   "grande": "„Mia patrino estas mia plej granda forto.“",
+   "grando": 76,
+   "grande2": "— Gukeŝ"
+  },
+  {
+   "peco": "4.6",
+   "damoj": {
+    "blanka": 15,
+    "nigra": 13
+   },
+   "grande": "Kiu damo dancis pli bone?",
+   "grando": 90,
+   "grande2": "la tuta partio — en la longa video"
+  }
+ ]
+}

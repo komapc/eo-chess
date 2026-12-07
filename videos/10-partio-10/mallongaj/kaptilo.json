@@ -1,0 +1,78 @@
+{
+ "titolo": "La kaptilo · partio 10",
+ "rapido": 1.4,
+ "scenoj": [
+  {
+   "peco": "5.1",
+   "ply": 59,
+   "linio": "30. Bc4",
+   "grande": "30… ?",
+   "grande2": "Sindarov etendas la manon…"
+  },
+  {
+   "peco": "5.2",
+   "ply": 59,
+   "variajxo": [
+    "Qe4"
+   ],
+   "linio": "30… Qe4?",
+   "grande2": "natura movo — sed…",
+   "grande": "Qe4?"
+  },
+  {
+   "peco": "5.3",
+   "ply": 59,
+   "variajxo": [
+    "Qe4",
+    "Be6+"
+   ],
+   "linio": "30… Qe4? 31. Be6+!",
+   "grande": "31. Be6+!",
+   "ruga": true,
+   "grande2": "kaptilo!"
+  },
+  {
+   "peco": "5.4",
+   "ply": 59,
+   "variajxo": [
+    "Qe4",
+    "Be6+"
+   ],
+   "sagoj": [
+    "e8e4:r",
+    "f3e4"
+   ],
+   "lumoj": [
+    "e6"
+   ],
+   "linio": "30… Qe4? 31. Be6+!",
+   "grande2": "la turo ne plu defendas la damon"
+  },
+  {
+   "peco": "5.5",
+   "ply": 59,
+   "linio": "30… ?",
+   "sinsekvo": [
+    {
+     "foto": "sindarov",
+     "grande": "~10 s",
+     "grande2": "por vidi la kaptilon"
+    },
+    {
+     "foto": "sindarov",
+     "grande": "„Mi ĝojas, ke mi prenis iom da tempo.“",
+     "grando": 76,
+     "grande2": "— Sindarov"
+    }
+   ]
+  },
+  {
+   "peco": "5.6",
+   "ply": 60,
+   "linio": "30… c6",
+   "grande": "Ĉu vi vidus ĝin?",
+   "grando": 100,
+   "grande2": "la tuta partio — en la longa video"
+  }
+ ]
+}
