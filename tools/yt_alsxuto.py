@@ -9,7 +9,7 @@
   .venv/bin/python -I tools/yt_alsxuto.py videos/05-partio-5 v5-rapida              # только показать
   .venv/bin/python -I tools/yt_alsxuto.py videos/05-partio-5 v5-rapida --video ID   # показать для этого ролика
   .venv/bin/python -I tools/yt_alsxuto.py videos/05-partio-5 v5-rapida --video ID --fari
-  … --short: шорт — тексты, переводы, дата, «не для детей», превью если есть bildoj/miniaturo.png (без srt и плейлиста;
+  … --short: шорт (тексты — <dir>/youtube-<nomo>.md, если есть, иначе youtube.md) — тексты, переводы, дата, «не для детей», превью если есть bildoj/miniaturo.png (без srt и плейлиста;
   «Angla titolo/priskribo» и «Ludlisto» в youtube.md не обязательны)
 
 OAuth-клиент (Desktop app): самый новый ~/keys/client_secret_*.json не из проекта daatan
@@ -69,8 +69,9 @@ def sekcio(md, nomo, nepra=True):
     return "\n".join(l for l in m.group(1).splitlines() if not l.startswith(">")).strip()
 
 
-def legi(d, short=False):
-    md = (d / "youtube.md").read_text(encoding="utf-8")
+def legi(d, short=False, nomo=None):
+    f = d / f"youtube-{nomo}.md"                 # несколько шортов в одной папке: youtube-<nomo>.md
+    md = (f if nomo and f.exists() else d / "youtube.md").read_text(encoding="utf-8")
     en = sekcio(md, "Angla titolo", not short)
     loc = {"en": {"title": en.splitlines()[0], "description": sekcio(md, "Angla priskribo")}} if en else {}
     for lg, tit, pri in re.findall(r"^### (\w+) — .*?\nTitolo:\n```\n(.*?)\n```\nPriskribo:\n```\n(.*?)\n```", md, re.S | re.M):
@@ -103,7 +104,7 @@ def main():
     ap.add_argument("--short", action="store_true", help="shorto: sen miniaturo, subtekstoj kaj ludlisto")
     a = ap.parse_args()
     d = Path(a.dir)
-    r = legi(d, a.short)
+    r = legi(d, a.short, a.nomo)
     srt = {} if a.short else {lg: d / "video" / f"{a.nomo}.{lg}.srt" for lg in ("eo", "en")}
     bildo = d / "bildoj/miniaturo.png"
     if a.short and not bildo.exists():

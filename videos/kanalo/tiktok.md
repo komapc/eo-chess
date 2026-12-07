@@ -3,6 +3,8 @@
 7.12.2026: planitaj afiŝoj ricevis 0 spektojn (Kaptilo 30 h, Ofero 12 h), tuja afiŝo «pesilo» — 43 en 4 h.
 Tial ĉiuj planitaj kaj la du nulaj estas forigitaj; ekde nun unu filmeto tage, afiŝata tuj («Now»), laŭ ordono.
 
+Ordo ekde 8.12 (7.12, user): unue la filmetoj de partio 10, dum ili estas aktualaj — 11, 12, 13, 14; poste 3–9.
+
 | # | dosiero | stato |
 |---|---|---|
 | 1 | `videos/mallongaj/short/video/short-tt.mp4` | afiŝita 7.12 ~00:55 (Now) |
