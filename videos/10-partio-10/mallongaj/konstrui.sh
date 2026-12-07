@@ -10,3 +10,4 @@ for n in sola nulo damoj kaptilo; do
   .venv/bin/python -I tools/tt_tabulo.py $D $n --yt     # Shorts
 done
 .venv/bin/python -I tools/tt_pesilo.py $D kvalito
+.venv/bin/python -I tools/kovrilo.py 10-partio-10    # обложка-крючок на кадр 0 → short-*-k.mp4 (их и выкладывать)
