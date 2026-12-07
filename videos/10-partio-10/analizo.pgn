@@ -22,7 +22,7 @@ respondoj al 1. e4. Sindarov ludis ĝin jam en la 4-a partio (FIDE).}
 {La atako de Nimzowitsch: blanko tuj interŝanĝas la ĉevalojn kaj poste
 rokas al la damflanko. En la majstra datumbazo 5. Nc3 aperas en 5 920 el
 23 196 partioj.}
-5... Nxc3 6. dxc3 Be7 7. Be3 Nc6 8. Qe2
+5... Nxc3 6. dxc3 Be7 7. Be3 Nc6 8. Qe2!?
 {La unua nova movo: en la majstra datumbazo de Lichess, en ĉi tiu
 pozicio neniu ludis 8. Qe2 (ĝis nun: 8. Qd2 en 1 428 partioj, 8. Bd3 en
 84). Novaĵo jam en la 8-a movo — malofta afero en tiel populara
@@ -45,7 +45,7 @@ kontraŭulo (FIDE).}
 {Malprecizaĵo, kiun Sindarov ludis tre rapide (FIDE) — en unu minuto
 (TWIC). Proksimume egala estis 16... Rfe8 kaj nur poste ...Bf6 (TWIC).}
 (16... Rfe8 17. Rde1 Bf6)
-17. Ng5
+17. Ng5!
 {18 minutoj da pensado — post ĝi Gukesh malantaŭis je 26 minutoj sur
 la horloĝo. Ĝi estas ankaŭ la unua elekto de la komputiloj (ChessBase).
 Blanko oferas kvaliton: post 17... Bxd1 nigro
@@ -72,7 +72,7 @@ ke tio tute venkas.“ (gazetara konferenco)}
 18... Rfe8
 {29 minutoj da pensado — la plej longa en la partio. Sindarov elektis la
 plej aktivan movon anstataŭ movi peonon antaŭ sia reĝo (FIDE).}
-19. Nxh7 Qxh4 20. Nxf6+ Qxf6 21. Rh1 Kf8 22. Qg3 Rxe3
+19. Nxh7 Qxh4 20. Nxf6+ Qxf6 21. Rh1 Kf8 22. Qg3! Rxe3!
 {Nigro redonas la kvaliton: nun la materialo estas egala. Sindarov: „Jam
 kiam mi ludis 18... Rfe8, mi pensis iom pri tio: redoni la turon sur e3
 kaj provi teni la pozicion.“ (gazetara konferenco)}
@@ -87,8 +87,8 @@ preteratentis la ideon Be4.“ Pri 23... g5 li diris: „Ĝi estas egaliga
 movo por la komputilo, sed ĝi aspektas tiel danĝera por nigro — praktike
 estas tre malfacile ludi tiel.“ Gukesh: „Post Qe5 mi tuj sciis, ke ĝi
 estis grava eraro.“ (gazetara konferenco)}
-(23... g5 24. Qh3 Re8 25. a4)
-24. Be4
+(23... g5! 24. Qh3 Re8 25. a4)
+24. Be4!
 {Minacas Bxc6 kaj la transiron de la turo h1–h8–e8 (ChessBase).}
 24... Re8 25. f4?
 {15 minutoj da pensado — kaj la avantaĝo malaperis. Laŭ Sesse kaj la
@@ -100,12 +100,12 @@ ludi a4 — tre forta movo. Post a4 mi estus en vera danĝero.“ Gukesh:
 „a4 estis unu el la movoj, kiujn mi pripensis. Iel mi subtaksis mian
 pozicion post ...g6: mi pensis, ke mi ne permesu al li ludi g6. Tial mi
 faris ĉiujn ĉi aferojn kun f4 kaj f5.“ (gazetara konferenco)}
-(25. a4 g5
+(25. a4! g5
 {Post la natura 25... Re6 blanko simpligas la ludon kaj gajnas la
 turan finalon (FIDE):}
 (25... Re6 26. Bxc6 Qxe3 27. Rh8+ Ke7 28. Re8+ Kf6 29. fxe3 bxc6 30. Ra8)
 26. Qf3 Nd8 27. Bxb7)
-25... Qe6 26. f5 Qe5 27. a4
+25... Qe6 26. f5 Qe5 27. a4?!
 {Nun a4 venas tro malfrue: nigro gajnas tempon por 27... Ke7, kaj lia
 reĝo foriras al la damflanko (ChessBase). Laŭ ChessBase kaj TWIC, pli
 bona estis 27. Bxc6, sed la nubo de Lichess donas al ĝi nur etan
@@ -118,26 +118,26 @@ Li klarigis: „La unua movo, kiu venas en la kapon, por trankviligi min,
 estas Qe4 — mi volis ludi ĝin tuj. Sed necesis al mi ĉirkaŭ dek sekundoj
 por kompreni, ke Qe4 estas kaptilo. Mi ĝojas, ke mi prenis iom da tempo.“
 (gazetara konferenco)}
-(30... Qe4? 31. Be6+
+(30... Qe4? 31. Be6+!
 {kaj blanko gajnas (TWIC).})
 31. Bd3 Kc7 32. Qg4 d5 33. Rh7 c5
 {Forta praktika movo: Gukesh pensis 5 minutojn el siaj lastaj 7 (FIDE).}
-34. Ka2
+34. Ka2?!
 {Laŭ ChessBase kaj TWIC, 33. Rh7 kaj 34. Ka2 estis malprecizaj, kaj nun
 pli bonajn ŝancojn havis nigro (laŭ la nubo de Lichess la diferenco
 estas eta). Post 34. Ka2 al Gukesh restis 2 minutoj 39 sekundoj por ses
 movoj, al Sindarov — pli ol 10 minutoj.}
-(34. f6 Qxf6 35. Rxg7
+(34. f6! Qxf6 35. Rxg7
 {egale (TWIC).})
 34... c4 35. Bf1 Qe4 36. Qg3+ Kd7
 37. Qf2 Qe1 38. Qf3 Qd2
 {Poste Sindarov bedaŭris, ke li ne ludis 38... Re5; li esperis, ke Gukesh
 ne trovos 39. f6 (FIDE, gazetara konferenco).}
-(38... Re5 39. Rh1
+(38... Re5!? 39. Rh1
 {nigro staras iom pli bone (la nubo de Lichess).}
 (39. Rxg7? Qc1
 {kaj nigro venkas (TWIC).}))
-39. f6
+39. f6!
 {La sola savanta movo: laŭ la nubo de Lichess ĉiuj aliaj movoj perdas.
 Sindarov: „Li trovis la movon f6, kiu estas super forta. Li pensis nur
 30 sekundojn — li kredis sian intuicion.“ (gazetara konferenco) Post
@@ -148,9 +148,16 @@ tempokontrolo mi simple ellasis miajn emociojn.“ (gazetara konferenco)}
 39... gxf6
 (39... g6 40. Bd3!
 {Kaj Gukesh devus trovi ankoraŭ unu solan movon: ĉiuj aliaj perdas
-(TWIC; la nubo de Lichess).})
+(TWIC; la nubo de Lichess). Denove ofero de kuriero: post 40... Qxd3?
+41. cxd3 nigro perdas la damon; post 40... cxd3 41. Qxd5+ blanko ŝakas ĝis
+remiso; se nigro ne prenas, blanko minacas 41. Qxd5+ kaj la kuriero celas
+g6 (Stockfish).})
 40. Rh4 Nc6 41. Qxf6 Qxc2 42. Qxf7+
-Kd6 43. Qxe8
+Kd6!
+{Sindarov lasas sian turon: ĉiuj aliaj movoj perdas (42... Ne7 43. Rd4;
+42... Re7 43. Qxd5+), sed post la preno la nigra damo ŝakas senfine
+(Stockfish). La tria turo fordonita en ĉi tiu partio.}
+43. Qxe8
 {Remiso. Blanko gajnis turon, sed nigro havas eternan ŝakon: 43... Qb3+
 44. Kb1 Qd1+ 45. Ka2 Qb3+ kaj tiel plu. Gukesh: „Estis unu momento, kiam
 mi povis ludi pli bone, kvankam mi ne certas, ĉu tio tute venkus. Nun mi

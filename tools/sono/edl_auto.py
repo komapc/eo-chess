@@ -10,7 +10,7 @@
 Поправка ошибки = дописать фразу в конец проекта Audacity (любая дорожка) и пересобрать (tools/sono/v_build.sh).
 fiksoj.json (необязательно, ручные поправки):
   {"ignori": [[клип, от_с], …],            — не использовать этот блок (клип и его начало, ±0,5 с)
-   "pecoj": {"2.3": [[клип, от, до], …]}}  — кусок целиком задан вручную
+   "pecoj": {"2.3": [[клип, от, до], …]}}  — кусок целиком задан вручную; [] — куска нет
 Печатает куски, собранные из нескольких дублей (их стоит послушать), и слова, которых нет ни в одном дубле.
 """
 import difflib
@@ -190,8 +190,11 @@ def main(pecoj, asr, segs_p, out, fiksoj=None):
             else:
                 merged.append([k, a, z])
         edl[p] = merged
-    for p, v in fx.get("pecoj", {}).items():
-        edl[p] = v
+    for p, v in fx.get("pecoj", {}).items():                      # [] — куска нет (не записан, чужой дубль)
+        if v:
+            edl[p] = v
+        else:
+            edl.pop(p, None)
     for p, segl in edl.items():
         if len(segl) > 1:
             report.append(f"  {p}: " + " + ".join(f"k{k:02} {a:.1f}–{z:.1f}" for k, a, z in segl))

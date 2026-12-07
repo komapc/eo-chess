@@ -83,7 +83,7 @@ def main(video_dir):
                 say(1, cue, f"mankas la dosiero {cue.split()[0]}")
             if cue.startswith("reago") and cue.split()[1] not in homoj:
                 say(1, cue, f"«{cue.split()[1]}» ne estas en data/fotoj/homoj.json")
-            if cue.startswith("glumarko") and cue.split()[1] not in GLUMARKOJ:
+            if cue.startswith("glumarko") and cue.split()[1].split(":")[0] not in GLUMARKOJ:
                 say(0, cue, f"glumarko «{cue.split()[1]}» — konataj: {', '.join(GLUMARKOJ)}")
             if not cue.startswith("tabulo"):
                 continue
