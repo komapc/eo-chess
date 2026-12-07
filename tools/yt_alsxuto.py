@@ -6,12 +6,14 @@
 проекта, становились «Locked as private». Сейчас документация (quota_and_compliance_audits, обновлена 23.11.2026)
 говорит обратное: «Videos uploaded with the videos.insert method from unverified API projects aren't restricted to
 private viewing mode» (лимит — 100 загрузок в день); справка YouTube (answer/7300965) всё ещё упоминает блокировку
-за загрузку «unverified third party API service» — нами не проверено. Статус приватности скрипт не трогает (Publish нажимает автор);
+за загрузку «unverified third party API service». Проверено 7.12.2026: пять шортов, загруженных --alsxuti,
+не заблокированы (Studio: «No notices», доступны Unlisted/Public). Статус приватности скрипт не трогает (Publish нажимает автор);
 конечную заставку и карточки (i) в API не задать — они в Studio вручную.
 
   .venv/bin/python -I tools/yt_alsxuto.py videos/05-partio-5 v5-rapida              # только показать
   .venv/bin/python -I tools/yt_alsxuto.py videos/05-partio-5 v5-rapida --video ID   # показать для этого ролика
   .venv/bin/python -I tools/yt_alsxuto.py videos/05-partio-5 v5-rapida --video ID --fari
+  … --alsxuti video/x.mp4 --fari (без --video): загрузить через API приватным и сразу заполнить
   … --short: шорт (тексты — <dir>/youtube-<nomo>.md, если есть, иначе youtube.md) — тексты, переводы, дата, «не для детей», превью если есть bildoj/miniaturo.png (без srt и плейлиста;
   «Angla titolo/priskribo» и «Ludlisto» в youtube.md не обязательны)
 
@@ -105,6 +107,7 @@ def main():
     ap.add_argument("--video", help="ID de la video en YouTube")
     ap.add_argument("--fari", action="store_true", help="vere ŝanĝi (sen ĝi — nur montri)")
     ap.add_argument("--short", action="store_true", help="shorto: sen miniaturo, subtekstoj kaj ludlisto")
+    ap.add_argument("--alsxuti", help="mp4: alŝuti per API kiel privata (videos.insert), poste plenigi kiel kutime")
     a = ap.parse_args()
     d = Path(a.dir)
     r = legi(d, a.short, a.nomo)
@@ -124,6 +127,23 @@ def main():
     yt = servo()
     ch = yt.channels().list(part="snippet,contentDetails", mine=True).execute()["items"][0]
     print(f"kanalo: {ch['snippet']['title']} ({ch['id']})")
+    if a.alsxuti and a.fari and not a.video:
+        from googleapiclient.http import MediaFileUpload
+        up = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+        last = yt.playlistItems().list(part="snippet", playlistId=up, maxResults=1).execute()["items"]
+        kat = yt.videos().list(part="snippet", id=last[0]["snippet"]["resourceId"]["videoId"]).execute()[
+            "items"][0]["snippet"]["categoryId"] if last else "27"
+        req = yt.videos().insert(part="snippet,status,localizations,recordingDetails", body={
+            "snippet": {"title": r["titolo"], "description": r["priskribo"], "tags": r["etikedoj"],
+                        "categoryId": kat, "defaultLanguage": "eo", "defaultAudioLanguage": "eo"},
+            "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": False},
+            "localizations": r["loc"], "recordingDetails": {"recordingDate": dato}},
+            media_body=MediaFileUpload(a.alsxuti, mimetype="video/mp4", chunksize=-1, resumable=True))
+        resp = None
+        while resp is None:
+            _, resp = req.next_chunk()
+        a.video = resp["id"]
+        print(f"✓ alŝutita privata: {a.video} · {resp['status'].get('uploadStatus')} · {resp['status'].get('privacyStatus')}")
     if not a.video:
         up = ch["contentDetails"]["relatedPlaylists"]["uploads"]
         items = yt.playlistItems().list(part="snippet,status", playlistId=up, maxResults=5).execute()["items"]
