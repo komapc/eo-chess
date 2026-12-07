@@ -1,7 +1,7 @@
 # TikTok / Shorts — Partio 10: kvin mallongaj filmetoj
 
 > MALNETO (7.12.2026). Kvin vertikalaj klipoj po 25–40 s el la deka partio (Gukeŝ – Sindarov). Unu registrado por ĉiuj: sekcio = klipo, alineo = peco (`pecoj.txt`, `pecoj.html`).
-> Reguloj: hoko en la unua sekundo (nombro aŭ demando, grande sur la ekrano); ĉio grava legeblas ankaŭ sen sono; la rezulto de la partio NE estas nomata — ĉiu klipo finiĝas per „la tuta partio — en la longa video“ (Shorts: rilata video v10 Xwwl8LirTe4).
+> Reguloj: hoko en la unua sekundo (nombro aŭ demando, grande sur la ekrano); ĉio grava legeblas ankaŭ sen sono; la rezulto de la partio NE estas nomata — en Shorts la klipo finiĝas per „la tuta partio — en la longa video“ (rilata video v10 Xwwl8LirTe4); en TikTok tiu frazo estas fortranĉita (`tiktok` en <nomo>.json).
 > Movoj en la parolo — vortoj, sur la ekrano — notacio, grande, ĝuste dum la vorto. Oferoj ĉiam kun „!“.
 > Faktoj — el `../analizo.pgn`, `../faktoj.md`, `../esploro/masters.json`, `../evals.json` (Sesse); vidu „Fontoj“ sube.
 

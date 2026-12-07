@@ -4,6 +4,10 @@
 Запуск:
     .venv/bin/python -I tools/tt_tabulo.py <dir> <nomo>          # звук: sono/<nomo>.wav + sono/<nomo>-pecoj-tempoj.txt
     .venv/bin/python -I tools/tt_tabulo.py <dir> <nomo> --seka   # без записи: тишина, длительности — «~N s» из pecoj.txt
+    .venv/bin/python -I tools/tt_tabulo.py <dir> <nomo> --yt     # YouTube Shorts: полностью, с «la longa video»
+Без --yt при «tiktok» в <nomo>.json — версия TikTok: в TikTok ссылки на YouTube нет (и платформа режет охват за
+уводы наружу), поэтому последняя фраза обрезается: звук — до «gxis» (с от начала последнего куска, до ускорения),
+из титров убирается «forigi», поля сцен заменяются из «scenoj»: {"<peco>": {"grande2": "…"}}.
 <dir> — папка клипов (напр. videos/10-partio-10/mallongaj) с pecoj.txt и <nomo>.json; партия — <dir>/../partio-*.pgn.
 
 <nomo>.json: {"titolo": "…", "rapido": 1.3, "sono": "<nomo>.wav",
@@ -21,7 +25,7 @@
      "damoj": {"blanka": 15, "nigra": 0},   # доска только с ферзями + следы первых N ходов каждого
      "sinsekvo": [{…}, …]}]}         # подсостояния поровну на время куска (те же поля, перекрывают сцену);
                                      # «je»: 0.8 — подсостояние с 80 % куска
-Безопасная зона TikTok: y 205…1620, справа ≤940 при y≥1000. Выход: <dir>/../video/short-<nomo>-tt.mp4 (или -seka.mp4).
+Безопасная зона TikTok: y 205…1620, справа ≤940 при y≥1000. Выход: <dir>/../video/short-<nomo>-tt.mp4 (TikTok; -yt.mp4 — Shorts; -seka.mp4).
 """
 import hashlib
 import json
@@ -181,10 +185,11 @@ def render(out, st, title, game_boards, qpaths, fotoj, credit):
 
 
 def main(args):
-    seka = "--seka" in args
+    seka, yt = "--seka" in args, "--yt" in args
     pos = [a for a in args if not a.startswith("--")]
     vdir, nomo = Path(pos[0]), pos[1]
     cfg = json.loads((vdir / f"{nomo}.json").read_text(encoding="utf-8"))
+    tk = None if yt else cfg.get("tiktok")
     rapido = float(cfg.get("rapido", 1))
     root = vdir.parent
     game = chess.pgn.read_game(open(next(root.glob("partio-*.pgn")), encoding="utf-8"))
@@ -192,6 +197,10 @@ def main(args):
     qpaths = queen_paths(game)
     pecoj = {p[0]: p for p in read_pecoj(vdir / "pecoj.txt")}
     scenes = cfg["scenoj"]
+    if tk:                                        # TikTok: без отсылки к длинному видео
+        scenes = [{**sc, **tk.get("scenoj", {}).get(sc["peco"], {})} for sc in scenes]
+        for pid, p in pecoj.items():
+            pecoj[pid] = (p[0], p[1], " ".join(p[2].replace(tk.get("forigi", "\0"), "").split()))
 
     # время кусков (после ускорения), затем вставки отсчёта
     if seka:
@@ -207,7 +216,8 @@ def main(args):
         dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                                     str(audio)], capture_output=True, text=True).stdout)
         starts = [tempoj[sc["peco"]] / rapido for sc in scenes]
-        audio_end = dur / rapido
+        cut = tempoj[scenes[-1]["peco"]] + tk["gxis"] if tk else None
+        audio_end = (cut or dur) / rapido
     inserts = []                     # (время вставки в исходной шкале, длительность)
     shift, starts2 = 0.0, []
     for i, sc in enumerate(scenes):
@@ -326,7 +336,8 @@ def main(args):
     # звук: ускорение, вставки тиканья
     fmt = "aformat=sample_rates=48000:channel_layouts=stereo"
     if audio:
-        src = [f"[1:a]{'atempo=%g,' % rapido if rapido != 1 else ''}{DEESSER},{fmt}[v0]"]
+        trim = f"atrim=0:{cut:.3f},afade=t=out:st={cut - 0.06:.3f}:d=0.06," if audio and tk else ""
+        src = [f"[1:a]{trim}{'atempo=%g,' % rapido if rapido != 1 else ''}{DEESSER},{fmt}[v0]"]
     else:
         src = [f"anullsrc=r=48000:cl=stereo,atrim=0:{audio_end:.3f}[v0]"]
     parts, cuts, prev = [], [x[0] for x in inserts], 0.0
@@ -344,7 +355,7 @@ def main(args):
         src.append("[v0]apad[a]")
     outdir = root / "video"
     outdir.mkdir(exist_ok=True)
-    out = outdir / f"short-{nomo}-{'seka' if seka else 'tt'}.mp4"
+    out = outdir / f"short-{nomo}-{'seka' if seka else 'yt' if yt else 'tt'}.mp4"
     cmd = ["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst)]
     if audio:
         cmd += ["-i", str(audio)]
