@@ -1,0 +1,178 @@
+{
+ "_": "Обложки-крючки шортов (tools/kovrilo.py): кадр 0 ролика. Результат партии не раскрывать; жертвы — с «!».",
+ "kovriloj": {
+  "sola10": {
+   "supro": "MONDĈAMPIONECO 2026 · PARTIO 10",
+   "pgn": "videos/10-partio-10/partio-10.pgn",
+   "ply": 76,
+   "signo": "1:31",
+   "ruga": true,
+   "grande": "2 MOVOJ",
+   "plato": "NUR UNU SAVAS!",
+   "fotoj": [
+    {
+     "dosiero": "videos/10-partio-10/bildoj/fotoj/gukesh.jpg",
+     "nomo": "GUKEŜ",
+     "kredito": "Foto: Frans Peeters, CC BY-SA 2.0"
+    },
+    {
+     "dosiero": "videos/10-partio-10/bildoj/fotoj/sindarov.jpg",
+     "nomo": "SINDAROV",
+     "kredito": "TheBoburshokh, CC BY 4.0"
+    }
+   ]
+  },
+  "kaptilo10": {
+   "supro": "MONDĈAMPIONECO 2026 · PARTIO 10",
+   "pgn": "videos/10-partio-10/partio-10.pgn",
+   "ply": 59,
+   "signo": "30… ?",
+   "grande": "KAŜITA KAPTILO",
+   "plato": "ĈU VI VIDAS ĜIN?",
+   "fotoj": [
+    {
+     "dosiero": "videos/10-partio-10/bildoj/fotoj/gukesh.jpg",
+     "nomo": "GUKEŜ",
+     "kredito": "Foto: Frans Peeters, CC BY-SA 2.0"
+    },
+    {
+     "dosiero": "videos/10-partio-10/bildoj/fotoj/sindarov.jpg",
+     "nomo": "SINDAROV",
+     "kredito": "TheBoburshokh, CC BY 4.0"
+    }
+   ]
+  },
+  "nulo10": {
+   "supro": "MONDĈAMPIONECO 2026 · PARTIO 10",
+   "pgn": "videos/10-partio-10/partio-10.pgn",
+   "ply": 15,
+   "signo": "0",
+   "grande": "EL 3 MILIONOJ",
+   "plato": "POST NUR 8 MOVOJ!",
+   "fotoj": [
+    {
+     "dosiero": "videos/10-partio-10/bildoj/fotoj/gukesh.jpg",
+     "nomo": "GUKEŜ",
+     "kredito": "Foto: Frans Peeters, CC BY-SA 2.0"
+    },
+    {
+     "dosiero": "videos/10-partio-10/bildoj/fotoj/sindarov.jpg",
+     "nomo": "SINDAROV",
+     "kredito": "TheBoburshokh, CC BY 4.0"
+    }
+   ]
+  },
+  "damoj10": {
+   "supro": "MONDĈAMPIONECO 2026 · PARTIO 10",
+   "kadro": {
+    "t": 14,
+    "skatolo": [
+     170,
+     720,
+     910,
+     1460
+    ]
+   },
+   "grande": "DANCO DE DAMOJ",
+   "plato": "28 MOVOJ EL 85!",
+   "fotoj": [
+    {
+     "dosiero": "videos/10-partio-10/bildoj/fotoj/gukesh.jpg",
+     "nomo": "GUKEŜ",
+     "kredito": "Foto: Frans Peeters, CC BY-SA 2.0"
+    },
+    {
+     "dosiero": "videos/10-partio-10/bildoj/fotoj/sindarov.jpg",
+     "nomo": "SINDAROV",
+     "kredito": "TheBoburshokh, CC BY 4.0"
+    }
+   ]
+  },
+  "kvalito10": {
+   "supro": "MONDĈAMPIONECO 2026 · PARTIO 10",
+   "pgn": "videos/10-partio-10/partio-10.pgn",
+   "ply": 44,
+   "signo": "Rxe3!",
+   "grande": "DU OFEROJ!",
+   "plato": "— EN UNU PARTIO!",
+   "fotoj": [
+    {
+     "dosiero": "videos/10-partio-10/bildoj/fotoj/gukesh.jpg",
+     "nomo": "GUKEŜ",
+     "kredito": "Foto: Frans Peeters, CC BY-SA 2.0"
+    },
+    {
+     "dosiero": "videos/10-partio-10/bildoj/fotoj/sindarov.jpg",
+     "nomo": "SINDAROV",
+     "kredito": "TheBoburshokh, CC BY 4.0"
+    }
+   ]
+  },
+  "ofero6": {
+   "supro": "MONDĈAMPIONECO 2026 · PARTIO 6",
+   "pgn": "videos/06-partio-6/partio-6.pgn",
+   "ply": 26,
+   "signo": "Rxf3!",
+   "grande": "KVALITA OFERO!",
+   "plato": "KAJ KIO NUN?",
+   "fotoj": [
+    {
+     "dosiero": "videos/10-partio-10/bildoj/fotoj/gukesh.jpg",
+     "nomo": "GUKEŜ",
+     "kredito": "Foto: Frans Peeters, CC BY-SA 2.0"
+    },
+    {
+     "dosiero": "videos/10-partio-10/bildoj/fotoj/sindarov.jpg",
+     "nomo": "SINDAROV",
+     "kredito": "TheBoburshokh, CC BY 4.0"
+    }
+   ]
+  },
+  "nul": {
+   "supro": "ŜAKA MONDĈAMPIONECO",
+   "ply": 0,
+   "signo": "0",
+   "grande": "NUL MOVOJ",
+   "plato": "— EĈ DUFOJE!",
+   "fotoj": [
+    {
+     "dosiero": "data/fotoj/fischer72-commons.jpg",
+     "skatolo": [
+      134,
+      0,
+      1074,
+      1208
+     ],
+     "nomo": "FISCHER 1972",
+     "kredito": "Fotoj: Bert Verhoeff / Anefo · CC0"
+    },
+    {
+     "dosiero": "data/fotoj/kramnik11-commons.jpg",
+     "skatolo": [
+      98,
+      66,
+      1016,
+      1213
+     ],
+     "nomo": "KRAMNIK 2006",
+     "kredito": "Stefan64 · CC BY-SA 3.0"
+    }
+   ]
+  }
+ },
+ "videoj": {
+  "videos/10-partio-10/video/short-sola-tt.mp4": "sola10",
+  "videos/10-partio-10/video/short-sola-yt.mp4": "sola10",
+  "videos/10-partio-10/video/short-kaptilo-tt.mp4": "kaptilo10",
+  "videos/10-partio-10/video/short-kaptilo-yt.mp4": "kaptilo10",
+  "videos/10-partio-10/video/short-nulo-tt.mp4": "nulo10",
+  "videos/10-partio-10/video/short-nulo-yt.mp4": "nulo10",
+  "videos/10-partio-10/video/short-damoj-tt.mp4": "damoj10",
+  "videos/10-partio-10/video/short-damoj-yt.mp4": "damoj10",
+  "videos/10-partio-10/video/short-kvalito-tt.mp4": "kvalito10",
+  "videos/06-partio-6/video/short-ofero.mp4": "ofero6",
+  "videos/06-partio-6/video/short-ofero-tt.mp4": "ofero6",
+  "videos/mallongaj/short/video/short.mp4": "nul",
+  "videos/mallongaj/short/video/short-tt.mp4": "nul"
+ }
+}
