@@ -1,6 +1,6 @@
 # YouTube Short — Partio 10: Turo kontraŭ kuriero — dufoje! (kanalo ŝakludo)
 
-Dosiero: `../video/short-kvalito-tt.mp4` (1080×1920; rapidigita ×1,4; subtekstoj en la bildo). Alŝutita 7.12.2026 per API (`--alsxuti`), privata: https://youtube.com/shorts/ATUEXOAg9HE — mankas: ligita video, Publish.
+Dosiero: `../video/short-kvalito-tt.mp4` (1080×1920; rapidigita ×1,4; subtekstoj en la bildo). Alŝutita 7.12.2026 per API (`--alsxuti`), privata: https://youtube.com/shorts/ATUEXOAg9HE; ligita video v10 — farita 7.12 (Studio). Mankas: Publish.
 Tekstoj en Studio: `.venv/bin/python -I tools/yt_alsxuto.py videos/10-partio-10/mallongaj short-kvalito-tt --short --video=ID --fari`.
 
 ## Titolo (≤100 signoj)
