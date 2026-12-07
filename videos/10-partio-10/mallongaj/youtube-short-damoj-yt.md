@@ -1,6 +1,6 @@
 # YouTube Short — Partio 10: La danco de la damoj: 28 el 85 (kanalo ŝakludo)
 
-Dosiero: `../video/short-damoj-yt.mp4` (1080×1920; rapidigita ×1,4; subtekstoj en la bildo). Alŝutita 7.12.2026 per API (`--alsxuti`), privata: https://youtube.com/shorts/8UXZ-EsF2II; ligita video v10 — farita 7.12 (Studio). Mankas: Publish.
+Dosiero: `../video/short-damoj-yt-k.mp4` (1080×1920; rapidigita ×1,4; subtekstoj en la bildo; kovrilo-hoko 1,2 s — `tools/kovrilo.py`). Alŝutita 8.12.2026 per API (`--alsxuti`), privata: https://youtube.com/shorts/3vH9Od3APTs; ligita video v10 — farita 8.12 (Studio). Mankas: Publish. La malnova versio sen kovrilo (8UXZ-EsF2II) — forigita 8.12.
 Tekstoj en Studio: `.venv/bin/python -I tools/yt_alsxuto.py videos/10-partio-10/mallongaj short-damoj-yt --short --video=ID --fari`.
 
 ## Titolo (≤100 signoj)
