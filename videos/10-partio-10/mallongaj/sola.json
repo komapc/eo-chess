@@ -1,0 +1,86 @@
+{
+ "titolo": "La sola movo · partio 10",
+ "rapido": 1.4,
+ "horlogxo": {
+  "de": "1.1",
+  "al": "1.4",
+  "blanka": [
+   91,
+   60
+  ],
+  "nigra": 227
+ },
+ "scenoj": [
+  {
+   "peco": "1.1",
+   "ply": 76,
+   "horlogxoj": true,
+   "grande": "2 movoj · 1 savas",
+   "grando": 110
+  },
+  {
+   "peco": "1.2",
+   "ply": 76,
+   "horlogxoj": true,
+   "grande": "Partio 10",
+   "grande2": "Mondĉampioneco 2026 · Gukeŝ – Sindarov",
+   "lumoj": [
+    "d2"
+   ]
+  },
+  {
+   "peco": "1.3",
+   "ply": 76,
+   "horlogxoj": true,
+   "grande": "Ĉiuj movoj perdas — krom unu",
+   "grando": 90,
+   "retronombrado": 5
+  },
+  {
+   "peco": "1.4",
+   "ply": 77,
+   "horlogxoj": true,
+   "grande": "39. f6!",
+   "grande2": "peona ofero · la sola savanta movo"
+  },
+  {
+   "peco": "1.5",
+   "ply": 77,
+   "sagoj": [
+    "f6g7",
+    "f6e7"
+   ],
+   "lumoj": [
+    "d7"
+   ],
+   "linio": "39. f6!",
+   "grande2": "la peono rompas la ŝirmon de la nigra reĝo"
+  },
+  {
+   "peco": "1.6",
+   "ply": 77,
+   "linio": "39. f6!",
+   "sinsekvo": [
+    {
+     "foto": "gukesh",
+     "grande": "31 s",
+     "grande2": "pensado de Gukeŝ"
+    },
+    {
+     "foto": "sindarov",
+     "grande": "„Li kredis sian intuicion.“",
+     "grando": 80,
+     "grande2": "— Sindarov"
+    }
+   ]
+  },
+  {
+   "peco": "1.7",
+   "ply": 77,
+   "linio": "39. f6!",
+   "grande": "Ĉu vi trovis ĝin?",
+   "grando": 100,
+   "grande2": "la tuta partio — en la longa video"
+  }
+ ]
+}

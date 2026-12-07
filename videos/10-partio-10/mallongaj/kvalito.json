@@ -1,0 +1,14 @@
+{"partio": 10, "nomo": "kvalito", "titolo": "Turo kontraŭ kuriero — dufoje!", "flankoj": ["gukesh", "sindarov"],
+ "start_angulo": 0, "rapido": 1.4,
+ "scenoj": [
+  {"peco": "3.1", "nodo": 32, "noto": "Partio 10", "noto2": "Gukeŝ – Sindarov",
+   "konteksto": {"supro": "ŜAKA MONDĈAMPIONECO 2026", "loko": "Ĝenevo · 14 partioj", "antaux": "post 9 partioj",
+                 "maldekstre": ["GUKEŜ", "Barato · mondĉampiono"], "dekstre": ["SINDAROV", "Uzbekio · defianto"],
+                 "poentoj": "3½ : 5½", "sube": "Turo = 5 peonoj · kuriero = 3"}},
+  {"peco": "3.2", "nodo": 33, "noto": "17. Ng5!", "noto2": "la turo d1 sub atako", "sagoj": ["f3g5", "h5d1"]},
+  {"peco": "3.3", "nodo": 34, "noto": "17… Bxd1", "noto2": "materialo: –2 por Gukeŝ"},
+  {"peco": "3.4", "nodo": 37, "noto": "19. Nxh7", "noto2": "la nigra damo — sur a4", "sagoj": ["g5h7"]},
+  {"peco": "3.5", "nodo": 41, "noto": "20. Nxf6+ … 21. Rh1", "noto2": "minaco: Qh8#", "sagoj": ["h2h8"]},
+  {"peco": "3.6", "nodo": 44, "noto": "22… Rxe3!", "noto2": "materialo: 0"},
+  {"peco": "3.7", "nodo": 46, "noto": "23… Qe5?"},
+  {"peco": "3.8", "nodo": 48, "noto": "24… Re8", "noto2": "Kion vi ludus?"}]}

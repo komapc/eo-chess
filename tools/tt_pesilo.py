@@ -3,6 +3,7 @@
 Запуск:
     .venv/bin/python -I tools/tt_pesilo.py <dir>            # с записью: sono/<nomo>.wav + sono/<nomo>-pecoj-tempoj.txt
     .venv/bin/python -I tools/tt_pesilo.py <dir> --seka     # без записи: тишина, длительности — оценки «~N s» из pecoj.txt
+    .venv/bin/python -I tools/tt_pesilo.py <dir> <nomo> [--seka]   # сцены из <dir>/<nomo>.json (несколько клипов в одной папке)
 <dir> — папка клипа (напр. videos/09-partio-9/pesilo) со scenoj.json и pecoj.txt; оценки — ../evals.json (Sesse).
 
 scenoj.json: {"partio": 9, "nomo": "pesilo", "titolo": "…", "scenoj": [
@@ -14,6 +15,7 @@ scenoj.json: {"partio": 9, "nomo": "pesilo", "titolo": "…", "scenoj": [
   Последний ход — подсветка клеток + стрелка (если у сцены нет своих «sagoj»).
   Необязательно: "sono": "pesilo-ss.wav" — другой файл звука в sono/ (напр. без вдохов, tools/sono/spiroj.py);
   "rapido": 1.5 — ускорить речь (atempo, высота голоса та же) и все тайминги.
+  "flankoj": ["gukesh", "sindarov"] — кто на левой (= белые, + оценки) и правой чаше; по умолчанию Синдаров слева.
 
 Слои (кэш по хешу параметров в <dir>/kasxmemoro/): fono — фон+заголовок+табличка с ходом+доска, по одному на сцену;
 pozo — коромысло, чаши с фото, мешок, корона, по одному на квантованный угол. Движение — пружина с затуханием,
@@ -35,6 +37,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from cards_00 import ACCENT, ACCENT2, BG, MUTED, PANEL, TEXT, board_png, font  # noqa: E402
 from partioj_site import nodes_of  # noqa: E402
 from short import ass_time  # noqa: E402
+from tekstoj_site import kampoj  # noqa: E402
 
 import chess  # noqa: E402
 import chess.pgn  # noqa: E402
@@ -50,6 +53,7 @@ GOLD = (255, 200, 60)
 BOX = (300, 590, 780, 690)        # табличка с ходом — «основание» весов
 BOARD_Y, BOARD = 725, 740         # доска x 170…910; под ней — подпись к фото (y 1478), ниже титры
 OMEGA, ZETA, DELAY = 7.0, 0.38, 0.25
+NOMOJ = {"sindarov": "SINDAROV", "gukesh": "GUKEŜ"}
 DEESSER = "deesser=i=0.6:m=0.6:f=0.5,volume=2dB"
 
 
@@ -102,13 +106,14 @@ def draw_crown(img, x, y, alpha):
     img.alpha_composite(lay)
 
 
-def render_pose(out, angle, crown, fotoj):
+def render_pose(out, angle, crown, fotoj, flankoj=("sindarov", "gukesh")):
     img = Image.new("RGBA", (W, BOARD_Y), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     a = math.radians(angle)
     l_end, r_end = point(-L, a), point(L, a)
     d.line([l_end, r_end], fill=TEXT, width=12)
-    for (x, y), key, nm in ((l_end, "sindarov", "SINDAROV"), (r_end, "gukesh", "GUKEŜ")):
+    for (x, y), key in ((l_end, flankoj[0]), (r_end, flankoj[1])):
+        nm = NOMOJ[key]
         py = y + HANG                       # верхний край чаши
         d.line([(x, y), (x - 104, py)], fill=MUTED, width=3)
         d.line([(x, y), (x + 104, py)], fill=MUTED, width=3)
@@ -219,9 +224,11 @@ def cues(text, t0, t1):
 
 def main(args):
     seka = "--seka" in args
-    vdir = Path([a for a in args if not a.startswith("--")][0])
-    cfg = json.loads((vdir / "scenoj.json").read_text(encoding="utf-8"))
-    nomo = cfg.get("nomo", "pesilo")
+    pos = [a for a in args if not a.startswith("--")]
+    vdir = Path(pos[0])
+    cfg = json.loads((vdir / (f"{pos[1]}.json" if len(pos) > 1 else "scenoj.json")).read_text(encoding="utf-8"))
+    nomo = cfg.get("nomo", pos[1] if len(pos) > 1 else "pesilo")
+    flankoj = tuple(cfg.get("flankoj", ("sindarov", "gukesh")))
     rapido = float(cfg.get("rapido", 1))
     root = vdir.parent
     evals = json.loads((root / "evals.json").read_text())
@@ -269,7 +276,7 @@ def main(args):
         if sc["last"] and not sc["arrows"]:          # без своих стрелок — стрелка последнего хода
             sc["arrows"] = [chess.svg.Arrow(sc["last"].from_square, sc["last"].to_square, color="#E8A33Dd9")]
 
-    kas = vdir / ".kasxmemoro"
+    kas = vdir / ".kasxmemoro" / (nomo if len(pos) > 1 else "")
     (kas / "fonoj").mkdir(parents=True, exist_ok=True)
     (kas / "pozoj").mkdir(parents=True, exist_ok=True)
     fotodir = root / "bildoj" / "fotoj"
@@ -311,11 +318,11 @@ def main(args):
             cr = max(0.0, 1 - (t - starts[i]) / 0.3)
         qa = round(max(-ANG_CLAMP, min(ANG_CLAMP, ang)) / 0.2) * 0.2
         qc = round(cr * 5) / 5
-        key = h("pozo", f"{qa:.1f}", f"{qc:.1f}", *fmt)
+        key = h("pozo", f"{qa:.1f}", f"{qc:.1f}", *fmt, *flankoj)
         f = kas / "pozoj" / f"{key}.png"
         if key not in poses:
             if not f.exists():
-                render_pose(f, qa, qc, fotoj)
+                render_pose(f, qa, qc, fotoj, flankoj)
             poses[key] = f
         seq_pose.append(f)
         seq_bg.append(bg_files[i])
@@ -339,7 +346,7 @@ def main(args):
         "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
     ]
     for sc, s, e in zip(scenes, starts, ends):
-        for a, b, txt in cues(pecoj[sc["peco"]][2], s, e - 0.1):
+        for a, b, txt in cues(kampoj(pecoj[sc["peco"]][2]), s, e - 0.1):
             ass.append(f"Dialogue: 0,{ass_time(a)},{ass_time(b)},T,,0,0,0,,{txt}")
     assf = kas / f"{nomo}.ass"
     assf.write_text("\n".join(ass) + "\n", encoding="utf-8")
