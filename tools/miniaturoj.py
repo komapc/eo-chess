@@ -1,6 +1,6 @@
 """Превью (миниатюры) 1280×720 для роликов о партиях — без результата партии.
 
-Запуск:  .venv/bin/python -I tools/miniaturoj.py [N]    → videos/0N-partio-N/bildoj/miniaturo.png (все или только N)
+Запуск:  .venv/bin/python -I tools/miniaturoj.py [N]    → videos/NN-partio-N/bildoj/miniaturo.png (все или только N)
          .venv/bin/python -I tools/miniaturoj.py mallongaj → videos/mallongaj/bildoj/miniaturo.png (фото из data/fotoj)
 Фото — videos/03-partio-3/bildoj/fotoj (авторы и лицензии — fotoj.json; они указаны в описаниях роликов 1–3).
 """
@@ -29,8 +29,10 @@ VIDEOS = {
     7: ("sindarov", "gukesh", "KURAĜA REĜO!", 74, None),       # после 37…Kf7 — король дошёл c8–d8–e8–f7
     8: ("gukesh", "sindarov", "KAŜITA MOVO!", 39, None),       # после 20.Bf3: у чёрных 20…Bd2! (никто не увидел)
     9: ("sindarov", "gukesh", "FRENEZA MOVO!", 36, "b3!?"),    # вариант 19.hxg6 b3!? — «insane move» (Синдаров, ПК), как в тизере
+    10: ("gukesh", "sindarov", "DU OFEROJ!", 44, "Rxe3!"),    # после 22…Rxe3! — вторая жертва качества (первая 17.Ng5!), как в тизере
 }
 VARIANTOJ = {9: ["hxg6", "b3"]}
+LOKO = {10: (680, 335)}                                          # своё место значка (x, y), если и сверху, и снизу фигуры
 SUBE = {9}                                                       # значок в правом нижнем углу доски                                  # несыгранные ходы поверх позиции (SAN)
 VOJOJ = {7: "c8 d8 e8 f7"}                                       # путь фигуры на доске — синие стрелки по шагам
 
@@ -54,7 +56,7 @@ def fit(d, text, size, max_w):
 
 def thumb(n):
     white, black, hook, ply, badge = VIDEOS[n]
-    vdir = ROOT / f"videos/0{n}-partio-{n}"
+    vdir = ROOT / f"videos/{n:02d}-partio-{n}"
     g = chess.pgn.read_game(open(vdir / f"partio-{n}.pgn", encoding="utf-8"))
     b = g.board()
     moves = list(g.mainline_moves())[:ply]
@@ -71,6 +73,7 @@ def thumb(n):
     img.paste(bp, (650, 70), bp)
     if badge:
         bx, by = 650 + 600 - 250, (70 + 600 - 84) if n in SUBE else (70 + 6)   # внизу — если наверху фигуры
+        bx, by = LOKO.get(n, (bx, by))
         d.rounded_rectangle([bx, by, bx + 220, by + 76], radius=16, fill=RED, outline=TEXT, width=4)
         f = font(62, True)
         d.text((bx + 110, by + 38), badge, font=f, fill=TEXT, anchor="mm")

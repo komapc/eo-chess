@@ -13,5 +13,5 @@ python3 -I tools/legado.py videos/10-partio-10 > /dev/null      # skripto.md →
 python3 -I tools/pecoj.py videos/10-partio-10 > /dev/null
 .venv/bin/python -I tools/cards_10.py videos/10-partio-10/bildoj
 tools/sono/v_build.sh videos/10-partio-10 videos/10-partio-10/10.aup4 v10 "$@"
-# Быстрая версия для YouTube, как v9: тизер в 1,6 раза, всё с куска 1.1 — в 1,3 → video/v10-rapida.mp4 (+ .eo.srt).
-python3 -I tools/rapidigi.py videos/10-partio-10 v10 1.6 1.1:1.3
+# Быстрая версия для YouTube, как v9: тизер в 1,4 раза, всё с куска 1.1 — в 1,3 → video/v10-rapida.mp4 (+ .eo.srt).
+python3 -I tools/rapidigi.py videos/10-partio-10 v10 1.4 1.1:1.3
