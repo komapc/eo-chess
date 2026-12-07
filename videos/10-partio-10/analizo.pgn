@@ -10,8 +10,9 @@
 Blanke ludas la mondĉampiono Gukesh; nigre — la defianto Sindarov, kiu
 post naŭ partioj gvidas 5½:3½. Gukesh bezonas venkojn, kaj ĉi tio estas
 unu el liaj lastaj tri partioj kun la blankaj pecoj. Komentoj: laŭ
-la raporto de Yannick Pelletier (FIDE) kaj la gazetara konferenco post
-la partio (FIDE, YouTube). Tempoj: laŭ la elsendo de
+la raporto de Yannick Pelletier (FIDE), la gazetara konferenco post
+la partio (FIDE, YouTube), Carlos Alberto Colodro (ChessBase), Mark
+Crowther (TWIC) kaj World Chess. Tempoj: laŭ la elsendo de
 Lichess; malnovaj partioj: laŭ la majstra datumbazo de Lichess; taksoj: la
 nubo de Lichess kaj Sesse (analysis.sesse.net).}
 1. e4 e5 2. Nf3 Nf6
@@ -25,7 +26,10 @@ rokas al la damflanko. En la majstra datumbazo 5. Nc3 aperas en 5 920 el
 {La unua nova movo: en la majstra datumbazo de Lichess, en ĉi tiu
 pozicio neniu ludis 8. Qe2 (ĝis nun: 8. Qd2 en 1 428 partioj, 8. Bd3 en
 84). Novaĵo jam en la 8-a movo — malofta afero en tiel populara
-malfermo (FIDE). Gukesh: „Ankaŭ Qe2 estis relative nova ideo, kaj post la malfermo
+malfermo (FIDE, TWIC). La ideo laŭ ChessBase: la damo staras antaŭ la
+kuriero f1, kio ne aspektas nature, sed ĝi malinstigas nigron aroki al
+la damflanko, kiel kutime en la ĉefaj variantoj — post ...O-O-O la damo
+transirus de e2 al b5. Gukesh: „Ankaŭ Qe2 estis relative nova ideo, kaj post la malfermo
 ĝi donis sufiĉe interesan pozicion.“ Sindarov: „Jes, ĝi iom surprizis
 min.“ (gazetara konferenco)}
 8... O-O 9. O-O-O
@@ -37,10 +41,14 @@ kontraŭulo (FIDE).}
 10. h4
 {23 minutoj da pensado.}
 10... Bg4 11. Qc4 Qd7 12. Qf4 Qf5 13. Qg3 Bh5 14. Bd3 Qg4 15. Qh2 Qa4
-16. Kb1 Bf6
-{Malprecizaĵo, kiun Sindarov ludis tre rapide (FIDE).}
+16. Kb1 Bf6?!
+{Malprecizaĵo, kiun Sindarov ludis tre rapide (FIDE) — en unu minuto
+(TWIC). Proksimume egala estis 16... Rfe8 kaj nur poste ...Bf6 (TWIC).}
+(16... Rfe8 17. Rde1 Bf6)
 17. Ng5
-{18 minutoj da pensado. Blanko oferas kvaliton: post 17... Bxd1 nigro
+{18 minutoj da pensado — post ĝi Gukesh malantaŭis je 26 minutoj sur
+la horloĝo. Ĝi estas ankaŭ la unua elekto de la komputiloj (ChessBase).
+Blanko oferas kvaliton: post 17... Bxd1 nigro
 ricevas turon kontraŭ kuriero. Gukesh: „Mi estis sufiĉe ekscitita pri
 Ng5, ĉar mi simple oferas tutan kvaliton. La sola ideo estas, ke la nigra
 damo estas malproksime“ — sur a4, for de sia reĝo. Kaj: „Ne ofte oni
@@ -57,6 +65,10 @@ ili, kio ne ĉiam estas facila.“ Gukesh: „Kun Bxh7+ mi iom perdus la
 impeton. Post Rxd1 mi minacas Nxh7 kaj atakas la kurieron f6. La
 variantojn post 18... Rfe8 19. Nxh7 mi kalkulis ĝis Qg3, kaj mi pensis,
 ke tio tute venkas.“ (gazetara konferenco)}
+(18. Bxh7+ Kh8 19. Rxd1 Rbe8
+{blanko staras nur iom pli bone (TWIC).}
+(19... g6? 20. f4!
+{kaj blanko venkas: la nigra reĝo restas sen defendo (TWIC).}))
 18... Rfe8
 {29 minutoj da pensado — la plej longa en la partio. Sindarov elektis la
 plej aktivan movon anstataŭ movi peonon antaŭ sia reĝo (FIDE).}
@@ -64,8 +76,10 @@ plej aktivan movon anstataŭ movi peonon antaŭ sia reĝo (FIDE).}
 {Nigro redonas la kvaliton: nun la materialo estas egala. Sindarov: „Jam
 kiam mi ludis 18... Rfe8, mi pensis iom pri tio: redoni la turon sur e3
 kaj provi teni la pozicion.“ (gazetara konferenco)}
-23. Qxe3 Qe5
-{Eraro. Laŭ Sesse la pozicio estis egala, kaj post ĉi tiu movo blanko
+23. Qxe3 Qe5?
+{Eraro. Sindarov pensis nur 1 minuton 21 sekundojn, kvankam al li restis
+pli ol 28 minutoj (TWIC). Por homo ĝi estas la plej natura movo (la
+komentistoj laŭ ChessBase). Laŭ Sesse la pozicio estis egala, kaj post ĉi tiu movo blanko
 havas grandan avantaĝon. Pli bona estis 23... g5!: ĝi haltigas la
 lastajn atakajn ideojn de blanko, kaj poste ...Re8 solvas la plej multajn
 problemojn de nigro (la komentistoj laŭ FIDE). Sindarov: „Mi
@@ -74,9 +88,14 @@ movo por la komputilo, sed ĝi aspektas tiel danĝera por nigro — praktike
 estas tre malfacile ludi tiel.“ Gukesh: „Post Qe5 mi tuj sciis, ke ĝi
 estis grava eraro.“ (gazetara konferenco)}
 (23... g5 24. Qh3 Re8 25. a4)
-24. Be4 Re8 25. f4
+24. Be4
+{Minacas Bxc6 kaj la transiron de la turo h1–h8–e8 (ChessBase).}
+24... Re8 25. f4?
 {15 minutoj da pensado — kaj la avantaĝo malaperis. Laŭ Sesse kaj la
-nubo de Lichess, pli forta estis 25. a4. Sindarov: „Ĉi tie li devis unue
+nubo de Lichess, pli forta estis 25. a4. Kial a4, malproksime de la
+atako? En pluraj variantoj la pecoj interŝanĝiĝas, kaj la peono a
+fariĝas libera peono; movante ĝin du kampojn ĝuste nun, blanko gajnas
+tempon en la vetkuro de peonoj (ChessBase). Sindarov: „Ĉi tie li devis unue
 ludi a4 — tre forta movo. Post a4 mi estus en vera danĝero.“ Gukesh:
 „a4 estis unu el la movoj, kiujn mi pripensis. Iel mi subtaksis mian
 pozicion post ...g6: mi pensis, ke mi ne permesu al li ludi g6. Tial mi
@@ -86,19 +105,38 @@ faris ĉiujn ĉi aferojn kun f4 kaj f5.“ (gazetara konferenco)}
 turan finalon (FIDE):}
 (25... Re6 26. Bxc6 Qxe3 27. Rh8+ Ke7 28. Re8+ Kf6 29. fxe3 bxc6 30. Ra8)
 26. Qf3 Nd8 27. Bxb7)
-25... Qe6 26. f5 Qe5 27. a4 Ke7 28. Qf3 Kd7 29. Bd5 Nd8 30. Bc4 c6
+25... Qe6 26. f5 Qe5 27. a4
+{Nun a4 venas tro malfrue: nigro gajnas tempon por 27... Ke7, kaj lia
+reĝo foriras al la damflanko (ChessBase). Laŭ ChessBase kaj TWIC, pli
+bona estis 27. Bxc6, sed la nubo de Lichess donas al ĝi nur etan
+avantaĝon; Sesse jam post la 26-a movo montras egalecon.}
+27... Ke7 28. Qf3 Kd7
+{La plej malbona pasis por Sindarov (TWIC).}
+29. Bd5 Nd8 30. Bc4 c6
 {Sindarov jam etendis la manon al sia damo, sed poste ludis 30... c6.
 Li klarigis: „La unua movo, kiu venas en la kapon, por trankviligi min,
 estas Qe4 — mi volis ludi ĝin tuj. Sed necesis al mi ĉirkaŭ dek sekundoj
 por kompreni, ke Qe4 estas kaptilo. Mi ĝojas, ke mi prenis iom da tempo.“
 (gazetara konferenco)}
+(30... Qe4? 31. Be6+
+{kaj blanko gajnas (TWIC).})
 31. Bd3 Kc7 32. Qg4 d5 33. Rh7 c5
 {Forta praktika movo: Gukesh pensis 5 minutojn el siaj lastaj 7 (FIDE).}
-34. Ka2 c4 35. Bf1 Qe4 36. Qg3+ Kd7
+34. Ka2
+{Laŭ ChessBase kaj TWIC, 33. Rh7 kaj 34. Ka2 estis malprecizaj, kaj nun
+pli bonajn ŝancojn havis nigro (laŭ la nubo de Lichess la diferenco
+estas eta). Post 34. Ka2 al Gukesh restis 2 minutoj 39 sekundoj por ses
+movoj, al Sindarov — pli ol 10 minutoj.}
+(34. f6 Qxf6 35. Rxg7
+{egale (TWIC).})
+34... c4 35. Bf1 Qe4 36. Qg3+ Kd7
 37. Qf2 Qe1 38. Qf3 Qd2
 {Poste Sindarov bedaŭris, ke li ne ludis 38... Re5; li esperis, ke Gukesh
 ne trovos 39. f6 (FIDE, gazetara konferenco).}
-(38... Re5)
+(38... Re5 39. Rh1
+{nigro staras iom pli bone (la nubo de Lichess).}
+(39. Rxg7? Qc1
+{kaj nigro venkas (TWIC).}))
 39. f6
 {La sola savanta movo: laŭ la nubo de Lichess ĉiuj aliaj movoj perdas.
 Sindarov: „Li trovis la movon f6, kiu estas super forta. Li pensis nur
@@ -107,7 +145,11 @@ Sindarov: „Li trovis la movon f6, kiu estas super forta. Li pensis nur
 tempokontrolo la kameraoj montris lin tre ĉagrenita. Gukesh: „Dum la
 partio mi estis certa, ke iam mi devus esti tute venkanta. Do post la
 tempokontrolo mi simple ellasis miajn emociojn.“ (gazetara konferenco)}
-39... gxf6 40. Rh4 Nc6 41. Qxf6 Qxc2 42. Qxf7+
+39... gxf6
+(39... g6 40. Bd3!
+{Kaj Gukesh devus trovi ankoraŭ unu solan movon: ĉiuj aliaj perdas
+(TWIC; la nubo de Lichess).})
+40. Rh4 Nc6 41. Qxf6 Qxc2 42. Qxf7+
 Kd6 43. Qxe8
 {Remiso. Blanko gajnis turon, sed nigro havas eternan ŝakon: 43... Qb3+
 44. Kb1 Qd1+ 45. Ka2 Qb3+ kaj tiel plu. Gukesh: „Estis unu momento, kiam
@@ -115,8 +157,9 @@ mi povis ludi pli bone, kvankam mi ne certas, ĉu tio tute venkus. Nun mi
 devas kapti ĉiun ŝancon. Hodiaŭ mi ludis vere bone, kaj mi kontentas pri
 la partio, sed mi bedaŭras, ke mi ne povis venki. Mi daŭre provos.“
 Sindarov: „Hodiaŭ mia kontraŭulo ludis vere bone — verŝajne lia plej
-bona partio ĉi tie.“ (gazetara konferenco) Baldaŭ post la tempokontrolo la ludantoj konsentis pri remiso (FIDE). Nun
-Sindarov gvidas 6:4. Al
+bona partio ĉi tie.“ (gazetara konferenco) Tuj post 43. Qxe8 la ludantoj konsentis pri remiso; la eternan ŝakon
+ili ne ludis (ChessBase, TWIC, World Chess). Nun Sindarov gvidas 6:4 kaj
+ankoraŭ ne perdis eĉ unu partion en la matĉo. Al
 li sufiĉas 1½ poentoj el la lastaj kvar partioj; Gukesh bezonas 3 el 4
 por egaligi 7:7 (tiam sekvus rapidaj partioj) kaj 3½ por venki.}
 1/2-1/2
