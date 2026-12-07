@@ -1,6 +1,6 @@
 # YouTube Short — Partio 10: 0 el 3 milionoj: la novaĵo 8. Qe2!? (kanalo ŝakludo)
 
-Dosiero: `../video/short-nulo-yt.mp4` (1080×1920; rapidigita ×1,4; subtekstoj en la bildo). Ne alŝutita.
+Dosiero: `../video/short-nulo-yt.mp4` (1080×1920; rapidigita ×1,4; subtekstoj en la bildo). Alŝutita 7.12.2026 per API (`--alsxuti`), privata: https://youtube.com/shorts/Rzt6sdO37eE — mankas: ligita video, Publish.
 Tekstoj en Studio: `.venv/bin/python -I tools/yt_alsxuto.py videos/10-partio-10/mallongaj short-nulo-yt --short --video=ID --fari`.
 
 ## Titolo (≤100 signoj)
