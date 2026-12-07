@@ -22,7 +22,7 @@ def main(video_dir):
         s = ln.strip()
         if not s:
             continue
-        m = re.match(r"^(\d+)\. ([A-ZĈĜĤĴŜŬ0-9 :,—–?!.-]+)$", s)
+        m = re.match(r"^(\d+)\. ([A-ZĈĜĤĴŜŬ0-9 :,—–?!.„“-]+)$", s)
         if m:
             sec, k = m.group(1), 0
             if len(out) > 3:

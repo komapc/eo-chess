@@ -34,6 +34,7 @@ rokas al la damflanko. En la majstra datumbazo 5. Nc3 aperas en 5 920 el
 23 196 partioj. [%clk 1:59:32] }
 5... Nxc3 { [%clk 1:59:12] } 6. dxc3 { [%clk 1:59:26] } 6... Be7
 { [%clk 1:58:51] } 7. Be3 { [%clk 1:59:20] } 7... Nc6 { [%clk 1:58:40] } 8. Qe2
+$5
 { La unua nova movo: en la majstra datumbazo de Lichess, en ĉi tiu
 pozicio neniu ludis 8. Qe2 (ĝis nun: 8. Qd2 en 1 428 partioj, 8. Bd3 en
 84). Novaĵo jam en la 8-a movo — malofta afero en tiel populara
@@ -57,7 +58,7 @@ kontraŭulo (FIDE). [%clk 1:48:54] }
 Kb1 { [%clk 1:07:04] } 16... Bf6 $6
 { Malprecizaĵo, kiun Sindarov ludis tre rapide (FIDE) — en unu minuto
 (TWIC). Proksimume egala estis 16... Rfe8 kaj nur poste ...Bf6 (TWIC). [%clk 1:14:51] }
-( 16... Rfe8 17. Rde1 Bf6 ) 17. Ng5
+( 16... Rfe8 17. Rde1 Bf6 ) 17. Ng5 $1
 { 18 minutoj da pensado — post ĝi Gukesh malantaŭis je 26 minutoj sur
 la horloĝo. Ĝi estas ankaŭ la unua elekto de la komputiloj (ChessBase).
 Blanko oferas kvaliton: post 17... Bxd1 nigro
@@ -84,7 +85,7 @@ ke tio tute venkas.“ (gazetara konferenco) [%clk 0:48:47] }
 plej aktivan movon anstataŭ movi peonon antaŭ sia reĝo (FIDE). [%clk 0:38:37] }
 19. Nxh7 { [%clk 0:47:01] } 19... Qxh4 { [%clk 0:34:20] } 20. Nxf6+
 { [%clk 0:46:22] } 20... Qxf6 { [%clk 0:34:19] } 21. Rh1 { [%clk 0:44:18] }
-21... Kf8 { [%clk 0:32:07] } 22. Qg3 { [%clk 0:43:05] } 22... Rxe3
+21... Kf8 { [%clk 0:32:07] } 22. Qg3 $1 { [%clk 0:43:05] } 22... Rxe3 $1
 { Nigro redonas la kvaliton: nun la materialo estas egala. Sindarov: „Jam
 kiam mi ludis 18... Rfe8, mi pensis iom pri tio: redoni la turon sur e3
 kaj provi teni la pozicion.“ (gazetara konferenco) [%clk 0:29:35] }
@@ -99,7 +100,7 @@ preteratentis la ideon Be4.“ Pri 23... g5 li diris: „Ĝi estas egaliga
 movo por la komputilo, sed ĝi aspektas tiel danĝera por nigro — praktike
 estas tre malfacile ludi tiel.“ Gukesh: „Post Qe5 mi tuj sciis, ke ĝi
 estis grava eraro.“ (gazetara konferenco) [%clk 0:28:14] }
-( 23... g5 24. Qh3 Re8 25. a4 ) 24. Be4
+( 23... g5 $1 24. Qh3 Re8 25. a4 ) 24. Be4 $1
 { Minacas Bxc6 kaj la transiron de la turo h1–h8–e8 (ChessBase). [%clk 0:36:24] }
 24... Re8 { [%clk 0:22:34] } 25. f4 $2
 { 15 minutoj da pensado — kaj la avantaĝo malaperis. Laŭ Sesse kaj la
@@ -111,12 +112,12 @@ ludi a4 — tre forta movo. Post a4 mi estus en vera danĝero.“ Gukesh:
 „a4 estis unu el la movoj, kiujn mi pripensis. Iel mi subtaksis mian
 pozicion post ...g6: mi pensis, ke mi ne permesu al li ludi g6. Tial mi
 faris ĉiujn ĉi aferojn kun f4 kaj f5.“ (gazetara konferenco) [%clk 0:21:27] }
-( 25. a4 g5
+( 25. a4 $1 g5
 { Post la natura 25... Re6 blanko simpligas la ludon kaj gajnas la
 turan finalon (FIDE): }
 ( 25... Re6 26. Bxc6 Qxe3 27. Rh8+ Ke7 28. Re8+ Kf6 29. fxe3 bxc6 30. Ra8 ) 26.
 Qf3 Nd8 27. Bxb7 ) 25... Qe6 { [%clk 0:22:26] } 26. f5 { [%clk 0:15:10] } 26...
-Qe5 { [%clk 0:22:14] } 27. a4
+Qe5 { [%clk 0:22:14] } 27. a4 $6
 { Nun a4 venas tro malfrue: nigro gajnas tempon por 27... Ke7, kaj lia
 reĝo foriras al la damflanko (ChessBase). Laŭ ChessBase kaj TWIC, pli
 bona estis 27. Bxc6, sed la nubo de Lichess donas al ĝi nur etan
@@ -130,23 +131,23 @@ Li klarigis: „La unua movo, kiu venas en la kapon, por trankviligi min,
 estas Qe4 — mi volis ludi ĝin tuj. Sed necesis al mi ĉirkaŭ dek sekundoj
 por kompreni, ke Qe4 estas kaptilo. Mi ĝojas, ke mi prenis iom da tempo.“
 (gazetara konferenco) [%clk 0:16:56] }
-( 30... Qe4 $2 31. Be6+ { kaj blanko gajnas (TWIC). } ) 31. Bd3
+( 30... Qe4 $2 31. Be6+ $1 { kaj blanko gajnas (TWIC). } ) 31. Bd3
 { [%clk 0:08:30] } 31... Kc7 { [%clk 0:16:00] } 32. Qg4 { [%clk 0:08:26] }
 32... d5 { [%clk 0:11:10] } 33. Rh7 { [%clk 0:07:45] } 33... c5
 { Forta praktika movo: Gukesh pensis 5 minutojn el siaj lastaj 7 (FIDE). [%clk 0:10:44] }
-34. Ka2
+34. Ka2 $6
 { Laŭ ChessBase kaj TWIC, 33. Rh7 kaj 34. Ka2 estis malprecizaj, kaj nun
 pli bonajn ŝancojn havis nigro (laŭ la nubo de Lichess la diferenco
 estas eta). Post 34. Ka2 al Gukesh restis 2 minutoj 39 sekundoj por ses
 movoj, al Sindarov — pli ol 10 minutoj. [%clk 0:02:39] }
-( 34. f6 Qxf6 35. Rxg7 { egale (TWIC). } ) 34... c4 { [%clk 0:09:40] } 35. Bf1
-{ [%clk 0:02:37] } 35... Qe4 { [%clk 0:08:20] } 36. Qg3+ { [%clk 0:02:19] }
+( 34. f6 $1 Qxf6 35. Rxg7 { egale (TWIC). } ) 34... c4 { [%clk 0:09:40] } 35.
+Bf1 { [%clk 0:02:37] } 35... Qe4 { [%clk 0:08:20] } 36. Qg3+ { [%clk 0:02:19] }
 36... Kd7 { [%clk 0:05:06] } 37. Qf2 { [%clk 0:01:47] } 37... Qe1
 { [%clk 0:04:16] } 38. Qf3 { [%clk 0:01:31] } 38... Qd2
 { Poste Sindarov bedaŭris, ke li ne ludis 38... Re5; li esperis, ke Gukesh
 ne trovos 39. f6 (FIDE, gazetara konferenco). [%clk 0:03:47] }
-( 38... Re5 39. Rh1 { nigro staras iom pli bone (la nubo de Lichess). } ( 39.
-Rxg7 $2 Qc1 { kaj nigro venkas (TWIC). } ) ) 39. f6
+( 38... Re5 $5 39. Rh1 { nigro staras iom pli bone (la nubo de Lichess). } (
+39. Rxg7 $2 Qc1 { kaj nigro venkas (TWIC). } ) ) 39. f6 $1
 { La sola savanta movo: laŭ la nubo de Lichess ĉiuj aliaj movoj perdas.
 Sindarov: „Li trovis la movon f6, kiu estas super forta. Li pensis nur
 30 sekundojn — li kredis sian intuicion.“ (gazetara konferenco) Post
@@ -156,10 +157,17 @@ partio mi estis certa, ke iam mi devus esti tute venkanta. Do post la
 tempokontrolo mi simple ellasis miajn emociojn.“ (gazetara konferenco) [%clk 0:01:00] }
 39... gxf6 { [%clk 0:02:01] } ( 39... g6 40. Bd3 $1
 { Kaj Gukesh devus trovi ankoraŭ unu solan movon: ĉiuj aliaj perdas
-(TWIC; la nubo de Lichess). }
+(TWIC; la nubo de Lichess). Denove ofero de kuriero: post 40... Qxd3?
+41. cxd3 nigro perdas la damon; post 40... cxd3 41. Qxd5+ blanko ŝakas ĝis
+remiso; se nigro ne prenas, blanko minacas 41. Qxd5+ kaj la kuriero celas
+g6 (Stockfish). }
 ) 40. Rh4 { [%clk 0:30:48] } 40... Nc6 { [%clk 0:30:57] } 41. Qxf6
 { [%clk 0:14:04] } 41... Qxc2 { [%clk 0:29:25] } 42. Qxf7+ { [%clk 0:14:30] }
-42... Kd6 { [%clk 0:29:42] } 43. Qxe8
+42... Kd6 $1
+{ Sindarov lasas sian turon: ĉiuj aliaj movoj perdas (42... Ne7 43. Rd4;
+42... Re7 43. Qxd5+), sed post la preno la nigra damo ŝakas senfine
+(Stockfish). La tria turo fordonita en ĉi tiu partio. [%clk 0:29:42] }
+43. Qxe8
 { Remiso. Blanko gajnis turon, sed nigro havas eternan ŝakon: 43... Qb3+
 44. Kb1 Qd1+ 45. Ka2 Qb3+ kaj tiel plu. Gukesh: „Estis unu momento, kiam
 mi povis ludi pli bone, kvankam mi ne certas, ĉu tio tute venkus. Nun mi

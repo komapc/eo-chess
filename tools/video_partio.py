@@ -22,6 +22,8 @@
   … surskribo: „текст“ (автор)    подпись справа
   [EKRANO: bildoj/02-….png]       карточка;   [EKRANO: retejo …] — финальный кадр с адресом сайта
   [EKRANO: jaro 1901 „Duz-Ĥotimirskij“ ĉe „mil naŭcent unu“ dum 2.5]   год крупно справа (доска видна); dum fino — до конца абзаца
+  [EKRANO: glumarko ofero:Rb „KVALITA OFERO“ ĉe „kvalita ofero“ dum 7]   наклейка: ладья 5 «kontraŭ» фигура 3 и строка про «kvalito»;
+                                  после «ofero:» — отданная и полученная фигуры (R/r, N/n, B/b; по умолчанию rN); glumarko forko — вилка
   [EKRANO: reago svidler „Vi povas simple atendi senfine.“ ĉe „Peter Svidler“ dum 0.5]
                                   фото, имя и реплика поверх правой панели на dum с (по умолчанию 0,5) с этого слова;
                                   люди (файл, кадрирование, автор фото) — data/fotoj/homoj.json
@@ -268,10 +270,13 @@ def sticker(img, d, box, j):
         fk = fork_sprite(int(h * 0.62))
         img.paste(fk, (int(cx - fk.width / 2), int(y0 + h * 0.05)), fk)
         lines(j["sub"], int(h * 0.12), y0 + h * 0.72, ACCENT2)
-    elif j["a"] == "ofero":                                  # turo (≈5) kontraŭ ĉevalo (≈3)
+    elif j["a"].split(":")[0] == "ofero":                    # turo (≈5) kontraŭ ĉevalo (≈3); «ofero:Rb» — свои фигуры
         lines(j["sub"], int(h * 0.07), y0 + h * 0.05, ACCENT2)
         ps = int(h * 0.22)
-        for sym, val, name, dx in (("r", "5", "turo", -0.25), ("N", "3", "ĉevalo", 0.25)):
+        duo = (j["a"].split(":") + ["rN"])[1][:2]          # по умолчанию «rN» (партия 6): чёрная ладья за белого коня
+        nomo = {"r": ("5", "turo"), "n": ("3", "ĉevalo"), "b": ("3", "kuriero")}
+        for sym, dx in ((duo[0], -0.25), (duo[1], 0.25)):
+            val, name = nomo[sym.lower()]
             px = cx + dx * w
             d.rounded_rectangle([px - ps / 2 - 10, y0 + h * 0.18, px + ps / 2 + 10, y0 + h * 0.18 + ps + 20],
                                 radius=16, fill="#f0d9b5")
@@ -427,6 +432,7 @@ class Video:
         """Слова готовой дорожки и их время: распознавание дублей (klipoj/asr-1.json) + карта склейки assemble.py."""
         s = self.d / "sono"
         edl = json.loads((s / "edl.json").read_text(encoding="utf-8"))["pecoj"]
+        self.recorded = {p for p, _ in edl}                 # куски без дубля: их подсказки пропускаются (иначе — каша)
         tmap = json.loads((s / f"{self.name}-tempmapo.json").read_text(encoding="utf-8"))
         segs = [(k, a, z) for _, sl in edl for k, a, z in sl]
         assert len(segs) == len(tmap), "edl.json kaj tempmapo ne kongruas: rekonstruu la sonon"
@@ -514,8 +520,12 @@ class Video:
         ev, cur, used = [], 0, set()
         ws = [w for w, _ in self.words]
         arrows, fills, caption = [], {}, ""
-        prev_end = 0.0
+        prev_end, gap = 0.0, False
         for n, (pid, _) in enumerate(self.pieces):
+            if pid not in getattr(self, "recorded", {pid}):
+                print(f"  ⚠ {pid}: ne registrita — ĝiaj indikoj preterlasitaj")
+                gap = True                                  # следующая доска — прыжком, без прогона пропущенных ходов
+                continue
             a, z = self.piece_words(pid)
             ts = max(prev_end, self.T[a] - 0.3) if n else 0.0
             tp = min(ts, prev_end + 0.1) if n else 0.0      # начало паузы перед абзацем
@@ -593,7 +603,8 @@ class Video:
                     else:
                         ts, ptr = max(ts, self.T[hit] - 0.2), hit
                 ekde = bool(m)                         # с «ekde» можно вернуться назад по партии
-                salto = re.search(r"\bsalto\b", cue) is not None
+                salto = re.search(r"\bsalto\b", cue) is not None or gap
+                gap = False
                 steps = []
                 start_node = cur
                 for wi, w in enumerate(int(x) for x in re.findall(r"#(\d+)", cue)):
@@ -606,13 +617,18 @@ class Video:
                         cur = w
                 # время шагов
                 times = []
-                for kind, i in steps:
+                for si, (kind, i) in enumerate(steps):
                     if kind == "jump":
                         times.append(("j", ts))
                         continue
                     r = self.find_move(i, ptr, z)
                     if r is None:
                         r = self.find_capture(i, ptr, z)
+                    if r is not None and si + 1 < len(steps) and steps[si + 1][0] != "jump":
+                        nx = steps[si + 1][1]                  # следующий ход назван раньше — значит, это поле
+                        r2 = self.find_move(nx, ptr, z) or self.find_capture(nx, ptr, z)   # чужое (39…gxf6 и 41.Qxf6 — оба f6)
+                        if r2 is not None and r2[0] < r[0]:
+                            r = None
                     if r is not None:
                         j, k = r
                         times.append(("f", self.T[j]))
