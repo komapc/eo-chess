@@ -1,968 +1,1141 @@
 1
-00:00:00,556 --> 00:00:02,544
+00:00:00,550 --> 00:00:02,793
 Du kvalitaj oferoj en unu partio!
 
 2
-00:00:02,681 --> 00:00:06,206
+00:00:02,850 --> 00:00:06,836
 Unue Gukeŝ fordonas turon
 kontraŭ kuriero — poste Sindarov same.
 
 3
-00:00:06,737 --> 00:00:10,837
+00:00:07,143 --> 00:00:11,486
 Kaj kaŝita ofero de kuriero — Sindarov
 jam etendis la manon al la kaptilo.
 
 4
-00:00:11,069 --> 00:00:14,944
+00:00:12,193 --> 00:00:17,636
 Fine: unu minuto kaj duono por du movoj —
 kaj nur unu movo savas.
 
 5
-00:00:15,069 --> 00:00:16,344
+00:00:17,707 --> 00:00:19,150
 Ĉu Gukeŝ trovos ĝin?
 
 6
-00:00:17,082 --> 00:00:22,005
+00:00:19,931 --> 00:00:24,854
 Saluton, karaj ŝakemaj geesperantistoj,
 kaj bonvenon al la kanalo Ŝakludo!
 
 7
-00:00:22,336 --> 00:00:26,536
+00:00:25,185 --> 00:00:29,385
 Post naŭ partioj Sindarov gvidas per kvin
 kaj duono kontraŭ tri kaj duono.
 
 8
-00:00:26,598 --> 00:00:30,982
+00:00:29,447 --> 00:00:33,831
 Restas kvin partioj, kaj la mondĉampiono
 Gukeŝ ankoraŭ ne venkis eĉ unu.
 
 9
-00:00:31,044 --> 00:00:34,213
+00:00:33,893 --> 00:00:37,062
 En la 10-a partio li ludas
 per la blankaj figuroj —
 
 10
-00:00:34,275 --> 00:00:37,505
+00:00:37,124 --> 00:00:40,354
 unu el liaj lastaj tri ŝancoj kun blanko.
 
 11
-00:00:37,613 --> 00:00:39,351
+00:00:40,462 --> 00:00:42,201
 Al li necesas venko.
 
 12
-00:00:39,567 --> 00:00:44,228
+00:00:42,416 --> 00:00:47,077
 Post la partio Sindarov mem diris:
 „Hodiaŭ mia kontraŭulo ludis vere bone —
 
 13
-00:00:44,290 --> 00:00:49,836
+00:00:47,139 --> 00:00:52,685
 verŝajne lia plej bona partio ĉi tie.“
 Ni vidu, kial — kaj ĉu tio sufiĉis.
 
 14
-00:00:50,590 --> 00:00:54,598
+00:00:53,439 --> 00:00:57,447
 Gukeŝ komencis per peono e kvar, kaj
 Sindarov denove elektis la rusan defendon
 
 15
-00:00:54,659 --> 00:00:56,882
+00:00:57,508 --> 00:00:59,731
 — kiel en la kvara partio.
 
 16
-00:00:57,036 --> 00:01:00,744
+00:00:59,885 --> 00:01:03,593
 Ĝi havas reputacion de tre solida defendo.
 
 17
-00:01:00,828 --> 00:01:02,905
+00:01:03,677 --> 00:01:05,754
 Multaj eĉ diras: enua.
 
 18
-00:01:02,967 --> 00:01:07,905
+00:01:05,816 --> 00:01:10,754
 La pecoj ofte rapide interŝanĝiĝas, kaj
 la partio trankvile finiĝas per remiso.
 
 19
-00:01:08,221 --> 00:01:09,990
+00:01:11,070 --> 00:01:12,854
 Sed Gukeŝ bezonis batalon.
 
 20
-00:01:10,051 --> 00:01:12,590
+00:01:12,916 --> 00:01:15,454
 Kiel oni trovas batalon en enua malfermo?
 
 21
-00:01:12,651 --> 00:01:13,528
+00:01:15,516 --> 00:01:16,393
 Rigardu.
 
 22
-00:01:13,875 --> 00:01:14,567
+00:01:16,708 --> 00:01:18,462
 Unue: alia vojo.
 
 23
-00:01:14,628 --> 00:01:18,351
+00:01:18,524 --> 00:01:22,247
 En la kvara partio Gukeŝ ludis
 peonon do kvar jam en la tria movo.
 
 24
-00:01:18,490 --> 00:01:21,521
+00:01:22,385 --> 00:01:25,416
 Ĉi-foje li prenis la peonon e kvin,
 
 25
-00:01:21,582 --> 00:01:26,321
+00:01:25,477 --> 00:01:30,216
 kaj en la kvina movo ludis ĉevalon
 co tri — la atako de Nimzowitsch,
 
 26
-00:01:26,382 --> 00:01:29,013
+00:01:30,277 --> 00:01:32,908
 nomita laŭ la fama
 majstro Aron Nimzowitsch.
 
 27
-00:01:29,075 --> 00:01:34,875
+00:01:32,970 --> 00:01:38,770
 Blanko volas roki al la damflanko, kaj
 tiam la reĝoj staros sur malsamaj flankoj.
 
 28
-00:01:35,190 --> 00:01:37,544
+00:01:39,062 --> 00:01:42,247
 Due: nova movo jam en la oka movo.
 
 29
-00:01:37,605 --> 00:01:41,098
+00:01:42,539 --> 00:01:46,031
 Post la interŝanĝo de la ĉevaloj
 Gukeŝ ludis damon e du.
 
 30
-00:01:41,159 --> 00:01:46,375
+00:01:46,093 --> 00:01:51,308
 En la majstra datumbazo de Lichess neniu
 antaŭe ludis ĝin en ĉi tiu pozicio
 
 31
-00:01:46,436 --> 00:01:48,790
+00:01:51,370 --> 00:01:53,724
 — kutime oni ludas damon do du.
 
 32
-00:01:49,075 --> 00:01:51,659
+00:01:54,008 --> 00:01:56,593
 Ĉe la unua rigardo la movo ŝajnas stranga:
 
 33
-00:01:51,721 --> 00:01:56,613
+00:01:56,654 --> 00:02:01,547
 la damo staras antaŭ la kuriero
 fo unu kaj baras ĝian vojon.
 
 34
-00:01:56,767 --> 00:02:01,290
+00:02:01,701 --> 00:02:06,224
 Sed la damo ne restos tie — ĝi iros
 al atako, kaj la kuriero eliros poste.
 
 35
-00:02:01,351 --> 00:02:06,367
+00:02:06,285 --> 00:02:11,301
 La damo sur e du ankaŭ malinstigas
 nigron roki al la damflanko:
 
 36
-00:02:06,428 --> 00:02:10,013
+00:02:11,362 --> 00:02:14,947
 tiam ĝi tuj saltus al bo kvin,
 rekte al la nigra reĝo.
 
 37
-00:02:10,228 --> 00:02:14,544
+00:02:15,162 --> 00:02:19,477
 Gukeŝ diris: „Evidente mi venas
 por batali en ĉiu partio.
 
 38
-00:02:14,605 --> 00:02:17,005
+00:02:19,539 --> 00:02:21,939
 Damo e du estis relative nova ideo.“
 
 39
-00:02:17,259 --> 00:02:20,675
+00:02:22,193 --> 00:02:25,608
 Kaj Sindarov konfesis:
 „Ĝi iom surprizis min.
 
 40
-00:02:20,736 --> 00:02:22,921
+00:02:25,670 --> 00:02:27,854
 Tre bona ideo por batalo, mi pensas.“
 
 41
-00:02:23,267 --> 00:02:25,821
+00:02:28,201 --> 00:02:30,754
 Trie: la reĝoj sur malsamaj flankoj.
 
 42
-00:02:25,882 --> 00:02:29,636
+00:02:30,816 --> 00:02:34,570
 Sindarov rokis al la reĝa flanko,
 Gukeŝ — al la damflanko.
 
 43
-00:02:29,759 --> 00:02:34,528
+00:02:34,693 --> 00:02:39,462
 En tia pozicio ĉiu atakas
 la malamikan reĝon per siaj peonoj.
 
 44
-00:02:34,590 --> 00:02:37,251
+00:02:39,524 --> 00:02:42,185
 Sindarov preparis peonon
 bo kvin per turo bo ok,
 
 45
-00:02:37,313 --> 00:02:42,144
+00:02:42,247 --> 00:02:47,077
 kaj Gukeŝ post 23 minutoj de pensado
 ekmarŝis per peono ho kvar.
 
 46
-00:02:42,382 --> 00:02:44,075
+00:02:47,316 --> 00:02:49,008
 Kaj kvare: la damoj.
 
 47
-00:02:44,136 --> 00:02:45,551
+00:02:49,070 --> 00:02:50,485
 Nun komenciĝis vera danco.
 
 48
-00:02:45,613 --> 00:02:49,644
+00:02:50,547 --> 00:02:54,577
 La blanka damo iris al co kvar,
 kie ĝi atakis la kurieron go kvar,
 
 49
-00:02:49,705 --> 00:02:51,813
+00:02:54,639 --> 00:02:56,747
 poste al fo kvar kaj go tri.
 
 50
-00:02:51,875 --> 00:02:56,582
+00:02:56,808 --> 00:03:01,516
 La kuriero fo unu fine eliris al do tri,
 kaj la damo iris plu —
 
 51
-00:02:56,644 --> 00:02:59,305
+00:03:01,577 --> 00:03:04,239
 al ho du, malantaŭ la peono ho kvar.
 
 52
-00:02:59,367 --> 00:03:02,259
+00:03:04,301 --> 00:03:07,193
 Sindarov plurfoje proponis
 interŝanĝi la damojn,
 
 53
-00:03:02,321 --> 00:03:07,613
+00:03:07,254 --> 00:03:12,547
 kaj Gukeŝ ĉiufoje rifuzis:
 sen damoj venki estus multe pli malfacile.
 
 54
-00:03:07,913 --> 00:03:12,467
+00:03:12,847 --> 00:03:17,401
 La nigra damo male foriris
 malproksimen — al a kvar.
 
 55
-00:03:12,528 --> 00:03:15,144
+00:03:17,462 --> 00:03:20,077
 Memoru tion: ĝuste tio baldaŭ gravos.
 
 56
-00:03:15,913 --> 00:03:18,975
+00:03:20,847 --> 00:03:23,908
 Gukeŝ kaŝis sian reĝon sur bo unu —
 
 57
-00:03:19,036 --> 00:03:24,067
+00:03:23,970 --> 00:03:29,001
 tie ĝi ankaŭ defendas la peonon a du,
 kiun atakis la nigra damo.
 
 58
-00:03:24,128 --> 00:03:28,682
+00:03:29,062 --> 00:03:33,616
 Kaj Sindarov rapide — en unu minuto —
 ludis kurieron fo ses.
 
 59
-00:03:28,744 --> 00:03:33,667
+00:03:33,677 --> 00:03:38,601
 Tio estis malprecizaĵo:
 pli bone estis unue turo e ok.
 
 60
-00:03:33,951 --> 00:03:36,828
+00:03:38,885 --> 00:03:41,762
 Kaj nun venis la movo,
 kiun oni longe memoros.
 
 61
-00:03:37,075 --> 00:03:40,290
+00:03:42,008 --> 00:03:45,224
 Post 18 minutoj Gukeŝ
 ludis ĉevalon go kvin!
 
 62
-00:03:40,590 --> 00:03:46,436
+00:03:45,524 --> 00:03:51,370
 La ĉevalo forlasis fo tri — kaj nun la nigra
 kuriero ho kvin atakas la turon do unu.
 
 63
-00:03:46,498 --> 00:03:48,775
+00:03:51,431 --> 00:03:53,708
 Gukeŝ simple fordonas ĝin.
 
 64
-00:03:49,021 --> 00:03:50,544
+00:03:54,716 --> 00:03:56,393
 Tio estas kvalita ofero.
 
 65
-00:03:50,605 --> 00:03:51,644
+00:03:56,454 --> 00:04:01,562
 Turo valoras ĉirkaŭ kvin peonojn,
-kuriero aŭ ĉevalo — ĉirkaŭ tri.
 
 66
-00:03:51,705 --> 00:03:51,894
-Tiun diferencon oni nomas „kvalito“.
+00:04:01,624 --> 00:04:03,977
+kuriero aŭ ĉevalo — ĉirkaŭ tri.
 
 67
-00:03:51,955 --> 00:03:53,744
-Gukeŝ donas turon kontraŭ kuriero.
+00:04:04,039 --> 00:04:06,239
+Tiun diferencon oni nomas „kvalito“.
 
 68
-00:03:53,805 --> 00:03:55,728
-Ĉu vi memoras la sesan partion?
+00:04:06,531 --> 00:04:09,054
+Gukeŝ donas turon kontraŭ kuriero.
 
 69
-00:03:55,790 --> 00:03:58,621
+00:04:09,224 --> 00:04:11,070
+Ĉu vi memoras la sesan partion?
+
+70
+00:04:11,131 --> 00:04:13,993
 Tiam Sindarov oferis
 kvaliton kontraŭ Gukeŝ.
 
-70
-00:03:58,682 --> 00:04:00,636
+71
+00:04:14,054 --> 00:04:16,116
 Nun Gukeŝ respondas same.
 
-71
-00:04:00,982 --> 00:04:01,890
+72
+00:04:16,985 --> 00:04:17,893
 Sed kial?
 
-72
-00:04:01,951 --> 00:04:03,275
+73
+00:04:17,954 --> 00:04:19,277
 Rigardu la tabulon.
 
-73
-00:04:03,336 --> 00:04:07,044
+74
+00:04:19,339 --> 00:04:23,047
 La nigra damo staras sur a kvar,
 malproksime de sia reĝo.
 
-74
-00:04:07,167 --> 00:04:10,213
+75
+00:04:23,170 --> 00:04:26,216
 La blankaj pecoj kolektiĝas
 ĉe la reĝa flanko:
 
-75
-00:04:10,290 --> 00:04:13,767
+76
+00:04:26,293 --> 00:04:29,493
 la ĉevalo kaj la kuriero
 celas la peonon ho sep,
 
-76
-00:04:13,844 --> 00:04:17,167
+77
+00:04:29,554 --> 00:04:33,139
 kaj malantaŭ la peono
 ho kvar atendas la damo.
 
-77
-00:04:17,313 --> 00:04:21,528
+78
+00:04:33,285 --> 00:04:37,501
 Kaj la nigra kuriero, por preni la turon,
 devas forlasi sian reĝon.
 
-78
-00:04:21,651 --> 00:04:27,228
+79
+00:04:37,624 --> 00:04:43,201
 Gukeŝ donas turon, kiu ne partoprenas en
 la atako — kontraŭ unu el la defendantoj.
 
-79
-00:04:27,528 --> 00:04:33,036
+80
+00:04:43,501 --> 00:04:49,008
 Gukeŝ mem klarigis: „La sola ideo estas,
 ke la nigra damo estas malproksime.
 
-80
-00:04:33,136 --> 00:04:36,998
+81
+00:04:49,108 --> 00:04:52,970
 Mi volis provoki malfortaĵojn
 ĉe la reĝa flanko.“
 
-81
-00:04:37,575 --> 00:04:40,682
+82
+00:04:53,547 --> 00:04:56,654
 Tio estis ankaŭ la unua
 elekto de la komputiloj.
 
-82
-00:04:40,744 --> 00:04:43,205
+83
+00:04:56,716 --> 00:04:59,177
 Sed por homo tio estas granda risko —
 
-83
-00:04:43,267 --> 00:04:47,621
+84
+00:04:59,239 --> 00:05:03,593
 kaj sur la horloĝo Gukeŝ nun
 malantaŭis je 26 minutoj.
 
-84
-00:04:47,998 --> 00:04:52,844
+85
+00:05:03,970 --> 00:05:08,816
 Sindarov unue ne kredis: „Mi pensis,
 ke ĉi tio devas esti ia ruzo,
 
-85
-00:04:52,905 --> 00:04:55,951
+86
+00:05:08,877 --> 00:05:11,924
 kaj ke ĝi devas esti pli bona por mi.
 
-86
-00:04:56,067 --> 00:05:00,790
+87
+00:05:12,039 --> 00:05:16,762
 Sed poste mi komprenis,
 ke mia pozicio estas vere malagrabla.“
 
-87
-00:05:01,075 --> 00:05:02,813
+88
+00:05:17,047 --> 00:05:18,785
 Sindarov prenis la turon.
 
-88
-00:05:02,875 --> 00:05:08,013
+89
+00:05:18,847 --> 00:05:23,985
 Kaj Gukeŝ iom surprize ne prenis
 tuj la peonon ho sep kun ŝako,
 
-89
-00:05:08,075 --> 00:05:10,705
+90
+00:05:24,047 --> 00:05:26,677
 sed reprenis per la alia turo.
 
-90
-00:05:10,767 --> 00:05:16,290
+91
+00:05:26,739 --> 00:05:32,262
 Tiel li konservis ĉiujn minacojn:
 „Post turo prenas do unu mi minacas
 
-91
-00:05:16,351 --> 00:05:21,413
+92
+00:05:32,324 --> 00:05:37,385
 ĉevalon ho sep, kaj poste mi atakas
 la kurieron fo ses.“ Tiu kuriero
 
-92
-00:05:21,475 --> 00:05:24,521
+93
+00:05:37,447 --> 00:05:40,493
 estas la ĉefa defendanto de la nigra reĝo.
 
-93
-00:05:24,759 --> 00:05:28,605
+94
+00:05:40,731 --> 00:05:44,577
 Kaj Sindarov:
 „Nun mi havas miliardon da elektoj,
 
-94
-00:05:28,667 --> 00:05:32,867
+95
+00:05:44,639 --> 00:05:48,839
 kaj mi devas elekti unu el ili,
 kio ne ĉiam estas facila.“
 
-95
-00:05:33,167 --> 00:05:37,459
+96
+00:05:49,139 --> 00:05:53,431
 Li pensis 29 minutojn —
 la plej longa pensado en la partio —
 
-96
-00:05:37,521 --> 00:05:39,490
+97
+00:05:53,493 --> 00:05:55,462
 kaj ludis turon e ok.
 
-97
-00:05:39,582 --> 00:05:43,013
+98
+00:05:55,554 --> 00:05:58,985
 La ideo: poste redoni
 la kvaliton sur e tri.
 
-98
-00:05:43,298 --> 00:05:47,128
+99
+00:05:59,270 --> 00:06:03,101
 Nun la ĉevalo prenas ho sep —
 kaj atakas la kurieron fo ses.
 
-99
-00:05:47,475 --> 00:05:51,290
+100
+00:06:03,447 --> 00:06:07,262
 La nigra damo kuras reen
 kaj prenas ho kvar.
 
-100
-00:05:51,490 --> 00:05:56,798
+101
+00:06:07,462 --> 00:06:12,770
 Sed la ĉevalo prenas fo ses kun ŝako,
 kaj la ĉefa defendanto malaperis.
 
-101
-00:05:56,859 --> 00:06:00,382
+102
+00:06:12,831 --> 00:06:16,354
 Kaj rigardu la linion ho:
 ĝi estas tute malfermita.
 
-102
-00:06:00,605 --> 00:06:04,467
+103
+00:06:16,577 --> 00:06:20,439
 Turo ho unu — kaj blanko
 minacas maton: damo ho ok!
 
-103
-00:06:04,813 --> 00:06:07,290
+104
+00:06:20,785 --> 00:06:23,262
 La reĝo fuĝas al fo ok.
 
-104
-00:06:07,351 --> 00:06:10,413
+105
+00:06:23,324 --> 00:06:26,385
 Kaj nun damo go tri, kun nova minaco:
 
-105
-00:06:10,490 --> 00:06:15,044
+106
+00:06:26,462 --> 00:06:31,016
 la kuriero e tri iros al go kvin
 kaj atakos la nigran damon.
 
-106
-00:06:15,867 --> 00:06:19,867
+107
+00:06:31,839 --> 00:06:35,854
 Sindarov havis nur unu movon:
 turo prenas e tri!
 
-107
-00:06:19,928 --> 00:06:22,390
+108
+00:06:35,916 --> 00:06:38,362
 Jen la dua kvalita ofero en ĉi tiu partio:
 
-108
-00:06:22,498 --> 00:06:27,213
+109
+00:06:38,470 --> 00:06:43,185
 nun Sindarov donas turon kontraŭ kuriero
 kaj forigas tiun danĝeran kurieron.
 
-109
-00:06:27,275 --> 00:06:30,736
+110
+00:06:43,247 --> 00:06:46,708
 Post la repreno
 la materialo denove egalas.
 
-110
-00:06:31,028 --> 00:06:34,059
+111
+00:06:47,001 --> 00:06:50,031
 Gukeŝ vidis ĉion ĉi jam kiam li oferis:
 
-111
-00:06:34,198 --> 00:06:37,598
+112
+00:06:50,170 --> 00:06:53,570
 „Mi kalkulis ĝis damo go tri,
 kaj mi pensis,
 
-112
-00:06:37,659 --> 00:06:42,090
+113
+00:06:53,631 --> 00:06:58,062
 ke tio tute venkas.“ Sed la komputilo
 ankoraŭ montris egalecon.
 
-113
-00:06:42,151 --> 00:06:44,136
+114
+00:06:58,124 --> 00:07:00,108
 Nigro tenis — ĝis nun.
 
-114
-00:06:44,813 --> 00:06:46,736
+115
+00:07:00,785 --> 00:07:02,708
 Kaj nun Sindarov eraris.
 
-115
-00:06:46,828 --> 00:06:48,798
+116
+00:07:02,801 --> 00:07:04,770
 Li pensis nur unu minuton kaj iom,
 
-116
-00:06:48,859 --> 00:06:53,951
+117
+00:07:04,831 --> 00:07:09,954
 kvankam al li restis pli ol 28 minutoj,
 kaj ludis damon e kvin.
 
-117
-00:06:54,013 --> 00:06:57,028
+118
+00:07:10,016 --> 00:07:13,031
 La komentistoj nomis ĝin
 la plej natura movo por homo.
 
-118
-00:06:57,090 --> 00:07:03,028
+119
+00:07:13,093 --> 00:07:19,031
 Sed la komputilo subite montris por blanko
 preskaŭ du peonojn da avantaĝo.
 
-119
-00:07:03,282 --> 00:07:08,744
+120
+00:07:19,285 --> 00:07:24,747
 La komputilo proponis ion strangan: peonon
 go kvin, rekte antaŭ la propra reĝo.
 
-120
-00:07:09,659 --> 00:07:12,644
+121
+00:07:25,662 --> 00:07:28,647
 Sindarov: „Ĝi estas egaliga
 movo por la komputilo,
 
-121
-00:07:12,705 --> 00:07:15,921
+122
+00:07:28,708 --> 00:07:31,924
 sed ĝi aspektas tiel danĝera por nigro.“
 
-122
-00:07:16,159 --> 00:07:20,313
+123
+00:07:32,162 --> 00:07:36,316
 Kaj Gukeŝ tuj trovis tre fortan
 respondon: kuriero e kvar!
 
-123
-00:07:20,375 --> 00:07:22,575
+124
+00:07:36,377 --> 00:07:38,577
 Ĝi minacas preni la ĉevalon co ses,
 
-124
-00:07:22,636 --> 00:07:27,005
+125
+00:07:38,639 --> 00:07:43,008
 kaj poste la turo povas
 eniri al ho ok kaj e ok.
 
-125
-00:07:27,113 --> 00:07:32,098
+126
+00:07:43,116 --> 00:07:48,101
 Sindarov konfesis:
 „Mi preteratentis la ideon Be4.“
 
-126
-00:07:32,844 --> 00:07:36,705
+127
+00:07:48,847 --> 00:07:52,708
 Post turo e ok la avantaĝo
 kreskis al preskaŭ tri peonoj —
 
-127
-00:07:36,767 --> 00:07:39,582
+128
+00:07:52,770 --> 00:07:55,585
 la plej granda avantaĝo
 de Gukeŝ en la tuta matĉo.
 
-128
-00:07:39,644 --> 00:07:41,275
+129
+00:07:55,647 --> 00:07:57,277
 Kaj li mem sentis tion.
 
-129
-00:07:41,575 --> 00:07:46,482
+130
+00:07:57,577 --> 00:08:02,485
 „Mi pensis, ke en tiu momento mi
 devas esti tute venkanta“, li diris.
 
-130
-00:07:46,544 --> 00:07:51,775
+131
+00:08:02,547 --> 00:08:07,777
 „Mi provis trovi devigan venkon —
 sed ŝajne deviga venko ne ekzistis.“
 
-131
-00:07:54,582 --> 00:07:58,713
+132
+00:08:10,585 --> 00:08:14,716
 Gukeŝ pensis 15 minutojn —
 kaj ŝovis peonon fo kvar.
 
-132
-00:07:58,775 --> 00:08:04,221
+133
+00:08:14,777 --> 00:08:20,224
 Post tiu movo la avantaĝo falis
 de preskaŭ tri peonoj al duona peono.
 
-133
-00:08:04,428 --> 00:08:06,305
+134
+00:08:20,431 --> 00:08:22,308
 Kio estis la forta movo?
 
-134
-00:08:06,367 --> 00:08:11,336
+135
+00:08:22,370 --> 00:08:27,339
 Ne brila ofero, ne ŝako —
 sed kvieta peona movo sur la alia flanko
 
-135
-00:08:11,398 --> 00:08:13,951
+136
+00:08:27,401 --> 00:08:30,139
 de la tabulo: peono a kvar!
 
-136
-00:08:14,405 --> 00:08:15,298
+137
+00:08:30,593 --> 00:08:31,485
 Kial?
 
-137
-00:08:15,405 --> 00:08:18,467
+138
+00:08:31,593 --> 00:08:34,654
 En multaj variantoj
 la pecoj interŝanĝiĝas.
 
-138
-00:08:18,544 --> 00:08:23,236
+139
+00:08:34,731 --> 00:08:39,424
 Ekzemple: turo e ses,
 kuriero prenas co ses, damo prenas e tri,
 
-139
-00:08:23,298 --> 00:08:27,021
+140
+00:08:39,485 --> 00:08:43,208
 kelkaj ŝakoj —
 kaj la blanka turo eniras al a ok.
 
-140
-00:08:27,082 --> 00:08:31,359
+141
+00:08:43,270 --> 00:08:47,547
 En tia finaĵo la blanka peono
 a fariĝas libera peono,
 
-141
-00:08:31,421 --> 00:08:33,021
+142
+00:08:47,608 --> 00:08:49,208
 kaj ĉiu tempo gravas.
 
-142
-00:08:33,082 --> 00:08:38,313
+143
+00:08:49,270 --> 00:08:54,501
 Peono, kiu jam staras sur a kvar,
 estas du paŝojn pli proksime al la damiĝo.
 
-143
-00:08:38,375 --> 00:08:40,528
+144
+00:08:54,562 --> 00:08:56,716
 Kaj tiun finaĵon blanko gajnas.
 
-144
-00:08:41,136 --> 00:08:46,482
+145
+00:08:57,324 --> 00:09:02,670
 Sindarov poste diris: „Ĉi tie li devis
 unue ludi a kvar — tre forta movo.
 
-145
-00:08:46,544 --> 00:08:49,190
+146
+00:09:02,731 --> 00:09:05,377
 Post a kvar mi estus en vera danĝero.“
 
-146
-00:08:49,428 --> 00:08:53,890
+147
+00:09:05,616 --> 00:09:10,077
 Kaj Gukeŝ: „A kvar estis unu el la movoj,
 kiujn mi pripensis.
 
-147
-00:08:53,951 --> 00:08:59,044
+148
+00:09:10,139 --> 00:09:15,231
 Iel mi subtaksis mian pozicion post go
 ses.“ Post a kvar kaj go ses li ne vidis,
 
-148
-00:08:59,105 --> 00:09:02,921
+149
+00:09:15,293 --> 00:09:19,108
 kion fari plu —
 tial li elektis peonon fo kvar.
 
-149
-00:09:03,236 --> 00:09:08,775
+150
+00:09:19,424 --> 00:09:24,962
 Du movojn poste Gukeŝ ja ludis
 peonon a kvar — sed nun tro malfrue.
 
-150
-00:09:08,867 --> 00:09:14,805
+151
+00:09:25,054 --> 00:09:30,993
 Nigro gajnis la tempon, kiun li bezonis,
 kaj la reĝo ekfuĝis: reĝo e sep.
 
-151
-00:09:15,090 --> 00:09:18,121
+152
+00:09:31,277 --> 00:09:34,308
 Kaj ĉi tie Sindarov
 preskaŭ falis en kaptilon.
 
-152
-00:09:18,182 --> 00:09:22,244
+153
+00:09:34,370 --> 00:09:38,431
 Li jam etendis la manon al sia damo,
 por ludi damon e kvar.
 
-153
-00:09:22,305 --> 00:09:26,628
+154
+00:09:38,493 --> 00:09:42,816
 Sed tiam venus ofero de kuriero:
 kuriero e ses kun ŝako!
 
-154
-00:09:26,690 --> 00:09:29,828
+155
+00:09:42,877 --> 00:09:46,016
 La kuriero starus inter la nigra
 turo kaj la nigra damo,
 
-155
-00:09:29,890 --> 00:09:32,582
+156
+00:09:46,077 --> 00:09:48,770
 kaj la turo ne plu defendus la damon.
 
-156
-00:09:32,644 --> 00:09:35,659
+157
+00:09:48,831 --> 00:09:51,847
 Kiel ajn nigro respondus, blanko gajnus.
 
-157
-00:09:35,975 --> 00:09:40,575
+158
+00:09:52,162 --> 00:09:56,762
 „Necesis al mi ĉirkaŭ 10 sekundoj por
 kompreni, ke damo e kvar estas kaptilo“,
 
-158
-00:09:40,636 --> 00:09:41,528
+159
+00:09:56,824 --> 00:09:57,716
 li diris.
 
-159
-00:09:41,590 --> 00:09:44,082
+160
+00:09:57,777 --> 00:10:00,270
 „Mi ĝojas, ke mi prenis iom da tempo.“
 
-160
-00:09:44,444 --> 00:09:49,336
+161
+00:10:00,631 --> 00:10:05,524
 Li ludis peonon co ses, kaj la nigra
 reĝo marŝis plu, for de la danĝero —
 
-161
-00:09:49,398 --> 00:09:50,644
+162
+00:10:05,585 --> 00:10:06,831
 ĝis co sep.
 
-162
-00:09:50,705 --> 00:09:53,059
+163
+00:10:06,893 --> 00:10:09,247
 La plej malbona jam pasis por Sindarov.
 
-163
-00:09:53,782 --> 00:09:57,928
+164
+00:10:10,001 --> 00:10:11,693
+Nun la roloj ŝanĝiĝis.
+
+165
+00:10:11,754 --> 00:10:17,016
+Sindarov ekmarŝis per siaj peonoj —
+
+166
+00:10:17,077 --> 00:10:21,447
+do kvin, co kvin —
+kaj Gukeŝ havis ĉiam malpli da tempo.
+
+167
+00:10:21,777 --> 00:10:25,070
+Por la movo reĝo a du li
+pensis kvin minutojn,
+
+168
+00:10:25,131 --> 00:10:28,701
+kaj restis al li du minutoj
+kaj iom por ses movoj.
+
+169
+00:10:28,762 --> 00:10:30,577
+Al Sindarov — pli ol
+
+170
+00:10:34,362 --> 00:10:35,085
+10.
+
+171
+00:10:35,147 --> 00:10:37,470
+La komputilo daŭre montris egalecon,
+
+172
+00:10:37,531 --> 00:10:41,239
+sed praktike nun pli bonajn
+ŝancojn havis nigro.
+
+173
+00:10:41,301 --> 00:10:45,208
+Kun du minutoj por ses movoj eĉ
+egala pozicio estas danĝera.
+
+174
+00:10:46,339 --> 00:10:51,447
+Peono co kvar, kaj la nigra
+damo enpenetris: e kvar, e unu,
+
+175
+00:10:51,508 --> 00:10:52,385
+do du.
+
+176
+00:10:52,716 --> 00:10:57,101
+Sindarov: „Fine mi pensis,
+ke mi estas tre, tre proksima al venko.
+
+177
+00:10:57,377 --> 00:11:01,101
+Sed mi komprenis, ke en tempomanko
+estas tre malfacile trovi ion.“
+
+178
+00:11:01,385 --> 00:11:05,324
+Poste li bedaŭris,
+ke li ne ludis turon e kvin.
+
+179
+00:11:05,385 --> 00:11:09,677
+Se blanko tiam prenus la peonon go sep,
+la nigra damo venus al co unu —
+
+180
+00:11:09,739 --> 00:11:11,277
+kaj nigro venkus.
+
+181
+00:11:11,654 --> 00:11:14,777
+Al Gukeŝ restis unu minuto
+kaj duono por du movoj.
+
+182
+00:11:14,839 --> 00:11:19,039
+Li pensis 31 sekundojn —
+kaj ŝovis peonon fo ses!
+
+183
+00:11:19,101 --> 00:11:24,854
+Peona ofero — kaj la sola movo:
+laŭ la komputilo, ĉiuj aliaj movoj perdas.
+
+184
+00:11:25,154 --> 00:11:26,570
+Kial ĝi funkcias?
+
+185
+00:11:26,631 --> 00:11:29,047
+La peono rompas la ŝirmon
+de la nigra reĝo.
+
+186
+00:11:29,108 --> 00:11:33,231
+Post la preno la blanka damo ricevas
+vojon al fo ses kaj fo sep —
+
+187
+00:11:33,293 --> 00:11:36,831
+kaj nun ankaŭ Sindarov
+devas pensi pri sia reĝo.
+
+188
+00:11:37,101 --> 00:11:40,454
+Kaj se Sindarov ne prenus,
+sed ludus peonon go ses?
+
+189
+00:11:40,516 --> 00:11:43,762
+Tiam Gukeŝ devus trovi
+ankoraŭ unu solan movon —
+
+190
+00:11:43,824 --> 00:11:47,162
+kaj denove oferon de kuriero:
+kuriero do tri!
+
+191
+00:11:47,224 --> 00:11:52,208
+Tie la kurieron povas preni du nigraj
+pecoj: la peono co kvar kaj la damo.
+
+192
+00:11:52,516 --> 00:11:56,716
+Se la damo prenas, la peono co du
+reprenas — kaj nigro perdas la damon.
+
+193
+00:11:56,777 --> 00:12:01,931
+Se prenas la peono, la blanka damo
+prenas la peonon do kvin kun ŝako,
+
+194
+00:12:02,085 --> 00:12:04,362
+kaj blanko ŝakas ĝis remiso.
+
+195
+00:12:04,424 --> 00:12:08,839
+Kaj se nigro ne prenas,
+blanko minacas mem preni do kvin kun ŝako,
+
+196
+00:12:09,031 --> 00:12:12,908
+kaj la kuriero celas la peonon go ses,
+rekte al la nigra reĝo.
+
+197
+00:12:13,008 --> 00:12:15,485
+Ĉiuj aliaj blankaj movoj perdis.
+
+198
+00:12:16,124 --> 00:12:21,093
+Sindarov laŭdis: „Li trovis la movon
+fo ses, kiu estas super forta.
+
+199
+00:12:21,154 --> 00:12:25,001
+Li pensis nur 30 sekundojn —
+li kredis sian intuicion.“
+
+200
+00:12:25,816 --> 00:12:29,962
 Sindarov prenis, Gukeŝ ludis turon
 ho kvar, kaj la tempokontrolo pasis:
 
-164
-00:09:57,990 --> 00:10:00,313
+201
+00:12:30,024 --> 00:12:32,347
 ambaŭ ricevis 30 pliajn minutojn.
 
-165
-00:10:00,482 --> 00:10:05,328
+202
+00:12:32,516 --> 00:12:37,362
 Damo prenas fo ses, la nigra damo prenas
 co du, damo prenas fo sep kun ŝako —
 
-166
-00:10:05,390 --> 00:10:07,944
+203
+00:12:37,424 --> 00:12:39,977
 kaj Sindarov lasas sian turon e ok!
 
-167
-00:10:08,351 --> 00:10:10,582
+204
+00:12:40,385 --> 00:12:42,616
 Ĉiuj aliaj movoj perdus por li.
 
-168
-00:10:10,682 --> 00:10:13,790
+205
+00:12:42,716 --> 00:12:45,824
 Jen la tria turo,
 fordonita en ĉi tiu partio.
 
-169
-00:10:13,898 --> 00:10:17,159
+206
+00:12:45,931 --> 00:12:49,193
 La damo prenas ĝin,
 kaj blanko havas turon pli.
 
-170
-00:10:17,490 --> 00:10:22,628
+207
+00:12:49,524 --> 00:12:54,662
 Sed jen la ideo de Sindarov:
 la blanka reĝo estas nuda.
 
-171
-00:10:22,690 --> 00:10:27,736
+208
+00:12:54,724 --> 00:12:59,770
 La nigra damo povas ŝaki senfine:
 bo tri, do unu, bo tri
 
-172
-00:10:27,798 --> 00:10:30,367
+209
+00:12:59,831 --> 00:13:02,401
 — kaj la blanka reĝo ne povas forkuri.
 
-173
-00:10:30,490 --> 00:10:33,290
+210
+00:13:02,524 --> 00:13:05,324
 La ludantoj tuj konsentis pri remiso.
 
-174
-00:10:33,505 --> 00:10:38,505
+211
+00:13:05,539 --> 00:13:10,708
 Post la tempokontrolo Gukeŝ estis videble
 ĉagrenita — tion montris la kameraoj.
 
-175
-00:10:39,336 --> 00:10:44,090
+212
+00:13:10,816 --> 00:13:15,570
 „Post la tempokontrolo mi simple
 ellasis miajn emociojn“, li klarigis.
 
-176
-00:10:45,928 --> 00:10:48,790
+213
+00:13:17,408 --> 00:13:20,270
 Rigardu la takson de la komputilo
 tra la tuta partio.
 
-177
-00:10:48,851 --> 00:10:50,713
+214
+00:13:20,331 --> 00:13:22,193
 23 movojn — egaleco.
 
-178
-00:10:50,775 --> 00:10:55,375
+215
+00:13:22,254 --> 00:13:26,854
 Poste, dum nur du movoj, Gukeŝ havis
 preskaŭ tri peonojn da avantaĝo.
 
-179
-00:10:55,436 --> 00:11:01,282
+216
+00:13:26,916 --> 00:13:32,762
 Post peono fo kvar la avantaĝo falis, kaj
 baldaŭ denove estis nulo — ĝis la fino.
 
-180
-00:11:01,644 --> 00:11:05,490
+217
+00:13:33,108 --> 00:13:36,954
 Do kial lia plej bona partio ne sufiĉis?
 
-181
-00:11:05,551 --> 00:11:10,628
+218
+00:13:37,016 --> 00:13:42,093
 Gukeŝ faris la malfacilan parton: la
 kuraĝan oferon kaj la longajn kalkulojn.
 
-182
-00:11:10,728 --> 00:11:13,421
+219
+00:13:42,193 --> 00:13:44,885
 Sed li preteratentis la simplan movon —
 
-183
-00:11:13,482 --> 00:11:16,267
+220
+00:13:44,947 --> 00:13:47,731
 kvietan peonon sur la alia
 flanko de la tabulo.
 
-184
-00:11:16,328 --> 00:11:17,759
+221
+00:13:47,793 --> 00:13:49,224
 Tia estas ŝako.
 
-185
-00:11:17,821 --> 00:11:22,590
+222
+00:13:49,285 --> 00:13:54,054
 Por mi tio estas la plej bela partio
 de Gukeŝ en Ĝenevo — kaj la plej dolora.
 
-186
-00:11:22,875 --> 00:11:25,751
+223
+00:13:54,339 --> 00:13:57,231
 Gukeŝ mem: „Hodiaŭ mi ludis vere bone,
 
-187
-00:11:25,813 --> 00:11:28,875
+224
+00:13:57,293 --> 00:14:00,339
 kaj mi kontentas pri la partio.
 
-188
-00:11:29,021 --> 00:11:32,467
+225
+00:14:00,470 --> 00:14:03,916
 Sed mi bedaŭras,
 ke mi ne povis realigi la avantaĝon.
 
-189
-00:11:32,528 --> 00:11:33,882
+226
+00:14:03,977 --> 00:14:05,331
 Mi daŭre provos.“
 
-190
-00:11:34,198 --> 00:11:35,459
+227
+00:14:05,647 --> 00:14:06,908
 Kaj lasta detalo.
 
-191
-00:11:35,521 --> 00:11:38,844
+228
+00:14:06,970 --> 00:14:10,293
 Jen la tuta vojaĝo de la blanka
 damo en ĉi tiu partio —
 
-192
-00:11:38,905 --> 00:11:41,844
+229
+00:14:10,354 --> 00:14:13,293
 de la unua movo ĝis la turo e ok.
 
-193
-00:11:41,905 --> 00:11:46,382
+230
+00:14:13,354 --> 00:14:17,831
 Kaj jen la danco de la nigra damo —
 de a kvar reen al la reĝa flanko,
 
-194
-00:11:46,767 --> 00:11:49,628
+231
+00:14:18,216 --> 00:14:21,077
 kaj poste en la centron kaj ĝis co du.
 
-195
-00:11:49,751 --> 00:11:54,628
+232
+00:14:21,201 --> 00:14:26,077
 Ĵurnalisto kalkulis:
 28 movoj en la partio — preskaŭ triono —
 
-196
-00:11:54,690 --> 00:11:56,328
+233
+00:14:26,139 --> 00:14:27,777
 estis movoj de damoj.
 
-197
-00:11:56,390 --> 00:12:01,851
+234
+00:14:27,839 --> 00:14:33,301
 Kaj li demandis, ĉu ankaŭ ekster
 la tabulo estas iu „damo“ en ilia vivo.
 
-198
-00:12:01,913 --> 00:12:05,851
+235
+00:14:33,362 --> 00:14:37,301
 Gukeŝ respondis: „Mia patrino
 estas mia plej granda forto.“
 
-199
-00:12:06,075 --> 00:12:09,236
+236
+00:14:37,524 --> 00:14:40,685
 Post 10 partioj Sindarov
 gvidas per ses kontraŭ kvar,
 
-200
-00:12:09,298 --> 00:12:11,867
+237
+00:14:40,747 --> 00:14:43,316
 kaj li ankoraŭ ne perdis eĉ unu partion.
 
-201
-00:12:11,928 --> 00:12:13,313
+238
+00:14:43,377 --> 00:14:44,762
 Restas kvar partioj.
 
-202
-00:12:13,375 --> 00:12:16,405
+239
+00:14:44,824 --> 00:14:47,854
 Al Sindarov sufiĉas unu poento kaj duono.
 
-203
-00:12:16,467 --> 00:12:21,428
+240
+00:14:47,916 --> 00:14:52,877
 Gukeŝ bezonas tri poentojn por egaligi
 kaj iri al rapidaj partioj
 
-204
-00:12:21,490 --> 00:12:24,282
+241
+00:14:52,939 --> 00:14:55,731
 — kaj tri kaj duonon por venki.
 
-205
-00:12:24,859 --> 00:12:29,475
+242
+00:14:56,308 --> 00:15:00,924
 La tutan partion kun komentoj
 vi trovos en mia retejo —
 
-206
-00:12:29,536 --> 00:12:31,598
+243
+00:15:00,985 --> 00:15:03,047
 la ligilo estas en la priskribo.
 
-207
-00:12:31,659 --> 00:12:36,121
+244
+00:15:03,108 --> 00:15:07,570
 Kaj demando por vi, geamikoj:
 ĉu vi trovus la kvietan movon a kvar —
 
-208
-00:12:36,182 --> 00:12:38,705
+245
+00:15:07,631 --> 00:15:10,154
 aŭ ankaŭ vi serĉus la grandan atakon?
 
-209
-00:12:38,767 --> 00:12:41,305
+246
+00:15:10,216 --> 00:15:12,754
 Skribu en la komentoj —
 prefere en Esperanto!
 
-210
-00:12:41,459 --> 00:12:45,936
+247
+00:15:12,908 --> 00:15:17,385
 Abonu la kanalon, kaj ĝis la venonta
 partio — kaj bonan ŝakludon!
 
