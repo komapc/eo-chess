@@ -2,8 +2,11 @@
 """YouTube: заполнить ролик, загруженный в Studio, по youtube.md — название, описание, теги, переводы,
 дата записи, «не для детей», субтитры, превью, плейлист.
 
-Сам mp4 загружает автор в Studio: ролики, загруженные через API из непроверенного проекта Google Cloud,
-навсегда остаются «Locked as private». Статус приватности скрипт не трогает (Publish нажимает автор);
+Сам mp4 загружает автор в Studio. Раньше ролики, загруженные через API (videos.insert) из непроверенного
+проекта, становились «Locked as private». Сейчас документация (quota_and_compliance_audits, обновлена 23.11.2026)
+говорит обратное: «Videos uploaded with the videos.insert method from unverified API projects aren't restricted to
+private viewing mode» (лимит — 100 загрузок в день); справка YouTube (answer/7300965) всё ещё упоминает блокировку
+за загрузку «unverified third party API service» — нами не проверено. Статус приватности скрипт не трогает (Publish нажимает автор);
 конечную заставку и карточки (i) в API не задать — они в Studio вручную.
 
   .venv/bin/python -I tools/yt_alsxuto.py videos/05-partio-5 v5-rapida              # только показать
