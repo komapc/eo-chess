@@ -1,0 +1,678 @@
+[
+ {
+  "ply": 0,
+  "next": "1.Nf3",
+  "pos_total": 2997412,
+  "played_count": 303299,
+  "played_stats": {
+   "white": 99692,
+   "draws": 137007,
+   "black": 66600,
+   "averageRating": 2413
+  },
+  "top": [
+   [
+    "e4",
+    1368125
+   ],
+   [
+    "d4",
+    1070515
+   ],
+   [
+    "Nf3",
+    303299
+   ],
+   [
+    "c4",
+    206316
+   ],
+   [
+    "g3",
+    20769
+   ],
+   [
+    "b3",
+    11637
+   ],
+   [
+    "f4",
+    6904
+   ],
+   [
+    "Nc3",
+    4105
+   ],
+   [
+    "b4",
+    2269
+   ],
+   [
+    "e3",
+    937
+   ],
+   [
+    "a3",
+    875
+   ],
+   [
+    "d3",
+    829
+   ]
+  ],
+  "opening": null
+ },
+ {
+  "ply": 1,
+  "next": "1...d5",
+  "pos_total": 303300,
+  "played_count": 91917,
+  "played_stats": {
+   "white": 29253,
+   "draws": 42743,
+   "black": 19921,
+   "averageRating": 2404
+  },
+  "top": [
+   [
+    "Nf6",
+    140875
+   ],
+   [
+    "d5",
+    91917
+   ],
+   [
+    "c5",
+    34596
+   ],
+   [
+    "g6",
+    13763
+   ],
+   [
+    "f5",
+    7052
+   ],
+   [
+    "d6",
+    6863
+   ],
+   [
+    "e6",
+    4434
+   ],
+   [
+    "Nc6",
+    1642
+   ],
+   [
+    "b6",
+    1255
+   ],
+   [
+    "b5",
+    470
+   ],
+   [
+    "c6",
+    358
+   ],
+   [
+    "a6",
+    28
+   ]
+  ],
+  "opening": {
+   "eco": "A04",
+   "name": "Zukertort Opening"
+  }
+ },
+ {
+  "ply": 2,
+  "next": "2.g3",
+  "pos_total": 91917,
+  "played_count": 36392,
+  "played_stats": {
+   "white": 12349,
+   "draws": 16035,
+   "black": 8008,
+   "averageRating": 2429
+  },
+  "top": [
+   [
+    "g3",
+    36392
+   ],
+   [
+    "d4",
+    27393
+   ],
+   [
+    "c4",
+    18120
+   ],
+   [
+    "e3",
+    5556
+   ],
+   [
+    "b3",
+    3924
+   ],
+   [
+    "d3",
+    304
+   ],
+   [
+    "b4",
+    172
+   ],
+   [
+    "c3",
+    15
+   ],
+   [
+    "Nc3",
+    13
+   ],
+   [
+    "e4",
+    9
+   ],
+   [
+    "a3",
+    8
+   ],
+   [
+    "h3",
+    5
+   ]
+  ],
+  "opening": {
+   "eco": "A06",
+   "name": "Zukertort Opening"
+  }
+ },
+ {
+  "ply": 3,
+  "next": "2...Nf6",
+  "pos_total": 38946,
+  "played_count": 14323,
+  "played_stats": {
+   "white": 5177,
+   "draws": 6507,
+   "black": 2639,
+   "averageRating": 2374
+  },
+  "top": [
+   [
+    "Nf6",
+    14323
+   ],
+   [
+    "c6",
+    8051
+   ],
+   [
+    "g6",
+    5268
+   ],
+   [
+    "Bg4",
+    4316
+   ],
+   [
+    "c5",
+    2911
+   ],
+   [
+    "Nc6",
+    1941
+   ],
+   [
+    "Nd7",
+    1126
+   ],
+   [
+    "e6",
+    534
+   ],
+   [
+    "b6",
+    240
+   ],
+   [
+    "Bf5",
+    193
+   ],
+   [
+    "f5",
+    20
+   ],
+   [
+    "b5",
+    11
+   ]
+  ],
+  "opening": {
+   "eco": "A07",
+   "name": "King's Indian Attack"
+  }
+ },
+ {
+  "ply": 4,
+  "next": "3.Bg2",
+  "pos_total": 25879,
+  "played_count": 25068,
+  "played_stats": {
+   "white": 8688,
+   "draws": 11429,
+   "black": 4951,
+   "averageRating": 2419
+  },
+  "top": [
+   [
+    "Bg2",
+    25068
+   ],
+   [
+    "c4",
+    518
+   ],
+   [
+    "d4",
+    192
+   ],
+   [
+    "b3",
+    56
+   ],
+   [
+    "d3",
+    42
+   ],
+   [
+    "b4",
+    1
+   ],
+   [
+    "c3",
+    1
+   ],
+   [
+    "Ne5",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  }
+ },
+ {
+  "ply": 5,
+  "next": "3...c6",
+  "pos_total": 26829,
+  "played_count": 10275,
+  "played_stats": {
+   "white": 3278,
+   "draws": 4868,
+   "black": 2129,
+   "averageRating": 2395
+  },
+  "top": [
+   [
+    "c6",
+    10275
+   ],
+   [
+    "e6",
+    6980
+   ],
+   [
+    "c5",
+    3220
+   ],
+   [
+    "g6",
+    2640
+   ],
+   [
+    "Bf5",
+    2060
+   ],
+   [
+    "Bg4",
+    1087
+   ],
+   [
+    "Nbd7",
+    304
+   ],
+   [
+    "Nc6",
+    146
+   ],
+   [
+    "b5",
+    79
+   ],
+   [
+    "b6",
+    21
+   ],
+   [
+    "h6",
+    16
+   ],
+   [
+    "e5",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  }
+ },
+ {
+  "ply": 6,
+  "next": "4.d3",
+  "pos_total": 12117,
+  "played_count": 1011,
+  "played_stats": {
+   "white": 311,
+   "draws": 430,
+   "black": 270,
+   "averageRating": 2397
+  },
+  "top": [
+   [
+    "O-O",
+    8687
+   ],
+   [
+    "c4",
+    1409
+   ],
+   [
+    "d3",
+    1011
+   ],
+   [
+    "b3",
+    863
+   ],
+   [
+    "d4",
+    121
+   ],
+   [
+    "h3",
+    13
+   ],
+   [
+    "c3",
+    10
+   ],
+   [
+    "a4",
+    2
+   ],
+   [
+    "Nc3",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  }
+ },
+ {
+  "ply": 7,
+  "next": "4...Bf5",
+  "pos_total": 1238,
+  "played_count": 355,
+  "played_stats": {
+   "white": 113,
+   "draws": 141,
+   "black": 101,
+   "averageRating": 2372
+  },
+  "top": [
+   [
+    "Bg4",
+    730
+   ],
+   [
+    "Bf5",
+    355
+   ],
+   [
+    "h6",
+    59
+   ],
+   [
+    "Nbd7",
+    50
+   ],
+   [
+    "g6",
+    35
+   ],
+   [
+    "e6",
+    8
+   ],
+   [
+    "h5",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  }
+ },
+ {
+  "ply": 8,
+  "next": "5.O-O",
+  "pos_total": 441,
+  "played_count": 0,
+  "played_stats": null,
+  "top": [
+   [
+    "O-O",
+    226
+   ],
+   [
+    "Nbd2",
+    130
+   ],
+   [
+    "Nh4",
+    46
+   ],
+   [
+    "b3",
+    25
+   ],
+   [
+    "c3",
+    7
+   ],
+   [
+    "h3",
+    2
+   ],
+   [
+    "Nfd2",
+    2
+   ],
+   [
+    "Nc3",
+    2
+   ],
+   [
+    "c4",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  }
+ },
+ {
+  "ply": 9,
+  "next": "5...Nbd7",
+  "pos_total": 2315,
+  "played_count": 156,
+  "played_stats": {
+   "white": 69,
+   "draws": 57,
+   "black": 30,
+   "averageRating": 2335
+  },
+  "top": [
+   [
+    "e6",
+    1280
+   ],
+   [
+    "h6",
+    867
+   ],
+   [
+    "Nbd7",
+    156
+   ],
+   [
+    "Qc8",
+    9
+   ],
+   [
+    "b6",
+    1
+   ],
+   [
+    "e5",
+    1
+   ],
+   [
+    "a5",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  }
+ },
+ {
+  "ply": 10,
+  "next": "6.Nc3",
+  "pos_total": 166,
+  "played_count": 4,
+  "played_stats": {
+   "white": 1,
+   "draws": 2,
+   "black": 1,
+   "averageRating": 2399
+  },
+  "top": [
+   [
+    "Nbd2",
+    78
+   ],
+   [
+    "c4",
+    40
+   ],
+   [
+    "Nh4",
+    32
+   ],
+   [
+    "b3",
+    7
+   ],
+   [
+    "Nc3",
+    4
+   ],
+   [
+    "Nfd2",
+    3
+   ],
+   [
+    "b4",
+    1
+   ],
+   [
+    "Qe1",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  }
+ },
+ {
+  "ply": 11,
+  "next": "6...h6",
+  "pos_total": 4,
+  "played_count": 0,
+  "played_stats": null,
+  "top": [
+   [
+    "e6",
+    2
+   ],
+   [
+    "e5",
+    2
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  }
+ },
+ {
+  "ply": 12,
+  "next": "7.Qe1",
+  "pos_total": 2,
+  "played_count": 0,
+  "played_stats": null,
+  "top": [
+   [
+    "Nd4",
+    1
+   ],
+   [
+    "Nd2",
+    1
+   ]
+  ],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  }
+ },
+ {
+  "ply": 13,
+  "next": "7...e5",
+  "pos_total": 0,
+  "played_count": 0,
+  "played_stats": null,
+  "top": [],
+  "opening": {
+   "eco": "A05",
+   "name": "King's Indian Attack"
+  }
+ }
+]
