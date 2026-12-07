@@ -1,6 +1,6 @@
 # YouTube — video 10
 
-Alŝutita la 7-an de decembro 2026: https://youtu.be/Xwwl8LirTe4 (15:18; tekstoj, tradukoj, subtekstoj, miniaturo kaj ludlisto — tools/yt_alsxuto.py; Publish — la aŭtoro). Dosieroj: `video/v10-rapida.mp4` (tools/rapidigi.py `v10 1.4 1.1:1.3`: la teasero 1,4×, la resto 1,3×; NE `video/v10.mp4`; 15:18), subtekstoj `video/v10-rapida.eo.srt` kaj `video/v10-rapida.en.srt`, miniaturo `bildoj/miniaturo.png` („DU OFEROJ!“, post 22… Rxe3!, tools/miniaturoj.py 10).
+Publikigita la 7-an de decembro 2026: https://youtu.be/Xwwl8LirTe4 (15:18). Publika ekde 7.12 (tekstoj, tradukoj, subtekstoj, miniaturo kaj ludlisto — tools/yt_alsxuto.py; Publish — la aŭtoro). Dosieroj: `video/v10-rapida.mp4` (tools/rapidigi.py `v10 1.4 1.1:1.3`: la teasero 1,4×, la resto 1,3×; NE `video/v10.mp4`; 15:18), subtekstoj `video/v10-rapida.eo.srt` kaj `video/v10-rapida.en.srt`, miniaturo `bildoj/miniaturo.png` („DU OFEROJ!“, post 22… Rxe3!, tools/miniaturoj.py 10).
 **Sen rezulto** en la titolo, priskribo, ĉapitroj kaj miniaturo. Ligiloj al fontoj — nur domajnoj; al Vikipedio — plenaj ligiloj.
 
 ## Titolo (≤100 signoj)
