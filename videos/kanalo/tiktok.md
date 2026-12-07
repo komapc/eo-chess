@@ -6,7 +6,7 @@ Tial ĉiuj planitaj kaj la du nulaj estas forigitaj; ekde nun unu filmeto tage, 
 | # | dosiero | stato |
 |---|---|---|
 | 1 | `videos/mallongaj/short/video/short-tt.mp4` | afiŝita 7.12 ~00:55 (Now) |
-| 2 | `videos/01-partio-1/video/short-kaptilo-tt.mp4` | |
+| 2 | `videos/01-partio-1/video/short-kaptilo-tt.mp4` | afiŝita 7.12 11:51 (Now) |
 | 3 | `videos/02-partio-2/video/short-partio-tt.mp4` | |
 | 4 | `videos/03-partio-3/video/short-partio-tt.mp4` | |
 | 5 | `videos/04-partio-4/video/short-partio-tt.mp4` | |

@@ -1,6 +1,6 @@
 # YouTube — video 9
 
-Alŝutita la 6-an de decembro 2026: https://youtu.be/GdnnqYhENz8 (publika ekde 6.12; tekstoj, tradukoj, subtekstoj, miniaturo kaj ludlisto — tools/yt_alsxuto.py; Publish — la aŭtoro). Dosieroj: `video/v9-rapida.mp4` (tools/rapidigi.py `v9 1.6 1.1:1.3`: la teasero 1,6×, la resto 1,3×; NE `video/v9.mp4`; 17:15), subtekstoj `video/v9-rapida.eo.srt` kaj `video/v9-rapida.en.srt`, miniaturo `bildoj/miniaturo.png` („FRENEZA MOVO!“, varianto 19. hxg6 b3!?, tools/miniaturoj.py 9).
+Publikigita la 6-an de decembro 2026: https://youtu.be/GdnnqYhENz8 (17:15). Alŝutita kaj publika ekde 6.12 (tekstoj, tradukoj, subtekstoj, miniaturo kaj ludlisto — tools/yt_alsxuto.py; Publish — la aŭtoro). Dosieroj: `video/v9-rapida.mp4` (tools/rapidigi.py `v9 1.6 1.1:1.3`: la teasero 1,6×, la resto 1,3×; NE `video/v9.mp4`; 17:15), subtekstoj `video/v9-rapida.eo.srt` kaj `video/v9-rapida.en.srt`, miniaturo `bildoj/miniaturo.png` („FRENEZA MOVO!“, varianto 19. hxg6 b3!?, tools/miniaturoj.py 9).
 **Sen rezulto** en la titolo, priskribo, ĉapitroj kaj miniaturo. Ligiloj al fontoj — nur domajnoj; al Vikipedio — plenaj ligiloj.
 
 ## Titolo (≤100 signoj)

@@ -187,7 +187,7 @@ def video_meta(src):
 def video_ld(v, n, desc, url):
     """schema.org VideoObject — для видео-выдачи Google (ролик встроен в страницу)."""
     d = {"@context": "https://schema.org", "@type": "VideoObject", "name": v["title"] or f"Partio {n}",
-         "description": desc, "thumbnailUrl": f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg",
+         "description": desc, "thumbnailUrl": [f"https://i.ytimg.com/vi/{v['id']}/{q}.jpg" for q in ("maxresdefault", "hqdefault")],
          "uploadDate": v["date"], "embedUrl": f"https://www.youtube.com/embed/{v['id']}",
          "url": f"https://www.youtube.com/watch?v={v['id']}", "inLanguage": "eo", "isPartOf": {"@type": "WebPage", "@id": url}}
     if v["dur"]:
