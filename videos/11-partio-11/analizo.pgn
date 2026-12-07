@@ -1,0 +1,115 @@
+[White "Sindarov, Javokhir"]
+[Black "Gukesh D"]
+[Round "11"]
+[Date "2026.12.07"]
+[Site "Cologny (Ĝenevo), Svislando"]
+[Result "0-1"]
+[Annotator "Ŝakludo (eo.chess.lipu.dev)"]
+
+{Partio 11 de la matĉo por la mondĉampioneco 2026 (Ĝenevo, 7.12.2026).
+Blanke ludas la defianto Sindarov, kiu post dek partioj gvidas 6:4; nigre
+— la mondĉampiono Gukesh. Restas kvar partioj, kaj Gukesh ankoraŭ ne
+venkis en la matĉo. Komentoj: laŭ Colin McGourty (Chess.com) kaj la
+gazetara konferenco post la partio (laŭ Chess.com). Tempoj: laŭ la
+elsendo de Lichess; malnovaj partioj: laŭ la majstra datumbazo de
+Lichess; taksoj: la nubo de Lichess, Sesse (analysis.sesse.net) kaj la
+tabelbazo de Lichess.}
+1. Nf3 d5 2. g3 Nf6 3. Bg2 c6
+{Ĝis la tria movo ĉio estas kiel en la 5-a partio, kiun Sindarov venkis
+blanke. Tiam Gukesh ludis 3... c5, nun li elektis 3... c6.}
+4. d3 Bf5 5. O-O Nbd7 6. Nc3
+{Malofta movo: en la majstra datumbazo de Lichess, en ĉi tiu pozicio
+6. Nc3 aperas nur en 4 el 166 partioj (plej ofte 6. Nbd2 — en 78).}
+6... h6 7. Qe1
+{La unua nova movo: en la majstra datumbazo de Lichess neniu ludis
+7. Qe1 en ĉi tiu pozicio (ĝis nun 7. Nd4 kaj 7. Nd2, po unu partio).
+La damo subtenas la puŝon e2–e4. La komentistoj de Chess.com atendis la
+pli agreseman 7. e4!, kiu oferas peonon, kaj ankaŭ laŭ la nubo de Lichess ĝi estas la plej
+forta movo. Sindarov pri ĝi: „Mi vere pensis ludi ĝin, sed mi ne kredas,
+ke tie povas esti tre forta atako.“ (gazetara konferenco, laŭ
+Chess.com)}
+(7. e4! dxe4 8. dxe4 Bg4 (8... Nxe4 9. Nxe4 Bxe4 {nigro gajnas peonon, sed laŭ la nubo de Lichess la pozicio estas egala.}) 9. h3 Bxf3 10. Qxf3)
+7... e5 8. e4 dxe4 9. Nxe4 Nxe4 10. dxe4 Be6 11. b3 g5!?
+{14 minutoj da pensado. Nigro puŝas peonon antaŭ sia reĝo; la movo
+sugestis grandan arokon, sed tio neniam okazis (Chess.com).}
+12. Qc3 f6 13. Be3 Bd6 14. Ne1 h5 15. h3 Bc7 16. Nd3 Bb6 17. b4 Bxe3
+18. fxe3 Qe7 19. a4
+{Judit Polgár: „Kompreneble blanko ne havas ambicion — la ambicio estas
+fari remizon!“ (laŭ Chess.com)}
+19... O-O
+{30 minutoj da pensado (29:57) — la plej longa en la partio. Malgraŭ la
+peonoj g5, h5 kaj f6 la nigra reĝo iras al la reĝflanko. Post ĉi tiu
+movo al Gukesh restis 29 minutoj por 21 movoj. Gukesh: „Mi ne estis
+kontenta pri tio, kion mi ludis en la partio, sed mi simple ne vidis,
+kion alian fari.“ (gazetara konferenco, laŭ Chess.com)}
+20. a5 Rac8 21. Rfd1 Rc7 22. Nc5 Nxc5 23. bxc5 Rd8 24. Rd3 Rcd7
+25. Rad1 Kf8 26. Kh2 Kg7 27. Qb4 Rxd3 28. cxd3 Qc7 29. Rd2 Rd7 30. Kg1
+Rf7 31. Qc3 b6 32. d4
+{Sindarov ne konsentis, ke li ludis tro pasive: „Mi sentas, ke hodiaŭ
+tio estas mia eraro! Se mi volas remizon, mi simple ludas Qb4, Qc3 —
+nigro neniam povas batali. Kaj mi eraris, kiam mi komencis ludi kontraŭ
+lia horloĝo.“ (gazetara konferenco, laŭ Chess.com)}
+32... bxc5 33. d5!
+{Blanko oferas peonon: anstataŭ repreni per 33. dxc5, la peono d kuras
+antaŭen, kaj nigro restas kun unu peono pli. Al Gukesh restas nur 12
+minutoj por ok movoj ĝis la 40-a. „Movo de Sindarov!“ — Judit Polgár;
+Chess.com taksas la movon per „!?“. Gukesh: „Mi pensis, ke estas nenio: li simple sidos trankvile,
+estas fortikaĵo, remizo. Havi iujn komplikaĵojn, iun malproksiman
+ŝancon puŝi por venko — tio estis vere ekscita.“ (gazetara konferenco,
+laŭ Chess.com)}
+33... cxd5 34. exd5 Bd7 35. d6 Qc8 36. Bd5
+{15 minutoj da pensado (14:51).}
+36... Be6 37. Qc4 Bxd5 38. Qxd5 Rd7 39. g4!
+{La plej bona movo (Chess.com).}
+39... hxg4
+{Post ĉi tiu movo al Gukesh restis nur 42 sekundoj por la 40-a movo.}
+40. hxg4 c4
+{La 40-a movo estas farita, kaj ambaŭ ludantoj ricevis 30 minutojn
+pli.}
+41. Rh2
+{Forta movo, se oni vidus unu plian detalon (Chess.com). Sindarov:
+„Verŝajne mi simple devis unue ludi 41. Qe4!, kiu tute mortigas la
+partion“ — t.e. nigro ne plu havus ŝancojn. (gazetara konferenco, laŭ
+Chess.com)}
+(41. Qe4! Qd8 42. Rh2 Qg8 43. Qh1)
+41... Qb7!
+{26 minutoj da pensado — post ĝi al Gukesh restis 5 minutoj por la
+resto de la partio (kun 30 sekundoj por ĉiu movo). Gukesh: „Mi esence
+jam akceptis remizon.“ (gazetara konferenco, laŭ Chess.com)}
+42. Qxb7?!
+{Sindarov pensis preskaŭ ses minutojn kaj interŝanĝis la damojn. Objektive la
+turfinalo estas ankoraŭ remizo (Chess.com; la nubo de Lichess:
+0,00), sed nigro havas realajn ŝancojn. Sindarov nomis ĝin „morta
+remizo“. Gukesh: „Mi simple pensis, ke ĝi estas pli verŝajne venko ol
+remizo — ŝajne mi eraras — sed mi pensas, ke praktike estas tiel
+malagrable ludi ĉi tiun finludon kun blanko, kaj simple daŭrigi la
+partion estis granda sukceso por mi en tiu momento!“ (gazetara
+konferenco, laŭ Chess.com)}
+(42. Qe6 Qb1+ 43. Kf2 Rb7 44. d7 Rb2+ 45. Kg3 Qg1+ 46. Kf3 Qf1+
+{kaj nigro ne havas ion pli bonan ol eterna ŝako (Chess.com).})
+42... Rxb7 43. Rc2 Kf7 44. Rxc4 Ke6 45. Rc6 Rd7 46. Kf2 Rxd6 47. Rc5 Rd5
+48. Rc6+ Rd6 49. Rc5 e4 50. Ke2 a6 51. Ke1
+{Paŝo en la malĝusta direkto (Chess.com): la reĝo foriras de la nigraj
+peonoj. Tamen laŭ la nubo de Lichess ĝi estas ankoraŭ remizo.}
+51... Rd5 52. Rc6+ Rd6 53. Rc5 Kd7 54. Rc4??
+{La decida eraro, ludita en 14 sekundoj — „la punkto sen reveno“
+(Chess.com). Laŭ la nubo de Lichess: 0,00 → −4,87. Ĝis nun la turo c5
+gardis la kvinan horizontalon; nun la nigra turo povas iri al d5 kaj
+ataki la peonon a5. Remizon tenis ekzemple 54. Rf5, 54. Kf2 aŭ 54. Ke2.}
+(54. Rf5 Re6 55. Ke2 Ke7 56. Rd5)
+54... Rd5!
+{La peono e4 estas logaĵo: post 55. Rxe4 Rxa5 nigro havas liberan
+peonon a kaj aktivan turon. Reiri per 55. Rc5? ne eblas: la turo c5
+ne estas defendita, kaj sekvas 55... Rxc5.}
+55. Rxe4 Rxa5 56. Rd4+ Kc6 57. e4 Ra2 58. Kf1 a5 59. Rc4+ Kd6 60. Rd4+
+Kc6 61. Rc4+ Kd6 62. Rd4+ Ke5 63. Rd5+ Kxe4 64. Rf5 a4 65. Rxf6 a3
+66. Ra6 Kf3 67. Kg1 Kxg4 68. Ra5 Kf4
+{Blanko rezignis. Laŭ la tabelbazo de Lichess nigro matigas post
+maksimume 18 movoj. La plej longa partio de la matĉo (68 movoj) kaj la
+unua venko de Gukesh: nun 6:5 por Sindarov, restas tri partioj.
+Gukesh: „Mi ĝojas, ke mi finfine rompis lin!“ kaj „Pli kontentige estas
+simple resti viva en la matĉo!“ Sindarov: „Mi simple faris eraron, el
+kiu mi devas lerni.“ (gazetara konferenco, laŭ Chess.com) La 12-a
+partio estas je la 8-a de decembro, la naskiĝtago de Sindarov: li
+fariĝas 21-jara, sed venki en la matĉo tiutage li jam ne povas.}
+0-1
