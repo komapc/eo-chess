@@ -19,7 +19,8 @@
      "foto": "gukesh",               # круглое фото слева от крупного текста
      "retronombrado": 5,             # после куска — N с отсчёта (цифры, тиканье), «grande2» отсчёта — «retro_teksto»
      "damoj": {"blanka": 15, "nigra": 0},   # доска только с ферзями + следы первых N ходов каждого
-     "sinsekvo": [{…}, …]}]}         # подсостояния поровну на время куска (те же поля, перекрывают сцену)
+     "sinsekvo": [{…}, …]}]}         # подсостояния поровну на время куска (те же поля, перекрывают сцену);
+                                     # «je»: 0.8 — подсостояние с 80 % куска
 Безопасная зона TikTok: y 205…1620, справа ≤940 при y≥1000. Выход: <dir>/../video/short-<nomo>-tt.mp4 (или -seka.mp4).
 """
 import hashlib
@@ -253,8 +254,8 @@ def main(args):
         a, z = starts2[i], ends2[i]
         if sub:
             step = (z - a) / len(sub)
-            for k, s in enumerate(sub):
-                states.append((a + k * step, {**base, **s}))
+            for k, s in enumerate(sub):                    # «je»: начало подсостояния — доля куска (0…1)
+                states.append((a + s["je"] * (z - a) if "je" in s else a + k * step, {**base, **s}))
         else:
             states.append((a, base))
         n = sc.get("retronombrado")

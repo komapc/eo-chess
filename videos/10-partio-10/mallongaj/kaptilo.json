@@ -12,12 +12,22 @@
   {
    "peco": "5.2",
    "ply": 59,
-   "variajxo": [
-    "Qe4"
-   ],
-   "linio": "30… Qe4?",
-   "grande2": "natura movo — sed…",
-   "grande": "Qe4?"
+   "sinsekvo": [
+    {
+     "linio": "30. Bc4",
+     "grande": "Partio 10",
+     "grande2": "Gukeŝ atakas"
+    },
+    {
+     "je": 0.78,
+     "variajxo": [
+      "Qe4"
+     ],
+     "linio": "30… Qe4?",
+     "grande": "Qe4?",
+     "grande2": "natura movo — sed…"
+    }
+   ]
   },
   {
    "peco": "5.3",

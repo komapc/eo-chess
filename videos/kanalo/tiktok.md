@@ -14,6 +14,11 @@ Tial ĉiuj planitaj kaj la du nulaj estas forigitaj; ekde nun unu filmeto tage, 
 | 7 | `videos/06-partio-6/video/short-ofero-tt.mp4` | |
 | 8 | `videos/07-partio-7/video/short-partio-tt.mp4` | |
 | 9 | `videos/08-partio-8/video/short-partio-tt.mp4` | |
+| 10 | `videos/10-partio-10/video/short-sola-tt.mp4` | partio 10, aktuala (tekstoj: `videos/10-partio-10/mallongaj/tiktok.md`) |
+| 11 | `videos/10-partio-10/video/short-kaptilo-tt.mp4` | partio 10, aktuala (tekstoj: `videos/10-partio-10/mallongaj/tiktok.md`) |
+| 12 | `videos/10-partio-10/video/short-kvalito-tt.mp4` | partio 10, aktuala (tekstoj: `videos/10-partio-10/mallongaj/tiktok.md`) |
+| 13 | `videos/10-partio-10/video/short-nulo-tt.mp4` | partio 10, aktuala (tekstoj: `videos/10-partio-10/mallongaj/tiktok.md`) |
+| 14 | `videos/10-partio-10/video/short-damoj-tt.mp4` | partio 10, aktuala (tekstoj: `videos/10-partio-10/mallongaj/tiktok.md`) |
 
 Afiŝita jam: `videos/09-partio-9/video/short-pesilo-tt.mp4` (6.12 20:33).
 

@@ -29,7 +29,7 @@ Gukeŝ pensis nur tridek unu sekundojn. Sindarov poste diris: „Li kredis sian 
 
 Tri milionoj da majstraj partioj. Post ok movoj — nulo.
 
-Deka partio de la mondĉampioneco. Sindarov elektas la rusan defendon — tre solidan, laŭ multaj eĉ enuan.
+Deka partio de la mondĉampioneco. Sindarov elektis la rusan defendon — laŭ multaj eĉ enuan.
 
 Ĉiu movo — kaj la nombro de partioj en la datumbazo falas: milionoj, miloj…
 
