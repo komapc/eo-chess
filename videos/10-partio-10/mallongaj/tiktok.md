@@ -1,8 +1,8 @@
 # TikTok / YouTube Shorts — Partio 10: kvin filmetoj
 
-Dosieroj: `../video/short-<nomo>-tt.mp4` (1080×1920, rapidigitaj ×1,4, subtekstoj en la bildo). Konstruo: `konstrui.sh`.
+Dosieroj: TikTok — `../video/short-<nomo>-tt.mp4`; YouTube Shorts — `../video/short-<nomo>-yt.mp4` (kvalito: unu dosiero `-tt` por ambaŭ). 1080×1920, rapidigitaj ×1,4, subtekstoj en la bildo. Konstruo: `konstrui.sh`.
 Registrado: `videos/TT.aup4` (7.12.2026; la plej multaj prenoj reakiritaj el la projekto — `sono/rezervo-tt`).
-Neniu filmeto nomas la rezulton; ĉiu finiĝas per „la tuta partio — en la longa video“ (v10: https://youtu.be/Xwwl8LirTe4).
+Neniu filmeto nomas la rezulton. En Shorts (`-yt`) la fino estas „la tuta partio — en la longa video“ + rilata video v10 (https://youtu.be/Xwwl8LirTe4). En TikTok (`-tt`) tiu frazo estas fortranĉita: tie mankas ligilo al YouTube, kaj TikTok malpli montras filmetojn, kiuj sendas spektantojn ekster la platformon — la fino estas demando por la komentoj.
 Fotoj: Sindarov — TheBoburshokh (CC BY 4.0), Gukeŝ — Frans Peeters (CC BY-SA 2.0).
 
 ## sola — La sola movo
