@@ -216,14 +216,35 @@ peonoj. Tamen laŭ la nubo de Lichess ĝi estas ankoraŭ remiso.}
 gardis la kvinan horizontalon; nun la nigra turo povas iri al d5 kaj
 ataki la peonon a5. Remison tenis ekzemple 54. Rf5, 54. Kf2 aŭ 54. Ke2
 (TWIC, FIDE, la nubo de Lichess). Laŭ FIDE Sindarov ĝuste taksis la
-finludon kiel remison, sed havis malmulte da tempo.}
+finludon kiel remison, sed havis malmulte da tempo: ĉirkaŭ 8 minutojn.
+Kial la turo povis ŝajni premita? Rigardu ĝin sur c5: la kampojn c6, c7
+kaj c8 gardas la nigra reĝo; sur la kvina horizontalo b5 gardas la
+peono a6, d5 — la turo d6, e5 — la peono f6. Restas nur f5. Kaj nigro
+minacas 54... Rc6: post interŝanĝo de la turoj la peona finludo estas
+perdita (la nigra reĝo iras al b5 kaj prenas a5). Do la turo volas
+forlasi la vertikalon c, kaj 54. Rc4 aspektas natura: ĝi eĉ atakas la
+peonon e4. Sed ĝi forlasas la kvinan horizontalon, kaj la peono a5
+restas sen defendo. La sola libera kampo, f5, sufiĉis por remiso: tie
+la turo gardas a5 kaj atakas f6 (Stockfish).}
 (54. Rf5 Re6 55. Ke2 Ke7 56. Rd5)
 54... Rd5!
 {La peono e4 estas logaĵo: post 55. Rxe4 Rxa5 nigro havas liberan
 peonon a kaj aktivan turon. Reiri per 55. Rc5? ne eblas: la turo c5
 ne estas defendita, kaj sekvas 55... Rxc5.}
-55. Rxe4 Rxa5 56. Rd4+ Kc6 57. e4 Ra2 58. Kf1 a5 59. Rc4+ Kd6 60. Rd4+
-Kc6 61. Rc4+ Kd6 62. Rd4+ Ke5 63. Rd5+ Kxe4 64. Rf5 a4 65. Rxf6 a3
+55. Rxe4 Rxa5
+{Peono kontraŭ peono, sed la interŝanĝo klare favoras nigron: nigro
+fordonis la malfortan peonon e4, kiu ĉiuokaze estis atakata, kaj prenis
+la peonon a5. Nun nigro havas liberan peonon a, malproksime de la
+blanka reĝo, kaj tri peonojn kontraŭ du. La nubo de Lichess: −3,98.}
+56. Rd4+ Kc6 57. e4 Ra2 58. Kf1 a5 59. Rc4+ Kd6 60. Rd4+
+Kc6 61. Rc4+ Kd6 62. Rd4+ Ke5
+{Denove ne ripetado! Blanko ŝakas tien kaj reen, kaj la pozicio post
+62. Rd4+ aperis jam la duan fojon (la unuan — post 60. Rd4+). Post
+62... Kc6 ĝi aperus la trian fojon, kaj tio estus remiso. Gukesh, kun
+ĉirkaŭ unu minuto kaj duono (plus 30 sekundoj por ĉiu movo), iras per
+la reĝo antaŭen, al la peono e4. Laŭ la nubo de Lichess ĝuste
+62... Ke5 estas la plej bona movo.}
+63. Rd5+ Kxe4 64. Rf5 a4 65. Rxf6 a3
 66. Ra6 Kf3 67. Kg1 Kxg4 68. Ra5 Kf4
 {Blanko rezignis. Laŭ la tabelbazo de Lichess nigro matigas post
 maksimume 18 movoj. La plej longa partio de la matĉo (68 movoj) kaj la
