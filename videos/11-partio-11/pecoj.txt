@@ -1,0 +1,144 @@
+Pecoj por registrado — 11-partio-11. Dosiernomo: <peco>-<preno>.wav, ekz. 1.3-a.wav, 1.3-b.wav
+
+
+0. TEASERO
+[0.1]  ~7 s
+Por la mondĉampiono eĉ remiso en ĉi tiu partio estus preskaŭ malvenko.
+[0.2]  ~7 s
+Trifoje la movoj komencas ripetiĝi — kaj trifoje li rifuzas la remison.
+[0.3]  ~11 s
+Kaj la plej longan partion de la matĉo decidas unu movo, ludita en dek kvar sekundoj. Kiu ĝin ludos?
+
+1. ENKONDUKO
+[1.1]  ~6 s
+Saluton, karaj ŝakemaj geesperantistoj, kaj bonvenon al la kanalo Ŝakludo!
+[1.2]  ~21 s
+Post dek partioj Sindarov gvidas per ses kontraŭ kvar. Li venkis en la kvina kaj la sesa partioj, ĉiuj aliaj finiĝis remise — kaj la mondĉampiono Gukeŝ ankoraŭ ne venkis eĉ unu partion. Restas kvar.
+[1.3]  ~29 s
+Kial remiso estus preskaŭ malvenko? Post ĝi Gukeŝ devus akiri du poentojn kaj duonon el la lastaj tri partioj — nur por egaligi. Al Sindarov sufiĉas remisoj. Do la demando de ĉi tiu partio: kiel venki kontraŭ homo, al kiu sufiĉas remiso — kaj kiu ludas ĝuste por remiso?
+
+2. SEKA MALFERMO KAJ RISKA RESPONDO
+[2.1]  ~22 s
+Sindarov komencis per ĉevalo fo tri. En kvar el siaj kvin antaŭaj partioj kun la blankaj figuroj li ludis peonon e kvar — kaj ĉevalon fo tri nur unufoje, en la kvina partio. Tiun partion li venkis.
+[2.2]  ~20 s
+Sed la stilo estis alia. La komentisto Peter Svidler diris: „Tio ne estas la natura medio de Javokhir. Tia vere seka, neambicia ludo kun la blankaj pecoj ne estas tio, kion li kutime faras.“
+[2.3]  ~16 s
+Ĝis la tria movo ĉio estis kiel en la kvina partio. Sed tiam Gukeŝ ludis peonon co kvin — nun li elektis la pli trankvilan co ses.
+[2.4]  ~19 s
+Post kelkaj movoj venis la unua nova movo: damo e unu. En la majstra datumbazo de Lichess neniu ludis ĝin en ĉi tiu pozicio. La damo subtenas la puŝon de la peono e.
+[2.5]  ~20 s
+Pli forta laŭ la komputilo estis tuj peono e kvar, eĉ kun ofero de peono. Sindarov pripensis ĝin: „Mi vere pensis ludi ĝin, sed mi ne kredas, ke tie povas esti tre forta atako.“
+[2.6]  ~29 s
+Post interŝanĝoj en la centro Gukeŝ pensis dek kvar minutojn kaj ludis peonon go kvin. Riska movo! Tiu peono neniam povos reveni, la kampo fo kvin malfortiĝas, kaj aroki al la reĝa flanko fariĝas danĝere. Gukeŝ tion bone scias. Sed li bezonas batalon — per trankvila ludo li ne venkos.
+[2.7]  ~9 s
+Kaj la ideo: kuriero al bo ses, por interŝanĝi la malhelkampajn kurierojn. Tio poste okazis.
+[2.8]  ~30 s
+Sindarov respondis solide. Lia ĉevalo retiriĝis al e unu, antaŭ ol peono go kvar forpelos ĝin, kaj poste — tra do tri — celis la kampon co kvin. Solida, sed pasiva movo: laŭ la nubo de Lichess blanko perdis sian etan avantaĝon. Sed kun ses kontraŭ kvar Sindarov ne bezonas riski.
+[2.9]  ~14 s
+La kurieroj interŝanĝiĝis, kaj blanko ricevis du peonojn sur la vertikalo e — duoblajn peonojn. Laŭ Sindarov tio estas en ordo por blanko.
+[2.10]  ~9 s
+Judit Polgár, komentante, diris rekte: „Kompreneble blanko ne havas ambicion — la ambicio estas fari remison!“
+[2.11]  ~19 s
+Kaj Gukeŝ pensis tridek minutojn — la plej longe en la tuta partio — kaj arokis al la reĝa flanko, malgraŭ la peonoj fo ses, go kvin kaj ho kvin antaŭ sia reĝo.
+[2.12]  ~14 s
+Li poste konfesis: „Mi ne estis kontenta pri tio, kion mi ludis en la partio, sed mi simple ne vidis, kion alian fari.“
+
+3. LA KAMPO CO KVIN KAJ LA PROVOKO
+[3.1]  ~12 s
+Nun nigro volis liberigan puŝon: peonon co ses al co kvin. Sed tuj ĝi ne funkciis — nigro simple perdus peonon.
+[3.2]  ~24 s
+Sed post turo co ok ĉio ŝanĝiĝis: nun la turo staras sur la vertikalo co, kaj post interŝanĝo sur co kvin nigro reprenus per la turo. Laŭ la nubo de Lichess peono co kvin nun estis eĉ la plej bona movo.
+[3.3]  ~22 s
+Sed Gukeŝ ludis turon co sep — kaj Sindarov tuj okupis la kampon mem: ĉevalo co kvin, interŝanĝo, kaj nun la blanka peono co kvin fiksas la nigran peonon co ses. La liberiga puŝo ne plu eblas.
+[3.4]  ~11 s
+Sekvis longa trankvila danco: turoj sur la vertikalo do, reĝoj tien kaj reen. Kaj tiam Gukeŝ faris interesan decidon.
+[3.5]  ~24 s
+Li mem interŝanĝis la turojn sur do tri — kaj Sindarov reprenis per la peono co. Tiel la blanka strukturo pliboniĝis: la peono iris al la centro, la duoblaj peonoj ricevis apogon, kaj blanko ekhavis klaran planon — peonon do kvar.
+[3.6]  ~22 s
+Kial Gukeŝ donis tion al la kontraŭulo? Komentistoj klarigis: por Gukeŝ remiso estas preskaŭ malvenko. Se blanko havas nenion por ludi, Sindarov simple sidos. Sed se blanko havas planon — eble li volos ludi por venko. Kaj riski.
+[3.7]  ~15 s
+Kaj Sindarov vere vidis tiun planon: „Mi vidis ĉi tiun ideon kun turo do tri kaj turo do unu, kaj ie mi povas ludi do kvar.“
+[3.8]  ~28 s
+Gukeŝ fine atakis la peonon co kvin per peono bo ses, kaj Sindarov defendis ĝin per do kvar. Poste li mem diris: „Mi sentas, ke hodiaŭ tio estas mia eraro! Se mi volas remison, mi simple ludas damon bo kvar, damon co tri — nigro neniam povas batali.“
+
+4. OFERO KONTRAŬ LA HORLOĜO
+[4.1]  ~8 s
+Nigro prenis sur co kvin. Normale blanko simple reprenus per la peono do.
+[4.2]  ~20 s
+Sed Sindarov, en nur dek kvin sekundoj, ludis peonon do kvin! Li oferas peonon. Kaj rigardu la horloĝon: al Gukeŝ restis nur dek du minutoj por ok movoj ĝis la kontrolo de la tempo.
+[4.3]  ~4 s
+Judit Polgár tuj ekkriis: „Movo de Sindarov!“
+[4.4]  ~39 s
+Kion blanko ricevas por la peono? Post interŝanĝo sur do kvin la blanka peono iras al do ses — libera peono, nur du paŝojn de la damiĝo. Ĝi premas la tutan nigran pozicion: nigro devas teni pecojn sur do sep kaj do ok por bloki ĝin, kaj tiuj pecoj ne povas helpi aliloke. Laŭ la nubo de Lichess la kompenso estas ĝuste sufiĉa: la takso restas nulo.
+[4.5]  ~18 s
+Kaj Gukeŝ? Li ĝojis: „Mi pensis, ke estas nenio: li simple sidos trankvile, estas fortikaĵo, remiso. Havi iujn komplikaĵojn, iun malproksiman ŝancon puŝi por venko — tio estis vere ekscita.“
+[4.6]  ~25 s
+Sindarov pensis dek kvin minutojn kaj ludis kurieron do kvin; la kurieroj interŝanĝiĝis, kaj per peono go kvar — la plej bona movo — li malfermis la reĝan flankon. Post la preno al Gukeŝ restis nur kvardek du sekundoj por la kvardeka movo!
+[4.7]  ~14 s
+Li sukcesis: peono co kvar, kaj ambaŭ ludantoj ricevis pliajn tridek minutojn. Sindarov poste diris: „Mi eraris, kiam mi komencis ludi kontraŭ lia horloĝo.“
+
+5. LA MALLARĜA VOJO
+[5.1]  ~9 s
+Sindarov pensis dek du minutojn kaj ludis turon ho du — al la malfermita vertikalo ho.
+[5.2]  ~20 s
+Poste li diris, ke la ĝusta ordo estis unue damo e kvar: „Verŝajne mi simple devis unue ludi damon e kvar, kiu tute mortigas la partion.“ Al tiu momento li revenis denove kaj denove.
+[5.3]  ~23 s
+Nun Gukeŝ pensis dudek ses minutojn — post tio al li restis nur kvin minutoj por la tuta resto de la partio, plus tridek sekundoj por ĉiu movo. Kaj per damo bo sep li proponis interŝanĝon de la damoj.
+[5.4]  ~12 s
+Kial tiom longe? Gukeŝ konfesis: „Mi esence jam akceptis remison.“ Li vidis, ke blanko havas mallarĝan vojon al eterna ŝako.
+[5.5]  ~23 s
+Jen ĝi: damo e ses! La blanka reĝo estas nuda, la nigraj damo kaj turo ŝakas ĝin de ĉiuj flankoj — sed la peono atingas do sep, unu paŝon de la damiĝo, kaj nigro devas kontentiĝi per eterna ŝako.
+[5.6]  ~28 s
+Sed rigardu, kiel mallarĝa estas la vojo. Post la unua ŝako savas nur unu reĝa movo. Post turo bo sep — el dudek kvin eblaj blankaj movoj nur du tenas remison; ĉiuj aliaj perdas, multaj eĉ per mato. Kaj poste denove nur unu movo, kaj denove nur unu.
+[5.7]  ~24 s
+Sur la tabulo tio aspektas timige. Sindarov havis ankoraŭ dudek minutojn; li pensis ses — kaj elektis la sekuran vojon: li interŝanĝis la damojn. Objektive ankaŭ la turfinalo estas remiso. Sindarov nomis ĝin „morta remiso“. Sed Gukeŝ vidis ĝin alie.
+[5.8]  ~14 s
+Gukeŝ: „Anstataŭ interŝanĝi la damojn, damo e ses estis simple remiso.“ Kaj: „Kiam li iris al la turfinalo, tio estis tiel agrabla sento.“
+[5.9]  ~19 s
+Kaj li aldonis: „Mi simple pensis, ke ĝi estas pli verŝajne venko ol remiso — ŝajne mi eraras — sed mi pensas, ke praktike estas tiel malagrable ludi ĉi tiun finludon kun blanko.“
+
+6. TURFINALO: LA REĜO, LA RIPETADO KAJ DEK KVAR SEKUNDOJ
+[6.1]  ~28 s
+En turfinaloj la pozicio de la reĝo estas tre grava. Gukeŝ tuj sendis sian reĝon al la centro — fo sep, e ses — al la peono do ses. La blanka reĝo dume restis sur go unu, kaj la blanka turo okupiĝis pri la peono co kvar.
+[6.2]  ~27 s
+Sen la damoj la libera peono ne plu estas forto, sed malforto: la nigra reĝo kaj turo simple prenis ĝin. La blanka turo jam antaŭe prenis la peonon co kvar — sed la peono de la ofero restis ĉe nigro: kvar nigraj peonoj kontraŭ tri blankaj.
+[6.3]  ~19 s
+Sindarov tion antaŭvidis: „Mi komprenis, ke iam ni povos transiri al egala finludo kun tri peonoj kontraŭ kvar.“ Kaj vere, laŭ la komputilo tio estas remiso. Sed blanko devas ankoraŭ ludi precize.
+[6.4]  ~19 s
+Kaj nun Sindarov komencis ripeti la movojn: turo co kvin, turo co ses kun ŝako, turo co kvin. La sama pozicio aperis la duan fojon. Ankoraŭ unu fojon — kaj estus remiso.
+[6.5]  ~22 s
+Sed por Gukeŝ remiso estas preskaŭ malvenko. Kun nur tri minutoj kontraŭ dek tri li puŝis peonon e kvar kaj daŭrigis la batalon. La peono forprenas de la blanka reĝo la kampojn do tri kaj fo tri.
+[6.6]  ~11 s
+La blanka reĝo eĉ paŝis en la malĝustan direkton — al e unu, for de la nigraj peonoj.
+[6.7]  ~24 s
+Kaj denove la sama danco: turo do kvin, turo co ses kun ŝako, turo do ses, turo co kvin — la pozicio aperis la duan fojon. Kaj Gukeŝ denove deflankiĝis: reĝo do sep. Ankoraŭ remiso. Kaj tiam venis la momento.
+[6.8]  ~28 s
+Rigardu la blankan turon sur co kvin. Supren, sur la vertikalo co, ĉion gardas la nigra reĝo. Sur la kvina horizontalo la peono a ses gardas bo kvin, la nigra turo — do kvin, la peono fo ses — e kvin. Restas nur unu kampo: fo kvin.
+[6.9]  ~21 s
+Kaj nigro minacas turon co ses: post interŝanĝo de la turoj la peona finludo estas perdita — la nigra reĝo iras al bo kvin kaj prenas la peonon a kvin. Do la turo volas foriri.
+[6.10]  ~24 s
+Sindarov havis ankoraŭ ok minutojn. Li pensis dek kvar sekundojn kaj ludis turon co kvar. Natura movo: la turo eĉ atakas la peonon e kvar. Sed ĝi forlasis la kvinan horizontalon — kaj la peono a kvin restis sen defendo.
+[6.11]  ~38 s
+Turo do kvin! La peono e kvar estas logaĵo: blanko prenis ĝin, nigro prenis la peonon a kvin. Peono kontraŭ peono — sed la interŝanĝo klare favoras nigron: li fordonis malfortan peonon kaj ricevis liberan peonon a, malproksime de la blanka reĝo. Post la movo de la turo la takso de la nubo de Lichess saltis de nulo al preskaŭ kvin peonoj por nigro.
+[6.12]  ~18 s
+Kaj la savo? Turo fo kvin — la sola libera kampo. De tie la turo gardas la peonon a kvin kaj atakas fo ses. Aŭ simple atendaj movoj de la reĝo.
+[6.13]  ~22 s
+Blanko puŝis sian peonon al e kvar kaj ankoraŭ provis ŝakojn tien kaj reen: turo co kvar, turo do kvar. Denove la pozicio ripetiĝis. Unu plia reĝa paŝo al co ses — kaj estus la tria fojo.
+[6.14]  ~14 s
+Sed Gukeŝ, kun nur unu minuto kaj duono, denove rifuzis: la reĝo iris antaŭen, al e kvin — kaj prenis la peonon e kvar.
+[6.15]  ~18 s
+La peono a kuris antaŭen, la reĝo prenis ankaŭ la peonon go kvar, kaj post la sesdek oka movo Sindarov rezignis. Laŭ la tabelbazo nigro matas post maksimume dek ok movoj.
+
+7. FINO
+[7.1]  ~16 s
+Sesdek ok movoj — la plej longa partio de la matĉo. Kaj la unua venko de Gukeŝ — en la matĉo, kaj entute kontraŭ Sindarov en klasika ŝako.
+[7.2]  ~25 s
+Gukeŝ riskis aliĝi al malgaja klubo: Emanuel Lasker en mil naŭcent dudek unu, Garri Kasparov en du mil, Viswanathan Anand en du mil dek tri — ili perdis la titolon sen venki eĉ unu partion. Nun Gukeŝ ne plu estos en tiu listo.
+[7.3]  ~11 s
+Gukeŝ: „Mi ĝojas, ke mi finfine rompis lin!“ Kaj: „Pli kontentige estas simple resti viva en la matĉo!“
+[7.4]  ~6 s
+Kaj Sindarov: „Mi simple faris eraron, el kiu mi devas lerni.“
+[7.5]  ~32 s
+Nun Sindarov gvidas per ses kontraŭ kvin, kaj restas tri partioj. Al Sindarov sufiĉas poento kaj duono por venki. Gukeŝ bezonas du poentojn por egaligi kaj iri al rapidaj partioj — kaj du kaj duonon por venki. La dek-dua partio okazas la okan de decembro — en la naskiĝtago de Sindarov: li fariĝas dudek-unu-jara.
+[7.6]  ~49 s
+La tutan partion kun komentoj vi trovos en mia retejo — la ligilo estas en la priskribo. Kaj demando por vi, geamikoj: kion vi ludus kun blanko post damo bo sep? La timigan damon e ses, kun nuda reĝo kaj serio de solaj movoj ĝis la eterna ŝako — aŭ la sekuran interŝanĝon de la damoj? Skribu en la komentoj — prefere en Esperanto! Se la video plaĉis al vi, ŝatu ĝin kaj abonu la kanalon. Ĝis la venonta partio — kaj bonan ŝakludon!

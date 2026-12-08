@@ -31,7 +31,7 @@ fi
 python3 -I edl_auto.py "$V/pecoj.txt" "$S/klipoj/asr-1.json" "$S/klipoj/segs.json" "$S/edl.json" "$S/fiksoj.json"
 "$R/.venv/bin/python" -I assemble.py "$S/klipoj" "$S" --edl="$S/edl.json" --nomo="$N-provo" | tail -3
 # Видео (если есть analizo.pgn): оценки Stockfish (один раз) → время слов в готовой дорожке → кадры и mp4.
-if [ -f "$V/analizo.pgn" ]; then
+if [ -f "$V/analizo.pgn" ] && [ -z "${SEN_VIDEO:-}" ]; then   # SEN_VIDEO=1 — только звук (например, пока идёт запись)
   cd "$R"
   [ -f "$V/evals.json" ] || "$R/.venv/bin/python" -I tools/evals.py "$1" > "$V/evals.log"
   "$R/.venv/bin/python" -I tools/video_partio.py "$1" "sono/$N-provo.wav" "$N"
