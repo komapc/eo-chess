@@ -9,12 +9,18 @@
 {Partio 11 de la matĉo por la mondĉampioneco 2026 (Ĝenevo, 7.12.2026).
 Blanke ludas la defianto Sindarov, kiu post dek partioj gvidas 6:4; nigre
 — la mondĉampiono Gukesh. Restas kvar partioj, kaj Gukesh ankoraŭ ne
-venkis en la matĉo. Komentoj: laŭ Colin McGourty (Chess.com) kaj la
-gazetara konferenco post la partio (laŭ Chess.com). Tempoj: laŭ la
+venkis en la matĉo. Komentoj: laŭ Yannick Pelletier (FIDE), Colin McGourty
+(Chess.com), Mark Crowther (TWIC), World Chess, ChessBase India kaj la
+gazetara konferenco post la partio (laŭ Chess.com kaj World Chess). Tempoj: laŭ la
 elsendo de Lichess; malnovaj partioj: laŭ la majstra datumbazo de
 Lichess; taksoj: la nubo de Lichess, Sesse (analysis.sesse.net) kaj la
 tabelbazo de Lichess.}
-1. Nf3 d5 2. g3 Nf6 3. Bg2 c6
+1. Nf3
+{En kvar el siaj kvin antaŭaj blankaj partioj de la matĉo Sindarov
+ludis 1. e4; 1. Nf3 nur en la 5-a. Peter Svidler: „Tio ne estas la
+natura medio de Javokhir. Tia vere seka, neambicia ludo kun la blankaj
+pecoj ne estas tio, kion li kutime faras.“ (laŭ World Chess)}
+1... d5 2. g3 Nf6 3. Bg2 c6
 {Ĝis la tria movo ĉio estas kiel en la 5-a partio, kiun Sindarov venkis
 blanke. Tiam Gukesh ludis 3... c5, nun li elektis 3... c6.}
 4. d3 Bf5 5. O-O Nbd7 6. Nc3
@@ -31,9 +37,13 @@ Chess.com)}
 (7. e4! dxe4 8. dxe4 Bg4 (8... Nxe4 9. Nxe4 Bxe4 {nigro gajnas peonon, sed laŭ la nubo de Lichess la pozicio estas egala.}) 9. h3 Bxf3 10. Qxf3)
 7... e5 8. e4 dxe4 9. Nxe4 Nxe4 10. dxe4 Be6 11. b3 g5!?
 {14 minutoj da pensado. Nigro puŝas peonon antaŭ sia reĝo; la movo
-sugestis grandan arokon, sed tio neniam okazis (Chess.com).}
-12. Qc3 f6 13. Be3 Bd6 14. Ne1 h5 15. h3 Bc7 16. Nd3 Bb6 17. b4 Bxe3
-18. fxe3 Qe7 19. a4
+sugestis grandan arokon, sed tio neniam okazis (Chess.com). La celo
+laŭ FIDE: gajni spacon kaj prepari la vojon de la kuriero al b6, por
+interŝanĝi la malhelkampajn kurierojn — tio okazis post 17... Bxe3.}
+12. Qc3 f6 13. Be3 Bd6 14. Ne1 h5 15. h3 Bc7 16. Nd3 Bb6 17. b4!?
+{Post 17... Bxe3 18. fxe3 blanko havas du peonojn sur la vertikalo e,
+sed laŭ Sindarov tio estas almenaŭ en ordo por blanko (TWIC).}
+17... Bxe3 18. fxe3 Qe7 19. a4
 {Judit Polgár: „Kompreneble blanko ne havas ambicion — la ambicio estas
 fari remison!“ (laŭ Chess.com)}
 19... O-O
@@ -53,7 +63,9 @@ lia horloĝo.“ (gazetara konferenco, laŭ Chess.com)}
 {Blanko oferas peonon: anstataŭ repreni per 33. dxc5, la peono d kuras
 antaŭen, kaj nigro restas kun unu peono pli. Al Gukesh restas nur 12
 minutoj por ok movoj ĝis la 40-a. „Movo de Sindarov!“ — Judit Polgár;
-Chess.com taksas la movon per „!?“. Gukesh: „Mi pensis, ke estas nenio: li simple sidos trankvile,
+Sindarov ludis ĝin en 15 sekundoj. Chess.com taksas la movon per „!?“,
+ChessBase India per „?!“: Gukesh prenis la peonon kaj defendis sin sen
+problemoj. Gukesh: „Mi pensis, ke estas nenio: li simple sidos trankvile,
 estas fortikaĵo, remiso. Havi iujn komplikaĵojn, iun malproksiman
 ŝancon puŝi por venko — tio estis vere ekscita.“ (gazetara konferenco,
 laŭ Chess.com)}
@@ -67,17 +79,25 @@ laŭ Chess.com)}
 {La 40-a movo estas farita, kaj ambaŭ ludantoj ricevis 30 minutojn
 pli.}
 41. Rh2
-{Forta movo, se oni vidus unu plian detalon (Chess.com). Sindarov:
+{12 minutoj da pensado. Forta movo, se oni vidus unu plian detalon (Chess.com). Sindarov:
 „Verŝajne mi simple devis unue ludi 41. Qe4!, kiu tute mortigas la
 partion“ — t.e. nigro ne plu havus ŝancojn. (gazetara konferenco, laŭ
-Chess.com)}
+Chess.com) Al ĉi tiu movo li plurfoje revenis kiel al la turnopunkto de
+la partio (TWIC).}
 (41. Qe4! Qd8 42. Rh2 Qg8 43. Qh1)
 41... Qb7!
 {26 minutoj da pensado — post ĝi al Gukesh restis 5 minutoj por la
 resto de la partio (kun 30 sekundoj por ĉiu movo). Gukesh: „Mi esence
-jam akceptis remison.“ (gazetara konferenco, laŭ Chess.com)}
+jam akceptis remison.“ (gazetara konferenco, laŭ Chess.com) Li vidis
+la mallarĝan vojon de blanko al eterna ŝako (FIDE). Laŭ ChessBase India
+— la plej grava momento de la partio.}
 42. Qxb7?!
-{Sindarov pensis preskaŭ ses minutojn kaj interŝanĝis la damojn. Objektive la
+{Sindarov pensis preskaŭ ses minutojn kaj interŝanĝis la damojn. TWIC
+taksas la movon per „?“, Chess.com per „?!“. Laŭ FIDE Sindarov ne
+rimarkis, ke blanko povas savi sin per 42. Qe6, kaj ne esploris tiun
+vojon plu. Gukesh: „Anstataŭ interŝanĝi la damojn, Qe6 estis simple
+remiso.“ Kaj: „Kiam li iris al la turfinalo, tio estis tiel agrabla
+sento.“ (laŭ World Chess) Objektive la
 turfinalo estas ankoraŭ remiso (Chess.com; la nubo de Lichess:
 0,00), sed nigro havas realajn ŝancojn. Sindarov nomis ĝin „morta
 remiso“. Gukesh: „Mi simple pensis, ke ĝi estas pli verŝajne venko ol
@@ -95,7 +115,9 @@ peonoj. Tamen laŭ la nubo de Lichess ĝi estas ankoraŭ remiso.}
 {La decida eraro, ludita en 14 sekundoj — „la punkto sen reveno“
 (Chess.com). Laŭ la nubo de Lichess: 0,00 → −4,87. Ĝis nun la turo c5
 gardis la kvinan horizontalon; nun la nigra turo povas iri al d5 kaj
-ataki la peonon a5. Remison tenis ekzemple 54. Rf5, 54. Kf2 aŭ 54. Ke2.}
+ataki la peonon a5. Remison tenis ekzemple 54. Rf5, 54. Kf2 aŭ 54. Ke2
+(TWIC, FIDE, la nubo de Lichess). Laŭ FIDE Sindarov ĝuste taksis la
+finludon kiel remison, sed havis malmulte da tempo.}
 (54. Rf5 Re6 55. Ke2 Ke7 56. Rd5)
 54... Rd5!
 {La peono e4 estas logaĵo: post 55. Rxe4 Rxa5 nigro havas liberan
@@ -106,7 +128,11 @@ Kc6 61. Rc4+ Kd6 62. Rd4+ Ke5 63. Rd5+ Kxe4 64. Rf5 a4 65. Rxf6 a3
 66. Ra6 Kf3 67. Kg1 Kxg4 68. Ra5 Kf4
 {Blanko rezignis. Laŭ la tabelbazo de Lichess nigro matigas post
 maksimume 18 movoj. La plej longa partio de la matĉo (68 movoj) kaj la
-unua venko de Gukesh: nun 6:5 por Sindarov, restas tri partioj.
+unua venko de Gukesh: nun 6:5 por Sindarov, restas tri partioj. Ĝi
+estas ankaŭ lia unua venko kontraŭ Sindarov en klasika ŝako (Chess.com,
+ChessBase India). Per ĝi Gukesh ne aliĝos al la mondĉampionoj, kiuj
+perdis la titolon sen venki eĉ unu partion: Lasker (1921), Kasparov
+(2000) kaj Anand (2013) (World Chess).
 Gukesh: „Mi ĝojas, ke mi finfine rompis lin!“ kaj „Pli kontentige estas
 simple resti viva en la matĉo!“ Sindarov: „Mi simple faris eraron, el
 kiu mi devas lerni.“ (gazetara konferenco, laŭ Chess.com) La 12-a
