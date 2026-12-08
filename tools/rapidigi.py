@@ -5,6 +5,8 @@
 (время титров пересчитывается). Печатает начала разделов сценария (для глав в описании) — тоже пересчитанные.
 Скорость по частям: «peco:K» — с начала куска peco (по sono/<nomo>-pecoj-tempoj.txt) ролик идёт в K раз быстрее;
 например «1.6 1.1:1.3» — тизер в 1,6 раза, всё с раздела 1 — в 1,3. Тогда кадров 30 в секунду.
+Быстро (8.12): если в окружении RAPIDA="1.4 1.1:1.3", видео рисует video_partio.py — из тех же кадров, по кускам
+с кэшем (video/segmentoj-rapida/); тогда здесь только титры и главы. Без RAPIDA — перекодирование целиком (~6 мин).
 """
 import re
 import subprocess
@@ -23,9 +25,9 @@ def fmt(x):
     return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
 
 
-def main(video_dir, nomo, k="1.2", *sangoj):
-    d = Path(video_dir)
-    src, out = d / "video" / f"{nomo}.mp4", d / "video" / f"{nomo}-rapida.mp4"
+def partoj(d, nomo, k="1.2", *sangoj):
+    """Части с разной скоростью [(начало в исходнике, K)], mapo(t) исходник → ускоренный, начала кусков."""
+    d = Path(d)
     tempoj = d / "sono" / f"{nomo}-pecoj-tempoj.txt"
     pt = {}
     if tempoj.exists():
@@ -45,8 +47,27 @@ def main(video_dir, nomo, k="1.2", *sangoj):
             b = part[i + 1][0] if i + 1 < len(part) else float("inf")
             r += (min(t, b) - a) / kk if t > a else 0
         return r
+    return part, mapo, pt
 
-    if len(part) == 1:
+
+def sono_rapida(wav, out, part):
+    """Только звук: части с atempo (высота та же) → wav. Секунды — звук короткий, перекодировать нечего."""
+    n = len(part)
+    fil = f"[0:a]asplit={n}" + "".join(f"[a{i}]" for i in range(n))
+    for i, (a, kk) in enumerate(part):
+        b = f":end={part[i + 1][0]}" if i + 1 < n else ""
+        fil += f";[a{i}]atrim=start={a}{b},asetpts=PTS-STARTPTS,atempo={kk}[aa{i}]"
+    fil += ";" + "".join(f"[aa{i}]" for i in range(n)) + f"concat=n={n}:v=0:a=1[a]"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(wav), "-filter_complex", fil, "-map", "[a]", str(out)], check=True)
+
+
+def main(video_dir, nomo, k="1.2", *sangoj):
+    d = Path(video_dir)
+    src, out = d / "video" / f"{nomo}.mp4", d / "video" / f"{nomo}-rapida.mp4"
+    part, mapo, pt = partoj(d, nomo, k, *sangoj)
+    if out.exists() and out.stat().st_mtime >= src.stat().st_mtime:
+        print(f"video: {out.name} jam farita de video_partio.py (RAPIDA, po segmentoj)")
+    elif len(part) == 1:
         kk = part[0][1]
         fil, rate = f"[0:v]setpts=PTS/{kk}[v];[0:a]atempo={kk}[a]", f"{25 * kk:g}"
     else:
@@ -58,9 +79,10 @@ def main(video_dir, nomo, k="1.2", *sangoj):
                     f";[a{i}]atrim=start={a}{b},asetpts=PTS-STARTPTS,atempo={kk}[aa{i}]")
         fil += ";" + "".join(f"[vv{i}][aa{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[v][a]"
         rate = "30"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-filter_complex", fil, "-map", "[v]", "-map", "[a]",
-                    "-r", rate, "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
-                    "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out)], check=True)
+    if not (out.exists() and out.stat().st_mtime >= src.stat().st_mtime):
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-filter_complex", fil, "-map", "[v]", "-map", "[a]",
+                        "-r", rate, "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
+                        "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out)], check=True)
     for srt in sorted((d / "video").glob(f"{nomo}.*.srt")):
         txt = re.sub(r"(\d\d:\d\d:\d\d,\d\d\d)", lambda m: fmt(mapo(ts(m.group(1)))), srt.read_text(encoding="utf-8"))
         (srt.parent / srt.name.replace(f"{nomo}.", f"{nomo}-rapida.", 1)).write_text(txt, encoding="utf-8")
