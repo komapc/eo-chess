@@ -1,5 +1,6 @@
 # toki pona tawa musi nanpa 11 — tools/musi_site.py. «tawa | toki». sona li tan analizo.pgn.
 0 | musi nanpa 11. jan Sintalo li walo. jan Kukesi li pimeja. jan Sintalo li jo e 6, jan Kukesi li jo e 4. musi 4 taso li awen. jan Kukesi li anpa ala e jan Sintalo lon utala ni.
+1. Nf3 | jan Sintalo li open kepeken 1. e4 lon musi 1, 3, 7, 9. lon musi 5 taso la, ona li open kepeken 1. Nf3.
 3... c6 | open sama musi 5. taso lon musi 5 la, jan Kukesi li tawa e 3... c5.
 6. Nc3 | lon musi 166 pi jan wawa la, tawa ni li lon 4 taso.
 7. Qe1 | tawa sin! lon musi pi jan wawa la, jan ala li tawa e ni.
