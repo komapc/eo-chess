@@ -112,15 +112,11 @@ Li poste konfesis: „Mi ne estis kontenta pri tio, kion mi ludis en la partio, 
 
 [EKRANO: tabulo #38 → #39 — 20. a5; sagoj: c6c5 ĉe „co kvin“ dum 3]
 
-Nun nigro volis liberigan puŝon: peonon co ses al co kvin. Sed tuj ĝi ne funkciis.
-
-[EKRANO: tabulo #39 → #172 — 20… c5 21. bxc5 Nxc5? 22. Qxc5! Qxc5 23. Nxc5; ekde „Se peono co kvin“; sagoj: c3c5 d3c5 ĉe „du blankaj pecoj“ dum 4]
-
-Se peono co kvin, blanko prenas per la peono, kaj la kampon co kvin atakas du blankaj pecoj — la damo kaj la ĉevalo. Nigro defendas ĝin nur per la damo: se la ĉevalo reprenas, blanko gajnas ĝin. Do peono co kvin estus simple ofero de peono.
+Nun nigro volis liberigan puŝon: peonon co ses al co kvin. Sed tuj ĝi ne funkciis — nigro simple perdus peonon.
 
 [EKRANO: tabulo #41 → #166 — 21… c5 22. bxc5? Nxc5 23. Nxc5 Rxc5; ekde „Sed post turo co ok“; radio: c8 c5 ĉe „sur la vertikalo co“]
 
-Sed post turo co ok ĉio ŝanĝiĝis: nun la turo staras sur la vertikalo co. Post la sama interŝanĝo nigro reprenus per la turo. Laŭ la nubo de Lichess peono co kvin nun estis eĉ la plej bona movo.
+Sed post turo co ok ĉio ŝanĝiĝis: nun la turo staras sur la vertikalo co, kaj post interŝanĝo sur co kvin nigro reprenus per la turo. Laŭ la nubo de Lichess peono co kvin nun estis eĉ la plej bona movo.
 
 [EKRANO: tabulo #41 → #45 — 21… Rc7 22. Nc5 Nxc5 23. bxc5; kampoj: c5 c6 ĉe „fiksas“ dum 4]
 
@@ -331,7 +327,7 @@ Nun Sindarov gvidas per ses kontraŭ kvin, kaj restas tri partioj. Al Sindarov s
 [EKRANO: tabulo #82 — Kion vi ludus? 42. Qe6 aŭ 42. Qxb7; ekde „Kaj demando“; sagoj: d5e6 ĉe „damon e ses“ dum 3]
 [EKRANO: tabulo #82; ekde „aŭ la sekuran“; sagoj: d5b7 ĉe „interŝanĝon de la damoj“ dum 3]
 
-La tutan partion kun komentoj vi trovos en mia retejo — la ligilo estas en la priskribo. Kaj demando por vi, geamikoj: kion vi ludus kun blanko post damo bo sep? La timigan damon e ses, kun nuda reĝo kaj serio de solaj movoj ĝis la eterna ŝako — aŭ la sekuran interŝanĝon de la damoj? Skribu en la komentoj — prefere en Esperanto! Abonu la kanalon, kaj ĝis la venonta partio — kaj bonan ŝakludon!
+La tutan partion kun komentoj vi trovos en mia retejo — la ligilo estas en la priskribo. Kaj demando por vi, geamikoj: kion vi ludus kun blanko post damo bo sep? La timigan damon e ses, kun nuda reĝo kaj serio de solaj movoj ĝis la eterna ŝako — aŭ la sekuran interŝanĝon de la damoj? Skribu en la komentoj — prefere en Esperanto! Se la video plaĉis al vi, ŝatu ĝin kaj abonu la kanalon. Ĝis la venonta partio — kaj bonan ŝakludon!
 
 ---
 
