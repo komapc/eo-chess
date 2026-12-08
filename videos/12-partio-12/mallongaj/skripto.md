@@ -7,9 +7,9 @@
 ---
 
 ## 1. Ĉu denove remiso?
-*RU: позиция после 33.Bf2 (ply 64). Крупно «31 : 31» (материал без королей) и «Ĉu denove remiso?»; часы Gukeŝ 7:45 · Sindarov ~36 мин. Честность: позиция НЕ равная (Sesse −23 уже после 33.Bf2, проиграно с 26.Kd2) — поэтому говорим про материал и задаём вопрос, а не утверждаем «равно».*
+*RU: позиция после 33.Bf2 (ply 64). Крупно «31 : 31» (материал без королей; 8.12 перезаписано: «tridek unu kontraŭ tridek unu» вместо неточного «ĉiuj pecoj sur la tabulo» — кони разменяны) и «Ĉu denove remiso?»; часы Gukeŝ 7:45 · Sindarov ~36 мин. Честность: позиция НЕ равная (Sesse −23 уже после 33.Bf2, проиграно с 26.Kd2) — поэтому говорим про материал и задаём вопрос, а не утверждаем «равно».*
 
-Dek-dua partio. Materialo egala, ĉiuj pecoj sur la tabulo… Nu, ĉu denove remiso?
+Dek-dua partio. Materialo egala — tridek unu kontraŭ tridek unu. Nu, ĉu denove remiso?
 
 *RU: БАХ — 33…Qe2+! красным, вспышка/звук; стрелка e6→e2.*
 
