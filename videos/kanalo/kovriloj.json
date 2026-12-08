@@ -158,6 +158,30 @@
      "kredito": "Stefan64 · CC BY-SA 3.0"
     }
    ]
+  },
+  "remiso12": {
+   "supro": "MONDĈAMPIONECO 2026 · PARTIO 12",
+   "pgn": "videos/12-partio-12/partio-12.pgn",
+   "ply": 65,
+   "sagoj": [
+    "e6e2"
+   ],
+   "signo": "Qe2+!",
+   "ruga": true,
+   "grande": "DAMO-OFERO!",
+   "plato": "ĈU VI VIDUS ĜIN?",
+   "fotoj": [
+    {
+     "dosiero": "videos/12-partio-12/bildoj/fotoj/gukesh.jpg",
+     "nomo": "GUKEŜ",
+     "kredito": "Foto: Frans Peeters, CC BY-SA 2.0"
+    },
+    {
+     "dosiero": "videos/12-partio-12/bildoj/fotoj/sindarov.jpg",
+     "nomo": "SINDAROV",
+     "kredito": "TheBoburshokh, CC BY 4.0"
+    }
+   ]
   }
  },
  "videoj": {
@@ -173,6 +197,8 @@
   "videos/06-partio-6/video/short-ofero.mp4": "ofero6",
   "videos/06-partio-6/video/short-ofero-tt.mp4": "ofero6",
   "videos/mallongaj/short/video/short.mp4": "nul",
-  "videos/mallongaj/short/video/short-tt.mp4": "nul"
+  "videos/mallongaj/short/video/short-tt.mp4": "nul",
+  "videos/12-partio-12/video/short-remiso-tt.mp4": "remiso12",
+  "videos/12-partio-12/video/short-remiso-yt.mp4": "remiso12"
  }
 }
