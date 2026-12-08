@@ -1,6 +1,6 @@
 # YouTube Short — Partio 12: Ĉu denove remiso? Damo-ofero en la naskiĝtago (kanalo ŝakludo)
 
-Dosiero: `../video/short-remiso-yt-k.mp4` (1080×1920; rapidigita ×1,4; subtekstoj en la bildo; kovrilo-hoko 1,2 s — `tools/kovrilo.py`). Ankoraŭ ne alŝutita.
+Dosiero: `../video/short-remiso-yt-k.mp4` (1080×1920; rapidigita ×1,4; subtekstoj en la bildo; kovrilo-hoko 1,2 s — `tools/kovrilo.py`). Alŝutita 8.12.2026 per API (`--alsxuti`), https://youtube.com/shorts/F7OtPcl6_PI — PRIVATA; tekstoj plenigitaj. Restas en Studio: ligita video, Publish.
 Tekstoj en Studio: `.venv/bin/python -I tools/yt_alsxuto.py videos/12-partio-12/mallongaj short-remiso-yt --short --video=ID --fari`.
 Afiŝi antaŭ la longa video (decido de la aŭtoro, 8.12); post la alŝuto de v12 — aldoni ligilon kaj ligitan videon.
 
