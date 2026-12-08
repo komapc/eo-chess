@@ -4,6 +4,7 @@
 Tial ĉiuj planitaj kaj la du nulaj estas forigitaj; ekde nun unu filmeto tage, afiŝata tuj («Now»), laŭ ordono.
 
 Ordo ekde 8.12 (7.12, user): unue la filmetoj de partio 10, dum ili estas aktualaj — 11, 12, 13, 14; poste 3–9.
+8.12 (user): la filmeto de partio 12 (#15) — unue, antaŭ la longa video.
 Ekde 8.12: afiŝi la version kun kovrilo-hoko `*-k.mp4` (`tools/kovrilo.py`), kie ĝi ekzistas.
 
 | # | dosiero | stato |
@@ -22,6 +23,7 @@ Ekde 8.12: afiŝi la version kun kovrilo-hoko `*-k.mp4` (`tools/kovrilo.py`), ki
 | 12 | `videos/10-partio-10/video/short-kvalito-tt-k.mp4` | partio 10, aktuala (tekstoj: `videos/10-partio-10/mallongaj/tiktok.md`) |
 | 13 | `videos/10-partio-10/video/short-nulo-tt-k.mp4` | partio 10, aktuala (tekstoj: `videos/10-partio-10/mallongaj/tiktok.md`) |
 | 14 | `videos/10-partio-10/video/short-damoj-tt-k.mp4` | partio 10, aktuala (tekstoj: `videos/10-partio-10/mallongaj/tiktok.md`) |
+| 15 | `videos/12-partio-12/video/short-remiso-tt-k.mp4` | partio 12, AFIŜI UNUE (antaŭ la longa video; tekstoj: `videos/12-partio-12/mallongaj/tiktok.md`) |
 
 Afiŝita jam: `videos/09-partio-9/video/short-pesilo-tt.mp4` (6.12 20:33).
 
