@@ -211,7 +211,11 @@ f3. Laŭ la nubo de Lichess la takso ne ŝanĝiĝas (0,00).}
 50. Ke2 a6 51. Ke1
 {Paŝo en la malĝusta direkto (Chess.com): la reĝo foriras de la nigraj
 peonoj. Tamen laŭ la nubo de Lichess ĝi estas ankoraŭ remiso.}
-51... Rd5 52. Rc6+ Rd6 53. Rc5 Kd7 54. Rc4??
+51... Rd5 52. Rc6+ Rd6 53. Rc5 Kd7
+{Denove ripetado: la pozicio post 53. Rc5 estas la sama kiel post 51. Ke1.
+Post 53... Rd5 54. Rc6+ Rd6 55. Rc5 ĝi aperus la trian fojon — remiso.
+Gukesh denove evitas ĝin, nun per la reĝo.}
+54. Rc4??
 {La decida eraro, ludita en 14 sekundoj — „la punkto sen reveno“
 (Chess.com). Laŭ la nubo de Lichess: 0,00 → −4,87. Ĝis nun la turo c5
 gardis la kvinan horizontalon; nun la nigra turo povas iri al d5 kaj
