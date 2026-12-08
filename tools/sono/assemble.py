@@ -39,9 +39,27 @@ PAD_IN, PAD_OUT = 0.12, 0.22
 GAP_SPLICE, GAP_PIECE, GAP_SECTION = 0.45, 0.75, 1.3
 MAX_PAUSE, SET_PAUSE = 0.9, 0.7
 clips = {}
+# посторонний чистый тон в записи («пиииии», видео 11, кусок 1.1: 2875 Гц на 25–33 дБ над соседями, 1,7 с) —
+# вырезаем узкой полосой только на этом отрезке: sono/fiksoj.json {"fajfoj": [[клип, от, до, Гц], …]}
+_FX = Path(kdir).parent / "fiksoj.json"
+FAJFOJ = json.loads(_FX.read_text(encoding="utf-8")).get("fajfoj", []) if _FX.exists() else []
+def _notch(x, hz, bw=25.0, depth_db=-40.0, edge=0.05):
+    n = len(x); X = np.fft.rfft(x * 1.0); f = np.fft.rfftfreq(n, 1 / SR)
+    g = np.ones_like(f); d = np.abs(f - hz); band = d < bw
+    g[band] = 10 ** (depth_db / 20) + (1 - 10 ** (depth_db / 20)) * (0.5 - 0.5 * np.cos(np.pi * d[band] / bw))
+    y = np.fft.irfft(X * g, n); r = np.ones(n); m = int(edge * SR)
+    if 0 < m < n // 2:
+        r[:m] = np.linspace(0, 1, m); r[-m:] = np.linspace(1, 0, m)
+    return x * (1 - r) + y * r                           # края отрезка плавно, без щелчков
 def _raw(k):
     w = wave.open(f"{kdir}/k{k:02d}.wav")
-    return np.frombuffer(w.readframes(w.getnframes()), dtype="<i2").astype(np.float64) / 32768
+    x = np.frombuffer(w.readframes(w.getnframes()), dtype="<i2").astype(np.float64) / 32768
+    for kk, a, b, hz in FAJFOJ:
+        if kk == k:
+            i, j = int(a * SR), int(b * SR)
+            x = x.copy(); x[i:j] = _notch(x[i:j], hz)
+            print(f"k{k:02d} {a}–{b}: fajfo {hz} Hz forigita", file=sys.stderr)
+    return x
 def _speech_db(x):                                       # уровень речи дубля: медиана 50-мс кадров на 20 дБ выше фона
     F = int(0.05 * SR); m = len(x) // F
     db = 10 * np.log10(np.mean(x[:m * F].reshape(m, F) ** 2, axis=1) + 1e-12)

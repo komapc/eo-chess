@@ -37,6 +37,7 @@ import inspect
 import io
 import json
 import math
+import os
 import re
 import subprocess
 import sys
@@ -970,7 +971,7 @@ class Video:
                     for j in range(n):
                         u = j / n
                         a = {"t": t + j / FPS, "k": "tabulo", "n": c, "c": e.get("c", ""), "anim": [ch, round(u * u * (3 - 2 * u), 3)]}
-                        a.update({x: e[x] for x in ("j", "vojo") if x in e})   # наклейка и путь не мигают на ходу фигуры
+                        a.update({x: e[x] for x in ("j", "vojo", "r") if x in e})   # наклейка, путь и реплика не мигают на ходу фигуры
                         res.append((a["t"], self.frame(a), a))
                     t = t + n / FPS
             res.append((t, f, e))
@@ -1061,40 +1062,53 @@ class Video:
             [{"t": round(t, 2), "kadro": f.name, **{k: v for k, v in e.items() if k != "t"}} for t, f, e in out],
             ensure_ascii=False, indent=0), encoding="utf-8")
         mp4 = self.d / "video" / f"{self.name}.mp4"
-        nov = self.encode(self.animate(out), mp4)
+        anim = self.animate(out)
+        nov = self.encode(anim, mp4)
         print(f"preta: {mp4} ({len(out)} kadroj, {self.dur / 60:.1f} min; segmentoj: {nov} novaj)")
+        sp = os.environ.get("RAPIDA", "").split()          # «1.4 1.1:1.3»: быстрая версия из тех же кадров, по кускам с кэшем
+        if sp:                                             # (8.12: раньше rapidigi.py перекодировал все 15 мин — 6 мин на любую правку)
+            from rapidigi import partoj, sono_rapida
+            part, mapo, _ = partoj(self.d, self.name, *sp)
+            rmp4 = self.d / "video" / f"{self.name}-rapida.mp4"
+            rwav = self.d / "video" / f"{self.name}-rapida.tmp.wav"
+            sono_rapida(self.wav, rwav, part)
+            nov = self.encode([(mapo(t), f, e) for t, f, e in anim], rmp4, fps=30, sdir="segmentoj-rapida",
+                              dauro=mapo(self.dur), wav=rwav)
+            rwav.unlink()
+            print(f"preta: {rmp4} ({mapo(self.dur) / 60:.1f} min; segmentoj: {nov} novaj)")
 
-    def encode(self, out, mp4):
+    def encode(self, out, mp4, fps=FPS, sdir="segmentoj", dauro=None, wav=None):
         """Видео по кускам: кадры выровнены по сетке 1/FPS с, куски режутся по самим кадрам (граница — кадр,
         у чьего имени хэш делится на 6, не чаще чем раз в 10 с), поэтому правка в одном месте меняет 1–2 куска.
         Кусок = «тело» (все кадры, кроме последнего, длительности — от начала куска) + «хвост» (последний кадр,
         держится до следующего куска). Сдвиг по времени (вставили или убрали абзац раньше) тело не меняет —
         перекодируется только хвост из одного кадра (6.12: раньше любой сдвиг = все куски после него, 11 мин).
         Готовые части лежат в video/segmentoj/ под хэшем своего содержимого и склеиваются без перекодирования."""
+        dur_all = self.dur if dauro is None else dauro
         q = []
         for t, f, _ in out:                                     # сетка 1/FPS с: кадр, не доживший до своего шага, выпадает
-            tq = round(t * FPS)
+            tq = round(t * fps)
             if q and q[-1][0] == tq:
                 q[-1] = (tq, f, t)
             else:
                 q.append((tq, f, t))
-        end = round(self.dur * FPS)
+        end = round(dur_all * fps)
         rows = [(f, nx - tq, t) for (tq, f, t), nx in zip(q, [x[0] for x in q[1:]] + [end]) if nx > tq]
         chunks, cur, dur = [], [], 0
         for f, n, t in rows:
-            if cur and dur >= 10 * FPS and int(f.stem[:4], 16) % 6 == 0:
+            if cur and dur >= 10 * fps and int(f.stem[:4], 16) % 6 == 0:
                 chunks.append(cur)
                 cur, dur = [], 0
             cur.append((f, n, t))
             dur += n
         if cur:
             chunks.append(cur)
-        sd = self.d / "video" / "segmentoj"
+        sd = self.d / "video" / sdir
         sd.mkdir(exist_ok=True)
         todo, parts = [], []
 
         def part(kind, body, n):
-            key = hashlib.sha1((kind + body).encode()).hexdigest()[:12]
+            key = hashlib.sha1(((f"{fps}|" if fps != FPS else "") + kind + body).encode()).hexdigest()[:12]
             seg = sd / f"{key}.mp4"
             parts.append(seg)
             if not seg.exists() and all(j[1] != seg for j in todo):
@@ -1102,13 +1116,13 @@ class Video:
 
         for ch in chunks:
             total = sum(n for _, n, _ in ch)
-            rel = [round((t - ch[0][2]) * FPS) for _, _, t in ch]
+            rel = [round((t - ch[0][2]) * fps) for _, _, t in ch]
             body = [(f, rel[j + 1] - rel[j]) for j, (f, _, _) in enumerate(ch[:-1])]
             tail = total - rel[-1]
             if tail < 1 or any(n < 1 for _, n in body):           # редкий край округления — по абсолютной сетке
                 body, tail = [(f, n) for f, n, _ in ch[:-1]], ch[-1][1]
             if body:
-                part("concat", "ffconcat version 1.0\n" + "".join(f"file '{f.resolve()}'\nduration {n / FPS:.3f}\n"
+                part("concat", "ffconcat version 1.0\n" + "".join(f"file '{f.resolve()}'\nduration {n / fps:.3f}\n"
                                                                      for f, n in body) + f"file '{body[-1][0].resolve()}'\n",
                      sum(n for _, n in body))
             part("loop", str(ch[-1][0].resolve()) + f"|{tail}", tail)
@@ -1121,9 +1135,9 @@ class Video:
                 lst.write_text(body)
                 src = ["-f", "concat", "-safe", "0", "-i", str(lst)]
             else:
-                src = ["-loop", "1", "-framerate", str(FPS), "-i", body.rsplit("|", 1)[0]]
+                src = ["-loop", "1", "-framerate", str(fps), "-i", body.rsplit("|", 1)[0]]
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *src,
-                            "-vf", f"fps={FPS},format=yuv420p", "-frames:v", str(n), "-an", "-c:v", "libx264", "-preset", "veryfast",
+                            "-vf", f"fps={fps},format=yuv420p", "-frames:v", str(n), "-an", "-c:v", "libx264", "-preset", "veryfast",
                             "-tune", "stillimage", "-crf", "20", "-threads", "2", str(tmp)], check=True)
             tmp.rename(seg)
             if kind == "concat":
@@ -1135,9 +1149,9 @@ class Video:
         for p in sd.glob("*.mp4"):
             if p.name not in keep:
                 p.unlink()
-        lst = self.d / "video" / "segmentoj.txt"
+        lst = self.d / "video" / f"{sdir}.txt"
         lst.write_text("ffconcat version 1.0\n" + "".join(f"file '{p.resolve()}'\n" for p in parts))
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(self.wav),
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(wav or self.wav),
                         "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest",
                         "-movflags", "+faststart", str(mp4)], check=True)
         return len(todo)
