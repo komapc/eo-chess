@@ -48,7 +48,7 @@ Gukeŝ poste diris: „Mi tute perdis la senton de danĝero.“ Kaj ĉio ĉi —
 ---
 
 ### ⚠ Kontrolendaj punktoj
-- ⚠ **Spoiler**: la klipo mem montras, ke blanko perdas → ĝi malkaŝas la rezulton de la partio 12. Ĉu en ordo (la rezulto jam estas en ĉiuj titoloj, ekz. Chess.com „Sindarov Wins With Queen Sacrifice On 21st Birthday“), aŭ afiŝi post la longa video?
+- ✓ **Spoiler** — decido de la aŭtoro (8.12): la klipo (Shorts kaj TikTok) aperas ANTAŬ la longa video; la rezulto jam estas en ĉiuj titoloj.
 - ✓ **„Materialo egala“** — post 33. Bf2: 31 : 31 (sen reĝoj). Sed la pozicio NE estas egala: Sesse −23,34 post 33. Bf2, perdita ekde 26. Kd2 (0,00 → −4,16). Tial — demando, ne aserto.
 - ✓ **Nur du movoj** post 33… Qe2+: 34. Kb1 kaj 34. Bxe2 (python-chess).
 - ✓ **34. Kb1** Qxd3+ 35. Kb2 Re2+ 36. Ka3 Qxc3 37. Bxc5 Qa5# — mato en 4 (Sesse kaj Stockfish).
