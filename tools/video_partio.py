@@ -1,6 +1,8 @@
 """Видео партии: доска со шкалой Stockfish, часами и стрелками; ход меняется, когда диктор называет его поле.
 
 Запуск из корня проекта:  .venv/bin/python -I tools/video_partio.py videos/01-partio-1 sono/v1-provo.wav v1
+ABONU="2.1:4" (по умолчанию) — плашка «ABONU» (tools/abonu.py) через 4 с после начала куска 2.1, в первом окне
+без карточек; ABONU=0 — без неё. Перекодируются только 1–2 куска видео под плашкой, звук щелчков — в общий микс.
 Читает: skripto.md ([EKRANO: …]), pecoj.txt, analizo.pgn, evals.json (tools/evals.py),
         sono/klipoj/asr-1.json + sono/edl.json + sono/<nomo>-tempmapo.json (время слов без повторного распознавания).
 Подсказки в skripto.md (перед абзацем; действуют до следующей подсказки):
@@ -1063,7 +1065,8 @@ class Video:
             ensure_ascii=False, indent=0), encoding="utf-8")
         mp4 = self.d / "video" / f"{self.name}.mp4"
         anim = self.animate(out)
-        nov = self.encode(anim, mp4)
+        ab = self.abonu_tempo(out)
+        nov = self.encode(anim, mp4, abonu=ab)
         print(f"preta: {mp4} ({len(out)} kadroj, {self.dur / 60:.1f} min; segmentoj: {nov} novaj)")
         sp = os.environ.get("RAPIDA", "").split()          # «1.4 1.1:1.3»: быстрая версия из тех же кадров, по кускам с кэшем
         if sp:                                             # (8.12: раньше rapidigi.py перекодировал все 15 мин — 6 мин на любую правку)
@@ -1073,11 +1076,35 @@ class Video:
             rwav = self.d / "video" / f"{self.name}-rapida.tmp.wav"
             sono_rapida(self.wav, rwav, part)
             nov = self.encode([(mapo(t), f, e) for t, f, e in anim], rmp4, fps=30, sdir="segmentoj-rapida",
-                              dauro=mapo(self.dur), wav=rwav)
+                              dauro=mapo(self.dur), wav=rwav, abonu=None if ab is None else mapo(ab))
             rwav.unlink()
             print(f"preta: {rmp4} ({mapo(self.dur) / 60:.1f} min; segmentoj: {nov} novaj)")
 
-    def encode(self, out, mp4, fps=FPS, sdir="segmentoj", dauro=None, wav=None):
+    def abonu_tempo(self, out):
+        """Секунда (в исходном ролике) для плашки «ABONU»: ABONU="peco:sek", сдвиг вперёд, пока под плашкой
+        (abonu.DAUXRO с) есть не-доска (карточка, фото)."""
+        import abonu
+        v = os.environ.get("ABONU", "2.1:4").strip()
+        if v in ("", "0"):
+            return None
+        from rapidigi import partoj
+        peco, _, sek = v.partition(":")
+        pt = partoj(self.d, self.name)[2]
+        if peco not in pt:
+            print(f"ABONU: peco {peco} ne trovita — sen plato")
+            return None
+        t0 = pt[peco] + float(sek or 0)
+        for k in range(121):
+            t = t0 + k * 0.5
+            act = [e for i, (tt, _, e) in enumerate(out)
+                   if tt < t + abonu.DAUXRO and (i + 1 == len(out) or out[i + 1][0] > t)]
+            if act and all(e.get("k", "tabulo") == "tabulo" for e in act) and t + abonu.DAUXRO < self.dur - 20:
+                print(f"ABONU: {int(t // 60)}:{t % 60:04.1f} (fonto)")
+                return t
+        print("ABONU: neniu libera fenestro — sen plato")
+        return None
+
+    def encode(self, out, mp4, fps=FPS, sdir="segmentoj", dauro=None, wav=None, abonu=None):
         """Видео по кускам: кадры выровнены по сетке 1/FPS с, куски режутся по самим кадрам (граница — кадр,
         у чьего имени хэш делится на 6, не чаще чем раз в 10 с), поэтому правка в одном месте меняет 1–2 куска.
         Кусок = «тело» (все кадры, кроме последнего, длительности — от начала куска) + «хвост» (последний кадр,
@@ -1105,12 +1132,13 @@ class Video:
             chunks.append(cur)
         sd = self.d / "video" / sdir
         sd.mkdir(exist_ok=True)
-        todo, parts = [], []
+        todo, parts, lens = [], [], []
 
         def part(kind, body, n):
             key = hashlib.sha1(((f"{fps}|" if fps != FPS else "") + kind + body).encode()).hexdigest()[:12]
             seg = sd / f"{key}.mp4"
             parts.append(seg)
+            lens.append(n)
             if not seg.exists() and all(j[1] != seg for j in todo):
                 todo.append((kind, seg, body, n))
 
@@ -1145,14 +1173,44 @@ class Video:
 
         with ThreadPoolExecutor(max_workers=4) as ex:
             list(ex.map(enc, todo))
-        keep = {p.name for p in parts}
+        aud, orig = [], list(parts)
+        if abonu is not None:                                   # плашка: перекодировать только куски под ней
+            import abonu as ab_mod
+            d_ab = ab_mod.dosierujo(self.d / "video" / ".abonu")
+            a0, a1, st = abonu, abonu + ab_mod.DAUXRO, 0
+            for i, (seg, n) in enumerate(zip(parts, lens)):
+                s0, s1 = st / fps, (st + n) / fps
+                st += n
+                if s1 <= a0 or s0 >= a1:
+                    continue
+                off = a0 - s0                                   # начало анимации относительно куска (может быть < 0)
+                key = hashlib.sha1(f"{seg.name}|{off:.3f}|{d_ab.name}|{ab_mod.POZICIO}".encode()).hexdigest()[:12]
+                new = sd / f"{key}-ab.mp4"
+                if not new.exists():
+                    k0 = max(0, round(-off * ab_mod.FPS))
+                    tmp = new.with_suffix(".tmp.mp4")
+                    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(seg),
+                                    "-framerate", str(ab_mod.FPS), "-start_number", str(k0), "-i", str(d_ab / "%04d.png"),
+                                    "-filter_complex", f"[1:v]setpts=PTS-STARTPTS+{max(off, 0):.3f}/TB,format=rgba[ab];"
+                                    f"[0:v][ab]overlay={ab_mod.POZICIO[0]}:{ab_mod.POZICIO[1]}:eof_action=pass,"
+                                    f"fps={fps},format=yuv420p[v]", "-map", "[v]", "-frames:v", str(n), "-an",
+                                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-threads", "4", str(tmp)],
+                                   check=True)
+                    tmp.rename(new)
+                parts[i] = new
+            ms = round(abonu * 1000)
+            aud = ["-i", str(d_ab / "sono.wav"), "-filter_complex",
+                   f"[1:a]aformat=sample_rates=48000:channel_layouts=stereo[m];"
+                   f"[2:a]aformat=sample_rates=48000:channel_layouts=stereo,adelay={ms}|{ms},volume=0.8[c];"
+                   f"[m][c]amix=inputs=2:duration=first:normalize=0[a]"]
+        keep = {p.name for p in parts + orig}                   # исходные куски под плашкой тоже держим в кэше
         for p in sd.glob("*.mp4"):
             if p.name not in keep:
                 p.unlink()
         lst = self.d / "video" / f"{sdir}.txt"
         lst.write_text("ffconcat version 1.0\n" + "".join(f"file '{p.resolve()}'\n" for p in parts))
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(wav or self.wav),
-                        "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest",
+                        *aud, "-map", "0:v", "-map", "[a]" if aud else "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest",
                         "-movflags", "+faststart", str(mp4)], check=True)
         return len(todo)
 

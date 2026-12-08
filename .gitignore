@@ -28,6 +28,7 @@ node_modules/
 data/fotoj/nakamura-reago.png
 # kaŝmemoroj de la video: segmentoj kaj ekrankopioj de Vikipedio (kun profilo de Chrome)
 videos/**/video/segmentoj/
+videos/**/video/.abonu/
 # kaŝmemoro de la brua filtrilo (assemble.py, po peco)
 videos/**/sono/kasxo-bruo/
 videos/**/bildoj/vikipedio/
