@@ -19,6 +19,8 @@
 43... Kf7 | lon musi pi tomo taso la, jan lawa li suli mute. jan lawa pimeja li tawa insa (f7, e6), li wile moku e d6. jan lawa walo li awen lon g1.
 46... Rxd6 | ijo wawa tu li weka la, ijo lili d6 li wawa ala. pimeja li moku e ona. pimeja li jo e ijo lili 4, walo li jo e ijo lili 3.
 49... e4 | musi li kama sama lon tenpo nanpa tu. tenpo nanpa tu wan la, musi li pini sama. taso jan Kukesi li wile ala e musi sama. ona li tawa e ijo lili e4, li awen utala. ona li jo e tenpo 3 min taso.
-54. Rc4 | ike mute! jan Sintalo li tawa lon 14 s. tawa ante mute li pona: 54. Rf5, 54. Kf2, 54. Ke2.
-54... Rd5 | pona! tomo pimeja li moku e ijo lili a5.
+54. Rc4 | ike mute! jan Sintalo li tawa lon 14 s. tawa ante mute li pona: 54. Rf5, 54. Kf2, 54. Ke2. tomo walo c5 li jo ala e ma: lon linja 5 la, f5 taso li open. pimeja li wile e Rc6. tan ni la, jan Sintalo li tawa e Rc4. taso ni li weka e tomo tan linja 5.
+54... Rd5 | pona! tomo pimeja li wile moku e ijo lili a5.
+55... Rxa5 | ijo lili tu li weka: e4 en a5. taso ni li pona tawa pimeja: ijo lili a li weka tan jan lawa walo. pimeja li jo e ijo lili 3, walo li jo e ijo lili 2.
+62... Ke5 | musi li ken kama sama lon tenpo nanpa tu wan. taso jan Kukesi li wile ala. jan lawa ona li tawa e4.
 68... Kf4 | ijo lili a3 li ken kama ijo wawa. jan Sintalo li pini e musi. jan Kukesi li anpa e jan Sintalo! 0 : 1. 6 : 5. musi ni li suli nanpa wan lon utala ni: tawa 68.
