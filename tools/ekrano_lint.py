@@ -100,7 +100,7 @@ def main(video_dir):
                 rest = m.group(1)[ok.end() if ok else 0:]
                 if re.search(r"[a-h][1-8][a-h][1-8]", rest):
                     say(0, cue, "en «sagoj:» estas ne-kampoj (ekz. «ruĝa» aŭ «ĉe» inter sagoj) — la postaj sagoj perdiĝos")
-            rest = re.sub(rf"(ligo|radio|vojo):[^;]*", "", cue)
+            rest = re.sub(rf"(ligo|radio|vojo|marko):[^;]*", "", cue)
             if len(re.findall(r"ĉe\s*„", rest)) > 1:
                 say(0, cue, "pli ol unu «ĉe» — validas nur la unua")
             if re.search(r"ĉe\s*„", rest) and not re.search(r"(sagoj|kampoj):", rest):

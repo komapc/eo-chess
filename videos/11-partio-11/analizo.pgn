@@ -68,7 +68,8 @@ kion alian fari.“ (gazetara konferenco, laŭ Chess.com)}
 20... c5 21. bxc5 la kampon c5 atakas du blankaj pecoj (la damo c3 kaj
 la ĉevalo d3), kaj nigro defendas ĝin nur per la damo. Do 21... Nxc5?
 ne eblas pro 22. Qxc5!, kaj 20... c5 estus peonofero. Laŭ la nubo de
-Lichess eĉ tio estus egala: nigro poste regajnus la peonon c6.}
+Lichess eĉ tio estus egala: nigro poste regajnus la peonon — la blanka
+peono atingus c6 kaj perdiĝus tie.}
 20... Rac8
 (20... c5 21. bxc5 Nxc5? 22. Qxc5! Qxc5 23. Nxc5)
 (20... c5 21. bxc5 Rac8 22. a6 b6 23. c6 Nb8)
@@ -83,8 +84,8 @@ uzis la ŝancon kaj mem okupis la kampon c5.}
 (21... c5 22. bxc5? Nxc5 23. Nxc5 Rxc5)
 22. Nc5 Nxc5 23. bxc5
 {Nun la blanka peono c5 fiksas la nigran peonon c6: ...c5 neniam plu
-eblos, kaj la nigra damflanko estas blokita. Poste ĝuste ĉi tiu peono
-subtenos la blankan liberan peonon sur d6 (35. d6).}
+eblos, kaj la nigra damflanko estas blokita. Nigro rompos la blokadon
+nur multe poste, per 31... b6 kaj 32... bxc5.}
 23... Rd8 24. Rd3 Rcd7
 25. Rad1 Kf8 26. Kh2 Kg7 27. Qb4 Rxd3
 {Post longa trankvila manovrado Gukesh mem interŝanĝas la turojn — kaj
@@ -216,7 +217,8 @@ peonoj. Tamen laŭ la nubo de Lichess ĝi estas ankoraŭ remiso.}
 gardis la kvinan horizontalon; nun la nigra turo povas iri al d5 kaj
 ataki la peonon a5. Remison tenis ekzemple 54. Rf5, 54. Kf2 aŭ 54. Ke2
 (TWIC, FIDE, la nubo de Lichess). Laŭ FIDE Sindarov ĝuste taksis la
-finludon kiel remison, sed havis malmulte da tempo: ĉirkaŭ 8 minutojn.
+finludon kiel remison, sed havis malmulte da tempo: ĉirkaŭ 8 minutojn — kaj tamen pensis nur
+14 sekundojn.
 Kial la turo povis ŝajni premita? Rigardu ĝin sur c5: la kampojn c6, c7
 kaj c8 gardas la nigra reĝo; sur la kvina horizontalo b5 gardas la
 peono a6, d5 — la turo d6, e5 — la peono f6. Restas nur f5. Kaj nigro
@@ -224,8 +226,9 @@ minacas 54... Rc6: post interŝanĝo de la turoj la peona finludo estas
 perdita (la nigra reĝo iras al b5 kaj prenas a5). Do la turo volas
 forlasi la vertikalon c, kaj 54. Rc4 aspektas natura: ĝi eĉ atakas la
 peonon e4. Sed ĝi forlasas la kvinan horizontalon, kaj la peono a5
-restas sen defendo. La sola libera kampo, f5, sufiĉis por remiso: tie
-la turo gardas a5 kaj atakas f6 (Stockfish).}
+restas sen defendo. La sola libera kampo por la turo sur la kvina horizontalo, f5,
+sufiĉis por remiso: tie la turo gardas a5 kaj atakas f6 (Stockfish).
+Remison tenis ankaŭ la atendaj movoj de la reĝo, 54. Kf2 kaj 54. Ke2.}
 (54. Rf5 Re6 55. Ke2 Ke7 56. Rd5)
 54... Rd5!
 {La peono e4 estas logaĵo: post 55. Rxe4 Rxa5 nigro havas liberan
@@ -240,7 +243,7 @@ blanka reĝo, kaj tri peonojn kontraŭ du. La nubo de Lichess: −3,98.}
 Kc6 61. Rc4+ Kd6 62. Rd4+ Ke5
 {Denove ne ripetado! Blanko ŝakas tien kaj reen, kaj la pozicio post
 62. Rd4+ aperis jam la duan fojon (la unuan — post 60. Rd4+). Post
-62... Kc6 ĝi aperus la trian fojon, kaj tio estus remiso. Gukesh, kun
+62... Kc6 la pozicio post 58... a5 kaj 60... Kc6 aperus la trian fojon, kaj tio estus remiso. Gukesh, kun
 ĉirkaŭ unu minuto kaj duono (plus 30 sekundoj por ĉiu movo), iras per
 la reĝo antaŭen, al la peono e4. Laŭ la nubo de Lichess ĝuste
 62... Ke5 estas la plej bona movo.}
