@@ -5,7 +5,7 @@
 > `[EKRANO: tabulo #N]` = la nodo N kiel en https://eo.chess.lipu.dev/partioj/11/#N: #0–#136 — la partio (post N duonmovoj); variantoj: 54. Rf5 Re6 55. Ke2 Ke7 56. Rd5 — #137–#141 (el #106) · 42. Qe6 Qb1+ 43. Kf2 Rb7 44. d7 Rb2+ 45. Kg3 Qg1+ 46. Kf3 Qf1+ — #142–#151 (el #82) · 41. Qe4! Qd8 42. Rh2 Qg8 43. Qh1 — #152–#156 (el #80) · 21… c5 22. b5 Kg7 23. Nb2 c4 — #157–#161 (el #41) · 21… c5 22. bxc5? Nxc5 23. Nxc5 Rxc5 — #162–#166 (el #41) · 20… c5 21. bxc5 Nxc5? 22. Qxc5! Qxc5 23. Nxc5 — #167–#172 (el #39) · 20… c5 21. bxc5 Rac8 22. a6 b6 23. c6 Nb8 — #173–#179 (el #39) · 7. e4! dxe4 8. dxe4 Bg4 9. h3 Bxf3 10. Qxf3 — #180–#186 (el #12) · 8… Nxe4 9. Nxe4 Bxe4 — #187–#189 (el #182). Ne aldonu variantojn al `analizo.pgn` (la numeroj ŝoviĝus; la paĝo jam estas publika).
 > **Kadro** (ideo de la aŭtoro, 8.12): por Gukeŝ remiso = preskaŭ malvenko en la matĉo. Li riskas per 11… g5, mem plibonigas la blankan strukturon per 27… Rxd3 (por ke Sindarov havu kialon riski), kaj TRIFOJE evitas la ripetadon (49… e4, 53… Kd7, 62… Ke5). Sindarov ludas por remiso — kaj perdas per movo de 14 sekundoj.
 > **Oferoj — ĉiam kun „!“**: 33. d5! (peono; glumarko por peono ne ekzistas — nur `jaro`). Ankaŭ en `analizo.pgn`.
-> La bildoj (`bildoj/…`) — `tools/cards_11.py` (ankoraŭ ne farita). Ideoj: `00a-remiso.png` (grande „REMISO = MALVENKO?“, sube 6 : 4 · „4 partioj restas“), `00b-ripetado.png` (grande „3×“ + „LI RIFUZAS LA RIPETADON“, sub ĝi 49… e4 · 53… Kd7 · 62… Ke5 — sen nomo), `00c-14-sekundoj.png` (grande „14 s“ + „54. ?“ — sen la movo), `01-ludantoj.png`, `02-partioj-1-10.png` (6 : 4; partioj 5 kaj 6 — venkoj de Sindarov, la aliaj — remisoj; Gukeŝ — 0 venkoj), `02b-malfermoj.png` (tabelo 1–11 kiel en v10, plus la vico 11: Sindarov — 1. Nf3, reĝa hinda atako, „?“; la vicoj 5 kaj 11 elstarigitaj), `03-datumbazo.png` (6. Nc3: 4 el 166 · 7. Qe1: 0), `05-pesilo.png` (la nubo de Lichess post ĉiu movo: ĉirkaŭ nulo — de 0,00 ĝis −0,9 — ĝis 53… Kd7, post 54. Rc4 −4,87, poste mato), `06-poentaro.png` (6 : 5), `07-bezonas.png` (Sindarov: 1½ el 3 · Gukeŝ: 2 → 7:7, 2½ → venko), `08-klubo.png` („PERDIS LA TITOLON SEN EĈ UNU VENKO“: Lasker 1921 · Kasparov 2000 · Anand 2013). Fotoj: gukesh, sindarov, svidler, polgar, sxipov (`data/fotoj/homoj.json`); kasparov kaj anand13 ankaŭ ekzistas.
+> La bildoj (`bildoj/…`) — `.venv/bin/python -I tools/cards_11.py videos/11-partio-11/bildoj` (faritaj 8.12; `05-pesilo` el `evals.json`: nubo de Lichess + Sesse). Enhavo: `00a-remiso.png` (grande „REMISO = MALVENKO?“, sube 6 : 4 · „4 partioj restas“), `00b-ripetado.png` (grande „3×“ + „LI RIFUZAS LA RIPETADON“, sub ĝi 49… e4 · 53… Kd7 · 62… Ke5 — sen nomo), `00c-14-sekundoj.png` (grande „14 s“ + „54. ?“ — sen la movo), `01-ludantoj.png`, `02-partioj-1-10.png` (6 : 4; partioj 5 kaj 6 — venkoj de Sindarov, la aliaj — remisoj; Gukeŝ — 0 venkoj), `02b-malfermoj.png` (tabelo 1–11 kiel en v10, plus la vico 11: Sindarov — 1. Nf3, reĝa hinda atako, „?“; la vicoj 5 kaj 11 elstarigitaj), `03-datumbazo.png` (6. Nc3: 4 el 166 · 7. Qe1: 0), `05-pesilo.png` (la nubo de Lichess post ĉiu movo: ĉirkaŭ nulo — de 0,00 ĝis −0,9 — ĝis 53… Kd7, post 54. Rc4 −4,87, poste mato), `06-poentaro.png` (6 : 5), `07-bezonas.png` (Sindarov: 1½ el 3 · Gukeŝ: 2 → 7:7, 2½ → venko), `08-klubo.png` („PERDIS LA TITOLON SEN EĈ UNU VENKO“: Lasker 1921 · Kasparov 2000 · Anand 2013). Fotoj: gukesh, sindarov, svidler, polgar, sxipov (`data/fotoj/homoj.json`); kasparov kaj anand13 ankaŭ ekzistas.
 > **Mallongaj videoj** (ideoj): (1) „La turo sen loko“ — #106: kie stari la turo? (solvo: 54. Rf5; ludita 54. Rc4?? en 14 sekundoj); (2) „La vojo de solaj movoj“ — 42. Qe6 (Stockfish: el 25 movoj tenas nur 2); (3) „Trifoje li rifuzis remison“ — 49… e4, 53… Kd7 kaj 62… Ke5.
 > Fakoj: a, bo, co, do, e, fo, go, ho. Fontoj — nur sur la ekrano kaj en la priskribo, ne parole. `⚠` = kontrolu. `✂` = forigebla. Taksoj parole — nur por luditaj pozicioj, laŭ la nubo de Lichess (`esploro/cloud-eval.json`; Sesse havas nur la duonmovojn 111–135, t.e. de 56. Rd4+).
 > La partio: 1.Nf3 d5 2.g3 Nf6 3.Bg2 c6 4.d3 Bf5 5.O-O Nbd7 6.Nc3 h6 7.Qe1 e5 8.e4 dxe4 9.Nxe4 Nxe4 10.dxe4 Be6 11.b3 g5!? 12.Qc3 f6 13.Be3 Bd6 14.Ne1 h5 15.h3 Bc7 16.Nd3 Bb6 17.b4!? Bxe3 18.fxe3 Qe7 19.a4 O-O 20.a5 Rac8 21.Rfd1 Rc7 22.Nc5 Nxc5 23.bxc5 Rd8 24.Rd3 Rcd7 25.Rad1 Kf8 26.Kh2 Kg7 27.Qb4 Rxd3 28.cxd3 Qc7 29.Rd2 Rd7 30.Kg1 Rf7 31.Qc3 b6 32.d4 bxc5 33.d5! cxd5 34.exd5 Bd7 35.d6 Qc8 36.Bd5 Be6 37.Qc4 Bxd5 38.Qxd5 Rd7 39.g4! hxg4 40.hxg4 c4 41.Rh2 Qb7! 42.Qxb7?! Rxb7 43.Rc2 Kf7 44.Rxc4 Ke6 45.Rc6 Rd7 46.Kf2 Rxd6 47.Rc5 Rd5 48.Rc6+ Rd6 49.Rc5 e4 50.Ke2 a6 51.Ke1 Rd5 52.Rc6+ Rd6 53.Rc5 Kd7 54.Rc4?? Rd5! 55.Rxe4 Rxa5 56.Rd4+ Kc6 57.e4 Ra2 58.Kf1 a5 59.Rc4+ Kd6 60.Rd4+ Kc6 61.Rc4+ Kd6 62.Rd4+ Ke5 63.Rd5+ Kxe4 64.Rf5 a4 65.Rxf6 a3 66.Ra6 Kf3 67.Kg1 Kxg4 68.Ra5 Kf4 0–1
@@ -43,7 +43,7 @@ Post dek partioj Sindarov gvidas per ses kontraŭ kvar. Li venkis en la kvina ka
 
 [EKRANO: tabulo #0]
 
-Por Gukeŝ eĉ remiso nun estus preskaŭ malvenko: post ĝi li devus fari du poentojn kaj duonon el la lastaj tri partioj — nur por egaligi. Al Sindarov sufiĉas remisoj. Do la demando de ĉi tiu partio: kiel venki kontraŭ homo, al kiu sufiĉas remiso — kaj kiu ludas ĝuste por remiso?
+Kial remiso estus preskaŭ malvenko? Post ĝi Gukeŝ devus akiri du poentojn kaj duonon el la lastaj tri partioj — nur por egaligi. Al Sindarov sufiĉas remisoj. Do la demando de ĉi tiu partio: kiel venki kontraŭ homo, al kiu sufiĉas remiso — kaj kiu ludas ĝuste por remiso?
 
 ---
 
@@ -57,7 +57,7 @@ Sindarov komencis per ĉevalo fo tri. En kvar el siaj kvin antaŭaj partioj kun 
 
 [EKRANO: reago svidler „Tio ne estas la natura medio de Javokhir. Tia vere seka, neambicia ludo kun la blankaj pecoj ne estas tio, kion li kutime faras.“ ĉe „Peter Svidler“ dum fino]
 
-Sed la stilo estis alia. La komentisto Peter Svidler: „Tio ne estas la natura medio de Javokhir. Tia vere seka, neambicia ludo kun la blankaj pecoj ne estas tio, kion li kutime faras.“
+Sed la stilo estis alia. La komentisto Peter Svidler diris: „Tio ne estas la natura medio de Javokhir. Tia vere seka, neambicia ludo kun la blankaj pecoj ne estas tio, kion li kutime faras.“
 
 [EKRANO: tabulo #1 → #6 — 1… d5 2. g3 Nf6 3. Bg2 c6; sagoj: c7c5 ĉe „co kvin“ dum 2]
 
@@ -85,7 +85,7 @@ Kaj la ideo: kuriero al bo ses, por interŝanĝi la malhelkampajn kurierojn. Tio
 
 [EKRANO: tabulo #22 → #27 — 12. Qc3 f6 13. Be3 Bd6 14. Ne1; vojo: f3 e1 d3 c5 ĉe „tra do tri“ dum 4]
 
-Sindarov respondis solide. Lia ĉevalo retiriĝis al e unu, antaŭ ol peono go kvar forpelos ĝin, kaj poste iris tra do tri al co kvin. Solida, sed pasiva movo: laŭ la nubo de Lichess blanko perdis sian etan avantaĝon. Sed kun ses kontraŭ kvar Sindarov ne bezonas riski.
+Sindarov respondis solide. Lia ĉevalo retiriĝis al e unu, antaŭ ol peono go kvar forpelos ĝin, kaj poste — tra do tri — celis la kampon co kvin. Solida, sed pasiva movo: laŭ la nubo de Lichess blanko perdis sian etan avantaĝon. Sed kun ses kontraŭ kvar Sindarov ne bezonas riski.
 
 [EKRANO: tabulo #27 → #35 — 14… h5 15. h3 Bc7 16. Nd3 Bb6 17. b4!? Bxe3 18. fxe3; kampoj: e3 e4 ĉe „duoblajn peonojn“ dum 3]
 
@@ -116,7 +116,7 @@ Nun nigro volis liberigan puŝon: peonon co ses al co kvin. Sed tuj ĝi ne funkc
 
 [EKRANO: tabulo #39 → #172 — 20… c5 21. bxc5 Nxc5? 22. Qxc5! Qxc5 23. Nxc5; ekde „Se peono co kvin“; sagoj: c3c5 d3c5 ĉe „du blankaj pecoj“ dum 4]
 
-Se peono co kvin, blanko prenas per la peono, kaj la kampon co kvin atakas du blankaj pecoj — la damo kaj la ĉevalo. Nigro defendas ĝin nur per la damo: se la ĉevalo reprenas, la blanka damo simple prenas ĝin. Tio estus ofero de peono.
+Se peono co kvin, blanko prenas per la peono, kaj la kampon co kvin atakas du blankaj pecoj — la damo kaj la ĉevalo. Nigro defendas ĝin nur per la damo: se la ĉevalo reprenas, blanko gajnas ĝin. Do peono co kvin estus simple ofero de peono.
 
 [EKRANO: tabulo #41 → #166 — 21… c5 22. bxc5? Nxc5 23. Nxc5 Rxc5; ekde „Sed post turo co ok“; radio: c8 c5 ĉe „sur la vertikalo co“]
 
@@ -146,7 +146,7 @@ Kaj Sindarov vere vidis tiun planon: „Mi vidis ĉi tiun ideon kun turo do tri 
 [EKRANO: tabulo #55 → #63 — 28… Qc7 29. Rd2 Rd7 30. Kg1 Rf7 31. Qc3 b6 32. d4; sagoj: b6c5 ĉe „bo ses“ dum 3]
 [EKRANO: reago sindarov „Mi sentas, ke hodiaŭ tio estas mia eraro! Se mi volas remison, mi simple ludas Qb4, Qc3 — nigro neniam povas batali.“ ĉe „Poste li mem“ dum fino]
 
-Gukeŝ fine atakis la peonon co kvin per peono bo ses, kaj Sindarov defendis ĝin per do kvar. Poste li mem diris: „Mi sentas, ke hodiaŭ tio estas mia eraro! Se mi volas remison, mi simple ludas damo bo kvar, damo co tri — nigro neniam povas batali.“
+Gukeŝ fine atakis la peonon co kvin per peono bo ses, kaj Sindarov defendis ĝin per do kvar. Poste li mem diris: „Mi sentas, ke hodiaŭ tio estas mia eraro! Se mi volas remison, mi simple ludas damon bo kvar, damon co tri — nigro neniam povas batali.“
 
 ---
 
@@ -169,7 +169,7 @@ Judit Polgár tuj ekkriis: „Movo de Sindarov!“
 
 [EKRANO: tabulo #65 → #69 — 33… cxd5 34. exd5 Bd7 35. d6; ekde „Kion blanko ricevas“; vojo: d4 d5 d6 ĉe „do ses“ dum 4; kampoj: d7 d8 ĉe „por bloki“ dum 4]
 
-Kion blanko ricevas por la peono? Jen: liberan peonon sur do ses — nur du paŝojn de la damiĝo. Ĝi premas la tutan nigran pozicion: nigro devas teni pecojn sur do sep kaj do ok por bloki ĝin, kaj tiuj pecoj ne povas helpi aliloke. Laŭ la nubo de Lichess la kompenso estas ĝuste sufiĉa: la takso restas nulo.
+Kion blanko ricevas por la peono? Post interŝanĝo sur do kvin la blanka peono iras al do ses — libera peono, nur du paŝojn de la damiĝo. Ĝi premas la tutan nigran pozicion: nigro devas teni pecojn sur do sep kaj do ok por bloki ĝin, kaj tiuj pecoj ne povas helpi aliloke. Laŭ la nubo de Lichess la kompenso estas ĝuste sufiĉa: la takso restas nulo.
 
 [EKRANO: reago gukesh „Mi pensis, ke estas nenio: li simple sidos trankvile, estas fortikaĵo, remiso. Havi iujn komplikaĵojn, iun malproksiman ŝancon puŝi por venko — tio estis vere ekscita.“ dum fino]
 
@@ -178,12 +178,12 @@ Kaj Gukeŝ? Li ĝojis: „Mi pensis, ke estas nenio: li simple sidos trankvile, 
 [EKRANO: tabulo #69 → #79 — 35… Qc8 36. Bd5 Be6 37. Qc4 Bxd5 38. Qxd5 Rd7 39. g4! hxg4 40. hxg4]
 [EKRANO: jaro 42 „sekundoj“ ĉe „kvardek du“ dum 3]
 
-Sindarov pensis dek kvin minutojn pri kuriero do kvin, la kurieroj interŝanĝiĝis, kaj per peono go kvar — la plej bona movo — li malfermis la reĝan flankon. Post la preno al Gukeŝ restis nur kvardek du sekundoj por la kvardeka movo!
+Sindarov pensis dek kvin minutojn kaj ludis kurieron do kvin; la kurieroj interŝanĝiĝis, kaj per peono go kvar — la plej bona movo — li malfermis la reĝan flankon. Post la preno al Gukeŝ restis nur kvardek du sekundoj por la kvardeka movo!
 
 [EKRANO: tabulo #79 → #80 — 40… c4]
 [EKRANO: reago sindarov „Mi eraris, kiam mi komencis ludi kontraŭ lia horloĝo.“ ĉe „Sindarov poste“ dum fino]
 
-Li sukcesis: peono co kvar, kaj ambaŭ ludantoj ricevis tridek minutojn pli. Sindarov poste diris: „Mi eraris, kiam mi komencis ludi kontraŭ lia horloĝo.“
+Li sukcesis: peono co kvar, kaj ambaŭ ludantoj ricevis pliajn tridek minutojn. Sindarov poste diris: „Mi eraris, kiam mi komencis ludi kontraŭ lia horloĝo.“
 
 ---
 
@@ -202,7 +202,7 @@ Poste li diris, ke la ĝusta ordo estis unue damo e kvar: „Verŝajne mi simple
 [EKRANO: tabulo #81 → #82 — 41… Qb7!; sagoj: b7d5 ĉe „interŝanĝon de la damoj“ dum 3]
 [EKRANO: jaro 26 „minutoj“ ĉe „dudek ses“ dum 3]
 
-Nun Gukeŝ pensis dudek ses minutojn — post tio al li restis nur kvin minutoj por la tuta resto de la partio. Kaj li proponis interŝanĝon de la damoj.
+Nun Gukeŝ pensis dudek ses minutojn — post tio al li restis nur kvin minutoj por la tuta resto de la partio, plus tridek sekundoj por ĉiu movo. Kaj per damo bo sep li proponis interŝanĝon de la damoj.
 
 [EKRANO: reago gukesh „Mi esence jam akceptis remison.“ ĉe „konfesis“ dum fino]
 
@@ -221,13 +221,13 @@ Sed rigardu, kiel mallarĝa estas la vojo. Post la unua ŝako savas nur unu reĝ
 
 Sur la tabulo tio aspektas timige. Sindarov havis ankoraŭ dudek minutojn; li pensis ses — kaj elektis la sekuran vojon: li interŝanĝis la damojn. Objektive ankaŭ la turfinalo estas remiso. Sindarov nomis ĝin „morta remiso“. Sed Gukeŝ vidis ĝin alie.
 
-[EKRANO: reago gukesh „Anstataŭ interŝanĝi la damojn, Qe6 estis simple remiso. Kiam li iris al la turfinalo, tio estis tiel agrabla sento.“ dum fino]
+[EKRANO: reago gukesh „Anstataŭ interŝanĝi la damojn, Qe6 estis simple remiso. … Kiam li iris al la turfinalo, tio estis tiel agrabla sento.“ dum fino]
 
-„Anstataŭ interŝanĝi la damojn, damo e ses estis simple remiso. Kiam li iris al la turfinalo, tio estis tiel agrabla sento.“
+Gukeŝ: „Anstataŭ interŝanĝi la damojn, damo e ses estis simple remiso.“ Kaj: „Kiam li iris al la turfinalo, tio estis tiel agrabla sento.“
 
-[EKRANO: reago gukesh „Mi simple pensis, ke ĝi estas pli verŝajne venko ol remiso — ŝajne mi eraras — sed mi pensas, ke praktike estas tiel malagrable ludi ĉi tiun finludon kun blanko.“ dum fino]
+[EKRANO: reago gukesh „Mi simple pensis, ke ĝi estas pli verŝajne venko ol remiso — ŝajne mi eraras — sed mi pensas, ke praktike estas tiel malagrable ludi ĉi tiun finludon kun blanko …“ dum fino]
 
-✂ Kaj: „Mi simple pensis, ke ĝi estas pli verŝajne venko ol remiso — ŝajne mi eraras — sed mi pensas, ke praktike estas tiel malagrable ludi ĉi tiun finludon kun blanko.“
+✂ Kaj li aldonis: „Mi simple pensis, ke ĝi estas pli verŝajne venko ol remiso — ŝajne mi eraras — sed mi pensas, ke praktike estas tiel malagrable ludi ĉi tiun finludon kun blanko.“
 
 ---
 
@@ -240,7 +240,7 @@ En turfinaloj la pozicio de la reĝo estas tre grava. Gukeŝ tuj sendis sian re�
 
 [EKRANO: tabulo #88 → #92 — 45. Rc6 Rd7 46. Kf2 Rxd6]
 
-Sen la damoj la libera peono ne plu estas forto, sed malforto: la nigra reĝo kaj turo simple prenis ĝin. Blanko reprenis sian peonon per la turo sur co kvar — sed la peono de la ofero restis ĉe nigro: kvar nigraj peonoj kontraŭ tri blankaj.
+Sen la damoj la libera peono ne plu estas forto, sed malforto: la nigra reĝo kaj turo simple prenis ĝin. La blanka turo jam antaŭe prenis la peonon co kvar — sed la peono de la ofero restis ĉe nigro: kvar nigraj peonoj kontraŭ tri blankaj.
 
 [EKRANO: reago sindarov „Mi komprenis, ke iam ni povos transiri al egala finludo kun tri peonoj kontraŭ kvar.“ dum fino]
 
@@ -253,7 +253,7 @@ Kaj nun Sindarov komencis ripeti la movojn: turo co kvin, turo co ses kun ŝako,
 [EKRANO: tabulo #97 → #98 — 49… e4; kampoj: d3 f3 ĉe „do tri kaj fo tri“ dum 3]
 [EKRANO: jaro 3 „minutoj kontraŭ 13“ ĉe „tri minutoj“ dum 3]
 
-Sed por Gukeŝ remiso estas preskaŭ malvenko. Kun nur tri minutoj kontraŭ dek tri li puŝis peonon e kvar kaj daŭrigis la batalon. La peono prenas de la blanka reĝo la kampojn do tri kaj fo tri.
+Sed por Gukeŝ remiso estas preskaŭ malvenko. Kun nur tri minutoj kontraŭ dek tri li puŝis peonon e kvar kaj daŭrigis la batalon. La peono forprenas de la blanka reĝo la kampojn do tri kaj fo tri.
 
 [EKRANO: tabulo #98 → #101 — 50. Ke2 a6 51. Ke1]
 
@@ -261,11 +261,11 @@ La blanka reĝo eĉ paŝis en la malĝustan direkton — al e unu, for de la nig
 
 [EKRANO: tabulo #101 → #106 — 51… Rd5 52. Rc6+ Rd6 53. Rc5 Kd7; vojo: d6 d7 ĉe „reĝo do sep“ dum 3]
 
-Kaj denove la sama danco: turo do kvin, ŝako, turo do ses, turo co kvin — la pozicio aperis la duan fojon. Kaj Gukeŝ denove deflankiĝis: reĝo do sep. Ankoraŭ remiso. Kaj tiam venis la momento.
+Kaj denove la sama danco: turo do kvin, turo co ses kun ŝako, turo do ses, turo co kvin — la pozicio aperis la duan fojon. Kaj Gukeŝ denove deflankiĝis: reĝo do sep. Ankoraŭ remiso. Kaj tiam venis la momento.
 
 [EKRANO: tabulo #106; kampoj: c6 c7 c8 ĉe „la nigra reĝo“ dum 3; marko: f5 ĉe „nur unu kampo“ dum 4]
 
-Rigardu la blankan turon sur co kvin. La kampojn co ses, co sep kaj co ok gardas la nigra reĝo. Sur la kvina horizontalo bo kvin gardas la peono a ses, do kvin — la nigra turo, e kvin — la peono fo ses. Restas nur unu kampo: fo kvin.
+Rigardu la blankan turon sur co kvin. Supren, sur la vertikalo co, ĉion gardas la nigra reĝo. Sur la kvina horizontalo la peono a ses gardas bo kvin, la nigra turo — do kvin, la peono fo ses — e kvin. Restas nur unu kampo: fo kvin.
 
 [EKRANO: tabulo #106; ekde „Kaj nigro minacas“; sagoj: d6c6 ĉe „turon co ses“ dum 4]
 
@@ -279,15 +279,15 @@ Sindarov havis ankoraŭ ok minutojn. Li pensis dek kvar sekundojn kaj ludis turo
 [EKRANO: tabulo #107 → #110 — 54… Rd5! 55. Rxe4 Rxa5; sagoj: d5a5 ĉe „la peonon a kvin“ dum 3]
 [EKRANO: bildoj/05-pesilo.png ĉe „saltis“ dum 5]
 
-Turo do kvin! La peono e kvar estas logaĵo: blanko prenis ĝin, nigro prenis la peonon a kvin. Peono kontraŭ peono — sed la interŝanĝo klare favoras nigron: li fordonis malfortan peonon kaj ricevis liberan peonon a, malproksime de la blanka reĝo. La takso de la nubo de Lichess saltis de nulo al preskaŭ kvin peonoj por nigro.
+Turo do kvin! La peono e kvar estas logaĵo: blanko prenis ĝin, nigro prenis la peonon a kvin. Peono kontraŭ peono — sed la interŝanĝo klare favoras nigron: li fordonis malfortan peonon kaj ricevis liberan peonon a, malproksime de la blanka reĝo. Post la movo de la turo la takso de la nubo de Lichess saltis de nulo al preskaŭ kvin peonoj por nigro.
 
 [EKRANO: tabulo #106 → #137 — 54. Rf5; ekde „Kaj la savo“; sagoj: f5a5 f5f6 ĉe „gardas“ dum 4]
 
 Kaj la savo? Turo fo kvin — la sola libera kampo. De tie la turo gardas la peonon a kvin kaj atakas fo ses. Aŭ simple atendaj movoj de la reĝo.
 
-[EKRANO: tabulo #110 → #123 — 56. Rd4+ Kc6 57. e4 Ra2 58. Kf1 a5 59. Rc4+ Kd6 60. Rd4+ Kc6 61. Rc4+ Kd6 62. Rd4+]
+[EKRANO: tabulo #110 → #123 — 56. Rd4+ Kc6 57. e4 Ra2 58. Kf1 a5 59. Rc4+ Kd6 60. Rd4+ Kc6 61. Rc4+ Kd6 62. Rd4+; kampoj: e4 ĉe „al e kvar“ dum 3]
 
-Blanko ankoraŭ provis ŝakojn tien kaj reen: turo co kvar, turo do kvar. Denove la pozicio ripetiĝis. Unu plia reĝa paŝo al co ses — kaj estus la tria fojo.
+Blanko puŝis sian peonon al e kvar kaj ankoraŭ provis ŝakojn tien kaj reen: turo co kvar, turo do kvar. Denove la pozicio ripetiĝis. Unu plia reĝa paŝo al co ses — kaj estus la tria fojo.
 
 [EKRANO: tabulo #123 → #126 — 62… Ke5 63. Rd5+ Kxe4; vojo: d6 e5 e4 ĉe „antaŭen“ dum 3]
 
@@ -295,7 +295,7 @@ Sed Gukeŝ, kun nur unu minuto kaj duono, denove rifuzis: la reĝo iris antaŭen
 
 [EKRANO: tabulo #126 → #136 — 64. Rf5 a4 65. Rxf6 a3 66. Ra6 Kf3 67. Kg1 Kxg4 68. Ra5 Kf4; vojo: a5 a4 a3 ĉe „la peono a“ dum 4]
 
-La peono a kuris antaŭen, la reĝo prenis ankaŭ la peonon go kvar, kaj post la sesdek oka movo Sindarov rezignis. Laŭ la tabelbazo nigro matigas post maksimume dek ok movoj.
+La peono a kuris antaŭen, la reĝo prenis ankaŭ la peonon go kvar, kaj post la sesdek oka movo Sindarov rezignis. Laŭ la tabelbazo nigro matas post maksimume dek ok movoj.
 
 ---
 
@@ -312,11 +312,11 @@ Sesdek ok movoj — la plej longa partio de la matĉo. Kaj la unua venko de Guke
 [EKRANO: jaro 2000 „Kasparov“ ĉe „du mil,“ dum 2.5]
 [EKRANO: jaro 2013 „Anand“ ĉe „du mil dek tri“ dum 2.5]
 
-Gukeŝ minacis aliĝi al malgaja klubo: Emanuel Lasker en mil naŭcent dudek unu, Garri Kasparov en du mil, Viswanathan Anand en du mil dek tri — ili perdis la titolon sen venki eĉ unu partion. Nun Gukeŝ ne plu estos en tiu listo.
+Gukeŝ riskis aliĝi al malgaja klubo: Emanuel Lasker en mil naŭcent dudek unu, Garri Kasparov en du mil, Viswanathan Anand en du mil dek tri — ili perdis la titolon sen venki eĉ unu partion. Nun Gukeŝ ne plu estos en tiu listo.
 
-[EKRANO: reago gukesh „Mi ĝojas, ke mi finfine rompis lin! Pli kontentige estas simple resti viva en la matĉo!“ dum fino]
+[EKRANO: reago gukesh „Mi ĝojas, ke mi finfine rompis lin! … Pli kontentige estas simple resti viva en la matĉo!“ dum fino]
 
-Gukeŝ: „Mi ĝojas, ke mi finfine rompis lin! Pli kontentige estas simple resti viva en la matĉo!“
+Gukeŝ: „Mi ĝojas, ke mi finfine rompis lin!“ Kaj: „Pli kontentige estas simple resti viva en la matĉo!“
 
 [EKRANO: reago sindarov „Mi simple faris eraron, el kiu mi devas lerni.“ dum fino]
 
@@ -325,13 +325,13 @@ Kaj Sindarov: „Mi simple faris eraron, el kiu mi devas lerni.“
 [EKRANO: bildoj/06-poentaro.png ĉe „ses kontraŭ kvin“]
 [EKRANO: bildoj/07-bezonas.png ĉe „poento kaj duono“ dum 6]
 
-Nun Sindarov gvidas per ses kontraŭ kvin, kaj restas tri partioj. Al Sindarov sufiĉas poento kaj duono. Gukeŝ bezonas du poentojn por egaligi kaj iri al rapidaj partioj — kaj du kaj duonon por venki. La dek-dua partio okazas la okan de decembro — en la naskiĝtago de Sindarov: li fariĝas dudek-unu-jara.
+Nun Sindarov gvidas per ses kontraŭ kvin, kaj restas tri partioj. Al Sindarov sufiĉas poento kaj duono por venki. Gukeŝ bezonas du poentojn por egaligi kaj iri al rapidaj partioj — kaj du kaj duonon por venki. La dek-dua partio okazas la okan de decembro — en la naskiĝtago de Sindarov: li fariĝas dudek-unu-jara.
 
 [EKRANO: retejo]
 [EKRANO: tabulo #82 — Kion vi ludus? 42. Qe6 aŭ 42. Qxb7; ekde „Kaj demando“; sagoj: d5e6 ĉe „damon e ses“ dum 3]
 [EKRANO: tabulo #82; ekde „aŭ la sekuran“; sagoj: d5b7 ĉe „interŝanĝon de la damoj“ dum 3]
 
-La tutan partion kun komentoj vi trovos en mia retejo — la ligilo estas en la priskribo. Kaj demando por vi, geamikoj: kion vi ludus kun blanko post damo bo sep? La timigan damon e ses, kun nuda reĝo kaj nur solaj movoj ĝis la eterna ŝako — aŭ la sekuran interŝanĝon de la damoj? Skribu en la komentoj — prefere en Esperanto! Abonu la kanalon, kaj ĝis la venonta partio — kaj bonan ŝakludon!
+La tutan partion kun komentoj vi trovos en mia retejo — la ligilo estas en la priskribo. Kaj demando por vi, geamikoj: kion vi ludus kun blanko post damo bo sep? La timigan damon e ses, kun nuda reĝo kaj serio de solaj movoj ĝis la eterna ŝako — aŭ la sekuran interŝanĝon de la damoj? Skribu en la komentoj — prefere en Esperanto! Abonu la kanalon, kaj ĝis la venonta partio — kaj bonan ŝakludon!
 
 ---
 

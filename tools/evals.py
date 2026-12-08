@@ -4,7 +4,9 @@
 Индексы узлов — как у просмотрщика на сайте (tools/partioj_site.nodes_of): 0..N главное продолжение, дальше варианты.
 Формат: [{"cp": сантипешки за белых | null, "mate": ходов до мата (+ белые матуют) | null}, …]. Движок: /usr/games/stockfish.
 Если есть esploro/sesse.json (JSON партии с analysis.sesse.net), главное продолжение берётся оттуда:
-score_history[i] — позиция после i полуходов, конечная — поле score. Пропуски и варианты считает локальный Stockfish.
+score_history[i] — позиция после i полуходов, конечная — поле score («m»/«t» — мат / таблицы, без знака: знак — у
+предыдущей оценки). Пропуски главной линии — из esploro/cloud-eval.json (облако Lichess), если есть; остальное и
+варианты — локальный Stockfish.
 """
 import json
 import sys
@@ -28,6 +30,10 @@ def main(video_dir, depth="20"):
         sj = json.loads(sp.read_text(encoding="utf-8"))
         sesse = {int(k): v for k, v in sj["score_history"].items()}
         sesse[len(sj["position"]["history"])] = sj["score"]
+    cloud = {}                                    # esploro/cloud-eval.json (облако Lichess): ключ — полуходы до позиции
+    cp_ = d / "esploro" / "cloud-eval.json"
+    if cp_.exists():
+        cloud = {int(k): v["pvs"][0] for k, v in json.loads(cp_.read_text(encoding="utf-8")).items() if v.get("pvs")}
     eng = chess.engine.SimpleEngine.popen_uci("/usr/games/stockfish")
     eng.configure({"Threads": 2, "Hash": 256})
     out = []
@@ -40,8 +46,17 @@ def main(video_dir, depth="20"):
         ply = b.ply()
         if n["m"] and ply in sesse:
             kind, val = sesse[ply][0], sesse[ply][1]
-            out.append({"cp": None, "mate": val} if kind == "m" else {"cp": 0 if kind == "d" else val, "mate": None})
+            if kind in ("m", "t"):                # мат / выигрыш по таблицам: число без знака — знак берём
+                prev = out[-1] if out else {"cp": 0, "mate": None}       # у предыдущей оценки главной линии
+                sgn = -1 if (prev["mate"] or prev["cp"] or 0) < 0 else 1
+                out.append({"cp": None, "mate": sgn * val})
+            else:
+                out.append({"cp": 0 if kind == "d" else val, "mate": None})
             print(i, n.get("s", "—"), out[-1], "sesse", flush=True)
+            continue
+        if n["m"] and ply in cloud:
+            out.append({"cp": cloud[ply].get("cp"), "mate": cloud[ply].get("mate")})
+            print(i, n.get("s", "—"), out[-1], "nubo", flush=True)
             continue
         s = eng.analyse(b, chess.engine.Limit(depth=int(depth)))["score"].white()
         out.append({"cp": s.score(), "mate": s.mate()})
