@@ -8,8 +8,9 @@
   - дебюты партий 1–11 — data/wcc2026.pgn; 1.Nf3 у Синдарова — в 5-й и 11-й;
   - счёт после 10 партий 6 : 4, после 11 — 6 : 5; для победы 7½: Синдарову 1½ из 3, Гукешу 2 (7 : 7 → рапид)
     или 2½;
-  - «pesilo» (05): evals.json[0:137] — облако Lichess (полуходы 0–110), Sesse (111–136, мат/таблицы → «mato»);
-    0,00 … −0,9 до 53…Kd7, после 54.Rc4?? −4,87;
+  - «pesilo» (05): evals.json[0:137] — Sesse (живой снимок 111–136 + архив esploro/sesse-historio.json, 121 позиция;
+    мат/таблицы → «mato»), дыры (полуходы 9, 83, 95–96, 101–110, 118, 124) — облако Lichess;
+    0,00 до 53…Kd7, после 54.Rc4?? −4,87;
   - «klubo» (08): потеряли титул, не выиграв ни одной партии матча — Ласкер 1921 (Капабланка, +0 −4 =10),
     Каспаров 2000 (Крамник, +0 −2 =13), Ананд 2013 (Карлсен, +0 −3 =7) — по World Chess.
 Тизер (00a–00c): результат не называем, кто ошибся в 54-м — тоже.
@@ -237,7 +238,7 @@ def card_scale(out, F=None):
     f = font(38, True)
     # (узел, подпись, цвет, смещение подписи dx, dy)
     for i, txt, col, dx, dy in ((22, "11… g5!?", TEXT, -80, -66), (65, "33. d5!", ACCENT, -70, -66),
-                                (98, "49… e4", TEXT, -70, 95), (106, "53… Kd7", TEXT, -30, -66),
+                                (98, "49… e4", TEXT, -70, 30), (106, "53… Kd7", TEXT, -30, -66),
                                 (107, "54. Rc4??", ACCENT2, -240, -40), (124, "62… Ke5", TEXT, -70, -72)):
         x, y = pts[i]
         d.ellipse([x - 13, y - 13, x + 13, y + 13], fill=col, outline=PANEL, width=3)
@@ -251,7 +252,7 @@ def card_scale(out, F=None):
     ly += 62
     d.ellipse([100, ly + 8, 128, ly + 36], fill=TEXT)
     d.text((145, ly - 4), "Gukeŝ evitas ripetadon:  49… e4  ·  53… Kd7  ·  62… Ke5", font=font(40, True), fill=TEXT)
-    d.text((1390, 1040), "Fontoj: nubo de Lichess, Sesse", font=font(28), fill=MUTED)
+    d.text((1390, 1040), "Fontoj: Sesse, nubo de Lichess", font=font(28), fill=MUTED)
     img.save(out / "05-pesilo.png")
 
 

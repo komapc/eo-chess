@@ -5,7 +5,8 @@
 Формат: [{"cp": сантипешки за белых | null, "mate": ходов до мата (+ белые матуют) | null}, …]. Движок: /usr/games/stockfish.
 Если есть esploro/sesse.json (JSON партии с analysis.sesse.net), главное продолжение берётся оттуда:
 score_history[i] — позиция после i полуходов, конечная — поле score («m»/«t» — мат / таблицы, без знака: знак — у
-предыдущей оценки). Пропуски главной линии — из esploro/cloud-eval.json (облако Lichess), если есть; остальное и
+предыдущей оценки). Ещё — архив Sesse esploro/sesse-historio.json (tools/sesse_historio.py).
+Пропуски главной линии — из esploro/cloud-eval.json (облако Lichess), если есть; остальное и
 варианты — локальный Stockfish.
 """
 import json
@@ -30,6 +31,11 @@ def main(video_dir, depth="20"):
         sj = json.loads(sp.read_text(encoding="utf-8"))
         sesse = {int(k): v for k, v in sj["score_history"].items()}
         sesse[len(sj["position"]["history"])] = sj["score"]
+    hp = d / "esploro" / "sesse-historio.json"    # архив Sesse (tools/sesse_historio.py) — где нет живого снимка
+    if hp.exists():
+        for k, v in json.loads(hp.read_text(encoding="utf-8")).items():
+            if v.get("score"):
+                sesse.setdefault(int(k), v["score"])
     cloud = {}                                    # esploro/cloud-eval.json (облако Lichess): ключ — полуходы до позиции
     cp_ = d / "esploro" / "cloud-eval.json"
     if cp_.exists():
