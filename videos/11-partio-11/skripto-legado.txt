@@ -1,6 +1,6 @@
 0. TEASERO
 Por la mondĉampiono eĉ remiso en ĉi tiu partio estus preskaŭ malvenko.
-Dufoje la sama pozicio ripetiĝas — kaj dufoje li rifuzas la remison.
+Trifoje la movoj komencas ripetiĝi — kaj trifoje li rifuzas la remison.
 Kaj la plej longan partion de la matĉo decidas unu movo, ludita en dek kvar sekundoj. Kiu ĝin ludos?
 
 1. ENKONDUKO
@@ -39,7 +39,7 @@ Sed Sindarov, en nur dek kvin sekundoj, ludis peonon do kvin! Li oferas peonon. 
 Judit Polgár tuj ekkriis: „Movo de Sindarov!“
 Kion blanko ricevas por la peono? Jen: liberan peonon sur do ses — nur du paŝojn de la damiĝo. Ĝi premas la tutan nigran pozicion: nigro devas teni pecojn sur do sep kaj do ok por bloki ĝin, kaj tiuj pecoj ne povas helpi aliloke. Laŭ la nubo de Lichess la kompenso estas ĝuste sufiĉa: la takso restas nulo.
 Kaj Gukeŝ? Li ĝojis: „Mi pensis, ke estas nenio: li simple sidos trankvile, estas fortikaĵo, remiso. Havi iujn komplikaĵojn, iun malproksiman ŝancon puŝi por venko — tio estis vere ekscita.“
-Sindarov pensis dek kvin minutojn pri kuriero do kvin, la kurieroj interŝanĝiĝis, kaj per peono go kvar li malfermis la reĝan flankon — laŭ Chess.com, la plej bona movo. Post la preno al Gukeŝ restis nur kvardek du sekundoj por la kvardeka movo!
+Sindarov pensis dek kvin minutojn pri kuriero do kvin, la kurieroj interŝanĝiĝis, kaj per peono go kvar — la plej bona movo — li malfermis la reĝan flankon. Post la preno al Gukeŝ restis nur kvardek du sekundoj por la kvardeka movo!
 Li sukcesis: peono co kvar, kaj ambaŭ ludantoj ricevis tridek minutojn pli. Sindarov poste diris: „Mi eraris, kiam mi komencis ludi kontraŭ lia horloĝo.“
 
 5. LA MALLARĜA VOJO
@@ -51,7 +51,7 @@ Jen ĝi: damo e ses! La blanka reĝo estas nuda, la nigraj damo kaj turo ŝakas 
 Sed rigardu, kiel mallarĝa estas la vojo. Post la unua ŝako savas nur unu reĝa movo. Post turo bo sep — el dudek kvin eblaj blankaj movoj nur du tenas remison; ĉiuj aliaj perdas, multaj eĉ per mato. Kaj poste denove nur unu movo, kaj denove nur unu.
 Sur la tabulo tio aspektas timige. Sindarov havis ankoraŭ dudek minutojn; li pensis ses — kaj elektis la sekuran vojon: li interŝanĝis la damojn. Objektive ankaŭ la turfinalo estas remiso. Sindarov nomis ĝin „morta remiso“. Sed Gukeŝ vidis ĝin alie.
 „Anstataŭ interŝanĝi la damojn, damo e ses estis simple remiso. Kiam li iris al la turfinalo, tio estis tiel agrabla sento.“
-Kaj: „Mi simple pensis, ke ĝi estas pli verŝajne venko ol remiso — ŝajne mi eraras — sed praktike estas tiel malagrable ludi ĉi tiun finludon kun blanko.“
+Kaj: „Mi simple pensis, ke ĝi estas pli verŝajne venko ol remiso — ŝajne mi eraras — sed mi pensas, ke praktike estas tiel malagrable ludi ĉi tiun finludon kun blanko.“
 
 6. TURFINALO: LA REĜO, LA RIPETADO KAJ DEK KVAR SEKUNDOJ
 En turfinaloj la pozicio de la reĝo estas tre grava. Gukeŝ tuj sendis sian reĝon al la centro — fo sep, e ses — al la peono do ses. La blanka reĝo dume restis sur go unu, kaj la blanka turo okupiĝis pri la peono co kvar.
@@ -59,7 +59,8 @@ Sen la damoj la libera peono ne plu estas forto, sed malforto: la nigra reĝo ka
 Sindarov tion antaŭvidis: „Mi komprenis, ke iam ni povos transiri al egala finludo kun tri peonoj kontraŭ kvar.“ Kaj vere, laŭ la komputilo tio estas remiso. Sed blanko devas ankoraŭ ludi precize.
 Kaj nun Sindarov komencis ripeti la movojn: turo co kvin, turo co ses kun ŝako, turo co kvin. La sama pozicio aperis la duan fojon. Ankoraŭ unu fojon — kaj estus remiso.
 Sed por Gukeŝ remiso estas preskaŭ malvenko. Kun nur tri minutoj kontraŭ dek tri li puŝis peonon e kvar kaj daŭrigis la batalon. La peono prenas de la blanka reĝo la kampojn do tri kaj fo tri.
-La blanka reĝo eĉ paŝis en la malĝustan direkton — al e unu, for de la nigraj peonoj. Ankoraŭ remiso. Kaj tiam venis la momento.
+La blanka reĝo eĉ paŝis en la malĝustan direkton — al e unu, for de la nigraj peonoj.
+Kaj denove la sama danco: turo do kvin, ŝako, turo do ses, turo co kvin — la pozicio aperis la duan fojon. Kaj Gukeŝ denove deflankiĝis: reĝo do sep. Ankoraŭ remiso. Kaj tiam venis la momento.
 Rigardu la blankan turon sur co kvin. La kampojn co ses, co sep kaj co ok gardas la nigra reĝo. Sur la kvina horizontalo bo kvin gardas la peono a ses, do kvin — la nigra turo, e kvin — la peono fo ses. Restas nur unu kampo: fo kvin.
 Kaj nigro minacas turon co ses: post interŝanĝo de la turoj la peona finludo estas perdita — la nigra reĝo iras al bo kvin kaj prenas la peonon a kvin. Do la turo volas foriri.
 Sindarov havis ankoraŭ ok minutojn. Li pensis dek kvar sekundojn kaj ludis turon co kvar. Natura movo: la turo eĉ atakas la peonon e kvar. Sed ĝi forlasis la kvinan horizontalon — kaj la peono a kvin restis sen defendo.
