@@ -13,5 +13,7 @@ python3 -I tools/legado.py videos/11-partio-11 > /dev/null      # skripto.md →
 python3 -I tools/pecoj.py videos/11-partio-11 > /dev/null
 .venv/bin/python -I tools/cards_11.py videos/11-partio-11/bildoj
 tools/sono/v_build.sh videos/11-partio-11 videos/11-partio-11/11.aup4 v11 "$@"
+python3 -I tools/sono/relegi.py videos/11-partio-11 v11 > videos/11-partio-11/sono/relegi.txt   # фразы на перезапись → sono/relegi.html
+python3 -I tools/kadroj_html.py videos/11-partio-11 v11                                        # раскадровка → video/kadroj.html
 # Быстрая версия для YouTube, как v10: тизер в 1,4 раза, всё с куска 1.1 — в 1,3 → video/v11-rapida.mp4 (+ .eo.srt).
 python3 -I tools/rapidigi.py videos/11-partio-11 v11 1.4 1.1:1.3
