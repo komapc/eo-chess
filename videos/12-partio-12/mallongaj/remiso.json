@@ -12,15 +12,20 @@
      "grande2": "Gukeŝ – Sindarov"
     },
     {
-     "je": 0.163,
+     "je": 0.166,
+     "grande": "Materialo…",
+     "grande2": "egala"
+    },
+    {
+     "je": 0.379,
      "grande": "31 : 31",
      "grande2": "materialo egala"
     },
     {
-     "je": 0.709,
+     "je": 0.668,
      "grande": "Ĉu denove remiso?",
      "grando": 100,
-     "grande2": "materialo 31 : 31"
+     "grande2": "31 : 31"
     }
    ]
   },
@@ -37,7 +42,7 @@
      "grande": "Qe2+!"
     },
     {
-     "je": 0.445,
+     "je": 0.441,
      "grande": "Qe2+!",
      "grande2": "ŝako!"
     }
@@ -59,7 +64,7 @@
      "grande2": "rekte sub la kuriero"
     },
     {
-     "je": 0.524,
+     "je": 0.522,
      "sagoj": [
       "c2b1",
       "d3e2"
@@ -86,7 +91,7 @@
      "grande2": "eble forkuri?"
     },
     {
-     "je": 0.242,
+     "je": 0.269,
      "variajxo": [
       "Kb1"
      ],
@@ -95,7 +100,7 @@
      "grande2": "eble forkuri?"
     },
     {
-     "je": 0.468,
+     "je": 0.487,
      "variajxo": [
       "Kb1",
       "Qxd3+"
@@ -105,7 +110,7 @@
      "grande2": "Ne."
     },
     {
-     "je": 0.518,
+     "je": 0.537,
      "variajxo": [
       "Kb1",
       "Qxd3+",
@@ -116,7 +121,7 @@
      "grande2": "Ne."
     },
     {
-     "je": 0.568,
+     "je": 0.587,
      "variajxo": [
       "Kb1",
       "Qxd3+",
@@ -128,7 +133,7 @@
      "grande2": "mato post 4 movoj"
     },
     {
-     "je": 0.618,
+     "je": 0.637,
      "variajxo": [
       "Kb1",
       "Qxd3+",
@@ -141,7 +146,7 @@
      "grande2": "mato post 4 movoj"
     },
     {
-     "je": 0.668,
+     "je": 0.687,
      "variajxo": [
       "Kb1",
       "Qxd3+",
@@ -155,7 +160,7 @@
      "grande2": "mato post 4 movoj"
     },
     {
-     "je": 0.718,
+     "je": 0.737,
      "variajxo": [
       "Kb1",
       "Qxd3+",
@@ -170,7 +175,7 @@
      "grande2": "mato post 4 movoj"
     },
     {
-     "je": 0.768,
+     "je": 0.787,
      "variajxo": [
       "Kb1",
       "Qxd3+",
@@ -203,7 +208,7 @@
      "grande2": "do prenu la damon!"
     },
     {
-     "je": 0.297,
+     "je": 0.296,
      "variajxo": [
       "Bxe2"
      ],
@@ -212,7 +217,7 @@
      "grande2": "do prenu la damon!"
     },
     {
-     "je": 0.638,
+     "je": 0.637,
      "variajxo": [
       "Bxe2",
       "Rxe2+"
@@ -237,7 +242,7 @@
      "grande2": "kien la reĝo?"
     },
     {
-     "je": 0.188,
+     "je": 0.19,
      "variajxo": [
       "Bxe2",
       "Rxe2+",
@@ -248,7 +253,7 @@
      "grande2": "reĝo d3?"
     },
     {
-     "je": 0.405,
+     "je": 0.406,
      "variajxo": [
       "Bxe2",
       "Rxe2+",
@@ -281,7 +286,7 @@
      ]
     },
     {
-     "je": 0.058,
+     "je": 0.056,
      "variajxo": [
       "Bxe2",
       "Rxe2+",
@@ -292,7 +297,7 @@
      "grande2": "reĝo d1?"
     },
     {
-     "je": 0.2,
+     "je": 0.227,
      "variajxo": [
       "Bxe2",
       "Rxe2+",
@@ -304,7 +309,7 @@
      "grande2": "ŝako!"
     },
     {
-     "je": 0.456,
+     "je": 0.474,
      "variajxo": [
       "Bxe2",
       "Rxe2+",
@@ -317,7 +322,7 @@
      "grande2": "reĝo c1…"
     },
     {
-     "je": 0.694,
+     "je": 0.704,
      "variajxo": [
       "Bxe2",
       "Rxe2+",
@@ -333,7 +338,7 @@
      "grande2": "kaj la dua turo…"
     },
     {
-     "je": 0.819,
+     "je": 0.824,
      "variajxo": [
       "Bxe2",
       "Rxe2+",
@@ -374,23 +379,23 @@
      "grande2": "sur la dua horizontalo"
     },
     {
-     "je": 0.232,
+     "je": 0.228,
      "grande": "31",
      "grande2": "blankaj movoj"
     },
     {
-     "je": 0.408,
+     "je": 0.091,
      "grande": "25 / 31",
      "ruga": true,
      "grande2": "finiĝas per mato"
     },
     {
-     "je": 0.632,
+     "je": 0.634,
      "grande": "6 / 31",
      "grande2": "la aliaj — la damo pereas"
     },
     {
-     "je": 0.823,
+     "je": 0.825,
      "grande": "Ho ve…",
      "ruga": true,
      "grande2": "la damo pereas",
@@ -410,7 +415,7 @@
      "grande2": "— Gukeŝ"
     },
     {
-     "je": 0.556,
+     "je": 0.533,
      "foto": "sindarov",
      "grande": "21 jaroj!",
      "grande2": "la naskiĝtago de Sindarov"
