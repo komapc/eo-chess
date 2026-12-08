@@ -167,12 +167,30 @@ remiso — ŝajne mi eraras — sed mi pensas, ke praktike estas tiel
 malagrable ludi ĉi tiun finludon kun blanko, kaj simple daŭrigi la
 partion estis granda sukceso por mi en tiu momento!“ (gazetara
 konferenco, laŭ Chess.com)}
-(42. Qe6 Qb1+ 43. Kf2 Rb7 44. d7
+(42. Qe6
+{Sur la tabulo tio aspektas timige por blanko: la reĝo estas nuda, la
+nigraj damo kaj turo ŝakas ĝin, kaj preskaŭ ĉiu blanka movo estas la
+sola. Post 42... Qb1+ savas nur 43. Kf2 (43. Kg2? Qe4+ perdas). Post
+43... Rb7 el 25 eblaj blankaj movoj nur du tenas remison — 44. d7 kaj
+44. a6; ĉiuj aliaj perdas, multaj eĉ per mato. Poste denove nur
+45. Kg3 kaj 46. Kf3 (Stockfish).}
+42... Qb1+ 43. Kf2 Rb7 44. d7
 {Jen kion donas la peono: ĝi jam staras sur d7, unu paŝon de la
 damiĝo, kaj nigro ne povas ludi por venko.}
 44... Rb2+ 45. Kg3 Qg1+ 46. Kf3 Qf1+
-{kaj nigro ne havas ion pli bonan ol eterna ŝako (Chess.com).})
-42... Rxb7 43. Rc2 Kf7 44. Rxc4 Ke6 45. Rc6 Rd7 46. Kf2 Rxd6
+{kaj nigro ne havas ion pli bonan ol eterna ŝako (Chess.com). La vojo
+al remiso estis ekzakta, sed tre mallarĝa. Sindarov havis ankoraŭ 20
+minutojn, sed ne esploris ĝin ĝis la fino (FIDE).})
+42... Rxb7 43. Rc2 Kf7
+{En turfinaloj la pozicio de la reĝo estas tre grava. La nigra reĝo
+tuj iras al la centro — f7, e6 —, por ataki la peonon d6 kaj poste
+subteni siajn peonojn. La blanka reĝo dume restas sur g1 kaj venos al
+f2 nur per la 46-a movo; la blanka turo okupiĝas pri la peono c4.}
+44. Rxc4 Ke6
+{Laŭ la nubo de Lichess nigro nun staras iom pli bone (−0,86), kvankam
+la finludo restas remisa. Post 45. Kf2? Kxd6 blanko simple perdus la
+peonon d6 (−4,93); nur 45. Rc6 ankoraŭ defendas ĝin por momento.}
+45. Rc6 Rd7 46. Kf2 Rxd6
 {Sen damoj la libera peono ne plu estas forto, sed malforto: la nigra
 reĝo e6 kaj la turo d7 ĝin simple prenis. Blanko reprenis sian peonon
 per 44. Rxc4, sed la peono de la ofero 33. d5 restis ĉe nigro: nun
