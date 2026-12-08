@@ -112,7 +112,8 @@ nigro neniam povas batali. Kaj mi eraris, kiam mi komencis ludi kontraŭ
 lia horloĝo.“ (gazetara konferenco, laŭ Chess.com)}
 32... bxc5 33. d5!
 {Blanko oferas peonon: anstataŭ repreni per 33. dxc5, la peono d kuras
-antaŭen, kaj nigro restas kun unu peono pli. Al Gukesh restas nur 12
+antaŭen, kaj nigro restas kun unu peono pli. La kompenso venos post
+du movoj — vidu 35. d6. Al Gukesh restas nur 12
 minutoj por ok movoj ĝis la 40-a. „Movo de Sindarov!“ — Judit Polgár;
 Sindarov ludis ĝin en 15 sekundoj. Chess.com taksas la movon per „!?“,
 ChessBase India per „?!“: Gukesh prenis la peonon kaj defendis sin sen
@@ -120,7 +121,17 @@ problemoj. Gukesh: „Mi pensis, ke estas nenio: li simple sidos trankvile,
 estas fortikaĵo, remiso. Havi iujn komplikaĵojn, iun malproksiman
 ŝancon puŝi por venko — tio estis vere ekscita.“ (gazetara konferenco,
 laŭ Chess.com)}
-33... cxd5 34. exd5 Bd7 35. d6 Qc8 36. Bd5
+33... cxd5 34. exd5 Bd7 35. d6
+{Jen la kompenso por la peono: libera peono sur d6, nur du paŝojn de la
+damiĝo. Laŭ FIDE Sindarov oferis peonon ĝuste por krei tian
+malproksime antaŭenirintan liberan peonon. Ĝi premas la tutan nigran
+pozicion: nigro devas teni pecojn sur d7 kaj d8 (la kurieron, la damon,
+poste la turon) por bloki ĝin, kaj tiuj pecoj ne povas helpi aliloke.
+Krome la blanka damo kaj la kuriero (36. Bd5) staras aktive en la
+centro. Ankaŭ nigro havas sian liberan peonon — c5 —, sed ĝi estas
+ankoraŭ malproksime de la damiĝo. Laŭ la nubo de Lichess la kompenso
+estas ĝuste sufiĉa: 0,00 ĝis la 41-a movo.}
+35... Qc8 36. Bd5
 {15 minutoj da pensado (14:51).}
 36... Be6 37. Qc4 Bxd5 38. Qxd5 Rd7 39. g4!
 {La plej bona movo (Chess.com).}
@@ -156,9 +167,19 @@ remiso — ŝajne mi eraras — sed mi pensas, ke praktike estas tiel
 malagrable ludi ĉi tiun finludon kun blanko, kaj simple daŭrigi la
 partion estis granda sukceso por mi en tiu momento!“ (gazetara
 konferenco, laŭ Chess.com)}
-(42. Qe6 Qb1+ 43. Kf2 Rb7 44. d7 Rb2+ 45. Kg3 Qg1+ 46. Kf3 Qf1+
+(42. Qe6 Qb1+ 43. Kf2 Rb7 44. d7
+{Jen kion donas la peono: ĝi jam staras sur d7, unu paŝon de la
+damiĝo, kaj nigro ne povas ludi por venko.}
+44... Rb2+ 45. Kg3 Qg1+ 46. Kf3 Qf1+
 {kaj nigro ne havas ion pli bonan ol eterna ŝako (Chess.com).})
-42... Rxb7 43. Rc2 Kf7 44. Rxc4 Ke6 45. Rc6 Rd7 46. Kf2 Rxd6 47. Rc5 Rd5
+42... Rxb7 43. Rc2 Kf7 44. Rxc4 Ke6 45. Rc6 Rd7 46. Kf2 Rxd6
+{Sen damoj la libera peono ne plu estas forto, sed malforto: la nigra
+reĝo e6 kaj la turo d7 ĝin simple prenis. Blanko reprenis sian peonon
+per 44. Rxc4, sed la peono de la ofero 33. d5 restis ĉe nigro: nun
+estas kvar nigraj peonoj kontraŭ tri blankaj. Sindarov: „Mi komprenis,
+ke iam ni povos transiri al egala finludo kun tri peonoj kontraŭ
+kvar.“ (gazetara konferenco, laŭ Gazeta.uz)}
+47. Rc5 Rd5
 48. Rc6+ Rd6 49. Rc5 e4 50. Ke2 a6 51. Ke1
 {Paŝo en la malĝusta direkto (Chess.com): la reĝo foriras de la nigraj
 peonoj. Tamen laŭ la nubo de Lichess ĝi estas ankoraŭ remiso.}
