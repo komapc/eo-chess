@@ -23,7 +23,7 @@ Sindarov was already reaching for his queen… Ten seconds saved him from a trap
 
 Foto: TheBoburshokh (CC BY 4.0)
 
-#ŝako #esperanto #chess #Gukesh #Sindarov #WorldChampionship #ŝakludo #chesstrap
+#ŝako #esperanto #chess #chesstok #Gukesh #Sindarov #WorldChampionship #ŝakludo #chesstrap
 
 ## kvalito — Turo kontraŭ kuriero, dufoje
 
@@ -33,7 +33,7 @@ Rook = 5, bishop = 3. Why does the World Champion give up a rook? Two exchange s
 
 Fotoj: Frans Peeters (CC BY-SA 2.0), TheBoburshokh (CC BY 4.0)
 
-#ŝako #esperanto #chess #Gukesh #Sindarov #WorldChampionship #ŝakludo #sacrifice
+#ŝako #esperanto #chess #chesstok #Gukesh #Sindarov #WorldChampionship #ŝakludo #sacrifice
 
 ## nulo — 0 el 3 milionoj
 
@@ -43,7 +43,7 @@ Three million master games — and after eight moves: zero. The "boring" Russian
 
 Fotoj: TheBoburshokh (CC BY 4.0), Frans Peeters (CC BY-SA 2.0)
 
-#ŝako #esperanto #chess #Gukesh #Sindarov #WorldChampionship #ŝakludo #chessopening
+#ŝako #esperanto #chess #chesstok #Gukesh #Sindarov #WorldChampionship #ŝakludo #chessopening
 
 ## damoj — La danco de la damoj
 
@@ -53,4 +53,4 @@ Fotoj: TheBoburshokh (CC BY 4.0), Frans Peeters (CC BY-SA 2.0)
 
 Foto: Frans Peeters (CC BY-SA 2.0)
 
-#ŝako #esperanto #chess #Gukesh #Sindarov #WorldChampionship #ŝakludo #queen
+#ŝako #esperanto #chess #chesstok #Gukesh #Sindarov #WorldChampionship #ŝakludo #queen
