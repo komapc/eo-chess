@@ -21,6 +21,7 @@
      "linio": "39. f6!",             # строка над доской (если нет часов)
      "horlogxoj": true,              # показать часы (значения — из «horlogxo»)
      "foto": "gukesh",               # круглое фото слева от крупного текста
+     "fajro": "a3",                  # фигура на поле горит (tools/fajro.py; можно списком полей)
      "retronombrado": 5,             # после куска — N с отсчёта (цифры, тиканье), «grande2» отсчёта — «retro_teksto»
      "damoj": {"blanka": 15, "nigra": 0},   # доска только с ферзями + следы первых N ходов каждого
      "sinsekvo": [{…}, …]}]}         # подсостояния поровну на время куска (те же поля, перекрывают сцену);
@@ -41,6 +42,7 @@ from cards_00 import ACCENT, ACCENT2, BG, MUTED, PANEL, TEXT, board_png, font, w
 from short import ass_time  # noqa: E402
 from tekstoj_site import kampoj  # noqa: E402
 from tt_pesilo import DEESSER, circle_photo, cues, read_pecoj, read_tempoj  # noqa: E402
+import fajro  # noqa: E402
 
 import chess  # noqa: E402
 import chess.pgn  # noqa: E402
@@ -309,6 +311,20 @@ def main(args):
         files.append(f)
     print(f"statoj: {len(states)}, unikaj: {len(set(files))}, daŭro {total:.1f} s")
 
+    # горящие фигуры: «fajro» → интервалы (de, gxis, поле, фигура); соседние состояния с тем же полем — одним куском
+    okazoj = []
+    for k, (t, st) in enumerate(states):
+        t_end = states[k + 1][0] if k + 1 < len(states) else total
+        f = st.get("fajro") or []
+        for sn in ([f] if isinstance(f, str) else f):
+            sqr = chess.parse_square(sn)
+            pc = boards_of(st)[0].piece_at(sqr)
+            prev = next((i for i, o in enumerate(okazoj) if o[2] == sqr and abs(o[1] - t) < 1e-6), None)
+            if prev is not None:
+                okazoj[prev] = (okazoj[prev][0], t_end, sqr, pc)
+            else:
+                okazoj.append((t, t_end, sqr, pc))
+
     lst = kas / "listo.txt"
     rows = []
     for k, ((t, _), f) in enumerate(zip(states, files)):
@@ -359,7 +375,13 @@ def main(args):
     cmd = ["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst)]
     if audio:
         cmd += ["-i", str(audio)]
-    cmd += ["-filter_complex", f"[0:v]fps={FPS},format=yuv420p,ass={assf}[v];" + ";".join(src),
+    vrows, vlab = [], "b0"
+    if okazoj:
+        extra, filtro = fajro.ffmpeg_tavoloj(okazoj, kas, SQ, sq_xy, 2 if audio else 1, FPS)
+        cmd += extra
+        vrows, vlab = filtro("b0")
+    video = ";".join([f"[0:v]fps={FPS}[b0]"] + vrows + [f"[{vlab}]format=yuv420p,ass={assf}[v]"])
+    cmd += ["-filter_complex", video + ";" + ";".join(src),
             "-map", "[v]", "-map", "[a]", "-t", f"{total:.3f}",
             "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-c:a", "aac", "-b:a", "192k",
             "-movflags", "+faststart", str(out)]
