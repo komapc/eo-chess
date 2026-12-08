@@ -1,7 +1,7 @@
 # YouTube Short — partio 6: kvalita ofero + kio nun (kanalo ŝakludo)
 
 Publikigita 1.12.2026: https://youtube.com/shorts/NdS2idE4lUY (related video: nIhYQoqAYzQ; sen ludlisto).
-Nova versio kun kovrilo-hoko (`video/short-ofero-k.mp4`, `tools/kovrilo.py`): alŝutita 8.12.2026 per API, privata: https://youtube.com/shorts/RmUycg2T8IY; ligita video nIhYQoqAYzQ — farita 8.12. Mankas: Publish (kaj tiam kaŝi NdS2idE4lUY).
+Nova versio kun kovrilo-hoko (`video/short-ofero-k.mp4`, `tools/kovrilo.py`): alŝutita 8.12.2026 per API, https://youtube.com/shorts/RmUycg2T8IY — publika ekde 8.12 12:28 (tools/yt_vico.py); ligita video nIhYQoqAYzQ — farita 8.12. La malnova versio NdS2idE4lUY — privata ekde 8.12 12:28.
 
 Dosiero: `video/short-ofero.mp4` (1080×1920, 49,7 s; rapidigita ×1,1). La voĉo estas pecoj el la plena video (`v6-rapida.mp4`):
 3:06.7–3:26.6 (tabulo: Polgár, 13… Rxf3, kvalita ofero), 10:35.6–10:38.4 (4 : 2), 10:45.9–11:08.2 (3½ el ok;
