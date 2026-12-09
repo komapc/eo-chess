@@ -1,0 +1,135 @@
+[White "Gukesh D"]
+[Black "Sindarov, Javokhir"]
+[Round "12"]
+[Date "2026.12.08"]
+[Site "Cologny (Ĝenevo), Svislando"]
+[Result "0-1"]
+[Annotator "Ŝakludo (eo.chess.lipu.dev)"]
+
+{Partio 12 de la matĉo por la mondĉampioneco 2026 (Ĝenevo, 8.12.2026).
+Blanke ludas la mondĉampiono Gukesh, kiu hieraŭ venkis la unuan fojon en
+la matĉo; nigre — la defianto Sindarov, kiu gvidas 6:5. Restas tri
+partioj. Hodiaŭ estas la 21-a naskiĝtago de Sindarov. Komentoj: laŭ
+Rafael Leitão kaj Anthony Levin (Chess.com), Yannick Pelletier (FIDE),
+Stefan Liebig (ChessBase), Mark Crowther (TWIC) kaj la gazetara
+konferenco post la partio. Tempoj: laŭ la elsendo de Lichess; malnovaj
+partioj: laŭ la majstra datumbazo de Lichess; taksoj: Sesse
+(analysis.sesse.net) kaj la nubo de Lichess.}
+1. e4 e5 2. Nf3 Nf6
+{La Rusa defendo (aŭ Petrov-defendo) — jam la trian fojon en la matĉo,
+post la 4-a kaj la 10-a partioj. Ambaŭ finiĝis per remiso.}
+3. Nxe5 d6 4. Nf3 Nxe4 5. Nc3
+{Kiel en la 10-a partio.}
+5... Nxc3 6. dxc3 Nc6
+{En la 10-a partio Sindarov ludis 6... Be7; nun 6... Nc6, post nur 11
+sekundoj.}
+7. Be3 Bf5
+{Malofta movo: en la majstra datumbazo de Lichess, post 7. Be3 estas 131
+partioj, kaj 7... Bf5 aperas nur en 11 (7... Be7 — en 107). Sindarov
+ludis ĝin post 10 sekundoj: hejma preparo.}
+8. Qd5
+{La nova movo (Chess.com, FIDE, ChessBase, TWIC). Antaŭe oni ludis
+8. Qd2 (7 partioj), 8. Bb5 (2), 8. Bd3 kaj 8. h3 (po 1). La damo atakas
+la kurieron f5 kaj la peonon f7. ChessBase memorigas, ke ankaŭ en la
+10-a partio Gukesh frue eligis la damon: 8. Qe2. Li pensis 4 minutojn
+kaj 21 sekundojn.}
+8... Qd7 9. O-O-O
+{Blanko arokas longe kaj volas ataki sur la reĝflanko per la peonoj.}
+(9. Qb3 {alia ebleco laŭ TWIC.})
+9... Be7
+(9... O-O-O? 10. Bb5 {Laŭ Leitão (Chess.com) nigro perdas, se li arokas
+longe: blanko minacas 11. Bxa7 kaj 11. Nd4.})
+10. h4 a6
+{Sindarov pensis 11 minutojn kaj 39 sekundojn. La peono a6 forprenas la
+kampon b5 de la blanka kuriero; nun nigro povos aroki longe.}
+11. Kb1
+{20 minutoj kaj 5 sekundoj — la plej longa pensado de la partio. Ekde
+nun Gukesh malantaŭas je tempo ĝis la fino.}
+11... h6 12. Re1
+{La turo forlasas la d-linion. Laŭ TWIC pli simpla estis 12. Nd4. La
+taksoj restas proksimume egalaj.}
+(12. Nd4 Nxd4 13. Rxd4)
+12... Be6 13. Qd2 O-O-O 14. Nd4 Nxd4 15. Bxd4
+{Gukesh pensis preskaŭ 9 minutojn antaŭ 14. Nd4. Post la interŝanĝo
+restas po du kurieroj, kaj la blanka kuriero d4 staras centre, forte.
+Sed nigro havas nenian malfortaĵon.}
+15... Rhg8 16. c4 h5 17. b3 g6 18. f3
+{Ankoraŭ 10 minutoj kaj 51 sekundoj por 17. b3. TWIC: „Nigro staras
+tute bone.“ Laŭ Pelletier (FIDE) Gukesh poste diris, ke li perdis la
+senton de danĝero jam ĉe 18. f3.}
+18... Rde8 19. Qf2 Kb8 20. Be2 Qd8 21. g4
+{La plano de Gukesh: puŝi g4 kaj malfermi la reĝflankon. Li mem: „Mi
+provis ion kun g4, sed nu, li estas superfirma.“ (gazetara konferenco,
+laŭ Chess.com) Laŭ Sesse la pozicio estas tute egala (0,00).}
+21... Bf6 22. Bd3 Bd7
+{TWIC: „Ĉi tiu pozicio plej verŝajne finiĝu per remiso, sed nun Gukesh
+elektas tute malĝustan planon.“}
+23. Reg1?!
+{TWIC kaj ChessBase: dubinda movo. La turo forlasas la e-linion, kaj tiun
+linion poste prenos la nigraj turoj. Laŭ Pelletier (FIDE) 23. g5
+konservus la ekvilibron.}
+(23. g5)
+23... Bc6 24. Rh3
+{Ankaŭ tion Sindarov poste nomis eraro: blanko, en egala pozicio, provas
+venki (laŭ UzDaily). Judit Polgár (Chess.com) rimarkis, ke la lastaj
+movoj favoris Sindarov, kiu krome havis duonhoran avantaĝon je tempo.}
+24... Qe7 25. Kc1?!
+{Leitão: „paŝo en la malĝusta direkto“. La reĝo forlasas sian sekuran
+angulon kaj iras al la centro. Laŭ TWIC pli bone estis 25. g5.}
+(25. g5 Bxd4 26. Qxd4)
+25... Qe6 26. Kd2?
+{La decida eraro. Leitão: „perdiga eraro“; TWIC: „Perdiga movo kaj
+ideo“; Pelletier (FIDE): „du neklarigeblaj reĝaj movoj al la centro“.
+Gukesh pensis preskaŭ 7 minutojn, kaj li havis ankoraŭ pli ol duonhoron:
+ne la tempo kulpas. Laŭ Sesse la takso falis de 0,00 al −4,16. Necesis
+reiri: 26. Kb1. Sindarov: „Li subtaksis mian ideon.“ (laŭ Chess.com)}
+(26. Kb1)
+26... Be5!
+{Nun la nigra kuriero iros al f4 kun ŝako: la reĝo d2 staras sur ĝia
+diagonalo kaj apud la e-linio, kie atendas la nigraj damo kaj turo.
+Laŭ Pelletier (FIDE) ĝuste nun Gukesh komprenis, kiel serioza estas lia
+situacio.}
+27. c3
+{TWIC: „Jam Gukesh sciis, ke li perdas.“}
+27... Bf4+
+{Ankaŭ tiu movo gajnas, sed laŭ la nubo de Lichess pli forta estis
+27... hxg4! 28. fxg4 f5, malfermante liniojn al la blanka reĝo.}
+(27... hxg4! 28. fxg4 f5)
+28. Kc2 Re7 29. Rhh1 Rge8
+{La reĝo revenis — sed la nigraj turoj jam estas duobligitaj sur la
+e-linio, kaj la nigra kuriero f4 staras tre forte.}
+30. gxh5 gxh5 31. Rg7?!
+{TWIC: „Tio plimalbonigas la aferon.“ Pli bone estis 31. Kb2. Laŭ Sesse
+la takso falis de −3,35 al −6,74.}
+(31. Kb2)
+31... Bd7!
+{9 minutoj kaj 49 sekundoj da pensado. La kuriero reiras, kaj nun nigro
+minacas 32... c5, forpelante la kurieron d4 (Leitão). Krome la kuriero
+d7 regas la kampon f5 — tio gravos post du movoj.}
+32. Qg2
+{Gukesh pensis preskaŭ 6 minutojn, kaj restis al li 7 minutoj kaj 55
+sekundoj por 8 movoj. Leitão: la damo „renkontis brilan kombinon“.}
+(32. c5 b6! {laŭ Gukesh en la gazetara konferenco})
+32... c5 33. Bf2
+{Post nur 10 sekundoj. Laŭ Sesse nun nigro gajnas tute.}
+33... Qe2+!
+{Damo-ofero! Sindarov pensis 4 minutojn kaj 44 sekundojn. La damo staras
+rekte sub la kuriero d3, sed blanko havas nur du movojn, kaj ambaŭ
+perdas.}
+(33... Qe2+! 34. Kb1 Qxd3+ 35. Kb2 Re2+ 36. Ka3 Qxc3 37. Bxc5 Qa5# {mato post kvar
+movoj (Sesse).})
+(33... Qe2+! 34. Bxe2 Rxe2+ 35. Kd1 (35. Kd3 Bf5#) Rd2+ 36. Kc1 Ree2 {Du turoj sur la
+dua horizontalo: blanko perdas la damon aŭ ricevas maton (TWIC, Sesse).})
+{Blanko rezignis. Gukesh: „Mi tute perdis mian senton de danĝero. Kion
+mi diru? Mi provis ion kun g4, sed nu, li estas superfirma. Mi devus
+simple preni la remison kaj iri hejmen. Sed jes, se mi ludas tiel,
+verŝajne mi meritas ĝin.“ Sindarov: „Hodiaŭ estas la plej bona tago de
+mia vivo.“ (gazetara konferenco, laŭ Chess.com) Nun 7:5 por Sindarov.
+Restas du partioj, kaj al Sindarov sufiĉas unu remiso por fariĝi
+mondĉampiono. Por Gukesh necesus venki ambaŭfoje — Peter Leko (FIDE):
+„Tio estus la plej granda miraklo de ĉiuj sportoj.“ Du sinsekvaj
+venkoj de nigro en matĉo por la mondĉampioneco lastfoje okazis en 1993
+(Timman kontraŭ Karpov), kaj en matĉo por la nedisputata titolo — en
+1978 (Karpov kontraŭ Korĉnoj) (Chess.com). La 13-a partio estas ĵaŭde,
+la 10-an de decembro; blanke ludos Sindarov.}
+0-1
