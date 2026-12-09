@@ -69,6 +69,7 @@ La ŝakretejo [[Lichess]] havas Esperantan interfacon. La unua turniro de espera
 Ĉe [[Chess.com]] ekde 2011 ekzistas la klubo „Teamo Esperanto“; fine de 2026 ĝi havis 217 membrojn<ref name="chesscom"/>. En [[Telegramo]] la grupo „Ŝakludantoj“ havis 74 membrojn en 2021<ref name="lf2021"/>.
 
 == Terminologio ==
+[[Dosiero:Chess plt45.svg|eta|upright=0.4|Antaŭe ''soldato'', nun ''peono'']]
 La ŝaka terminaro de Esperanto formiĝis frue: jam en 1904 ekzistis listo de ĉirkaŭ 200 terminoj<ref name="winter"/>. Hodiaŭ la pecoj nomiĝas ''reĝo'', ''damo'', ''turo'', ''kuriero'', ''ĉevalo'' kaj ''peono''<ref name="revo"/>. La plej granda ŝanĝo de 1904 estas la nomo de la plej malgranda peco: tiam ĝi nomiĝis ''soldato''. Jam en 1904 la averto al la reĝo estis ''ŝak!'', kaj de ĝi devenis ''ŝaki'' kaj ''ŝakado''<ref name="winter"/>.
 
 == Esperantistaj ŝakistoj ==
@@ -106,6 +107,7 @@ En la organizado de esperantista ŝako elstaris i.a. la ĉeĥa esperantisto [[Ja
 * [https://lichess.org/team/esperantistoj Teamo „Esperantistoj“] ĉe Lichess
 * [https://www.chess.com/club/teamo-esperanto Klubo „Teamo Esperanto“] ĉe Chess.com
 * [https://www.chesshistory.com/winter/extra/esperanto.html Edward Winter: Chess and Esperanto] {{en}}
+* [https://eo.chess.lipu.dev/ Ŝaka mondĉampioneco 2026 en Esperanto] — komentitaj partioj kaj [https://eo.chess.lipu.dev/glosaro/ ŝaka glosaro]
 
 [[Kategorio:Ŝako]]
 [[Kategorio:Esperanto-kulturo]]
