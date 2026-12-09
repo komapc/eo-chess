@@ -22,3 +22,5 @@ Celo (uzanto, 9.12.2026): ~1000 spektoj por video. Kontroli la efikon per YouTub
 - Длинные: v1–v6 по 66–112, v7–v11 по 22–43 (свежие ролики в первые дни ≈ 20–40).
 - Шортсы: «pesilo» (200 000 $ por ĉiu venko) — 107; пять шортсов партии 10 за 4 часа — 1–18; «remiso» — 1 (сутки).
 - Источники за 28 дней: похожие видео 248, подписчики 207, лента Shorts 111, внешние 56 (aperu.net 12, Telegram 20, Facebook 5, WhatsApp 4, Reddit 6, Discord 2), поиск 36.
+| Lichess «Esperantistoj» (lichess.org/team/esperantistoj) | 197 членов, открыта; лидеры LaPingvino (Joop Kiefte), amuzulo, TeoKajLibroj, Konrad_EO | субботние арены живы: окт.–дек. 2026 по 2–7 игроков (5.12 «Decembro I Arena», 6 игроков, 10+15); в описании — только Telegram; лидеры могут написать всем членам |
+| Lichess «Esperanto teamo» | 22 члена; лидеры Radioamatoro, SonjaLang, LaPingvino | SonjaLang — «formerly known as Sonja Lang», ссылка на @tokipona_org: автор токипоны и «Fakvortaro pri Ŝako» → контакт и для tp.chess.lipu.dev |
