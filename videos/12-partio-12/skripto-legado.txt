@@ -1,0 +1,63 @@
+0. TEASERO
+Dudek kvin movoj — kaj la pozicio estas tute egala. La komputilo montras nulon.
+Poste unu sola movo — kaj la komputilo montras minus kvar. La egala pozicio fariĝas perdita.
+Kaj la partion finas damo-ofero. Kiu perdis la senton de danĝero?
+
+1. ENKONDUKO
+Saluton, karaj ŝakemaj geesperantistoj, kaj bonvenon al la kanalo Ŝakludo!
+Post dek unu partioj Sindarov gvidas per ses kontraŭ kvin. Hieraŭ Gukeŝ finfine venkis — la unuan fojon en la matĉo. Restas tri partioj, kaj nun Gukeŝ ludas blanke.
+Kaj la dek-dua partio okazas en speciala tago: Javokhir Sindarov festas sian dudek unuan naskiĝtagon.
+Al Sindarov sufiĉas poento kaj duono el tri. Gukeŝ bezonas du poentojn nur por egaligi. Ĉu la mondĉampiono daŭrigos sian revenon?
+
+2. MALFERMO: MALOFTA MOVO KAJ NOVA MOVO
+Peono e kvar, peono e kvin, ĉevalo fo tri, ĉevalo fo ses. Sindarov elektas la Rusan defendon, ankaŭ nomatan Petrov-defendo — jam la trian fojon en la matĉo. La du antaŭaj, en la kvara kaj la deka partioj, finiĝis remise.
+Ĝis la sesa movo ĉio estas kiel en la deka partio. Tiam Sindarov ludis kurieron e sep — nun li elektas ĉevalon co ses.
+Kaj post kuriero e tri venas malofta movo: kuriero fo kvin. En la majstra datumbazo de Lichess tiu pozicio aperas en cent tridek unu partioj, sed kuriero fo kvin — nur en dek unu. Sindarov ludis ĝin post dek sekundoj. Hejma preparo!
+Gukeŝ respondas per nova movo: damo do kvin. Ĝis nun neniu ludis ĝin en ĉi tiu pozicio. La damo atakas la kurieron fo kvin kaj la peonon fo sep. Ankaŭ en la deka partio Gukeŝ frue eligis la damon — tiam al e du.
+Nigro defendas ambaŭ per damo do sep, kaj blanko arokas longe: la blanka reĝo iras al la damflanko, kaj la peonoj de la reĝflanko estas pretaj ataki.
+Kaj se ankaŭ nigro tuj arokus longe? Tiam venus kuriero bo kvin — kun minacoj kontraŭ la peono a sep kaj kontraŭ la ĉevalo. Laŭ la komentisto Rafael Leitão nigro tiam perdus.
+Sindarov do unue ludas kurieron e sep, kaj post peono ho kvar li pensas preskaŭ dek du minutojn. Lia respondo: peono a ses. Nun la kampo bo kvin ne plu estas por la blanka kuriero — kaj nigro povos aroki longe.
+Kaj nun Gukeŝ pensas dudek minutojn — la plej longe en la tuta partio — kaj ludas reĝon bo unu. Ekde ĉi tiu movo li malantaŭas je tempo ĝis la fino.
+
+3. LA SEKA MEZLUDO
+La turo forlasas la linion do kaj iras al e unu. Kaj nun ankaŭ Sindarov arokas longe: ambaŭ reĝoj staras sur la damflanko.
+Post preskaŭ naŭ minutoj Gukeŝ interŝanĝas la ĉevalojn. El la malpezaj figuroj restas po du kurieroj, kaj la blanka kuriero staras centre, sur do kvar — bela kuriero. Sed nigro havas nenian malfortaĵon.
+Ambaŭ flankoj movas la peonojn, kaj nenio okazas. Laŭ la komputilo la pozicio estas absolute egala. Mark Crowther skribis: „Nigro staras tute bone.“
+La ludantoj manovras, kaj ŝajnas, ke la partio iras al trankvila remiso.
+
+4. LA PLANO GO KVAR KAJ LA REĜA PROMENO
+Gukeŝ volas venki, kaj li trovas planon: peono go kvar — por malfermi la reĝflankon. Gukeŝ klarigis poste: „Mi provis ion per go kvar, sed nu, li estas superfirma.“
+Por ĉi tiuj du movoj Gukeŝ pensas dek ses minutojn. Nun li havas tridek kvin minutojn, Sindarov — sesdek naŭ. Pli ol duonhoro da diferenco.
+Kaj nun komenciĝas la kvar movoj. Unue la turo iras de e unu al go unu. Ĝi forlasas la linion e — kaj tiun linion baldaŭ prenos la nigraj turoj. Pli bone, laŭ la komentistoj, estis tuj puŝi peonon go kvin.
+Due — la alia turo iras al ho tri. Ankaŭ tion Sindarov poste nomis eraro: la pozicio estis tute egala, sed la kontraŭulo provis venki. Kaj Judit Polgár rimarkis, ke la lastaj movoj estis favoraj al Sindarov.
+Trie — reĝo co unu. La blanka reĝo forlasas sian sekuran angulon kaj iras al la centro. Rafael Leitão: „paŝo en la malĝusta direkto“.
+Kaj kvare — reĝo do du. Gukeŝ pensis preskaŭ sep minutojn, kaj sur lia horloĝo restis ankoraŭ pli ol duonhoro. Do ne la tempo kulpas.
+La unuaj tri movoj ankoraŭ ne perdis — la komputilo daŭre montris preskaŭ nulon. Sed ili preparis la katastrofon. Post la kvara — minus kvar. Por nigro pli ol tuta kuriero da avantaĝo, kvankam la materialo estas egala!
+Kial? La nigra kuriero povas tuj atingi la diagonalon de la reĝo — per e kvin kaj fo kvar, kun ŝako. Kaj la reĝo staras tuj apud la linio e, kie atendas la nigraj damo kaj turo. Sindarov poste diris simple: „Li subtaksis mian ideon.“
+Necesis reiri — reĝo bo unu — kaj la pozicio restus proksimume egala. La komentistoj estis unuanimaj: Mark Crowther nomis reĝon do du „perdiga movo kaj ideo“, kaj Yannick Pelletier skribis pri „du neklarigeblaj reĝaj movoj al la centro“.
+
+5. SINDAROV NE PARDONAS
+Sindarov tuj ekagas: kuriero e kvin! La kuriero iros al fo kvar — kun ŝako. Laŭ Pelletier ĝuste nun Gukeŝ komprenis, kiel serioza estas lia situacio.
+Blanko ludas peonon co tri, sed venas la ŝako de fo kvar, kaj la reĝo reiras al co du. Interesa momento: la komputilo preferis ĉi tie alian movon, kun malfermo de la reĝflanko, sed ankaŭ post la ŝako nigro staras multe pli bone.
+Rigardu la rezulton de la reĝa promeno: la reĝo preskaŭ revenis, sed nun la du nigraj turoj staras sur la linio e, kaj la kuriero sur fo kvar staras tre forte.
+Post interŝanĝo sur ho kvin la blanka turo enpenetras al go sep. Tio ŝajnas aktiva — sed laŭ Mark Crowther tio nur plimalbonigas la aferon.
+Sindarov pensas preskaŭ dek minutojn kaj retiras la kurieron de co ses al do sep. La ideo: puŝi peonon co kvin kaj forpeli la fortan blankan kurieron de do kvar. Kaj krome la kuriero de do sep regas la kampon fo kvin. Memoru tiun kampon!
+Gukeŝ pensas preskaŭ ses minutojn kaj ludas damon go du. Nun al li restas malpli ol ok minutoj por ok movoj.
+Peono co kvin — kaj post nur dek sekundoj la kuriero retiriĝas al fo du. Sed nun ĝi staras inter la blanka damo kaj la kampo e du. Kaj venas la fino.
+
+6. DAMO-OFERO
+Sindarov pensas preskaŭ kvin minutojn — kaj ludas damon e du, ŝako! La kuriero do tri povas simple preni ĝin. Ĉu eraro?
+Ne. Blanko havas nur du movojn: reĝo bo unu aŭ preni la damon. Kaj ambaŭ perdas.
+Se la reĝo forkuras al bo unu, la nigra damo prenas la kurieron kun ŝako, la turo aliĝas — kaj per la kvara movo venas mato sur a kvin.
+Se blanko prenas la damon, la turo reprenas kun ŝako. Kien la reĝo?
+Al do tri? Tiam kuriero fo kvin — mato! Jen kial la kuriero retiriĝis al do sep.
+Al do unu? Tiam turo do du kun ŝako, la reĝo iras al co unu, kaj la dua turo venas al e du. Du turoj sur la dua horizontalo: blanko perdas la damon aŭ ricevas maton.
+Gukeŝ rezignis. Rafael Leitão nomis la oferon „brila kombino“ — kaj ĝi venis ĝuste en la naskiĝtago de Sindarov.
+
+7. FINO
+Post la partio Gukeŝ estis tre sincera: „Mi tute perdis mian senton de danĝero. Mi devus simple preni la remison kaj iri hejmen. Sed jes, se mi ludas tiel, verŝajne mi meritas tion.“
+Kaj laŭ la raporto de FIDE, li diris, ke la senton de danĝero li perdis jam ĉe peono fo tri, en la dek-oka movo.
+Kaj Sindarov, en sia naskiĝtago: „Hodiaŭ estas la plej bona tago de mia vivo.“
+Interesa fakto: hieraŭ Gukeŝ venkis per la nigraj figuroj, hodiaŭ Sindarov — same per la nigraj. Du sinsekvaj venkoj de la nigraj figuroj en matĉo por la mondĉampioneco lastfoje okazis en mil naŭcent naŭdek tri — kaj en matĉo por la nedisputata titolo eĉ en mil naŭcent sepdek ok, inter Karpov kaj Korĉnoj.
+Nun Sindarov gvidas per sep kontraŭ kvin, kaj restas du partioj. Al Sindarov sufiĉas unu remiso por fariĝi mondĉampiono. Gukeŝ devas venki ambaŭfoje — nur por egaligi kaj iri al rapidaj partioj. Peter Leko diris, ke tio estus „la plej granda miraklo de ĉiuj sportoj“. La dek-tria partio okazos ĵaŭde, la dekan de decembro, kaj blanke ludos Sindarov.
+La tutan partion kun komentoj vi trovos en mia retejo — la ligilo estas en la priskribo. Kaj demando por vi, geamikoj: ĉu vi sentus la danĝeron? Kien vi irus kun la reĝo — antaŭen al do du, aŭ reen al bo unu? Skribu en la komentoj — prefere en Esperanto! Se la video plaĉis al vi, ŝatu ĝin kaj abonu la kanalon. Ĝis la venonta partio — kaj bonan ŝakludon!
