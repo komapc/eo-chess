@@ -1,6 +1,6 @@
 # YouTube — video 12
 
-Alŝutita privata la 10-an de decembro 2026: https://youtu.be/N1Ka-xrkqsU (10:05; tools/yt_alsxuto.py — tekstoj, tradukoj, subtekstoj eo+en, miniaturo, ludlisto). Publika — nur post la «da» de la aŭtoro; tiam ŝanĝi ĉi tiun linion al «Publikigita la …».
+Publikigita la 10-an de decembro 2026: https://youtu.be/N1Ka-xrkqsU (10:05); publika ekde 10.12 01:36 (la aŭtoro en Studio, API-kontrolita; tekstoj, tradukoj, subtekstoj eo+en, miniaturo kaj ludlisto — tools/yt_alsxuto.py).
 Dosieroj: `video/v12-rapida.mp4` (konstrui.sh, `RAPIDA="1.4 1.1:1.3"`: la teasero 1,4×, la resto 1,3×; NE `video/v12.mp4`; 10:05), subtekstoj `video/v12-rapida.eo.srt` kaj `video/v12-rapida.en.srt`, miniaturo `bildoj/miniaturo.png` („DAMO-OFERO!“ + „33… ?“, post 33. Bf2, tools/miniaturoj.py 12).
 **Sen rezulto** en la titolo, priskribo, ĉapitroj kaj miniaturo. Ligiloj al fontoj — nur domajnoj; al Vikipedio — plenaj ligiloj.
 
