@@ -1,0 +1,111 @@
+'''Esperanto kaj ŝako''' estas la rilatoj inter la [[Esperanto-movado]] kaj la [[ŝako]]. Ŝakaj rubrikoj aperis en Esperanto-gazetoj ekde 1892, kaj la unua ŝakklubo de esperantistoj estis fondita en 1906. De 1958 agis la [[#Esperanta Ŝak-Ligo Internacia|Esperanta Ŝak-Ligo Internacia]] (EŜLI), kiu aranĝis ĉefe korespondajn turnirojn. De 1983 esperantistoj okazigis teaman turniron „Verda Olimpiko“, kaj en la 21-a jarcento ili ludas retajn turnirojn ĉe [[Lichess]] kaj [[Chess.com]]. Esperanton parolis ankaŭ kelkaj fortaj ŝakistoj, i.a. la tri fratinoj [[Polgár]] el [[Hungario]].
+
+== Historio ==
+
+=== Komencoj (1892–1914) ===
+La unua ŝakproblemo en Esperanto verŝajne estis „Problemo de ŝako“ de Aurelio Abela. Ĝi aperis en januaro 1892 en ''[[La Esperantisto]]''. Ĝis februaro 1893 la gazeto publikigis po unu novan problemon ĉiumonate. La decido enmeti ŝakan rubrikon venis de [[L. L. Zamenhof|Zamenhof]] mem<ref name="olimpbase"/><ref name="ede"/>.
+
+En januaro 1904 la brita revuo ''British Chess Magazine'' raportis pri artikoloj en ''[[Lingvo Internacia]]''. Ili tradukis en Esperanton ĉirkaŭ 200 ŝakajn terminojn. La pecoj tiam nomiĝis ''reĝo'', ''damo'', ''kuriero'', ''ĉevalo'' kaj ''soldato'' (la nuna ''peono'')<ref name="winter"/>.
+
+Dum la [[UK 1906|Universala Kongreso]] en [[Ĝenevo]], en septembro 1906, la ŝakistoj kunvenis aparte. Ili venis el [[Unuiĝinta Reĝlando|Britio]], [[Francio]], [[Germanio]] kaj [[Svislando]]. La kunveno fondis esperantistan ŝakklubon (angle ''Esperantist Chess Club''). Prezidanto iĝis abato Peltier el [[Tours]], sekretario — John Ellis el [[Keighley]]. Oficiala organo de la klubo estis ''[[Espero Katolika]]''. La kongresanoj ludis surloke kaj aranĝis parojn por internacia koresponda ludo<ref name="winter"/>. OlimpBase mencias „Societon de Esperantistaj Ŝakistoj“, fonditan en 1907<ref name="olimpbase"/>.
+
+En 1910 la gazeto ''German-Aŭstria Esperantisto'' havis ŝakan fakon, kiun gvidis S. Steiner<ref name="ede"/>. En 1909 en [[Barcelono]] aperis la libro ''Sesdek ŝakproblemoj'' de [[Josep Paluzie i Lucena|Jozefo Paluzie]]. Ĝi estis la unua ŝaka libro en Esperanto<ref name="winter"/><ref name="sesdek"/>. En 1913 aperis lia broŝuro ''Un artista en ajedrez'' pri la problemoj de Valentín Marín, kun Esperanta traduko de [[Frederic Pujulà i Vallès]]<ref name="winter"/>.
+
+=== Inter la mondmilitoj ===
+De 1921 ĝis 1927 la oficiala organo de [[Universala Esperanto-Asocio|UEA]], ''[[Esperanto (revuo)|Esperanto]]'', havis regulan ŝakangulon. Ĝin redaktis Fr. Hájek el [[Prago]]<ref name="ede"/>. En la angulo aperis multaj originalaj problemoj de ĉirkaŭ 170 komponistoj el 35 landoj<ref name="olimpbase"/>. En la 1920-aj jaroj ŝakaj rubrikoj aperis ankaŭ en ''[[Heroldo de Esperanto]]'' kaj ''[[Sennaciulo]]''<ref name="olimpbase"/>.
+
+En 1926 okazis la tria kongreso de la [[FIDE|Monda Ŝakfederacio]] en [[Budapeŝto]]. Tie P. Balkányi kaj Fr. Hájek proponis uzi Esperanton por la organizaj aferoj de la federacio. La kongreso ne akceptis la proponon. Tamen la organo de la federacio deklaris sin preta presi kontribuaĵojn en Esperanto<ref name="ede"/>.
+
+Ekde januaro 1935 la sveda ŝakrevuo ''Schackvärlden'' havis regulan rubrikon en Esperanto<ref name="winter"/>.
+
+=== Esperanta Ŝak-Ligo Internacia ===
+La '''Esperanta Ŝak-Ligo Internacia''' ('''EŜLI''', ankaŭ ''Esperanto-Ŝako-Ligo Internacia'') estis fondita en 1958. Ĝia celo estis kunigi ŝakistojn, kiuj parolas Esperanton, kaj diskonigi la lingvon inter ŝakistoj. La unua prezidanto estis Torsten Lindberg el [[Svedio]], la unua ĝenerala sekretario — Václav Faigl el [[Ĉeĥoslovakio]]<ref name="olimpbase"/>. En decembro 1958 la brita revuo ''CHESS'' aperigis alvokon aliĝi al ''International Association of Esperanto Chess Players''. Ties sekretario estis J. Duthilleul el [[Caen]]<ref name="winter"/>.
+
+En la 1970-aj jaroj la ligo havis ĉirkaŭ 700 membrojn el 42 landoj<ref name="olimpbase"/>. Ĝia organo estis la revuo ''Esperanta Ŝako''. En la [[Internacia Esperanto-Arkivo]] estas konservataj unuopaj numeroj de 1962 ĝis la 1980-aj jaroj<ref name="iea"/>.
+
+La ligo aranĝis diversajn turnirojn, ofte koresponde. La ĉefa estis la „Monda Pokalo“: ĝia gajninto ricevis la titolon de ĉampiono de EŜLI<ref name="olimpbase"/><ref name="iea"/>. Estonaj esperantistoj organizis memorturniron de [[Paul Keres]]<ref name="olimpbase"/>. En 2002 ''Esperanta Ŝako'' jam aperis rete. Tiam ĝi anoncis internacian retpoŝtan turniron memore al Keres<ref name="revuo2002"/>.
+
+Prezidantoj de EŜLI<ref name="olimpbase"/>:
+{| class="wikitable"
+! Periodo !! Prezidanto !! Lando
+|-
+| 1958–1971 || Torsten Lindberg || [[Svedio]]
+|-
+| 1972–1974 || Jerzy Jabłoński || [[Pollando]]
+|-
+| 1975–1978 || Václav Faigl || [[Ĉeĥoslovakio]]
+|-
+| 1978–1979 || André Skovrind || [[Danio]]
+|-
+| 1980–1984 || József Németh || [[Hungario]]
+|-
+| 1985–1991 || [[Jaromír Canibal]] || [[Ĉeĥoslovakio]]
+|-
+| ekde 1991 || Dan Maxwell<!-- OlimpBase skribas «Dan Maxewll» --> || [[Usono]]
+|}
+
+En 2020 la retgazeto ''[[Libera Folio]]'' skribis, ke EŜLI delonge ne montras vivosignojn<ref name="lf2020"/>.
+
+=== Verda Olimpiko ===
+De 1983 esperantistoj okazigis ĉiun kvaran jaron teaman turniron „Verda Olimpiko“<ref name="olimpbase"/>. En 1983 en Kalocsa ludis 12 viraj teamoj po kvar ludantoj kaj 8 virinaj teamoj po du ludantoj. Ĉe la virinoj venkis Hungario<ref name="olimpbase"/>. Rezultoj de la viraj teamoj:
+
+{| class="wikitable"
+! Jaro !! Loko !! 1-a loko !! 2-a loko !! 3-a loko
+|-
+| 1983 || [[Kalocsa]] (Hungario) || Ĉeĥoslovakio || Hungario || Pollando
+|-
+| 1987 || [[Siedlce]] (Pollando) || Hungario || Ĉeĥoslovakio || Pollando
+|-
+| 1991 || [[Poděbrady]] (Ĉeĥoslovakio) || [[Litovio]] || Ĉeĥoslovakio || [[Sovetunio]]
+|-
+| 1995 || Kalocsa (Hungario) || Hungario || [[Moldavio]] || [[Malto]]
+|}
+
+Krom tio okazis teamaj turniroj por kvarpersonaj teamoj. En 1987 kaj 1992 venkis [[Litovio]], en 1989 — [[Estonio]]<ref name="olimpbase"/>.
+
+=== En la interreto ===
+La ŝakretejo [[Lichess]] havas Esperantan interfacon. La unua turniro de esperantistoj tie okazis en 2016, kaj ĝin gajnis Chuck Smith. Post ses turniroj en 2016 la tradicio paŭzis ĝis 2020. La 14-an de marto 2020, dum la [[Kronvirusa malsano de 2019|kronvirusa pandemio]], komenciĝis semajnaj turniroj „Kronvirusa ĉampioneco“. Kutime ilin partoprenis ĉirkaŭ dek ludantoj<ref name="lf2020"/>. En 2020 la Esperanto-teamo ĉe Lichess havis ĉirkaŭ 50 membrojn<ref name="lf2020"/>, fine de 2026 — 197<ref name="lichess"/>.
+
+Ĉe [[Chess.com]] ekde 2011 ekzistas la klubo „Teamo Esperanto“; fine de 2026 ĝi havis 217 membrojn<ref name="chesscom"/>. En [[Telegramo]] la grupo „Ŝakludantoj“ havis 74 membrojn en 2021<ref name="lf2021"/>.
+
+== Terminologio ==
+La ŝaka terminaro de Esperanto formiĝis frue: jam en 1904 ekzistis listo de ĉirkaŭ 200 terminoj<ref name="winter"/>. Hodiaŭ la pecoj nomiĝas ''reĝo'', ''damo'', ''turo'', ''kuriero'', ''ĉevalo'' kaj ''peono''<ref name="revo"/>. La plej granda ŝanĝo de 1904 estas la nomo de la plej malgranda peco: tiam ĝi nomiĝis ''soldato''. Jam en 1904 la averto al la reĝo estis ''ŝak!'', kaj de ĝi devenis ''ŝaki'' kaj ''ŝakado''<ref name="winter"/>.
+
+== Esperantistaj ŝakistoj ==
+La hungara pedagogo [[László Polgár]] kaj lia edzino Klára instruis Esperanton. Ĉiuj iliaj tri filinoj — [[Zsuzsa Polgár|Zsuzsa]], [[Zsófia Polgár|Zsófia]] kaj [[Judit Polgár|Judit]] — parolis Esperanton. Infanaĝe ili partoprenis esperantistajn ŝakaranĝojn ĝis la mezo de la 1980-aj jaroj<ref name="polgar"/>. En 1996 Zsuzsa iĝis virina mondĉampiono<ref name="polgar"/>. Judit estas konsiderata la plej sukcesa ŝakistino de ĉiuj tempoj. Ŝi estas denaska esperantisto kaj membro de la [[Honora Patrona Komitato de UEA]]<ref name="lf2026"/>.
+
+Laŭ László Polgár, inter la hungaraj ŝakistoj esperantistoj estis ankaŭ grandmajstro László Barczay kaj majstro Tibor Filep<ref name="polgar"/>.
+
+En la organizado de esperantista ŝako elstaris i.a. la ĉeĥa esperantisto [[Jaromír Canibal]], prezidanto de EŜLI de 1985 ĝis 1991<ref name="olimpbase"/>, kaj la praga problemisto Fr. Hájek, redaktoro de la ŝakangulo de UEA<ref name="ede"/>.
+
+== Literaturo ==
+* Paluzie, Jozefo: ''Sesdek ŝakproblemoj''. Barcelono, 1909.
+* Paluzie, Jozefo: ''Un artista en ajedrez''. Traduko en Esperanton de Frederic Pujulà i Vallès. 1913.
+* ''Ŝaka ilustrita vortaro''. Kalocsa, 1978.
+* Canibal, Jaromír; Fabet, Bernhard: „Esperanto kaj ŝako“. ''Esperanta Ŝako'', n-ro 3, 1993.
+* Winter, Edward: ''International Language (Chess and Esperanto)''. 2003, kun postaj aldonoj.
+
+== Referencoj ==
+<references>
+<ref name="winter">{{Citaĵo el la reto |url=https://www.chesshistory.com/winter/extra/esperanto.html |titolo=International Language (Chess and Esperanto) |aŭtoro=Edward Winter |dato=2003 |verko=Chess Notes |alirdato=2026-12-09 |lingvo=en}} Citas: ''British Chess Magazine'', januaro 1904, p. 12–13, kaj oktobro 1906, p. 391; ''Chess Amateur'', aŭgusto 1909, p. 344; ''American Chess Bulletin'', julio 1913, p. 156; ''CHESS'', 13-a de decembro 1958, p. 87.</ref>
+<ref name="olimpbase">{{Citaĵo el la reto |url=https://www.olimpbase.org/other/esperanto.html |titolo=Esperantist Olympiads („Verda Olimpiko“) |verko=OlimpBase |alirdato=2026-12-09 |lingvo=en}} Laŭ teksto de Jaromír Canibal kaj Bernhard Fabet en ''Esperanta Ŝako'', n-ro 3, 1993.</ref>
+<ref name="ede">{{Citaĵo el libro |titolo=Enciklopedio de Esperanto |ĉapitro=Ŝako |loko=Budapeŝto |jaro=1934 |lingvo=eo}}</ref>
+<ref name="sesdek">{{Citaĵo el la reto |url=https://libro.ee/file.php?id=476 |titolo=Sesdek ŝakproblemoj |aŭtoro=Jozefo Paluzie |verko=libro.ee |alirdato=2026-12-09 |lingvo=eo}}</ref>
+<ref name="iea">{{Citaĵo el la reto |url=http://www.iespa.eu/docs/Katalogo-Revuoj.pdf |titolo=Katalogo de revuoj |eldoninto=Internacia Esperanto-Arkivo |dato=2025-05-27 |alirdato=2026-12-09 |lingvo=eo}} Vidu la titolojn „Esperanta ŝako“, „EŜLI“ kaj „Kontaktilo por tiuj, kiuj ŝakas koresponde en Eŝli-turniroj“.</ref>
+<ref name="revuo2002">{{Citaĵo el gazeto |gazeto=Esperanto |eldoninto=Universala Esperanto-Asocio |jaro=2002 |numero=4 |url=https://tekstaro.com/t?nomo=revuo-esperanto-2002-2007&sekcio=revuo-esperanto-2002-4 |titolo=Fake: Ŝako |lingvo=eo}}</ref>
+<ref name="lf2020">{{Citaĵo el la reto |url=https://www.liberafolio.org/2020/05/01/la-viruso-aktivigis-esperantistajn-sakemulojn/ |titolo=La viruso aktivigis esperantistajn ŝakemulojn |verko=Libera Folio |dato=2020-05-01 |alirdato=2026-12-09 |lingvo=eo}}</ref>
+<ref name="lf2021">{{Citaĵo el la reto |url=https://www.liberafolio.org/2021/01/29/cu-ciuj-esperantistoj-ekuzu-telegram-kaj-kial/ |titolo=Ĉu ĉiuj esperantistoj ekuzu Telegram? Kaj kial? |verko=Libera Folio |dato=2021-01-29 |alirdato=2026-12-09 |lingvo=eo}}</ref>
+<ref name="polgar">{{Citaĵo el la reto |url=https://www.liberafolio.org/2026/07/20/tri-fratinoj-matigis-la-mondan-sakistaron/ |titolo=Tri fratinoj matigis la mondan ŝakistaron |verko=Libera Folio |dato=2026-07-20 |alirdato=2026-12-09 |lingvo=eo}} Represo de intervjuo kun László Polgár, aperinta en la revuo ''Esperanto'' en 1996.</ref>
+<ref name="lf2026">{{Citaĵo el la reto |url=https://www.liberafolio.org/2026/07/20/cu-esperantista-prezidento-por-hungario/ |titolo=Ĉu esperantista prezidento por Hungario? |verko=Libera Folio |dato=2026-07-20 |alirdato=2026-12-09 |lingvo=eo}}</ref>
+<ref name="lichess">{{Citaĵo el la reto |url=https://lichess.org/team/esperantistoj |titolo=Esperantistoj |verko=Lichess |alirdato=2026-12-09 |lingvo=eo}}</ref>
+<ref name="chesscom">{{Citaĵo el la reto |url=https://www.chess.com/club/teamo-esperanto |titolo=Teamo Esperanto |verko=Chess.com |alirdato=2026-12-09 |lingvo=en}}</ref>
+<ref name="revo">{{Citaĵo el la reto |url=https://reta-vortaro.de/revo/art/sxak.html |titolo=ŝako |verko=Reta Vortaro |alirdato=2026-12-09 |lingvo=eo}}</ref>
+</references>
+
+== Eksteraj ligiloj ==
+* [https://lichess.org/team/esperantistoj Teamo „Esperantistoj“] ĉe Lichess
+* [https://www.chess.com/club/teamo-esperanto Klubo „Teamo Esperanto“] ĉe Chess.com
+* [https://www.chesshistory.com/winter/extra/esperanto.html Edward Winter: Chess and Esperanto] {{en}}
+
+[[Kategorio:Ŝako]]
+[[Kategorio:Esperanto-kulturo]]
