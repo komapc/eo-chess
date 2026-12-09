@@ -49,3 +49,7 @@ euwe-commons.jpg        — "Max Euwe 1963" (26.12.1963) · Harry Pot / Anefo ·
                           https://commons.wikimedia.org/wiki/File:Max_Euwe_1963.jpg
 korcxnoj-commons.jpg    — "Viktor Korchnoi (cropped)" (31.1.1978) · Hans Peters / Anefo · CC0 (larĝo 1280 px)
                           https://commons.wikimedia.org/wiki/File:Viktor_Korchnoi_(cropped).jpg
+karpov-commons.jpg      — "Anatoly Karpov 1979" (20.6.1979) · Rob Croes / Anefo · CC0 (larĝo 1280 px)
+                          https://commons.wikimedia.org/wiki/File:Anatoly_Karpov_1979.jpg
+timman-commons.jpg      — "Jan Timman, Bestanddeelnr 934-4266" (21.3.1989) · Rob Croes / Anefo · CC0 (larĝo 1280 px)
+                          https://commons.wikimedia.org/wiki/File:Jan_Timman,_Bestanddeelnr_934-4266.jpg

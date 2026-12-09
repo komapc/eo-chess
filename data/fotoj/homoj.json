@@ -1,24 +1,266 @@
 {
- "svidler": {"dosiero": "svidler-commons.jpg", "skatolo": [380, 30, 860, 630], "nomo": "Peter Svidler", "foto": "Foto: Stefan64 · CC BY-SA 4.0"},
- "polgar": {"dosiero": "polgar-commons.jpg", "skatolo": [440, 740, 760, 1140], "nomo": "Judit Polgar", "foto": "Foto: Tibor Erdősi · CC BY-SA 4.0"},
- "nakamura": {"dosiero": "nakamura-reago.png", "skatolo": [20, 0, 298, 347], "nomo": "Hikaru Nakamura", "foto": "Kadro: elsendo de Hikaru Nakamura (YouTube)"},
- "giri": {"dosiero": "giri-commons.jpg", "skatolo": [150, 30, 750, 780], "nomo": "Aniŝ Giri", "foto": "Foto: Frans Peeters · CC BY-SA 2.0"},
- "gukesh": {"dosiero": "gukesh-commons.jpg", "skatolo": [180, 0, 640, 575], "nomo": "Gukeŝ", "foto": "Foto: Frans Peeters · CC BY-SA 2.0"},
- "sindarov": {"dosiero": "sindarov-commons.jpg", "skatolo": [330, 40, 850, 690], "nomo": "Javoĥir Sindarov", "foto": "Foto: MiroJP · CC BY-SA 4.0"},
- "carlsen": {"dosiero": "carlsen-commons.jpg", "skatolo": [340, 130, 900, 830], "nomo": "Magnus Carlsen", "foto": "Foto: Miroslav.vajdic · CC BY 4.0"},
- "kasparov": {"dosiero": "kasparov-commons.jpg", "skatolo": [400, 170, 680, 520], "nomo": "Garri Kasparov", "foto": "Foto: Mykola Swarnyk · CC BY-SA 3.0"},
- "sxipov": {"dosiero": "shipov-commons.jpg", "skatolo": [60, 70, 220, 270], "nomo": "Sergej Ŝipov", "foto": "Foto: Etery Kublashvili · CC BY-SA 3.0"},
- "carlsen13": {"dosiero": "carlsen13-commons.jpg", "skatolo": [500, 280, 940, 830], "nomo": "Magnus Carlsen (2013)", "foto": "Foto: Stefan64 · CC BY-SA 3.0"},
- "anand13": {"dosiero": "anand13-commons.jpg", "skatolo": [500, 260, 940, 810], "nomo": "Viswanathan Anand (2013)", "foto": "Foto: Stefan64 · CC BY-SA 3.0"},
- "fischer72": {"dosiero": "fischer72-commons.jpg", "skatolo": [134, 0, 1074, 1208], "nomo": "Bobby Fischer (1972)", "foto": "Foto: Bert Verhoeff / Anefo · CC0"},
- "gelfand": {"dosiero": "gelfand-commons.jpg", "skatolo": [131, 33, 1180, 1344], "nomo": "Boris Gelfand", "foto": "Foto: TheBoburshokh · CC0"},
- "zukertort": {"dosiero": "zukertort-commons.jpg", "skatolo": [131, 66, 1115, 1295], "nomo": "Johannes Zukertort", "foto": "Foto: publika havaĵo"},
- "botvinnik62": {"dosiero": "botvinnik62-commons.jpg", "skatolo": [130, 49, 1104, 1266], "nomo": "Miĥail Botvinnik (1962)", "foto": "Foto: Harry Pot / Anefo · CC BY-SA 3.0 nl"},
- "petrosjan62": {"dosiero": "petrosjan62-commons.jpg", "skatolo": [57, 28, 935, 1133], "nomo": "Tigran Petrosjan (1962)", "foto": "Foto: Harry Pot / Anefo · CC0"},
- "smislov77": {"dosiero": "smislov77-commons.jpg", "skatolo": [149, 112, 1115, 1320], "nomo": "Vasilij Smislov (1977)", "foto": "Foto: Koen Suyk / Anefo · CC0"},
- "kramnik11": {"dosiero": "kramnik11-commons.jpg", "skatolo": [98, 66, 1016, 1213], "nomo": "Vladimir Kramnik (2011)", "foto": "Foto: Stefan64 · CC BY-SA 3.0"},
- "steinitz": {"dosiero": "steinitz-commons.jpg", "skatolo": [131, 33, 1115, 1344], "nomo": "Wilhelm Steinitz", "foto": "Foto: Fritz Schumann · publika havaĵo"},
- "cxigorin": {"dosiero": "cxigorin-commons.jpg", "skatolo": [128, 160, 1113, 1370], "nomo": "Miĥail Ĉigorin", "foto": "Foto: nekonata aŭtoro · publika havaĵo"},
- "euwe": {"dosiero": "euwe-commons.jpg", "skatolo": [160, 60, 1120, 1260], "nomo": "Max Euwe (1963)", "foto": "Foto: Harry Pot / Anefo · CC BY-SA 3.0 nl"},
- "korcxnoj": {"dosiero": "korcxnoj-commons.jpg", "skatolo": [200, 40, 1150, 1170], "nomo": "Viktor Korĉnoj (1978)", "foto": "Foto: Hans Peters / Anefo · CC0"}
+ "svidler": {
+  "dosiero": "svidler-commons.jpg",
+  "skatolo": [
+   380,
+   30,
+   860,
+   630
+  ],
+  "nomo": "Peter Svidler",
+  "foto": "Foto: Stefan64 · CC BY-SA 4.0"
+ },
+ "polgar": {
+  "dosiero": "polgar-commons.jpg",
+  "skatolo": [
+   440,
+   740,
+   760,
+   1140
+  ],
+  "nomo": "Judit Polgar",
+  "foto": "Foto: Tibor Erdősi · CC BY-SA 4.0"
+ },
+ "nakamura": {
+  "dosiero": "nakamura-reago.png",
+  "skatolo": [
+   20,
+   0,
+   298,
+   347
+  ],
+  "nomo": "Hikaru Nakamura",
+  "foto": "Kadro: elsendo de Hikaru Nakamura (YouTube)"
+ },
+ "giri": {
+  "dosiero": "giri-commons.jpg",
+  "skatolo": [
+   150,
+   30,
+   750,
+   780
+  ],
+  "nomo": "Aniŝ Giri",
+  "foto": "Foto: Frans Peeters · CC BY-SA 2.0"
+ },
+ "gukesh": {
+  "dosiero": "gukesh-commons.jpg",
+  "skatolo": [
+   180,
+   0,
+   640,
+   575
+  ],
+  "nomo": "Gukeŝ",
+  "foto": "Foto: Frans Peeters · CC BY-SA 2.0"
+ },
+ "sindarov": {
+  "dosiero": "sindarov-commons.jpg",
+  "skatolo": [
+   330,
+   40,
+   850,
+   690
+  ],
+  "nomo": "Javoĥir Sindarov",
+  "foto": "Foto: MiroJP · CC BY-SA 4.0"
+ },
+ "carlsen": {
+  "dosiero": "carlsen-commons.jpg",
+  "skatolo": [
+   340,
+   130,
+   900,
+   830
+  ],
+  "nomo": "Magnus Carlsen",
+  "foto": "Foto: Miroslav.vajdic · CC BY 4.0"
+ },
+ "kasparov": {
+  "dosiero": "kasparov-commons.jpg",
+  "skatolo": [
+   400,
+   170,
+   680,
+   520
+  ],
+  "nomo": "Garri Kasparov",
+  "foto": "Foto: Mykola Swarnyk · CC BY-SA 3.0"
+ },
+ "sxipov": {
+  "dosiero": "shipov-commons.jpg",
+  "skatolo": [
+   60,
+   70,
+   220,
+   270
+  ],
+  "nomo": "Sergej Ŝipov",
+  "foto": "Foto: Etery Kublashvili · CC BY-SA 3.0"
+ },
+ "carlsen13": {
+  "dosiero": "carlsen13-commons.jpg",
+  "skatolo": [
+   500,
+   280,
+   940,
+   830
+  ],
+  "nomo": "Magnus Carlsen (2013)",
+  "foto": "Foto: Stefan64 · CC BY-SA 3.0"
+ },
+ "anand13": {
+  "dosiero": "anand13-commons.jpg",
+  "skatolo": [
+   500,
+   260,
+   940,
+   810
+  ],
+  "nomo": "Viswanathan Anand (2013)",
+  "foto": "Foto: Stefan64 · CC BY-SA 3.0"
+ },
+ "fischer72": {
+  "dosiero": "fischer72-commons.jpg",
+  "skatolo": [
+   134,
+   0,
+   1074,
+   1208
+  ],
+  "nomo": "Bobby Fischer (1972)",
+  "foto": "Foto: Bert Verhoeff / Anefo · CC0"
+ },
+ "gelfand": {
+  "dosiero": "gelfand-commons.jpg",
+  "skatolo": [
+   131,
+   33,
+   1180,
+   1344
+  ],
+  "nomo": "Boris Gelfand",
+  "foto": "Foto: TheBoburshokh · CC0"
+ },
+ "zukertort": {
+  "dosiero": "zukertort-commons.jpg",
+  "skatolo": [
+   131,
+   66,
+   1115,
+   1295
+  ],
+  "nomo": "Johannes Zukertort",
+  "foto": "Foto: publika havaĵo"
+ },
+ "botvinnik62": {
+  "dosiero": "botvinnik62-commons.jpg",
+  "skatolo": [
+   130,
+   49,
+   1104,
+   1266
+  ],
+  "nomo": "Miĥail Botvinnik (1962)",
+  "foto": "Foto: Harry Pot / Anefo · CC BY-SA 3.0 nl"
+ },
+ "petrosjan62": {
+  "dosiero": "petrosjan62-commons.jpg",
+  "skatolo": [
+   57,
+   28,
+   935,
+   1133
+  ],
+  "nomo": "Tigran Petrosjan (1962)",
+  "foto": "Foto: Harry Pot / Anefo · CC0"
+ },
+ "smislov77": {
+  "dosiero": "smislov77-commons.jpg",
+  "skatolo": [
+   149,
+   112,
+   1115,
+   1320
+  ],
+  "nomo": "Vasilij Smislov (1977)",
+  "foto": "Foto: Koen Suyk / Anefo · CC0"
+ },
+ "kramnik11": {
+  "dosiero": "kramnik11-commons.jpg",
+  "skatolo": [
+   98,
+   66,
+   1016,
+   1213
+  ],
+  "nomo": "Vladimir Kramnik (2011)",
+  "foto": "Foto: Stefan64 · CC BY-SA 3.0"
+ },
+ "steinitz": {
+  "dosiero": "steinitz-commons.jpg",
+  "skatolo": [
+   131,
+   33,
+   1115,
+   1344
+  ],
+  "nomo": "Wilhelm Steinitz",
+  "foto": "Foto: Fritz Schumann · publika havaĵo"
+ },
+ "cxigorin": {
+  "dosiero": "cxigorin-commons.jpg",
+  "skatolo": [
+   128,
+   160,
+   1113,
+   1370
+  ],
+  "nomo": "Miĥail Ĉigorin",
+  "foto": "Foto: nekonata aŭtoro · publika havaĵo"
+ },
+ "euwe": {
+  "dosiero": "euwe-commons.jpg",
+  "skatolo": [
+   160,
+   60,
+   1120,
+   1260
+  ],
+  "nomo": "Max Euwe (1963)",
+  "foto": "Foto: Harry Pot / Anefo · CC BY-SA 3.0 nl"
+ },
+ "korcxnoj": {
+  "dosiero": "korcxnoj-commons.jpg",
+  "skatolo": [
+   200,
+   40,
+   1150,
+   1170
+  ],
+  "nomo": "Viktor Korĉnoj (1978)",
+  "foto": "Foto: Hans Peters / Anefo · CC0"
+ },
+ "karpov": {
+  "dosiero": "karpov-commons.jpg",
+  "skatolo": [
+   380,
+   380,
+   1180,
+   1390
+  ],
+  "nomo": "Anatolij Karpov (1979)",
+  "foto": "Foto: Rob Croes / Anefo · CC0"
+ },
+ "timman": {
+  "dosiero": "timman-commons.jpg",
+  "skatolo": [
+   80,
+   120,
+   1200,
+   1540
+  ],
+  "nomo": "Jan Timman (1989)",
+  "foto": "Foto: Rob Croes / Anefo · CC0"
+ }
 }
