@@ -10,6 +10,7 @@ score_history[i] — позиция после i полуходов, конеч�
 варианты — локальный Stockfish.
 """
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -34,8 +35,12 @@ def main(video_dir, depth="20"):
     hp = d / "esploro" / "sesse-historio.json"    # архив Sesse (tools/sesse_historio.py) — где нет живого снимка
     if hp.exists():
         for k, v in json.loads(hp.read_text(encoding="utf-8")).items():
-            if v.get("score"):
-                sesse.setdefault(int(k), v["score"])
+            sc = v.get("score")
+            if isinstance(sc, str):               # иногда в архиве строка «Score: +0.16» вместо ["cp", 16]
+                m = re.search(r"([+-]?\d+(?:\.\d+)?)", sc)
+                sc = ["cp", round(float(m.group(1)) * 100)] if m and "M" not in sc else None
+            if sc:
+                sesse.setdefault(int(k), sc)
     cloud = {}                                    # esploro/cloud-eval.json (облако Lichess): ключ — полуходы до позиции
     cp_ = d / "esploro" / "cloud-eval.json"
     if cp_.exists():
