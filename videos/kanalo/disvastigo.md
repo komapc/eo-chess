@@ -15,3 +15,4 @@ Celo (uzanto, 9.12.2026): ~1000 spektoj por video. Kontroli la efikon per YouTub
 | Discord «Esperanto» (discord.gg/esperanto, с 2016) | 9631 членов, ~1470 онлайн | крупнейший eo-сервер; голосовые каналы, Stage до 300 слушателей; правила о саморекламе прочитать до поста |
 | Telegram «Ŝakludantoj ♟» (ссылка в описании Lichess-команды) | 113 членов, 16 онлайн | настоящий центр eo-шахмат; «Grupo por organizi ŝakludojn» |
 | Discord «Esperanta Ludejo» (2020) | 25 членов, 0 онлайн | мёртв |
+| Instagram @tejoesperanto, @esperanto.usa, @esperanto_cat | esperanto_cat ≈1170 подписчиков (по стороннему сервису, 9.2026); у остальных цифр нет — Instagram без входа их не показывает | кандидаты для «Collab»-рилсов (пост сразу у двух аккаунтов); в категории «Esperanto» у HypeAuditor — мусор (мебель, питомник), эсперантских инфлюенсеров нет |
