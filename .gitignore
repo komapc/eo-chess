@@ -32,3 +32,5 @@ videos/**/video/.abonu/
 # kaŝmemoro de la brua filtrilo (assemble.py, po peco)
 videos/**/sono/kasxo-bruo/
 videos/**/bildoj/vikipedio/
+videos/**/video/.sono-kasxo/
+videos/**/sono/.*.kasxo.json

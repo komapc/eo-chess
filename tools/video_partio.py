@@ -673,7 +673,7 @@ class Video:
                             r = None
                     if r is not None:
                         j, k = r
-                        times.append(("f", self.T[j]))
+                        times.append(("f", self.T[k]))   # на поле («do kvin»), не на фигуре («damo»): иначе ход виден раньше слов
                         ptr = k + 2
                         used.update((k, k + 1))
                     else:
@@ -1026,6 +1026,12 @@ class Video:
             for e in base:
                 if e["k"] == "tabulo" and c["t"] + 1e-6 < e["t"] < c["t"] + c["dum"]:
                     e["t"] = c["t"] + c["dum"]
+        for m in [m for m in marks if "jaro" in m and isinstance(m.get("dum"), (int, float))]:
+            prev = [e for e in base if e["t"] <= m["t"] + 1e-6]     # год/наклейка, начатая на карточке, не прыгает
+            if prev and max(prev, key=lambda e: e["t"])["k"] == "bildo":   # из центра вправо: доска — после неё
+                for e in base:
+                    if e["k"] == "tabulo" and m["t"] < e["t"] < m["t"] + m["dum"]:
+                        e["t"] = m["t"] + m["dum"]
         base.sort(key=lambda e: e["t"])
         pts = sorted({e["t"] for e in base} | {m["t"] for m in marks} | {m["t"] + m.get("dum", MARK) for m in marks}
                      | {m["t"] + k * BLINK for m in marks if "ligo" in m for k in range(1, 7)}
@@ -1253,9 +1259,26 @@ class Video:
                 p.unlink()
         lst = self.d / "video" / f"{sdir}.txt"
         lst.write_text("ffconcat version 1.0\n" + "".join(f"file '{p.resolve()}'\n" for p in parts))
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(wav or self.wav),
-                        *aud, "-map", "0:v", "-map", "[a]" if aud else "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest",
-                        "-movflags", "+faststart", str(mp4)], check=True)
+        # Звук в AAC — 55 с на 13 мин (10.12: это и было «несколько минут» при правке карточки), поэтому кэш:
+        # video/.sono-kasxo/<sdir>-<sha1(wav + плашка + фильтр)>.m4a; склейка — копией обоих потоков (~2 с).
+        src_wav = Path(wav or self.wav)
+        afil = [a.replace("[1:a]", "[0:a]").replace("[2:a]", "[1:a]") for a in aud]
+        ah = hashlib.sha1(b"aac192|" + src_wav.read_bytes() + repr(afil).encode())
+        if aud:
+            ah.update((d_ab / "sono.wav").read_bytes())
+        kd = self.d / "video" / ".sono-kasxo"
+        kd.mkdir(exist_ok=True)
+        m4a = kd / f"{sdir}-{ah.hexdigest()[:12]}.m4a"
+        if not m4a.exists():
+            tmp = m4a.with_suffix(".tmp.m4a")
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src_wav), *afil, "-map", "[a]" if aud else "0:a",
+                            "-c:a", "aac", "-b:a", "192k", str(tmp)], check=True)
+            tmp.rename(m4a)
+            for old in kd.glob(f"{sdir}-*.m4a"):
+                if old != m4a:
+                    old.unlink()
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(m4a),
+                        "-map", "0:v", "-map", "1:a", "-c", "copy", "-shortest", "-movflags", "+faststart", str(mp4)], check=True)
         return len(todo)
 
 

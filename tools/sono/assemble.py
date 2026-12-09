@@ -43,6 +43,23 @@ clips = {}
 # вырезаем узкой полосой только на этом отрезке: sono/fiksoj.json {"fajfoj": [[клип, от, до, Гц], …]}
 _FX = Path(kdir).parent / "fiksoj.json"
 FAJFOJ = json.loads(_FX.read_text(encoding="utf-8")).get("fajfoj", []) if _FX.exists() else []
+# Кэш всей склейки (10.12): если не менялись ни дубли, ни EDL, ни fiksoj, ни сам скрипт — звук готов, выходим
+# сразу (иначе компрессор и лимитер по всей дорожке ~100 с при каждой правке карточки).
+_KASXO_DOS = Path(outdir) / f".{NAME}.kasxo.json"
+_h = hashlib.sha1(b"assemble-v1" + Path(__file__).read_bytes() + repr((sorted((k, v) for k, v in OPT.items() if k != "edl"), POS[2:])).encode()
+                  + repr((EDL, TONE)).encode() + (_FX.read_bytes() if _FX.exists() else b""))
+for _f in [f"{kdir}/asr-1.json"] + [f"{kdir}/k{k:02d}.wav" for k in sorted({c[0] for _, cs in EDL for c in cs} | {TONE[0]})]:
+    if Path(_f).exists():
+        _h.update(Path(_f).name.encode() + Path(_f).read_bytes())
+KASXO_SXLOSILO = _h.hexdigest()
+_eligoj = [f"{outdir}/{NAME}.wav", f"{outdir}/{PREFIX}-kruda.wav", f"{outdir}/{PREFIX}-tempmapo.json",
+           f"{outdir}/{PREFIX}-pecoj-tempoj.txt"]
+if _KASXO_DOS.exists() and all(Path(f).exists() for f in _eligoj) and "sen-kasxo" not in OPT:
+    _k = json.loads(_KASXO_DOS.read_text(encoding="utf-8"))
+    if _k.get("sxlosilo") == KASXO_SXLOSILO:
+        tick("sono senŝanĝa — el kaŝmemoro")
+        print("\n".join(_k["eligo"]))
+        sys.exit(0)
 def _notch(x, hz, bw=25.0, depth_db=-40.0, edge=0.05):
     n = len(x); X = np.fft.rfft(x * 1.0); f = np.fft.rfftfreq(n, 1 / SR)
     g = np.ones_like(f); d = np.abs(f - hz); band = d < bw
@@ -410,7 +427,11 @@ Path(f"{outdir}/{PREFIX}-tempmapo.json").write_text(json.dumps(TMAP), encoding="
 with open(f"{outdir}/{PREFIX}-pecoj-tempoj.txt", "w") as f:
     for pid, tt in cues: f.write(f"{int(tt // 60)}:{tt % 60:05.2f}\t{pid}\n")
     for pid, tt in splices: f.write(f"{int(tt // 60)}:{tt % 60:05.2f}\t{pid} (gluo inter du prenoj)\n")
-print(f"altoj: sojlo {HTHR:.1f} dBFS, laboras dum {HF_TIME:.1%} | kompresoro sojlo {CTHR:.1f} dBFS | limigilo > 1 dB dum {lim_time:.1%}, > 3 dB dum {lim3:.1%}, ĉe la plafono {clipped} specimenoj")
-print(f"daŭro {len(y) / SR // 60:.0f}:{len(y) / SR % 60:04.1f} | laŭteco antaŭ {L0:.1f} → post {L1:.1f} LUFS | pinto {20 * np.log10(np.max(np.abs(y))):.1f} dBFS | limigilo maks. {20 * np.log10(env.min()):.1f} dB | gajno {gdb:+.1f} dB")
-print("komencoj:", " ".join(f"{p}@{int(tt // 60)}:{tt % 60:04.1f}" for p, tt in cues))
-print("gluoj:", " ".join(f"{p}@{int(tt // 60)}:{tt % 60:04.1f}" for p, tt in splices))
+_eligo = [
+    f"altoj: sojlo {HTHR:.1f} dBFS, laboras dum {HF_TIME:.1%} | kompresoro sojlo {CTHR:.1f} dBFS | limigilo > 1 dB dum {lim_time:.1%}, > 3 dB dum {lim3:.1%}, ĉe la plafono {clipped} specimenoj",
+    f"daŭro {len(y) / SR // 60:.0f}:{len(y) / SR % 60:04.1f} | laŭteco antaŭ {L0:.1f} → post {L1:.1f} LUFS | pinto {20 * np.log10(np.max(np.abs(y))):.1f} dBFS | limigilo maks. {20 * np.log10(env.min()):.1f} dB | gajno {gdb:+.1f} dB",
+    "komencoj: " + " ".join(f"{p}@{int(tt // 60)}:{tt % 60:04.1f}" for p, tt in cues),
+    "gluoj: " + " ".join(f"{p}@{int(tt // 60)}:{tt % 60:04.1f}" for p, tt in splices),
+]
+print("\n".join(_eligo))
+_KASXO_DOS.write_text(json.dumps({"sxlosilo": KASXO_SXLOSILO, "eligo": _eligo}, ensure_ascii=False), encoding="utf-8")
