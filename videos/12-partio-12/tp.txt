@@ -1,0 +1,19 @@
+# toki pona tawa musi nanpa 12 — tools/musi_site.py. «tawa | toki». sona li tan analizo.pgn.
+0 | musi nanpa 12. jan Kukesi li walo. jan Sintalo li pimeja. jan Sintalo li jo e 6, jan Kukesi li jo e 5. musi 3 taso li awen. tenpo suno ni li tenpo suno mama pi jan Sintalo: ona li kama jo e sike suno 21.
+2... Nf6 | open «Petrov». ni li musi nanpa tu wan lon utala ni (musi 4, 10, 12).
+6... Nc6 | lon musi 10 la, jan Sintalo li tawa e 6... Be7.
+7... Bf5 | tawa ni li lon musi 11 taso lon musi 131 pi jan wawa. jan Sintalo li tawa e ona lon tenpo 10 s: ona li sona e ni tan tomo.
+8. Qd5 | tawa sin! jan lawa meli walo li utala e jan sewi f5.
+9... Be7 | 9... O-O-O li ike: 10. Bb5 la, walo li jo e utala wawa.
+11. Kb1 | jan Kukesi li toki insa lon tenpo suli: 20 min. tenpo ni en tenpo kama la, ona li jo e tenpo lili.
+18. f3 | musi li sama. jan Kukesi li toki e ni: tenpo ni la, ona li pilin ala e ike.
+21. g4 | jan Kukesi li wile utala: «mi wile e ijo kepeken g4, taso ona li wawa mute.»
+23. Reg1 | ike lili. tomo li tawa weka tan linja e. tenpo kama la, tomo pimeja li kama jo e linja ni.
+25. Kc1 | jan lawa walo li tawa weka tan ma awen, li tawa insa.
+26. Kd2 | ike suli! musi li sama ala. walo li anpa. 26. Kb1 li pona: jan lawa o tawa monsi. jan Kukesi li jo e tenpo 31 min: ike ni li tan tenpo ala.
+26... Be5 | pona! jan sewi pimeja li tawa f4 tawa utala e jan lawa walo.
+27... Bf4+ | pona. taso 27... hxg4 li pona mute.
+31. Rg7 | ike. 31. Kb2 li pona.
+31... Bd7 | jan Sintalo li toki insa lon tenpo 9 min. jan sewi d7 li lukin e f5: ni li suli lon tenpo kama.
+32. Qg2 | jan Kukesi li jo e tenpo 7 min 55 s taso tawa tawa 8.
+33... Qe2+ | pana! jan Sintalo li pana e jan lawa meli. walo li ken tawa tu taso: 34. Kb1 en 34. Bxe2. tu ale li anpa. jan Kukesi li pini e musi. tenpo ni la, jan Sintalo li jo e 7, jan Kukesi li jo e 5. jan Sintalo li wile e musi sama wan taso. jan Sintalo: «tenpo suno ni li tenpo suno pona nanpa wan lon ale mi.»

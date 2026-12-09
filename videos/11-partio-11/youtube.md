@@ -1,6 +1,6 @@
 # YouTube — video 11
 
-Alŝutita la 8-an de decembro 2026: https://youtu.be/6ZxGHwHEd8w (14:54), publika ekde 8.12 20:16 (tools/yt_vico.py, API-kontrolita; tekstoj, tradukoj, subtekstoj eo+en, miniaturo kaj ludlisto — tools/yt_alsxuto.py; fina ekrano (importita el v10, 14:42:10–fino, post la demando, por ne kovri la damon b7), informkarto 1:06 → partio 5, rumanaj aŭtomataj subtekstoj forigitaj, v10 fina ekrano → v11, Featured video → v11 — ĉio 8.12 per Claude in Chrome).
+Publikigita la 8-an de decembro 2026: https://youtu.be/6ZxGHwHEd8w (14:54); publika ekde 8.12 20:16 (tools/yt_vico.py, API-kontrolita; tekstoj, tradukoj, subtekstoj eo+en, miniaturo kaj ludlisto — tools/yt_alsxuto.py; fina ekrano (importita el v10, 14:42:10–fino, post la demando, por ne kovri la damon b7), informkarto 1:06 → partio 5, rumanaj aŭtomataj subtekstoj forigitaj, v10 fina ekrano → v11, Featured video → v11 — ĉio 8.12 per Claude in Chrome).
 Dosieroj: `video/v11-rapida.mp4` (konstrui.sh, `RAPIDA="1.4 1.1:1.3"`: la teasero 1,4×, la resto 1,3×; NE `video/v11.mp4`; 14:54), subtekstoj `video/v11-rapida.eo.srt` kaj `video/v11-rapida.en.srt`, miniaturo `bildoj/miniaturo.png` („14 SEKUNDOJ!“ + „54. ?“, post 53… Kd7, tools/miniaturoj.py 11).
 **Sen rezulto** en la titolo, priskribo, ĉapitroj kaj miniaturo. Ligiloj al fontoj — nur domajnoj; al Vikipedio — plenaj ligiloj.
 

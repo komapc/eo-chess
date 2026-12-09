@@ -1,23 +1,143 @@
 [Event "FIDE World Chess Championship Match"]
-[Site "Geneva, Switzerland"]
+[Site "Cologny (Ĝenevo), Svislando"]
 [Date "2026.12.08"]
-[Round "12.1"]
+[Round "12"]
 [White "Gukesh D"]
 [Black "Sindarov, Javokhir"]
 [Result "0-1"]
+[Annotator "Ŝakludo (eo.chess.lipu.dev)"]
 [WhiteElo "2710"]
-[WhiteTitle "GM"]
-[WhiteFideId "46616543"]
 [BlackElo "2782"]
-[BlackTitle "GM"]
+[WhiteFideId "46616543"]
 [BlackFideId "14205483"]
 [TimeControl "120'/40m + 30'/end, 30/move from move 41"]
-[Variant "Standard"]
 [ECO "C42"]
 [Opening "Petrov's Defense: Nimzowitsch Attack"]
-[BroadcastName "FIDE World Chess Championship 2026"]
-[BroadcastURL "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-12/vRbnvNEi"]
-[GameURL "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-12/vRbnvNEi/AiVxfFne"]
 
-{ Source: Lichess broadcast API, https://lichess.org/api/broadcast/round/vRbnvNEi.pgn (downloaded 2026-12-08). Clock times [%clk] as broadcast. The broadcast headers said Date/UTCDate "2026.11.11", UTCTime "20:03:47" (wrong); Date corrected to 2026.12.08, UTCDate/UTCTime removed. Round start: 15:00 CET (14:00 UTC). }
-1. e4 { [%clk 1:59:56] } 1... e5 { [%clk 1:59:55] } 2. Nf3 { [%clk 1:59:49] } 2... Nf6 { [%clk 1:59:50] } 3. Nxe5 { [%clk 1:59:44] } 3... d6 { [%clk 1:59:44] } 4. Nf3 { [%clk 1:59:38] } 4... Nxe4 { [%clk 1:59:39] } 5. Nc3 { [%clk 1:59:34] } 5... Nxc3 { [%clk 1:59:34] } 6. dxc3 { [%clk 1:59:29] } 6... Nc6 { [%clk 1:59:23] } 7. Be3 { [%clk 1:57:35] } 7... Bf5 { [%clk 1:59:13] } 8. Qd5 { [%clk 1:53:14] } 8... Qd7 { [%clk 1:58:26] } 9. O-O-O { [%clk 1:52:27] } 9... Be7 { [%clk 1:53:00] } 10. h4 { [%clk 1:50:56] } 10... a6 { [%clk 1:41:21] } 11. Kb1 { [%clk 1:30:51] } 11... h6 { [%clk 1:36:46] } 12. Re1 { [%clk 1:28:32] } 12... Be6 { [%clk 1:34:55] } 13. Qd2 { [%clk 1:26:42] } 13... O-O-O { [%clk 1:33:32] } 14. Nd4 { [%clk 1:17:46] } 14... Nxd4 { [%clk 1:33:13] } 15. Bxd4 { [%clk 1:17:36] } 15... Rhg8 { [%clk 1:31:56] } 16. c4 { [%clk 1:15:41] } 16... h5 { [%clk 1:28:00] } 17. b3 { [%clk 1:04:50] } 17... g6 { [%clk 1:27:03] } 18. f3 { [%clk 1:01:07] } 18... Rde8 { [%clk 1:26:01] } 19. Qf2 { [%clk 0:54:49] } 19... Kb8 { [%clk 1:19:23] } 20. Be2 { [%clk 0:52:03] } 20... Qd8 { [%clk 1:14:48] } 21. g4 { [%clk 0:43:40] } 21... Bf6 { [%clk 1:14:06] } 22. Bd3 { [%clk 0:35:40] } 22... Bd7 { [%clk 1:09:01] } 23. Reg1 { [%clk 0:35:34] } 23... Bc6 { [%clk 1:04:09] } 24. Rh3 { [%clk 0:35:24] } 24... Qe7 { [%clk 1:02:09] } 25. Kc1 { [%clk 0:31:27] } 25... Qe6 { [%clk 0:59:31] } 26. Kd2 { [%clk 0:24:33] } 26... Be5 { [%clk 0:57:47] } 27. c3 { [%clk 0:22:14] } 27... Bf4+ { [%clk 0:52:19] } 28. Kc2 { [%clk 0:21:51] } 28... Re7 { [%clk 0:52:03] } 29. Rhh1 { [%clk 0:16:59] } 29... Rge8 { [%clk 0:46:59] } 30. gxh5 { [%clk 0:14:19] } 30... gxh5 { [%clk 0:46:41] } 31. Rg7 { [%clk 0:13:45] } 31... Bd7 { [%clk 0:36:52] } 32. Qg2 { [%clk 0:07:55] } 32... c5 { [%clk 0:36:08] } 33. Bf2 { [%clk 0:07:45] } 33... Qe2+ { [%clk 0:31:24] } 0-1
+{ Partio 12 de la matĉo por la mondĉampioneco 2026 (Ĝenevo, 8.12.2026).
+Blanke ludas la mondĉampiono Gukesh, kiu hieraŭ venkis la unuan fojon en
+la matĉo; nigre — la defianto Sindarov, kiu gvidas 6:5. Restas tri
+partioj. Hodiaŭ estas la 21-a naskiĝtago de Sindarov. Komentoj: laŭ
+Rafael Leitão kaj Anthony Levin (Chess.com), Yannick Pelletier (FIDE),
+Stefan Liebig (ChessBase), Mark Crowther (TWIC) kaj la gazetara
+konferenco post la partio. Tempoj: laŭ la elsendo de Lichess; malnovaj
+partioj: laŭ la majstra datumbazo de Lichess; taksoj: Sesse
+(analysis.sesse.net) kaj la nubo de Lichess. }
+1. e4 { [%clk 1:59:56] } 1... e5 { [%clk 1:59:55] } 2. Nf3 { [%clk 1:59:49] }
+2... Nf6
+{ La Rusa defendo (aŭ Petrov-defendo) — jam la trian fojon en la matĉo,
+post la 4-a kaj la 10-a partioj. Ambaŭ finiĝis per remiso. [%clk 1:59:50] }
+3. Nxe5 { [%clk 1:59:44] } 3... d6 { [%clk 1:59:44] } 4. Nf3 { [%clk 1:59:38] }
+4... Nxe4 { [%clk 1:59:39] } 5. Nc3 { Kiel en la 10-a partio. [%clk 1:59:34] }
+5... Nxc3 { [%clk 1:59:34] } 6. dxc3 { [%clk 1:59:29] } 6... Nc6
+{ En la 10-a partio Sindarov ludis 6... Be7; nun 6... Nc6, post nur 11
+sekundoj. [%clk 1:59:23] }
+7. Be3 { [%clk 1:57:35] } 7... Bf5
+{ Malofta movo: en la majstra datumbazo de Lichess, post 7. Be3 estas 131
+partioj, kaj 7... Bf5 aperas nur en 11 (7... Be7 — en 107). Sindarov
+ludis ĝin post 10 sekundoj: hejma preparo. [%clk 1:59:13] }
+8. Qd5
+{ La nova movo (Chess.com, FIDE, ChessBase, TWIC). Antaŭe oni ludis
+8. Qd2 (7 partioj), 8. Bb5 (2), 8. Bd3 kaj 8. h3 (po 1). La damo atakas
+la kurieron f5 kaj la peonon f7. ChessBase memorigas, ke ankaŭ en la
+10-a partio Gukesh frue eligis la damon: 8. Qe2. Li pensis 4 minutojn
+kaj 21 sekundojn. [%clk 1:53:14] }
+8... Qd7 { [%clk 1:58:26] } 9. O-O-O
+{ Blanko arokas longe kaj volas ataki sur la reĝflanko per la peonoj. [%clk 1:52:27] }
+( 9. Qb3 { alia ebleco laŭ TWIC. } ) 9... Be7 { [%clk 1:53:00] } ( 9... O-O-O
+$2 10. Bb5
+{ Laŭ Leitão (Chess.com) nigro perdas, se li arokas
+longe: blanko minacas 11. Bxa7 kaj 11. Nd4. }
+) 10. h4 { [%clk 1:50:56] } 10... a6
+{ Sindarov pensis 11 minutojn kaj 39 sekundojn. La peono a6 forprenas la
+kampon b5 de la blanka kuriero; nun nigro povos aroki longe. [%clk 1:41:21] }
+11. Kb1
+{ 20 minutoj kaj 5 sekundoj — la plej longa pensado de la partio. Ekde
+nun Gukesh malantaŭas je tempo ĝis la fino. [%clk 1:30:51] }
+11... h6 { [%clk 1:36:46] } 12. Re1
+{ La turo forlasas la d-linion. Laŭ TWIC pli simpla estis 12. Nd4. La
+taksoj restas proksimume egalaj. [%clk 1:28:32] }
+( 12. Nd4 Nxd4 13. Rxd4 ) 12... Be6 { [%clk 1:34:55] } 13. Qd2
+{ [%clk 1:26:42] } 13... O-O-O { [%clk 1:33:32] } 14. Nd4 { [%clk 1:17:46] }
+14... Nxd4 { [%clk 1:33:13] } 15. Bxd4
+{ Gukesh pensis preskaŭ 9 minutojn antaŭ 14. Nd4. Post la interŝanĝo
+restas po du kurieroj, kaj la blanka kuriero d4 staras centre, forte.
+Sed nigro havas nenian malfortaĵon. [%clk 1:17:36] }
+15... Rhg8 { [%clk 1:31:56] } 16. c4 { [%clk 1:15:41] } 16... h5
+{ [%clk 1:28:00] } 17. b3 { [%clk 1:04:50] } 17... g6 { [%clk 1:27:03] } 18. f3
+{ Ankoraŭ 10 minutoj kaj 51 sekundoj por 17. b3. TWIC: „Nigro staras
+tute bone.“ Laŭ Pelletier (FIDE) Gukesh poste diris, ke li perdis la
+senton de danĝero jam ĉe 18. f3. [%clk 1:01:07] }
+18... Rde8 { [%clk 1:26:01] } 19. Qf2 { [%clk 0:54:49] } 19... Kb8
+{ [%clk 1:19:23] } 20. Be2 { [%clk 0:52:03] } 20... Qd8 { [%clk 1:14:48] } 21.
+g4
+{ La plano de Gukesh: puŝi g4 kaj malfermi la reĝflankon. Li mem: „Mi
+provis ion kun g4, sed nu, li estas superfirma.“ (gazetara konferenco,
+laŭ Chess.com) Laŭ Sesse la pozicio estas tute egala (0,00). [%clk 0:43:40] }
+21... Bf6 { [%clk 1:14:06] } 22. Bd3 { [%clk 0:35:40] } 22... Bd7
+{ TWIC: „Ĉi tiu pozicio plej verŝajne finiĝu per remiso, sed nun Gukesh
+elektas tute malĝustan planon.“ [%clk 1:09:01] }
+23. Reg1 $6
+{ TWIC kaj ChessBase: dubinda movo. La turo forlasas la e-linion, kaj tiun
+linion poste prenos la nigraj turoj. Laŭ Pelletier (FIDE) 23. g5
+konservus la ekvilibron. [%clk 0:35:34] }
+( 23. g5 ) 23... Bc6 { [%clk 1:04:09] } 24. Rh3
+{ Ankaŭ tion Sindarov poste nomis eraro: blanko, en egala pozicio, provas
+venki (laŭ UzDaily). Judit Polgár (Chess.com) rimarkis, ke la lastaj
+movoj favoris Sindarov, kiu krome havis duonhoran avantaĝon je tempo. [%clk 0:35:24] }
+24... Qe7 { [%clk 1:02:09] } 25. Kc1 $6
+{ Leitão: „paŝo en la malĝusta direkto“. La reĝo forlasas sian sekuran
+angulon kaj iras al la centro. Laŭ TWIC pli bone estis 25. g5. [%clk 0:31:27] }
+( 25. g5 Bxd4 26. Qxd4 ) 25... Qe6 { [%clk 0:59:31] } 26. Kd2 $2
+{ La decida eraro. Leitão: „perdiga eraro“; TWIC: „Perdiga movo kaj
+ideo“; Pelletier (FIDE): „du neklarigeblaj reĝaj movoj al la centro“.
+Gukesh pensis preskaŭ 7 minutojn, kaj li havis ankoraŭ pli ol duonhoron:
+ne la tempo kulpas. Laŭ Sesse la takso falis de 0,00 al −4,16. Necesis
+reiri: 26. Kb1. Sindarov: „Li subtaksis mian ideon.“ (laŭ Chess.com) [%clk 0:24:33] }
+( 26. Kb1 ) 26... Be5 $1
+{ Nun la nigra kuriero iros al f4 kun ŝako: la reĝo d2 staras sur ĝia
+diagonalo kaj apud la e-linio, kie atendas la nigraj damo kaj turo.
+Laŭ Pelletier (FIDE) ĝuste nun Gukesh komprenis, kiel serioza estas lia
+situacio. [%clk 0:57:47] }
+27. c3 { TWIC: „Jam Gukesh sciis, ke li perdas.“ [%clk 0:22:14] } 27... Bf4+
+{ Ankaŭ tiu movo gajnas, sed laŭ la nubo de Lichess pli forta estis
+27... hxg4! 28. fxg4 f5, malfermante liniojn al la blanka reĝo. [%clk 0:52:19] }
+( 27... hxg4 $1 28. fxg4 f5 ) 28. Kc2 { [%clk 0:21:51] } 28... Re7
+{ [%clk 0:52:03] } 29. Rhh1 { [%clk 0:16:59] } 29... Rge8
+{ La reĝo revenis — sed la nigraj turoj jam estas duobligitaj sur la
+e-linio, kaj la nigra kuriero f4 staras tre forte. [%clk 0:46:59] }
+30. gxh5 { [%clk 0:14:19] } 30... gxh5 { [%clk 0:46:41] } 31. Rg7 $6
+{ TWIC: „Tio plimalbonigas la aferon.“ Pli bone estis 31. Kb2. Laŭ Sesse
+la takso falis de −3,35 al −6,74. [%clk 0:13:45] }
+( 31. Kb2 ) 31... Bd7 $1
+{ 9 minutoj kaj 49 sekundoj da pensado. La kuriero reiras, kaj nun nigro
+minacas 32... c5, forpelante la kurieron d4 (Leitão). Krome la kuriero
+d7 regas la kampon f5 — tio gravos post du movoj. [%clk 0:36:52] }
+32. Qg2
+{ Gukesh pensis preskaŭ 6 minutojn, kaj restis al li 7 minutoj kaj 55
+sekundoj por 8 movoj. Leitão: la damo „renkontis brilan kombinon“. [%clk 0:07:55] }
+( 32. c5 b6 $1 { laŭ Gukesh en la gazetara konferenco } ) 32... c5
+{ [%clk 0:36:08] } 33. Bf2
+{ Post nur 10 sekundoj. Laŭ Sesse nun nigro gajnas tute. [%clk 0:07:45] } 33...
+Qe2+ $1
+{ Damo-ofero! Sindarov pensis 4 minutojn kaj 44 sekundojn. La damo staras
+rekte sub la kuriero d3, sed blanko havas nur du movojn, kaj ambaŭ
+perdas. Blanko rezignis. Gukesh: „Mi tute perdis mian senton de danĝero. Kion
+mi diru? Mi provis ion kun g4, sed nu, li estas superfirma. Mi devus
+simple preni la remison kaj iri hejmen. Sed jes, se mi ludas tiel,
+verŝajne mi meritas ĝin.“ Sindarov: „Hodiaŭ estas la plej bona tago de
+mia vivo.“ (gazetara konferenco, laŭ Chess.com) Nun 7:5 por Sindarov.
+Restas du partioj, kaj al Sindarov sufiĉas unu remiso por fariĝi
+mondĉampiono. Por Gukesh necesus venki ambaŭfoje — Peter Leko (FIDE):
+„Tio estus la plej granda miraklo de ĉiuj sportoj.“ Du sinsekvaj
+venkoj de nigro en matĉo por la mondĉampioneco lastfoje okazis en 1993
+(Timman kontraŭ Karpov), kaj en matĉo por la nedisputata titolo — en
+1978 (Karpov kontraŭ Korĉnoj) (Chess.com). La 13-a partio estas ĵaŭde,
+la 10-an de decembro; blanke ludos Sindarov. [%clk 0:31:24] }
+( 33... Qe2+ $1 34. Kb1 Qxd3+ 35. Kb2 Re2+ 36. Ka3 Qxc3 37. Bxc5 Qa5#
+{ mato post kvar
+movoj (Sesse). } ) ( 33... Qe2+ $1 34. Bxe2 Rxe2+ 35. Kd1 (
+35. Kd3 Bf5# ) 35... Rd2+ 36. Kc1 Ree2
+{ Du turoj sur la
+dua horizontalo: blanko perdas la damon aŭ ricevas maton (TWIC, Sesse). }
+) 0-1
