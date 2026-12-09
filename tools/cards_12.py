@@ -352,7 +352,7 @@ def card_black_wins(out, F):
         d.text((x + 24, 320), jaro, font=font(130, True), fill=ACCENT2)
         for j, k in enumerate(homoj):
             px = x + 380 + j * 220
-            paste_box(img, out / "fotoj" / f"{k}.jpg", FACE[k], px, 325, 200, 254)
+            paste_box(img, ROOT / "data/fotoj" / f"{k}-commons.jpg", FACE[k], px, 325, 200, 254)
             nm = {"karpov": "Karpov", "timman": "Timman", "korcxnoj": "Korĉnoj"}[k]
             f = font(30, True)
             d.text((px + 100 - d.textlength(nm, font=f) / 2, 588), nm, font=f, fill=MUTED)
