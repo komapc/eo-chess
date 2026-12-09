@@ -68,6 +68,7 @@ Viktor Korchnoi — Hans Peters / Anefo, CC0: https://commons.wikimedia.org/wiki
 Esperanto chess: World Chess Championship 2026 – Gukesh vs Sindarov
 
 ## Agordoj en Studio
+Farita 10.12 (Claude per Chrome): fina ekrano 9:56→fino (abonu + Most recent upload + ludlisto), karto 0:58 → partio 4 („Partio 4: la Rusa defendo“), v11 fina ekrano → v12, Featured video → v12, F7OtPcl6_PI Related → v12, fiksita komento afiŝita kaj fiksita, ro-aŭtosubtekstoj forigitaj.
 - Video language kaj Title and description language: Esperanto. Recording date — aŭtomate.
 - Subtekstoj: Esperanto → `video/v12-rapida.eo.srt`; angla → `video/v12-rapida.en.srt`.
 - Ne por infanoj. Miniaturo: `bildoj/miniaturo.png`.
