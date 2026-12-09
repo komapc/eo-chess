@@ -122,15 +122,50 @@ def eval_txt(e):
     if e is None:
         return ""
     if e["mate"] is not None:
-        return f"M{abs(e['mate'])}"
+        return f"M{abs(e['mate'])}" if e["mate"] else "#"      # 0 — мат уже на доске
     return f"{round(e['cp'] / 100, 1) + 0.0:+.1f}"     # без −0.0; знака «−» (U+2212) нет в шрифте
+
+
+def mato_reto(b):
+    """Матовая сеть: поля вокруг заматованного короля. Возвращает (свои — заняты своими фигурами, под боем, стрелки).
+    Стрелок — как можно меньше: шах к королю (поля по пути уже прикрыты), потом жадно — стрелка фигуры по одному лучу
+    до дальнего поля закрывает все поля на этом луче; удар сквозь короля считается (король уходит по линии шаха)."""
+    ks = b.king(b.turn)
+    bk = b.copy(stack=False)
+    bk.remove_piece_at(ks)
+    near = chess.SquareSet(chess.BB_KING_ATTACKS[ks])
+    own = {x for x in near if b.color_at(x) == b.turn}
+    need = set(near) - own
+    nm = chess.square_name
+    arrows, left = [], set(need)
+    for c in b.checkers():
+        arrows.append(nm(c) + nm(ks))
+        left -= set(chess.SquareSet(chess.between(c, ks)))
+    cand = {}
+    for x in need:
+        for a in bk.attackers(not b.turn, x):
+            dx, dy = chess.square_file(x) - chess.square_file(a), chess.square_rank(x) - chess.square_rank(a)
+            slider = b.piece_type_at(a) in (chess.BISHOP, chess.ROOK, chess.QUEEN)
+            key = (a, (dx > 0) - (dx < 0), (dy > 0) - (dy < 0)) if slider else (a, x)
+            cand.setdefault(key, set()).add(x)
+    used = {chess.parse_square(a[:2]) for a in arrows}
+    while left:
+        key, cov = max(cand.items(), key=lambda kv: (len(kv[1] & left), kv[0][0] in used,
+                                                     -min(chess.square_distance(kv[0][0], y) for y in kv[1])))
+        if not cov & left:
+            break
+        far = max(cov, key=lambda y: chess.square_distance(key[0], y))
+        arrows.append(nm(key[0]) + nm(far))
+        used.add(key[0])
+        left -= cov
+    return sorted(nm(x) for x in own), sorted(nm(x) for x in need), arrows
 
 
 def white_share(e):
     if e is None:
         return 0.5
     if e["mate"] is not None:
-        return 1.0 if e["mate"] > 0 else 0.0
+        return (1.0 if e["mate"] > 0 else 0.0) if e["mate"] else e.get("w", 0.5)   # мат на доске: w — кто победил
     return 1 / (1 + 10 ** (-e["cp"] / 400))
 
 
@@ -302,6 +337,10 @@ class Video:
         self._collect(self.game)
         ev = d / "evals.json"
         self.evals = json.loads(ev.read_text()) if ev.exists() else [None] * len(self.nodes)
+        for k, g in enumerate(self.gnodes[:len(self.evals)]):     # мат на доске: шкала — к победителю, текст «#»
+            bm = g.board()
+            if bm.is_checkmate():
+                self.evals[k] = {"cp": None, "mate": 0, "w": 0.0 if bm.turn == chess.WHITE else 1.0}
         h = self.game.headers
         nm = lambda x: "GUKEŜ" if "Gukesh" in x else x.split(",")[0].upper()      # «Gukesh D» → как в роликах
         self.white, self.black = nm(h["White"]), nm(h["Black"])
@@ -880,7 +919,7 @@ class Video:
                 d.text((rx + 28, 366), "VARIANTO", font=bf, fill=BG)
             d.text((rx, 440), label, font=font(96, True), fill=TEXT if main else ACCENT2)
         if txt:
-            d.text((rx, 580), f"Stockfish: {txt}", font=font(40), fill=MUTED)
+            d.text((rx, 580), f"Stockfish: {txt}" if txt != "#" else "MATO", font=font(40), fill=MUTED)
         if e.get("skip"):                     # после прыжка: сколько ходов пропущено
             n = (e["skip"] + 1) // 2
             d.text((rx, 370), f"… {n} {'movo' if n == 1 else 'movoj'} poste", font=font(40), fill=ACCENT2)
@@ -1051,6 +1090,11 @@ class Video:
                             pc = b.piece_at(x)
                             if pc and pc.symbol().lower() == m["atako"] and pc.color != b.color_at(lm.to_square):
                                 sa.add(chess.square_name(x))
+                if b.is_checkmate():                   # мат — ВСЕГДА все поля вокруг короля и кем прикрыты (9.12)
+                    own, cov, arr = mato_reto(b)
+                    sq.update(own)
+                    sl.update(cov)
+                    sg.update(arr)
                 if sq or sa or sg or sl:
                     e["s"] = list(cur.get("s", [])) + sorted(sg - set(cur.get("s", [])))
                     e["f"] = sorted(set(cur.get("f", [])) | sq)
