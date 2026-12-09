@@ -16,3 +16,9 @@ Celo (uzanto, 9.12.2026): ~1000 spektoj por video. Kontroli la efikon per YouTub
 | Telegram «Ŝakludantoj ♟» (ссылка в описании Lichess-команды) | 113 членов, 16 онлайн | настоящий центр eo-шахмат; «Grupo por organizi ŝakludojn» |
 | Discord «Esperanta Ludejo» (2020) | 25 членов, 0 онлайн | мёртв |
 | Instagram @tejoesperanto, @esperanto.usa, @esperanto_cat | esperanto_cat ≈1170 подписчиков (по стороннему сервису, 9.2026); у остальных цифр нет — Instagram без входа их не показывает | кандидаты для «Collab»-рилсов (пост сразу у двух аккаунтов); в категории «Esperanto» у HypeAuditor — мусор (мебель, питомник), эсперантских инфлюенсеров нет |
+
+## Снимок YouTube 9.12 (до эффекта постов 9.12; Analytics отстаёт на 1–2 дня)
+- Канал: 875 просмотров, 16 подписчиков, 22 публичных ролика.
+- Длинные: v1–v6 по 66–112, v7–v11 по 22–43 (свежие ролики в первые дни ≈ 20–40).
+- Шортсы: «pesilo» (200 000 $ por ĉiu venko) — 107; пять шортсов партии 10 за 4 часа — 1–18; «remiso» — 1 (сутки).
+- Источники за 28 дней: похожие видео 248, подписчики 207, лента Shorts 111, внешние 56 (aperu.net 12, Telegram 20, Facebook 5, WhatsApp 4, Reddit 6, Discord 2), поиск 36.
