@@ -68,7 +68,8 @@ Peono e kvar, peono e kvin, ĉevalo fo tri, ĉevalo fo ses. Sindarov elektas la 
 
 Kaj post kuriero e tri venas malofta movo: kuriero fo kvin. En la majstra datumbazo de Lichess tiu pozicio aperas en cent tridek unu partioj, sed kuriero fo kvin — nur en dek unu. Sindarov ludis ĝin post dek sekundoj. Hejma preparo!
 
-[EKRANO: tabulo #14 → #15 — 8. Qd5; sagoj: d5f5 ĉe „kurieron fo kvin“ dum 2, d5f7 ĉe „peonon fo sep“ dum 2]
+[EKRANO: tabulo #14 → #15 — 8. Qd5; sagoj: d5f5 ĉe „kurieron fo kvin“ dum 2]
+[EKRANO: tabulo #15; ekde „kaj la peonon“; sagoj: d5f7 ĉe „peonon fo sep“ dum 2]
 
 Gukeŝ respondas per nova movo: damo do kvin. Ĝis nun neniu ludis ĝin en ĉi tiu pozicio. La damo atakas la kurieron fo kvin kaj la peonon fo sep. Ankaŭ en la deka partio Gukeŝ frue eligis la damon — tiam al e du.
 
@@ -143,12 +144,15 @@ Trie — reĝo co unu. La blanka reĝo forlasas sian sekuran angulon kaj iras al
 
 Kaj kvare — reĝo do du. Gukeŝ pensis preskaŭ sep minutojn, kaj sur lia horloĝo restis ankoraŭ pli ol duonhoro. Do ne la tempo kulpas.
 
-[EKRANO: bildoj/05-pesilo.png ĉe „nulo“ dum 7]
+[EKRANO: bildoj/05-pesilo.png ĉe „preskaŭ nulon“ dum 7]
 [EKRANO: jaro -4,16 „Sesse“ ĉe „minus kvar“ dum 3]
 
 La unuaj tri movoj ankoraŭ ne perdis — la komputilo daŭre montris preskaŭ nulon. Sed ili preparis la katastrofon. Post la kvara — minus kvar. Por nigro pli ol tuta kuriero da avantaĝo, kvankam la materialo estas egala!
 
-[EKRANO: tabulo #51; kampoj: d2 ĉe „la reĝo staras“ dum 3; sagoj: f6e5 ĉe „nigra kuriero“ dum 2.5, e5f4 ĉe „fo kvar“ dum 2.5, e8e1 ĉe „linio e“ dum 3]
+[EKRANO: tabulo #51; sagoj: f6e5 ĉe „nigra kuriero“ dum 2.5]
+[EKRANO: tabulo #51; ekde „per e kvin“; sagoj: e5f4 ĉe „fo kvar“ dum 2.5]
+[EKRANO: tabulo #51; ekde „Kaj la reĝo“; kampoj: d2 ĉe „la reĝo staras“ dum 3]
+[EKRANO: tabulo #51; ekde „apud la linio“; sagoj: e8e1 ĉe „linio e“ dum 3]
 
 Kial? La nigra kuriero povas tuj atingi la diagonalon de la reĝo — per e kvin kaj fo kvar, kun ŝako. Kaj la reĝo staras tuj apud la linio e, kie atendas la nigraj damo kaj turo. Sindarov poste diris simple: „Li subtaksis mian ideon.“
 
@@ -177,7 +181,8 @@ Rigardu la rezulton de la reĝa promeno: la reĝo preskaŭ revenis, sed nun la d
 
 Post interŝanĝo sur ho kvin la blanka turo enpenetras al go sep. Tio ŝajnas aktiva — sed laŭ Mark Crowther tio nur plimalbonigas la aferon.
 
-[EKRANO: tabulo #61 → #62 — 31… Bd7!; sagoj: c7c5 ĉe „co kvin“ dum 2.5; kampoj: f5 ĉe „fo kvin“ dum 3]
+[EKRANO: tabulo #61 → #62 — 31… Bd7!; sagoj: c7c5 ĉe „co kvin“ dum 2.5]
+[EKRANO: tabulo #62; ekde „Kaj krome“; kampoj: f5 ĉe „fo kvin“ dum 3]
 [EKRANO: jaro 9:49 „minutoj“ ĉe „preskaŭ dek minutojn“ dum 3]
 
 Sindarov pensas preskaŭ dek minutojn kaj retiras la kurieron de co ses al do sep. La ideo: puŝi peonon co kvin kaj forpeli la fortan blankan kurieron de do kvar. Kaj krome la kuriero de do sep regas la kampon fo kvin. Memoru tiun kampon!
@@ -201,7 +206,8 @@ Peono co kvin — kaj post nur dek sekundoj la kuriero retiriĝas al fo du. Sed 
 
 Sindarov pensas preskaŭ kvin minutojn — kaj ludas damon e du, ŝako! La kuriero do tri povas simple preni ĝin. Ĉu eraro?
 
-[EKRANO: tabulo #66; sagoj: c2b1 ĉe „reĝo bo unu“ dum 2.5, d3e2 ĉe „preni la damon“ dum 2.5]
+[EKRANO: tabulo #66; sagoj: c2b1 ĉe „reĝo bo unu“ dum 2.5]
+[EKRANO: tabulo #66; ekde „aŭ preni“; sagoj: d3e2 ĉe „preni la damon“ dum 2.5]
 
 Ne. Blanko havas nur du movojn: reĝo bo unu aŭ preni la damon. Kaj ambaŭ perdas.
 
@@ -235,7 +241,7 @@ Gukeŝ rezignis. Rafael Leitão nomis la oferon „brila kombino“ — kaj ĝi 
 
 Post la partio Gukeŝ estis tre sincera: „Mi tute perdis mian senton de danĝero. Mi devus simple preni la remison kaj iri hejmen. Sed jes, se mi ludas tiel, verŝajne mi meritas tion.“
 
-[EKRANO: tabulo #35 — 18. f3; kampoj: f3 ĉe „fo tri“ dum 3]
+[EKRANO: jaro 18 „movo · f3“ ĉe „fo tri“ dum 3]
 
 ✂ Kaj laŭ la raporto de FIDE, li diris, ke la senton de danĝero li perdis jam ĉe peono fo tri, en la dek-oka movo.
 
@@ -255,7 +261,8 @@ Kaj Sindarov, en sia naskiĝtago: „Hodiaŭ estas la plej bona tago de mia vivo
 Nun Sindarov gvidas per sep kontraŭ kvin, kaj restas du partioj. Al Sindarov sufiĉas unu remiso por fariĝi mondĉampiono. Gukeŝ devas venki ambaŭfoje — nur por egaligi kaj iri al rapidaj partioj. Peter Leko diris, ke tio estus „la plej granda miraklo de ĉiuj sportoj“. La dek-tria partio okazos ĵaŭde, la dekan de decembro, kaj blanke ludos Sindarov.
 
 [EKRANO: retejo]
-[EKRANO: tabulo #50 — Kien la reĝo? 26. Kd2 aŭ 26. Kb1; ekde „Kaj demando“; sagoj: c1d2 ĉe „antaŭen“ dum 3, c1b1 ĉe „reen“ dum 3]
+[EKRANO: tabulo #50 — Kien la reĝo? 26. Kd2 aŭ 26. Kb1; ekde „Kaj demando“; sagoj: c1d2 ĉe „antaŭen“ dum 3]
+[EKRANO: tabulo #50; ekde „aŭ reen“; sagoj: c1b1 ĉe „reen al“ dum 3]
 
 La tutan partion kun komentoj vi trovos en mia retejo — la ligilo estas en la priskribo. Kaj demando por vi, geamikoj: ĉu vi sentus la danĝeron? Kien vi irus kun la reĝo — antaŭen al do du, aŭ reen al bo unu? Skribu en la komentoj — prefere en Esperanto! Se la video plaĉis al vi, ŝatu ĝin kaj abonu la kanalon. Ĝis la venonta partio — kaj bonan ŝakludon!
 
