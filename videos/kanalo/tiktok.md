@@ -7,6 +7,16 @@ Ordo ekde 8.12 (7.12, user): unue la filmetoj de partio 10, dum ili estas aktual
 8.12 (user): la filmeto de partio 12 (#15) — unue, antaŭ la longa video.
 Ekde 8.12: afiŝi la version kun kovrilo-hoko `*-k.mp4` (`tools/kovrilo.py`), kie ĝi ekzistas.
 
+Statistiko 9.12 (TikTok Studio, ekrankopio de la aŭtoro):
+| afiŝo | spektoj | ŝatoj | YouTube Short (sama filmeto) |
+|---|---|---|---|
+| remiso (8.12 23:48) | 121 | 0 | 1 |
+| sola «kion vi ludus?» (7.12 23:19) | 224 | 3 | 3 |
+| kaptilo p1 (7.12 11:51) | 122 | 1 | — |
+| 0 movoj (7.12 00:49) | 121 | 1 | 1 |
+| pesilo 200 000 $ (6.12 20:33) | 94 | 0 | 107 |
+Sume 682 en 3 tagoj (meze 136); komentoj 0. TikTok donas ~120 al ĉiu afiŝo, YouTube Shorts — preskaŭ nenion (krom «pesilo»).
+
 | # | dosiero | stato |
 |---|---|---|
 | 1 | `videos/mallongaj/short/video/short-tt.mp4` | afiŝita 7.12 ~00:55 (Now) |
