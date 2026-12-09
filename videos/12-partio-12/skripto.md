@@ -68,7 +68,9 @@ Peono e kvar, peono e kvin, ĉevalo fo tri, ĉevalo fo ses. Sindarov elektas la 
 
 Kaj post kuriero e tri venas malofta movo: kuriero fo kvin. En la majstra datumbazo de Lichess tiu pozicio aperas en cent tridek unu partioj, sed kuriero fo kvin — nur en dek unu. Sindarov ludis ĝin post dek sekundoj. Hejma preparo!
 
-[EKRANO: tabulo #14 → #15 — 8. Qd5; sagoj: d5f5 ĉe „kurieron fo kvin“ dum 2]
+[EKRANO: tabulo #14 → #15 — 8. Qd5]
+[EKRANO: bildoj/03b-datumbazo-qd5.png ĉe „neniu ludis“]
+[EKRANO: tabulo #15; ekde „La damo atakas“; sagoj: d5f5 ĉe „kurieron fo kvin“ dum 2]
 [EKRANO: tabulo #15; ekde „kaj la peonon“; sagoj: d5f7 ĉe „peonon fo sep“ dum 2]
 
 Gukeŝ respondas per nova movo: damo do kvin. Ĝis nun neniu ludis ĝin en ĉi tiu pozicio. La damo atakas la kurieron fo kvin kaj la peonon fo sep. Ankaŭ en la deka partio Gukeŝ frue eligis la damon — tiam al e du.

@@ -22,6 +22,7 @@ from pathlib import Path
 import chess
 import chess.pgn
 import chess.svg
+from PIL import Image, ImageDraw
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import cards_07  # noqa: E402
@@ -189,24 +190,28 @@ def card_openings(out, F):
 
 
 def card_database(out, F):
-    """7…Bf5 — 11 из 131; 8.Qd5 — новинка (0 партий)."""
-    img, d = canvas()
-    header(d, HDR)
-    b, last, _ = game(12, 15)
-    bp = board_png(b, 760, lastmove=last)
-    img.paste(bp, (96, 170), bp)
-    d.text((940, 170), "Malofta kaj nova", font=font(72, True), fill=TEXT)
-    d.text((944, 265), "Lichess: majstraj partioj", font=font(40), fill=ACCENT)
-    y = 350
-    for mv, cnt, col in [("7… Be7", "107 el 131", MUTED), ("7… Bf5", "11 el 131", TEXT),
-                         ("8. Qd2", "7 el 11", MUTED), ("8. Bb5", "2 el 11", MUTED), ("8. Qd5", "0", ACCENT2)]:
-        d.rounded_rectangle([934, y - 10, 1830, y + 76], radius=14, fill=PANEL)
-        d.text((964, y + 6), mv, font=font(46, True), fill=col)
-        d.text((1360, y + 12), cnt, font=font(42, col == ACCENT2), fill=col)
-        y += 100
-    d.text((944, y + 14), "8. Qd5 — neniu antaŭe", font=font(40, True), fill=ACCENT2)
-    d.text((96, 990), "Fonto: Lichess, majstraj partioj (klasikaj, de 2200)", font=font(28), fill=MUTED)
-    img.save(out / "03-datumbazo.png")
+    """Две карточки: 03 — к 7…Bf5 (11 из 131), без 8.Qd5, чтобы не показать ход раньше слов;
+    03b — к «neniu ludis ĝin»: позиция после 8.Qd5 и строка «8. Qd5 — 0»."""
+    rows = [("7… Be7", "107 el 131", MUTED), ("7… Bf5", "11 el 131", TEXT),
+            ("8. Qd2", "7 el 11", MUTED), ("8. Bb5", "2 el 11", MUTED), ("8. Qd5", "0", ACCENT2)]
+    for node, name, title, n_rows, foot in ((14, "03-datumbazo.png", "Malofta movo", 4, "7… Bf5 — nur 11 el 131"),
+                                            (15, "03b-datumbazo-qd5.png", "Malofta kaj nova", 5, "8. Qd5 — neniu antaŭe")):
+        img, d = canvas()
+        header(d, HDR)
+        b, last, _ = game(12, node)
+        bp = board_png(b, 760, lastmove=last)
+        img.paste(bp, (96, 170), bp)
+        d.text((940, 170), title, font=font(72, True), fill=TEXT)
+        d.text((944, 265), "Lichess: majstraj partioj", font=font(40), fill=ACCENT)
+        y = 350
+        for mv, cnt, col in rows[:n_rows]:
+            d.rounded_rectangle([934, y - 10, 1830, y + 76], radius=14, fill=PANEL)
+            d.text((964, y + 6), mv, font=font(46, True), fill=col)
+            d.text((1360, y + 12), cnt, font=font(42, col == ACCENT2), fill=col)
+            y += 100
+        d.text((944, y + 14), foot, font=font(40, True), fill=ACCENT2 if n_rows == 5 else TEXT)
+        d.text((96, 990), "Fonto: Lichess, majstraj partioj (klasikaj, de 2200)", font=font(28), fill=MUTED)
+        img.save(out / name)
 
 
 def card_clock(out, F):
@@ -322,21 +327,40 @@ def card_needs(out, F):
     img.save(out / "07-bezonas.png")
 
 
+def paste_box(img, path, box, x, y, w, h):
+    """Фото: вырезать box (координаты оригинала) и вписать в рамку w×h со скруглением."""
+    ph = Image.open(path).convert("RGB").crop(box).resize((w, h), Image.LANCZOS)
+    mask = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, w - 1, h - 1], radius=14, fill=255)
+    img.paste(ph, (x, y), mask)
+
+
+FACE = {"karpov": (380, 380, 1180, 1390), "timman": (80, 120, 1200, 1540), "korcxnoj": (220, 40, 1130, 1192)}
+
+
 def card_black_wins(out, F):
-    """Две победы чёрных подряд в матчах за звание чемпиона мира (Chess.com; ⚠ пересказ)."""
+    """Две победы чёрных подряд в матчах за звание чемпиона мира (Chess.com, проверено 10.12) — с фото участников."""
     img, d = canvas()
     header(d, HDR)
     d.text((96, 120), "Du nigraj venkoj sinsekve", font=font(72, True), fill=TEXT)
     d.text((100, 220), "en matĉo por la mondĉampioneco — antaŭe lastfoje:", font=font(38), fill=MUTED)
-    for i, (jaro, mat, noto) in enumerate([("1993", "Karpov – Timman", "FIDE-matĉo"),
-                                           ("1978", "Karpov – Korĉnoj", "por la nedisputata titolo")]):
+    for i, (jaro, mat, noto, homoj) in enumerate([("1993", "Karpov – Timman", "FIDE-matĉo", ("karpov", "timman")),
+                                                  ("1978", "Karpov – Korĉnoj", "por la nedisputata titolo",
+                                                   ("karpov", "korcxnoj"))]):
         x = 96 + i * 880
-        d.rounded_rectangle([x - 10, 320, x + 830, 780], radius=18, fill=PANEL)
-        d.text((x + 30, 350), jaro, font=font(170, True), fill=ACCENT2)
-        d.text((x + 34, 590), mat, font=font(56, True), fill=TEXT)
-        d.text((x + 34, 680), noto, font=font(42), fill=MUTED)
+        d.rounded_rectangle([x - 10, 300, x + 830, 800], radius=18, fill=PANEL)
+        d.text((x + 24, 320), jaro, font=font(130, True), fill=ACCENT2)
+        for j, k in enumerate(homoj):
+            px = x + 380 + j * 220
+            paste_box(img, out / "fotoj" / f"{k}.jpg", FACE[k], px, 325, 200, 254)
+            nm = {"karpov": "Karpov", "timman": "Timman", "korcxnoj": "Korĉnoj"}[k]
+            f = font(30, True)
+            d.text((px + 100 - d.textlength(nm, font=f) / 2, 588), nm, font=f, fill=MUTED)
+        d.text((x + 30, 650), mat, font=font(54, True), fill=TEXT)
+        d.text((x + 34, 728), noto, font=font(40), fill=MUTED)
     d.text((96, 850), "2026: Gukeŝ (partio 11) kaj Sindarov (partio 12)", font=font(56, True), fill=ACCENT2)
-    d.text((96, 1000), "Fonto: Chess.com", font=font(28), fill=MUTED)
+    d.text((96, 985), "Fonto: Chess.com · Fotoj (Wikimedia Commons, CC0): Rob Croes / Anefo (Karpov 1979, Timman 1989), "
+                      "Hans Peters / Anefo (Korĉnoj 1978)", font=font(24), fill=MUTED)
     img.save(out / "08-nigraj-venkoj.png")
 
 
