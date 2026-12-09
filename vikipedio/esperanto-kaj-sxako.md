@@ -48,3 +48,10 @@
 - UEA Jarlibro: записи EŜLI по годам.
 - «Eventoj», декабрь 1993 (на него ссылается eo.wiki для цифры 700/42).
 - Переиздание Sesdek ŝakproblemoj издательством Kratero (2021) — источника не нашёл.
+
+## Черновик и сопутствующие правки (9.12.2026)
+Текст статьи: `vikipedio/esperanto-kaj-sxako.wiki`. Проверен парсером eo.wiki: красных ссылок, отсутствующих шаблонов и ошибок сносок нет.
+После публикации:
+1. В статье «Ŝako», под заголовком «== Esperanto kaj ŝako ==», добавить первой строкой: `{{Ĉefartikolo|Esperanto kaj ŝako}}`.
+2. Перенаправления «Esperanta Ŝak-Ligo Internacia» и «EŜLI» перенацелить: `#ALIDIREKTU [[Esperanto kaj ŝako#Esperanta Ŝak-Ligo Internacia]]`.
+3. В «Ĝermolisto de Esperanto-asocioj» убрать раздел EŜLI (или оставить со ссылкой на новую статью).
