@@ -1,5 +1,7 @@
 # YouTube — tp-12, Short (канал @musi-pi-jan-lawa-moli)
 
+Publikigita la 10.12.2026: https://youtube.com/shorts/RCBM0JyCsE4 (PUBLIC; загрузил Claude через Studio, Publish — пользователь). Скорость 1.3, 85 с.
+
 Файл: `video/short-musi12-tt-k.mp4` (1080×1920, 1:36, голос автора, обложка-крючок на 1-м кадре).
 Сборка: `tools/sono/v_build.sh videos/tp-12-musi-12 videos/12-partio-12/video/tokipona.aup4 musi12 --sen-asr`,
 затем `videos/tp-12-musi-12/scenoj.py`, `tools/tt_tabulo.py videos/tp-12-musi-12 musi12`, `tools/kovrilo.py tp-12`.
