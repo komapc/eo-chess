@@ -9,6 +9,7 @@
 уводы наружу), поэтому последняя фраза обрезается: звук — до «gxis» (с от начала последнего куска, до ускорения),
 из титров убирается «forigi», поля сцен заменяются из «scenoj»: {"<peco>": {"grande2": "…"}}.
 <dir> — папка клипов (напр. videos/10-partio-10/mallongaj) с pecoj.txt и <nomo>.json; партия — <dir>/../partio-*.pgn.
+«radiko»: "." в <nomo>.json — партия, bildoj/fotoj и video/ берутся из самой <dir> (ролики tp: videos/tp-12-musi-12).
 
 <nomo>.json: {"titolo": "…", "rapido": 1.3, "sono": "<nomo>.wav",
   "horlogxo": {"de": "1.1", "al": "1.4", "blanka": [91, 60], "nigra": 227},   # белые часы тикают 91→60 с от «de» до «al»
@@ -16,11 +17,13 @@
      "ply": 76,                      # позиция после N полуходов главной линии
      "variajxo": ["Qe4", "Be6+"],    # несыгранные ходы от этой позиции (последний — стрелка)
      "sagoj": ["f5f6", "e8e4:r"],    # стрелки; «:r» — красная, «:b» — синяя
-     "lumoj": ["d2"],                # подсвеченные поля
+     "lumoj": ["d2", "a2:b", "d4:o"],  # подсвеченные поля (красные; «:b» синие, «:o» жёлтые)
      "grande": "1:31", "grande2": "2 movoj · 1 savas", "ruga": true,   # крупный текст (красным — ruga)
      "linio": "39. f6!",             # строка над доской (если нет часов)
      "horlogxoj": true,              # показать часы (значения — из «horlogxo»)
      "foto": "gukesh",               # круглое фото слева от крупного текста
+     "figuro": "Q" / ["N", "p"],     # значок фигуры (или «кто → кого») слева от крупного текста, вместо фото
+     "koloro": "w" / "b",            # кружок белый/чёрный перед второй строкой («walo», «pimeja»)
      "fajro": "a3",                  # фигура на поле горит (tools/fajro.py; можно списком полей)
      "retronombrado": 5,             # после куска — N с отсчёта (цифры, тиканье), «grande2» отсчёта — «retro_teksto»
      "damoj": {"blanka": 15, "nigra": 0},   # доска только с ферзями + следы первых N ходов каждого
@@ -29,12 +32,14 @@
 Безопасная зона TikTok: y 205…1620, справа ≤940 при y≥1000. Выход: <dir>/../video/short-<nomo>-tt.mp4 (TikTok; -yt.mp4 — Shorts; -seka.mp4).
 """
 import hashlib
+import io
 import json
 import re
 import subprocess
 import sys
 from pathlib import Path
 
+import cairosvg
 from PIL import Image, ImageDraw
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -93,16 +98,35 @@ def queen_paths(game):
     return p
 
 
+def piece_icon(sym, size):
+    png = cairosvg.svg2png(bytestring=chess.svg.piece(chess.Piece.from_symbol(sym), size=size).encode(),
+                           output_width=size, output_height=size)
+    return Image.open(io.BytesIO(png)).convert("RGBA")
+
+
 def render(out, st, title, game_boards, qpaths, fotoj, credit):
     img = Image.new("RGBA", (W, H), BG + (255,))
     d = ImageDraw.Draw(img)
     d.text((W // 2, 245), title, font=font(50, True), fill=ACCENT2, anchor="mm")
-    # крупный текст: y 290…600 (с фото — правее)
+    # крупный текст: y 290…600 (с фото или значком фигуры — правее)
     x0 = 70
     if st.get("foto"):
         ph, m = fotoj[st["foto"]]
         img.paste(ph, (60, 330), m)
         x0 = 60 + ph.size[0] + 30
+    elif st.get("figuro"):
+        syms = [st["figuro"]] if isinstance(st["figuro"], str) else st["figuro"]
+        sz = 220 if len(syms) == 1 else 150
+        x = 50
+        for k, s in enumerate(syms):
+            if k:                                   # стрелка «кто → кого» (рисованная: в шрифте её нет)
+                d.line([(x + 8, 445), (x + 40, 445)], fill=ACCENT2, width=8)
+                d.polygon([(x + 52, 445), (x + 34, 430), (x + 34, 460)], fill=ACCENT2)
+                x += 60
+            d.rounded_rectangle([x, 445 - sz // 2, x + sz, 445 + sz // 2], radius=18, fill=(235, 236, 208))
+            img.alpha_composite(piece_icon(s, sz - 20), (x + 10, 445 - sz // 2 + 10))
+            x += sz
+        x0 = x + 30
     gr, gr2 = st.get("grande"), st.get("grande2")
     top, bot = 290, 600
     if gr:
@@ -115,6 +139,11 @@ def render(out, st, title, game_boards, qpaths, fotoj, credit):
         if gr2:
             f2, l2 = fit_lines(d, gr2, 46, 1010 - x0, 70, bold=False)
             d.text(((x0 + 1010) / 2, bot - 30), l2[0], font=f2, fill=ACCENT2, anchor="mm")
+            if st.get("koloro"):
+                tw = d.textlength(l2[0], font=f2)
+                cx, cy = (x0 + 1010) / 2 - tw / 2 - 34, bot - 30
+                d.ellipse([cx - 20, cy - 20, cx + 20, cy + 20], fill=(245, 245, 245) if st["koloro"] == "w" else (20, 20, 20),
+                          outline=MUTED, width=3)
     elif gr2:
         f2, l2 = fit_lines(d, gr2, 56, 1010 - x0, bot - top)
         y = (top + bot) / 2 - (len(l2) - 1) * f2.size * 0.59
@@ -176,9 +205,11 @@ def render(out, st, title, game_boards, qpaths, fotoj, credit):
         if st.get("lumoj"):
             lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             ld = ImageDraw.Draw(lay)
-            for s in st["lumoj"]:
+            for s in st["lumoj"]:                     # «b2» — красная рамка, «a2:b» — синяя (свои фигуры), «d4:o» — жёлтая
+                s, _, c = s.partition(":")
                 x, y = sq_xy(chess.parse_square(s))
-                ld.rectangle([x - SQ / 2 + 3, y - SQ / 2 + 3, x + SQ / 2 - 3, y + SQ / 2 - 3], outline=RED + (255,),
+                col = {"b": BLUE, "o": ACCENT2}.get(c, RED)
+                ld.rectangle([x - SQ / 2 + 3, y - SQ / 2 + 3, x + SQ / 2 - 3, y + SQ / 2 - 3], outline=col + (255,),
                              width=7)
             img.alpha_composite(lay)
     if credit:
@@ -193,7 +224,7 @@ def main(args):
     cfg = json.loads((vdir / f"{nomo}.json").read_text(encoding="utf-8"))
     tk = None if yt else cfg.get("tiktok")
     rapido = float(cfg.get("rapido", 1))
-    root = vdir.parent
+    root = (vdir / cfg["radiko"]).resolve() if "radiko" in cfg else vdir.parent
     game = chess.pgn.read_game(open(next(root.glob("partio-*.pgn")), encoding="utf-8"))
     mainline = list(game.mainline_moves())
     qpaths = queen_paths(game)
@@ -329,6 +360,7 @@ def main(args):
     rows = []
     for k, ((t, _), f) in enumerate(zip(states, files)):
         t_end = states[k + 1][0] if k + 1 < len(states) else total
+        t = 0.0 if k == 0 else t                  # первое состояние — с нуля, иначе всё видео съезжает раньше звука
         rows.append(f"file '{f.resolve()}'\nduration {max(0.034, t_end - t):.3f}")
     rows.append(f"file '{files[-1].resolve()}'")
     lst.write_text("\n".join(rows) + "\n")
