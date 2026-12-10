@@ -1,0 +1,788 @@
+{
+ "titolo": "musi nanpa 12 · toki pona",
+ "radiko": ".",
+ "rapido": 1.15,
+ "sono": "musi12-provo.wav",
+ "scenoj": [
+  {
+   "peco": "0.1",
+   "ply": 0,
+   "sinsekvo": [
+    {
+     "grande": "toki!",
+     "grando": 220,
+     "grande2": "(hello!)"
+    },
+    {
+     "je": 0.328,
+     "grande": "musi nanpa 12",
+     "grando": 120,
+     "grande2": "luka luka tu = 5 + 5 + 2 = 12"
+    }
+   ]
+  },
+  {
+   "peco": "0.2",
+   "ply": 0,
+   "sinsekvo": [
+    {
+     "foto": "gukesh",
+     "grande": "jan Kukesi",
+     "grande2": "walo (white)",
+     "koloro": "w"
+    },
+    {
+     "je": 0.449,
+     "foto": "sindarov",
+     "grande": "jan Sintalo",
+     "grande2": "pimeja (black)",
+     "koloro": "b"
+    }
+   ]
+  },
+  {
+   "peco": "1.1",
+   "ply": 4,
+   "linio": "1. e4 e5 2. Nf3 Nf6",
+   "sinsekvo": [
+    {
+     "grande": "open pi ma Losi",
+     "grando": 110,
+     "grande2": "= Petrov (Russian) Defense"
+    },
+    {
+     "je": 0.644,
+     "grande": "sin!",
+     "grando": 220,
+     "grande2": "(again!)"
+    }
+   ]
+  },
+  {
+   "peco": "1.2",
+   "ply": 4,
+   "linio": "1. e4 e5 2. Nf3 Nf6",
+   "sinsekvo": [
+    {
+     "grande": "musi 4 · musi 10",
+     "grando": 100,
+     "grande2": "open pi ma Losi"
+    },
+    {
+     "je": 0.406,
+     "grande": "musi 4 · musi 10 · musi 12",
+     "grando": 100,
+     "grande2": "tenpo nanpa tu wan = 3rd time"
+    }
+   ]
+  },
+  {
+   "peco": "1.3",
+   "sinsekvo": [
+    {
+     "je": 0.008,
+     "ply": 5,
+     "figuro": [
+      "N",
+      "p"
+     ],
+     "lumoj": [
+      "e5"
+     ],
+     "grande": "3. Nxe5",
+     "grande2": "moku! (captures) · soweli li moku e ijo lili"
+    },
+    {
+     "je": 0.142,
+     "ply": 8,
+     "figuro": [
+      "n",
+      "P"
+     ],
+     "lumoj": [
+      "e4"
+     ],
+     "grande": "4… Nxe4",
+     "grande2": "soweli li moku e ijo lili"
+    },
+    {
+     "je": 0.296,
+     "ply": 10,
+     "figuro": [
+      "n",
+      "N"
+     ],
+     "lumoj": [
+      "c3"
+     ],
+     "grande": "5… Nxc3",
+     "grande2": "soweli li moku e soweli"
+    },
+    {
+     "je": 0.446,
+     "ply": 11,
+     "figuro": [
+      "P",
+      "n"
+     ],
+     "lumoj": [
+      "c3"
+     ],
+     "grande": "6. dxc3",
+     "grande2": "ijo lili li moku e soweli"
+    }
+   ]
+  },
+  {
+   "peco": "2.1",
+   "ply": 15,
+   "figuro": "Q",
+   "grande": "8. Qd5",
+   "koloro": "w",
+   "sinsekvo": [
+    {
+     "lumoj": [
+      "d5"
+     ],
+     "grande2": "jan lawa meli walo (white queen)"
+    },
+    {
+     "je": 0.579,
+     "lumoj": [
+      "d5",
+      "d4:o",
+      "e4:o",
+      "e5:o"
+     ],
+     "grande2": "insa (centre)"
+    }
+   ]
+  },
+  {
+   "peco": "2.2",
+   "ply": 15,
+   "sinsekvo": [
+    {
+     "grande": "8. Qd5!?",
+     "grande2": "tawa sin! (new move)"
+    },
+    {
+     "je": 0.355,
+     "grande": "0 / 11",
+     "grando": 200,
+     "grande2": "jan ala (nobody) · database after 7… Bf5"
+    }
+   ]
+  },
+  {
+   "peco": "2.3",
+   "ply": 15,
+   "sinsekvo": [
+    {
+     "figuro": "Q",
+     "grande": "8. Qd5",
+     "grande2": "wile moku (wants to capture)"
+    },
+    {
+     "je": 0.379,
+     "figuro": [
+      "Q",
+      "b"
+     ],
+     "sagoj": [
+      "d5f5:r",
+      "d5f7"
+     ],
+     "lumoj": [
+      "f5"
+     ],
+     "grande": "jan sewi",
+     "grande2": "(bishop) · + ijo lili f7 (pawn)"
+    }
+   ]
+  },
+  {
+   "peco": "3.1",
+   "sinsekvo": [
+    {
+     "ply": 17,
+     "figuro": "K",
+     "lumoj": [
+      "c1"
+     ],
+     "grande": "9. O-O-O",
+     "grande2": "jan lawa walo (white king)",
+     "koloro": "w"
+    },
+    {
+     "je": 0.207,
+     "ply": 26,
+     "figuro": [
+      "K",
+      "k"
+     ],
+     "lumoj": [
+      "b1",
+      "c8"
+     ],
+     "grande": "13… O-O-O",
+     "grande2": "jan lawa tu (two kings)"
+    },
+    {
+     "je": 0.476,
+     "ply": 26,
+     "figuro": [
+      "K",
+      "k"
+     ],
+     "lumoj": [
+      "b1",
+      "c8"
+     ],
+     "sagoj": [
+      "e1b1",
+      "e8c8"
+     ],
+     "grande": "poka sama",
+     "grande2": "(same side)"
+    }
+   ]
+  },
+  {
+   "peco": "3.2",
+   "sinsekvo": [
+    {
+     "ply": 27,
+     "linio": "14. Nd4",
+     "grande": "0.00",
+     "grando": 230,
+     "grande2": "musi li sama (equal)"
+    },
+    {
+     "je": 0.149,
+     "ply": 31,
+     "linio": "16. c4",
+     "grande": "0.00",
+     "grando": 300,
+     "grande2": "sama (equal)"
+    },
+    {
+     "je": 0.219,
+     "ply": 31,
+     "linio": "16. c4",
+     "grande": "0.00",
+     "grando": 230,
+     "grande2": "sama (equal)"
+    },
+    {
+     "je": 0.366,
+     "ply": 35,
+     "linio": "18. f3",
+     "grande": "0.00",
+     "grando": 300,
+     "grande2": "sama (equal)"
+    },
+    {
+     "je": 0.436,
+     "ply": 35,
+     "linio": "18. f3",
+     "grande": "0.00",
+     "grando": 230,
+     "grande2": "sama (equal)"
+    },
+    {
+     "je": 0.614,
+     "ply": 40,
+     "linio": "20… Qd8",
+     "grande": "0.00",
+     "grando": 300,
+     "grande2": "sama (equal)"
+    },
+    {
+     "je": 0.684,
+     "ply": 40,
+     "linio": "20… Qd8",
+     "grande": "0.00",
+     "grando": 230,
+     "grande2": "sama (equal)"
+    }
+   ]
+  },
+  {
+   "peco": "3.3",
+   "ply": 40,
+   "linio": "20… Qd8",
+   "grande": "z z z",
+   "grando": 220,
+   "grande2": "mi lape (I'm sleeping) · 0.00"
+  },
+  {
+   "peco": "4.1",
+   "ply": 40,
+   "foto": "gukesh",
+   "koloro": "w",
+   "grande": "wile utala!",
+   "grande2": "jan Kukesi · walo (wants to fight)"
+  },
+  {
+   "peco": "4.2",
+   "figuro": "P",
+   "sinsekvo": [
+    {
+     "ply": 40,
+     "sagoj": [
+      "g2g4"
+     ],
+     "lumoj": [
+      "g2"
+     ],
+     "grande": "21. g4",
+     "grande2": "ijo lili (pawn)"
+    },
+    {
+     "je": 0.219,
+     "ply": 41,
+     "lumoj": [
+      "g4"
+     ],
+     "grande": "21. g4",
+     "grande2": "ijo lili li tawa!"
+    },
+    {
+     "je": 0.472,
+     "ply": 41,
+     "lumoj": [
+      "g4"
+     ],
+     "grande": "21. g4",
+     "grande2": "utala! (attack!)"
+    }
+   ]
+  },
+  {
+   "peco": "5.1",
+   "figuro": "K",
+   "koloro": "w",
+   "sinsekvo": [
+    {
+     "ply": 48,
+     "lumoj": [
+      "b1"
+     ],
+     "grande": "jan lawa walo",
+     "grando": 110,
+     "grande2": "(white king)"
+    },
+    {
+     "je": 0.661,
+     "ply": 49,
+     "lumoj": [
+      "c1",
+      "d4:o",
+      "e4:o",
+      "d5:o",
+      "e5:o"
+     ],
+     "grande": "25. Kc1",
+     "grande2": "insa (centre)"
+    }
+   ]
+  },
+  {
+   "peco": "5.2",
+   "figuro": "K",
+   "sinsekvo": [
+    {
+     "ply": 50,
+     "sagoj": [
+      "c1d2"
+     ],
+     "lumoj": [
+      "d4:o",
+      "e4:o",
+      "d5:o",
+      "e5:o"
+     ],
+     "grande": "26. Kd2??",
+     "grande2": "insa…"
+    },
+    {
+     "je": 0.391,
+     "ply": 51,
+     "lumoj": [
+      "d2",
+      "d4:o",
+      "e4:o",
+      "d5:o",
+      "e5:o"
+     ],
+     "grande": "26. Kd2??",
+     "grande2": "insa… insa…"
+    }
+   ]
+  },
+  {
+   "peco": "5.3",
+   "ply": 51,
+   "lumoj": [
+    "d2"
+   ],
+   "grande2": "pakala! (blunder)",
+   "sinsekvo": [
+    {
+     "grande": "0.00",
+     "grando": 220
+    },
+    {
+     "je": 0.3,
+     "grande": "–4.16",
+     "grando": 260,
+     "ruga": true,
+     "fajro": "d2"
+    }
+   ]
+  },
+  {
+   "peco": "5.4",
+   "figuro": "K",
+   "sinsekvo": [
+    {
+     "ply": 51,
+     "lumoj": [
+      "d2"
+     ],
+     "grande": "jan lawa o!",
+     "grande2": "(king!)"
+    },
+    {
+     "je": 0.429,
+     "ply": 50,
+     "sagoj": [
+      "c1b1:b"
+     ],
+     "lumoj": [
+      "b1:b"
+     ],
+     "grande": "26. Kb1",
+     "grande2": "o tawa monsi! (go back!)"
+    }
+   ]
+  },
+  {
+   "peco": "6.1",
+   "figuro": "b",
+   "koloro": "b",
+   "sinsekvo": [
+    {
+     "ply": 51,
+     "lumoj": [
+      "f6"
+     ],
+     "grande": "jan sewi pimeja",
+     "grando": 100,
+     "grande2": "(black bishop)"
+    },
+    {
+     "je": 0.511,
+     "ply": 52,
+     "lumoj": [
+      "e5"
+     ],
+     "grande": "26… Be5!",
+     "grande2": "jan sewi pimeja li kama"
+    }
+   ]
+  },
+  {
+   "peco": "6.2",
+   "ply": 54,
+   "sinsekvo": [
+    {
+     "figuro": "b",
+     "sagoj": [
+      "f4d2:r"
+     ],
+     "grande": "27… Bf4+",
+     "ruga": true,
+     "grande2": "utala! (check)"
+    },
+    {
+     "je": 0.279,
+     "figuro": "K",
+     "lumoj": [
+      "d2"
+     ],
+     "grande": "27… Bf4+",
+     "grande2": "jan lawa o tawa! (king, move!)"
+    }
+   ]
+  },
+  {
+   "peco": "7.1",
+   "sinsekvo": [
+    {
+     "ply": 65,
+     "foto": "sindarov",
+     "koloro": "b",
+     "grande": "jan Sintalo",
+     "grande2": "pimeja (black)"
+    },
+    {
+     "je": 0.314,
+     "ply": 66,
+     "figuro": "q",
+     "lumoj": [
+      "e2"
+     ],
+     "grande": "33… Qe2+!",
+     "ruga": true,
+     "grande2": "pana! (sacrifice)"
+    },
+    {
+     "je": 0.443,
+     "ply": 66,
+     "figuro": "q",
+     "lumoj": [
+      "e2"
+     ],
+     "grande": "33… Qe2+!",
+     "ruga": true,
+     "grande2": "jan lawa meli pimeja (black queen)"
+    }
+   ]
+  },
+  {
+   "peco": "7.2",
+   "ply": 66,
+   "lumoj": [
+    "e2"
+   ],
+   "grande": "A!",
+   "grando": 320,
+   "ruga": true,
+   "grande2": "33… Qe2+!"
+  },
+  {
+   "peco": "7.3",
+   "ply": 66,
+   "sinsekvo": [
+    {
+     "variajxo": [
+      "Bxe2"
+     ],
+     "figuro": [
+      "B",
+      "q"
+     ],
+     "grande": "34. Bxe2",
+     "grande2": "nasin wan (way 1): jan sewi walo li moku"
+    },
+    {
+     "je": 0.413,
+     "variajxo": [
+      "Bxe2",
+      "Rxe2+"
+     ],
+     "grande": "34… Rxe2+",
+     "ruga": true,
+     "grande2": "ike! (bad)"
+    }
+   ]
+  },
+  {
+   "peco": "7.4",
+   "ply": 66,
+   "sinsekvo": [
+    {
+     "variajxo": [
+      "Kb1"
+     ],
+     "figuro": "K",
+     "grande": "34. Kb1",
+     "grande2": "nasin tu (way 2): jan lawa li tawa"
+    },
+    {
+     "je": 0.25,
+     "variajxo": [
+      "Kb1",
+      "Qxd3+"
+     ],
+     "grande": "34… Qxd3+",
+     "grande2": "nasin tu (way 2)"
+    },
+    {
+     "je": 0.4,
+     "variajxo": [
+      "Kb1",
+      "Qxd3+",
+      "Kb2",
+      "Re2+"
+     ],
+     "grande": "35. Kb2 Re2+",
+     "grande2": "nasin tu (way 2)"
+    },
+    {
+     "je": 0.55,
+     "variajxo": [
+      "Kb1",
+      "Qxd3+",
+      "Kb2",
+      "Re2+",
+      "Ka3",
+      "Qxc3"
+     ],
+     "grande": "36. Ka3 Qxc3",
+     "grande2": "nasin tu (way 2)"
+    },
+    {
+     "je": 0.7,
+     "variajxo": [
+      "Kb1",
+      "Qxd3+",
+      "Kb2",
+      "Re2+",
+      "Ka3",
+      "Qxc3",
+      "Bxc5",
+      "Qa5#"
+     ],
+     "lumoj": [
+      "b2",
+      "a4",
+      "b4",
+      "a2:b",
+      "b3:b"
+     ],
+     "sagoj": [
+      "a5a3:r",
+      "a5b4",
+      "d7a4",
+      "e2b2"
+     ],
+     "grande": "37. Bxc5 Qa5#",
+     "ruga": true,
+     "grande2": "ike! (bad)"
+    }
+   ]
+  },
+  {
+   "peco": "7.5",
+   "ply": 66,
+   "sinsekvo": [
+    {
+     "variajxo": [
+      "Kb1",
+      "Qxd3+",
+      "Kb2",
+      "Re2+",
+      "Ka3",
+      "Qxc3",
+      "Bxc5",
+      "Qa5#"
+     ],
+     "lumoj": [
+      "b2",
+      "a4",
+      "b4",
+      "a2:b",
+      "b3:b"
+     ],
+     "sagoj": [
+      "a5a3:r",
+      "a5b4",
+      "d7a4",
+      "e2b2"
+     ],
+     "grande": "#",
+     "grando": 260,
+     "ruga": true,
+     "grande2": "jan lawa walo li moli (checkmate)",
+     "fajro": "a3"
+    },
+    {
+     "je": 0.296,
+     "foto": "gukesh",
+     "koloro": "w",
+     "grande": "0–1",
+     "grande2": "jan Kukesi li pini e musi (resigns)"
+    }
+   ]
+  },
+  {
+   "peco": "8.1",
+   "ply": 66,
+   "sinsekvo": [
+    {
+     "grande": "musi 12 li pini",
+     "grando": 110,
+     "grande2": "(game 12 over)"
+    },
+    {
+     "je": 0.324,
+     "foto": "sindarov",
+     "koloro": "b",
+     "grande": "7",
+     "grando": 260,
+     "grande2": "luka tu = 5 + 2 = 7"
+    },
+    {
+     "je": 0.688,
+     "foto": "gukesh",
+     "koloro": "w",
+     "grande": "5",
+     "grando": 260,
+     "grande2": "luka = 5"
+    },
+    {
+     "je": 0.94,
+     "grande": "7 – 5",
+     "grando": 220,
+     "grande2": "jan Sintalo – jan Kukesi"
+    }
+   ]
+  },
+  {
+   "peco": "8.2",
+   "ply": 66,
+   "foto": "sindarov",
+   "sinsekvo": [
+    {
+     "grande": "tenpo suno ni",
+     "grando": 100,
+     "grande2": "(that day)"
+    },
+    {
+     "je": 0.538,
+     "grande": "21",
+     "grando": 260,
+     "grande2": "sike suno mute wan = 20 + 1 (birthday)"
+    }
+   ]
+  },
+  {
+   "peco": "8.3",
+   "ply": 66,
+   "foto": "sindarov",
+   "grande": "„tenpo suno ni li tenpo suno pona nanpa wan lon ale mi.“",
+   "grando": 64,
+   "grande2": "„Today is the best day of my life“ (Chess.com)"
+  },
+  {
+   "peco": "9.1",
+   "ply": 66,
+   "sinsekvo": [
+    {
+     "grande": "tp.chess.lipu.dev",
+     "grando": 100,
+     "grande2": "lipu mi (my site) · musi ale (all games)"
+    },
+    {
+     "je": 0.584,
+     "grande": "o awen pona!",
+     "grando": 130,
+     "grande2": "tp.chess.lipu.dev"
+    }
+   ]
+  }
+ ]
+}

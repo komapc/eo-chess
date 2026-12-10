@@ -99,7 +99,7 @@ ona li toki: «tenpo suno ni li tenpo suno pona nanpa wan lon ale mi.»
 
 [EKRANO: «tp.chess.lipu.dev»]
 
-o lukin e musi ale lon lipu tp.chess.lipu.dev. o awen pona!
+o lukin e musi ale lon lipu mi. o awen pona!
 
 ---
 
