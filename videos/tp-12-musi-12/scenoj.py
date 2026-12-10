@@ -227,10 +227,10 @@ def main():
             {"je": j("8.1", "jan", 2), "foto": "gukesh", "koloro": "w", "grande": "5", "grando": 260,
              "grande2": "luka = 5"},
             {"je": 0.94, "grande": "7 – 5", "grando": 220, "grande2": "jan Sintalo – jan Kukesi"}]},
-        {"peco": "8.2", "ply": 66, "foto": "sindarov", "sinsekvo": [
+        {"peco": "8.2", "ply": 66, "foto": "sindarov", "naskigxtago": "kuko", "sinsekvo": [
             {"grande": "tenpo suno ni", "grando": 100, "grande2": "(that day)"},
             {"je": j("8.2", "sike"), "grande": "21", "grando": 260, "grande2": "sike suno mute wan = 20 + 1 (birthday)"}]},
-        {"peco": "8.3", "ply": 66, "foto": "sindarov",
+        {"peco": "8.3", "ply": 66, "foto": "sindarov", "naskigxtago": "capelo",
          "grande": "„tenpo suno ni li tenpo suno pona nanpa wan lon ale mi.“", "grando": 64,
          "grande2": "„Today is the best day of my life“ (Chess.com)"},
         {"peco": "9.1", "ply": 66, "sinsekvo": [
