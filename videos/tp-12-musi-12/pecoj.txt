@@ -1,0 +1,78 @@
+Pecoj por registrado — tp-12-musi-12. Dosiernomo: <peco>-<preno>.wav, ekz. 1.3-a.wav, 1.3-b.wav
+
+
+0. OPEN
+[0.1]  ~4 s
+toki! musi nanpa luka luka tu!
+[0.2]  ~5 s
+jan Kukesi li walo. jan Sintalo li pimeja.
+
+1. PETROV
+[1.1]  ~2 s
+open Petrov… sin!
+[1.2]  ~2 s
+tenpo nanpa tu wan!
+[1.3]  ~2 s
+moku! moku! moku! moku!
+
+2. TAWA SIN
+[2.1]  ~4 s
+jan lawa meli walo li tawa insa.
+[2.2]  ~5 s
+tawa sin! jan ala li tawa e ni!
+[2.3]  ~4 s
+ona li wile moku e jan sewi.
+
+3. SAMA
+[3.1]  ~4 s
+jan lawa tu li tawa poka sama.
+[3.2]  ~3 s
+musi li sama… sama… sama…
+[3.3]  ~1 s
+mi lape.
+
+4. WILE UTALA
+[4.1]  ~4 s
+taso jan Kukesi li wile utala!
+[4.2]  ~3 s
+ijo lili li tawa! utala!
+
+5. PAKALA
+[5.1]  ~4 s
+jan lawa walo li tawa… insa.
+[5.2]  ~1 s
+insa… insa…
+[5.3]  ~1 s
+pakala!
+[5.4]  ~4 s
+jan lawa o, o tawa monsi!
+
+6. JAN SEWI PIMEJA
+[6.1]  ~3 s
+jan sewi pimeja li kama.
+[6.2]  ~3 s
+utala! jan lawa o tawa!
+
+7. PANA
+[7.1]  ~5 s
+jan Sintalo li pana e jan lawa meli!
+[7.2]  ~1 s
+A!
+[7.3]  ~2 s
+nasin wan: ike.
+[7.4]  ~2 s
+nasin tu: ike.
+[7.5]  ~4 s
+jan Kukesi li pini e musi.
+
+8. PINI
+[8.1]  ~12 s
+musi luka luka tu li pini la, jan Sintalo li jo e luka tu. jan Kukesi li jo e luka.
+[8.2]  ~8 s
+tenpo suno ni la, jan Sintalo li kama jo e sike suno mute wan.
+[8.3]  ~9 s
+ona li toki: «tenpo suno ni li tenpo suno pona nanpa wan lon ale mi.»
+
+9. FINO
+[9.1]  ~6 s
+o lukin e musi ale lon lipu tp.chess.lipu.dev. o awen pona!
