@@ -6,6 +6,8 @@ Celo (uzanto, 9.12.2026): ~1000 spektoj por video. Kontroli la efikon per YouTub
 |---|---|---|---|
 | ≤9.12 | r/Esperanto | afiŝo pri la kanalo (aŭtoro mem) | la afiŝo: 1,2K vidoj, +10, 6 komentoj (10.12) |
 | 10.12 | r/Esperanto, sama fadeno | nova komento de la aŭtoro: „ĉiuj dek du partioj estas analizitaj“ — ligiloj al partioj 6–12, ludlisto PLAQlhL83BqRk, /partioj/ | ? |
+| ≤5.12 | Telegram „Ŝakludantoj ♟“ (113 membroj) | ligiloj al v1–v5 (aŭtoro mem); reagoj: Ulriko laŭdis la prezentadon, kritikis „tajbreko“ → la retejo nun „tajbreko“ (decidaj partioj), PR #137 | Ulriko, Neil, Nicola diskutas |
+| 10.12 | Telegram „Ŝakludantoj ♟“ | „Ĉu vi vidis la 12-an partion? Mirinde!“ + ludlisto PLAQlhL83BqRk | ? |
 | 9.12 | r/learnesperanto | „Listening practice: chess in Esperanto…“, bildo `saka-vortaro.png` (`tools/vortaro_bildo.py`), teksto eo+en | ? |
 | 9.12 | Chess.com, klubo Teamo Esperanto (216 membroj) | afiŝo per propra teksto (aŭtoro mem) | ? |
 | 9.12 | lernu.net, forumo „Pri ĉio cetera“ | „Ŝako en Esperanto — la mondĉampioneco 2026, partio post partio“, nur eo, SEN ligiloj (la filtrilo de lernu malakceptas eĉ unu ligilon: „It's maybe a spam“) — „serĉu Ŝakludo ĉe YouTube“ | ? |
