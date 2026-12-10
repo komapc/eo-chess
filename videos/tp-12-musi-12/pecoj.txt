@@ -7,9 +7,9 @@ toki! musi nanpa luka luka tu!
 [0.2]  ~5 s
 jan Kukesi li walo. jan Sintalo li pimeja.
 
-1. PETROV
-[1.1]  ~2 s
-open Petrov… sin!
+1. OPEN PI MA LOSI
+[1.1]  ~3 s
+open pi ma Losi… sin!
 [1.2]  ~2 s
 tenpo nanpa tu wan!
 [1.3]  ~2 s
