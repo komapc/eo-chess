@@ -24,6 +24,7 @@
      "foto": "gukesh",               # круглое фото слева от крупного текста
      "figuro": "Q" / ["N", "p"],     # значок фигуры (или «кто → кого») слева от крупного текста, вместо фото
      "koloro": "w" / "b",            # кружок белый/чёрный перед второй строкой («walo», «pimeja»)
+     "naskigxtago": "kuko",          # день рождения: колпак на фото (+ конфетти при true/"kuko", + торт при "kuko"; "capelo" — только колпак)
      "fajro": "a3",                  # фигура на поле горит (tools/fajro.py; можно списком полей)
      "retronombrado": 5,             # после куска — N с отсчёта (цифры, тиканье), «grande2» отсчёта — «retro_teksto»
      "damoj": {"blanka": 15, "nigra": 0},   # доска только с ферзями + следы первых N ходов каждого
@@ -31,16 +32,21 @@
                                      # «je»: 0.8 — подсостояние с 80 % куска
 Безопасная зона TikTok: y 205…1620, справа ≤940 при y≥1000. Выход: <dir>/../video/short-<nomo>-tt.mp4 (TikTok; -yt.mp4 — Shorts; -seka.mp4).
 """
+import functools
 import hashlib
+import inspect
 import io
+import multiprocessing
+import random
 import json
 import re
 import subprocess
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import cairosvg
-from PIL import Image, ImageDraw
+from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from cards_00 import ACCENT, ACCENT2, BG, MUTED, PANEL, TEXT, board_png, font, wrap  # noqa: E402
@@ -53,16 +59,39 @@ import chess  # noqa: E402
 import chess.pgn  # noqa: E402
 import chess.svg  # noqa: E402
 
-VERSIO = hashlib.sha1(Path(__file__).read_bytes()).hexdigest()[:8]
+VERSIO = "1"   # ручная часть ключа кадров; сам ключ — исходники функций отрисовки (см. kadra_versio), не весь файл
 W, H, FPS = 1080, 1920, 30
 BX, BY, BS = 170, 720, 740          # доска x 170…910, y 720…1460
 RED, BLUE = (230, 80, 70), (90, 160, 255)
 SAGO = {"": "#E8A33Dd9", "r": "#E6504699", "b": "#5AA0FFcc"}
 SQ, OFF = BS * 45 / 390, BS * 15 / 390
+ANIM = 0.3                          # сек. на ход: фигура едет, а не прыгает (меньше, если до следующей смены мало времени)
 
 
 def h(*parts):
     return hashlib.sha1("|".join(map(str, (VERSIO,) + parts)).encode()).hexdigest()[:16]
+
+
+def fontoj(*fns):
+    return hashlib.sha1("".join(inspect.getsource(f) for f in fns).encode()).hexdigest()[:8]
+
+
+def kadra_versio(st):
+    """Ключ кадра зависит только от кода, который его рисует: правка таймлайна, анимации или чужой наклейки
+    не сбрасывает остальные кадры."""
+    v = fontoj(render, piece_icon, sq_xy, board_png) + repr((W, H, BX, BY, BS, ACCENT, ACCENT2, BG, MUTED, PANEL, TEXT))
+    if st.get("naskigxtago"):
+        v += fontoj(naskigxtago_dekoro, konfetoj, capelo, kuko)
+    return v
+
+
+_KTX = {}
+
+
+def _render_task(a):
+    f, st, bb = a
+    render(f, st, _KTX["titolo"], bb, _KTX["qpaths"], _KTX["fotoj"], _KTX["credit"])
+    return f
 
 
 def sq_xy(sq):
@@ -98,10 +127,75 @@ def queen_paths(game):
     return p
 
 
+@functools.lru_cache(maxsize=64)
 def piece_icon(sym, size):
     png = cairosvg.svg2png(bytestring=chess.svg.piece(chess.Piece.from_symbol(sym), size=size).encode(),
                            output_width=size, output_height=size)
     return Image.open(io.BytesIO(png)).convert("RGBA")
+
+
+KONFETOJ = [(255, 214, 92), (226, 72, 58), (90, 160, 255), (35, 165, 90), (240, 120, 200)]
+
+
+def konfetoj(d, box, n=70, seed=21):
+    rnd = random.Random(seed)
+    x0, y0, x1, y1 = box
+    for _ in range(n):
+        x, y, c = rnd.uniform(x0, x1), rnd.uniform(y0, y1), rnd.choice(KONFETOJ)
+        if rnd.random() < 0.5:
+            r = rnd.uniform(4, 8)
+            d.ellipse([x - r, y - r, x + r, y + r], fill=c)
+        else:
+            a, b = rnd.uniform(6, 16), rnd.uniform(3, 6)
+            d.polygon([(x - a, y - b), (x + a, y - b + rnd.uniform(-5, 5)), (x + a, y + b), (x - a, y + b)], fill=c)
+
+
+def capelo(d, cx, top):
+    """Праздничный колпак: вершина (cx, top), основание на голове фото."""
+    base_l, base_r, apex = (cx - 70, top + 150), (cx + 62, top + 128), (cx - 2, top)
+    d.polygon([base_l, base_r, apex], fill=(226, 72, 58), outline=(30, 20, 20), width=3)
+    for k in range(1, 4):                               # полоски
+        f = k / 4
+        l = (apex[0] + (base_l[0] - apex[0]) * f, apex[1] + (base_l[1] - apex[1]) * f)
+        r = (apex[0] + (base_r[0] - apex[0]) * f, apex[1] + (base_r[1] - apex[1]) * f)
+        d.line([l, r], fill=(255, 214, 92), width=9)
+    d.ellipse([apex[0] - 17, apex[1] - 17, apex[0] + 17, apex[1] + 17], fill=(255, 214, 92), outline=(30, 20, 20), width=3)
+
+
+def kuko(img, x0, y0, numero="21"):
+    """Наклейка-торт со свечами поверх доски (доска не двигается)."""
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    w, h = 270, 280
+    d.rounded_rectangle([x0, y0, x0 + w, y0 + h], radius=26, fill=PANEL + (235,), outline=ACCENT2 + (255,), width=5)
+    cx = x0 + w / 2
+    d.ellipse([cx - 115, y0 + 236, cx + 115, y0 + 262], fill=(220, 220, 220, 255))           # тарелка
+    d.rounded_rectangle([cx - 100, y0 + 160, cx + 100, y0 + 248], radius=12, fill=(150, 90, 50, 255))
+    d.rounded_rectangle([cx - 72, y0 + 100, cx + 72, y0 + 168], radius=10, fill=(170, 105, 60, 255))
+    for yy, hw in ((y0 + 160, 100), (y0 + 100, 72)):                                       # глазурь
+        d.rounded_rectangle([cx - hw, yy - 4, cx + hw, yy + 16], radius=8, fill=(245, 175, 205, 255))
+    d.text((cx, y0 + 208), numero, font=font(54, True), fill=(255, 214, 92, 255), anchor="mm")
+    for dx in (-34, 34):                                                                    # свечи 2 и 1
+        d.rectangle([cx + dx - 8, y0 + 44, cx + dx + 8, y0 + 100], fill=(90, 160, 255, 255))
+        d.ellipse([cx + dx - 9, y0 + 14, cx + dx + 9, y0 + 42], fill=(255, 190, 60, 255))
+        d.ellipse([cx + dx - 4, y0 + 24, cx + dx + 4, y0 + 40], fill=(255, 245, 200, 255))
+    img.alpha_composite(lay)
+
+
+def naskigxtago_dekoro(img, st):
+    """День рождения: колпак на фото; true/"kuko" — конфетти по фону зоны текста (буквы не задевают); "kuko" — торт."""
+    if st.get("foto"):
+        capelo(ImageDraw.Draw(img), 150, 228)
+    if st["naskigxtago"] in (True, "kuko"):
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        konfetoj(ImageDraw.Draw(lay), (300, 290, 1020, 610))
+        bg = Image.new("RGB", (W, H), BG)
+        free = ImageChops.difference(img.convert("RGB"), bg).convert("L").point(lambda v: 255 if v < 6 else 0)
+        free = free.filter(ImageFilter.MinFilter(31))
+        lay.putalpha(ImageChops.multiply(lay.getchannel("A"), free))
+        img.alpha_composite(lay)
+    if st["naskigxtago"] == "kuko":
+        kuko(img, 620, 1170)
 
 
 def render(out, st, title, game_boards, qpaths, fotoj, credit):
@@ -192,6 +286,28 @@ def render(out, st, title, game_boards, qpaths, fotoj, credit):
             x, y = sq_xy(path[-1])
             md.rectangle([x - BX - SQ / 2, y - BY - SQ / 2, x - BX + SQ / 2, y - BY + SQ / 2], fill=255)
         img.paste(bp2, (BX, BY), mask)
+    elif st.get("_anim"):                               # ход в движении: позиция до хода без едущих фигур
+        an = st["_anim"]
+        pb, mv = chess.Board(an["fen"]), chess.Move.from_uci(an["mv"])
+        movers = [(pb.piece_at(mv.from_square), mv.from_square, mv.to_square)]
+        if pb.is_castling(mv):
+            r = chess.square_rank(mv.from_square)
+            rf, rt, kt = (7, 5, 6) if pb.is_kingside_castling(mv) else (0, 3, 2)
+            movers = [(pb.piece_at(mv.from_square), mv.from_square, chess.square(kt, r)),
+                      (pb.piece_at(chess.square(rf, r)), chess.square(rf, r), chess.square(rt, r))]
+        base = pb.copy(stack=False)
+        for _, a, _ in movers:
+            base.remove_piece_at(a)
+        bp = board_png(base, BS)
+        img.paste(bp, (BX, BY), bp)
+        u = an["u"]
+        for pc, a, z in movers:
+            if an.get("back"):
+                a, z = z, a
+            (xa, ya), (xz, yz) = sq_xy(a), sq_xy(z)
+            x, y = xa + (xz - xa) * u, ya + (yz - ya) * u
+            sz = round(SQ)
+            img.alpha_composite(piece_icon(pc.symbol(), sz), (round(x - sz / 2), round(y - sz / 2)))
     else:
         b, last = game_boards
         arrows = []
@@ -212,9 +328,81 @@ def render(out, st, title, game_boards, qpaths, fotoj, credit):
                 ld.rectangle([x - SQ / 2 + 3, y - SQ / 2 + 3, x + SQ / 2 - 3, y + SQ / 2 - 3], outline=col + (255,),
                              width=7)
             img.alpha_composite(lay)
+    if st.get("naskigxtago"):
+        naskigxtago_dekoro(img, st)
     if credit:
         d.text((W // 2, BY + BS + 13), credit, font=font(18), fill=MUTED, anchor="mm")
     img.convert("RGB").save(out)
+
+
+def linio(st, game, mainline):
+    """Ходы от начальной позиции до позиции состояния (главная линия + вариант)."""
+    if st.get("damoj"):
+        return None
+    b, mv = game.board(), list(mainline[: st.get("ply", 0)])
+    for m in mv:
+        b.push(m)
+    for san in st.get("variajxo", []):
+        m = b.parse_san(san)
+        b.push(m)
+        mv.append(m)
+    return mv
+
+
+def animi(states, total, game, mainline):
+    """Смена позиции — фигуры едут: вперёд по ходам (не успевают все — ранние прыгают), назад — до 2 полуходов.
+    Кадры движения занимают начало окна до следующей смены позиции; надписи — от состояния, действующего в этот миг."""
+    lines = [linio(st, game, mainline) for _, st in states]
+    chg = [k for k in range(1, len(states)) if lines[k] is not None and lines[k - 1] is not None and lines[k] != lines[k - 1]]
+    frames, drop = [], set()
+    for ci, k in enumerate(chg):
+        a, b = lines[k - 1], lines[k]
+        c = 0
+        while c < min(len(a), len(b)) and a[c] == b[c]:
+            c += 1
+        if len(b) == c and len(a) - c <= 2:            # назад
+            seq = [(m, True) for m in reversed(a[c:])]
+            pre = [a[:i] for i in range(len(a) - 1, c - 1, -1)]
+        else:                                           # вперёд от общего начала (лишнее «назад» — прыжком)
+            seq = [(m, False) for m in b[c:]]
+            pre = [b[:i] for i in range(c, len(b))]
+        t0 = states[k][0]
+        nxt = states[chg[ci + 1]][0] if ci + 1 < len(chg) else total
+        cap = int(0.7 * (nxt - t0) * FPS)
+        n = min(round(ANIM * FPS), cap // max(1, len(seq)))
+        if n < 3:
+            keep = cap // 3
+            seq, pre, n = seq[len(seq) - keep:] if keep else [], pre[len(pre) - keep:] if keep else [], 3
+        if not seq:
+            continue
+        f = 0
+        for (mv, back), pl in zip(seq, pre):
+            bb = game.board()
+            for m in pl:
+                bb.push(m)
+            for j in range(n):
+                uu = j / n
+                frames.append((t0 + f / FPS, {"fen": bb.fen(), "mv": mv.uci(), "u": round(uu * uu * (3 - 2 * uu), 3),
+                                              "back": back}))
+                f += 1
+        t_end = t0 + f / FPS
+        idx = [i for i, (t, _) in enumerate(states) if t0 - 1e-9 <= t < t_end - 1e-9]
+        drop |= set(idx)
+        last = max(i for i, (t, _) in enumerate(states) if t < t_end - 1e-9)
+        frames.append((t_end, None, last))
+    out = [s for i, s in enumerate(states) if i not in drop]
+    times = [t for t, _ in states]
+
+    def active(tau):
+        return states[max(i for i, t in enumerate(times) if t <= tau + 1e-9)][1]
+    for fr in frames:
+        if fr[1] is None:                               # конец движения — дальше обычное состояние
+            out.append((fr[0], states[fr[2]][1]))
+        else:
+            st = {x: v for x, v in active(fr[0]).items() if x not in ("sagoj", "lumoj", "fajro")}
+            out.append((fr[0], {**st, "_anim": fr[1]}))
+    out.sort(key=lambda x: x[0])
+    return out
 
 
 def main(args):
@@ -320,6 +508,7 @@ def main(args):
                 k2 += 1
         states = out
     states.sort(key=lambda x: x[0])
+    states = animi(states, total, game, mainline)
 
     fotodir = root / "bildoj" / "fotoj"
     fotoj, credit = {}, ""
@@ -331,15 +520,20 @@ def main(args):
 
     kas = vdir / ".kasxmemoro" / nomo
     kas.mkdir(parents=True, exist_ok=True)
-    files = []
+    files, todo = [], {}
     for t, st in states:
         bb = boards_of(st)
-        key = h(cfg["titolo"], credit, json.dumps(st, ensure_ascii=False, sort_keys=True), bb[0].fen(),
-                bb[1].uci() if bb[1] else "")
+        key = h(kadra_versio(st), cfg["titolo"], credit, json.dumps(st, ensure_ascii=False, sort_keys=True),
+                bb[0].fen(), bb[1].uci() if bb[1] else "")
         f = kas / f"{key}.png"
         if not f.exists():
-            render(f, st, cfg["titolo"], bb, qpaths, fotoj, credit)
+            todo[f] = (f, st, bb)
         files.append(f)
+    if todo:                                            # недостающие кадры — параллельно на всех ядрах
+        _KTX.update(titolo=cfg["titolo"], qpaths=qpaths, fotoj=fotoj, credit=credit)
+        with ProcessPoolExecutor(mp_context=multiprocessing.get_context("fork")) as ex:
+            list(ex.map(_render_task, todo.values(), chunksize=4))
+    print(f"novaj kadroj: {len(todo)}")
     print(f"statoj: {len(states)}, unikaj: {len(set(files))}, daŭro {total:.1f} s")
 
     # горящие фигуры: «fajro» → интервалы (de, gxis, поле, фигура); соседние состояния с тем же полем — одним куском
@@ -415,7 +609,7 @@ def main(args):
     video = ";".join([f"[0:v]fps={FPS}[b0]"] + vrows + [f"[{vlab}]format=yuv420p,ass={assf}[v]"])
     cmd += ["-filter_complex", video + ";" + ";".join(src),
             "-map", "[v]", "-map", "[a]", "-t", f"{total:.3f}",
-            "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-c:a", "aac", "-b:a", "192k",
+            "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-c:a", "aac", "-b:a", "192k",
             "-movflags", "+faststart", str(out)]
     subprocess.run(cmd, check=True)
     print("preta:", out)
