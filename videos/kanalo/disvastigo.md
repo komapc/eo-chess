@@ -4,7 +4,8 @@ Celo (uzanto, 9.12.2026): ~1000 spektoj por video. Kontroli la efikon per YouTub
 
 | Dato | Kie | Kio | Rezulto |
 |---|---|---|---|
-| ≤9.12 | r/Esperanto | afiŝo pri la kanalo (aŭtoro mem) | ? |
+| ≤9.12 | r/Esperanto | afiŝo pri la kanalo (aŭtoro mem) | la afiŝo: 1,2K vidoj, +10, 6 komentoj (10.12) |
+| 10.12 | r/Esperanto, sama fadeno | nova komento de la aŭtoro: „ĉiuj dek du partioj estas analizitaj“ — ligiloj al partioj 6–12, ludlisto PLAQlhL83BqRk, /partioj/ | ? |
 | 9.12 | r/learnesperanto | „Listening practice: chess in Esperanto…“, bildo `saka-vortaro.png` (`tools/vortaro_bildo.py`), teksto eo+en | ? |
 | 9.12 | Chess.com, klubo Teamo Esperanto (216 membroj) | afiŝo per propra teksto (aŭtoro mem) | ? |
 | 9.12 | lernu.net, forumo „Pri ĉio cetera“ | „Ŝako en Esperanto — la mondĉampioneco 2026, partio post partio“, nur eo, SEN ligiloj (la filtrilo de lernu malakceptas eĉ unu ligilon: „It's maybe a spam“) — „serĉu Ŝakludo ĉe YouTube“ | ? |
