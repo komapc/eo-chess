@@ -182,6 +182,30 @@
      "kredito": "TheBoburshokh, CC BY 4.0"
     }
    ]
+  },
+  "musi12": {
+   "supro": "musi nanpa 12 · toki pona",
+   "pgn": "videos/12-partio-12/partio-12.pgn",
+   "ply": 65,
+   "sagoj": [
+    "e6e2"
+   ],
+   "signo": "A!",
+   "ruga": true,
+   "grande": "jan lawa meli li pana!",
+   "plato": "QUEEN SACRIFICE!",
+   "fotoj": [
+    {
+     "dosiero": "videos/12-partio-12/bildoj/fotoj/gukesh.jpg",
+     "nomo": "jan Kukesi",
+     "kredito": "Foto: Frans Peeters, CC BY-SA 2.0"
+    },
+    {
+     "dosiero": "videos/12-partio-12/bildoj/fotoj/sindarov.jpg",
+     "nomo": "jan Sintalo",
+     "kredito": "TheBoburshokh, CC BY 4.0"
+    }
+   ]
   }
  },
  "videoj": {
@@ -199,6 +223,7 @@
   "videos/mallongaj/short/video/short.mp4": "nul",
   "videos/mallongaj/short/video/short-tt.mp4": "nul",
   "videos/12-partio-12/video/short-remiso-tt.mp4": "remiso12",
-  "videos/12-partio-12/video/short-remiso-yt.mp4": "remiso12"
+  "videos/12-partio-12/video/short-remiso-yt.mp4": "remiso12",
+  "videos/tp-12-musi-12/video/short-musi12-tt.mp4": "musi12"
  }
 }
