@@ -195,14 +195,14 @@
     } else if (m.live) {
       const dot = document.createElement('span');
       dot.className = 'dot';
-      el.append(dot, `Nun okazas la ${m.live.num ? `${m.live.num}-a partio` : 'tajbreko'}.`);
+      el.append(dot, `Nun okazas la ${m.live.num ? `${m.live.num}-a partio` : '„tajbreko“ (decidaj partioj)'}.`);
     } else if (m.allPlayed) {
       el.textContent = IS_DEFAULT
-        ? '7 : 7 post 14 partioj — la venkinton decidos tajbreko la 12-an de decembro.'
-        : '7 : 7 post 14 partioj — sekvas tajbreko.';
+        ? '7 : 7 post 14 partioj — la venkinton decidos „tajbreko“ (decidaj partioj) la 12-an de decembro.'
+        : '7 : 7 post 14 partioj — sekvas „tajbreko“ (decidaj partioj).';
     } else if (m.next) {
       const first = m.rows.every((x) => x.res === '*');
-      const what = first ? 'La matĉo komenciĝos' : `La ${m.next.num ? `${m.next.num}-a partio` : 'tajbreko'} komenciĝos`;
+      const what = first ? 'La matĉo komenciĝos' : `La ${m.next.num ? `${m.next.num}-a partio` : '„tajbreko“'} komenciĝos`;
       el.textContent = `${what} ${whenText(m.next.r.startsAt)}.`;
     }
   }
@@ -223,7 +223,7 @@
     // antaŭ la unua partio: Ĝis la komenco; poste: Ĝis la N-a partio; tajbreko nur por vera tajbreka rondo
     const first = m.rows.every((x) => x.res === '*') && !m.started;
     $('cd-label').textContent = first ? 'Ĝis la komenco'
-      : `Ĝis la ${m.next.num ? `${m.next.num}-a partio` : 'tajbreko'}`;
+      : `Ĝis la ${m.next.num ? `${m.next.num}-a partio` : '„tajbreko“'}`;
     box.hidden = false;
   }
 
@@ -268,7 +268,7 @@
       );
       const label = row.g && row.g.white
         ? `${shortName(row.g.wId, row.g.white)} – ${shortName(row.g.bId, row.g.black)}`
-        : (row.num ? `${row.num}-a partio` : 'tajbreko');
+        : (row.num ? `${row.num}-a partio` : '„tajbreko“');
       if (pre) {
         tr.append(cell(label));
       } else {
@@ -299,7 +299,7 @@
     if (IS_DEFAULT && !m.winner && !m.rows.some((x) => !x.num)) {
       const tr = document.createElement('tr');
       tr.className = 'off';
-      tr.append(cell('T'), cell('sa 12.12'), cell(''), cell('tajbreko, nur ĉe 7 : 7'));
+      tr.append(cell('T'), cell('sa 12.12'), cell(''), cell('„tajbreko“ (decidaj partioj), nur ĉe 7 : 7'));
       if (!pre) tr.append(cell(''));
       body.append(tr);
     }
@@ -340,7 +340,7 @@
     } else {
       showLichess(path);
     }
-    $('board-title').textContent = row.num ? `Tabulo · ${row.num}-a partio` : 'Tabulo · tajbreko';
+    $('board-title').textContent = row.num ? `Tabulo · ${row.num}-a partio` : 'Tabulo · „tajbreko“';
     markSelected();
     if (fromUser) history.replaceState(null, '', `${location.search}#${row.num ? `p${row.num}` : row.r.id}`);
   }
@@ -356,7 +356,7 @@
 
   function showWait(row) {
     show('atendo');
-    const name = row.num ? `La ${row.num}-a partio` : 'La tajbreko';
+    const name = row.num ? `La ${row.num}-a partio` : 'La „tajbreko“';
     $('atendo-t').textContent = row.g && row.g.white
       ? `${shortName(row.g.wId, row.g.white)} – ${shortName(row.g.bId, row.g.black)}` : name;
     $('atendo-s').textContent = row.off ? `${name} ne plu necesas: la matĉo jam estas decidita.`
