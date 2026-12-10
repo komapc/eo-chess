@@ -25,9 +25,9 @@
 1:22.77	8.1
 1:31.26	8.2
 1:37.09	8.3
-1:43.92	9.1
+1:44.01	9.1
 0:07.59	0.2 (gluo inter du prenoj)
 0:27.31	2.2 (gluo inter du prenoj)
 1:05.73	6.2 (gluo inter du prenoj)
-1:38.56	8.3 (gluo inter du prenoj)
-1:47.12	9.1 (gluo inter du prenoj)
+1:38.65	8.3 (gluo inter du prenoj)
+1:47.21	9.1 (gluo inter du prenoj)
