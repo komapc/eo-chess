@@ -325,7 +325,7 @@ def index_page(items):
 
 def main():
     items = []
-    for src in sorted(ROOT.glob("videos/*/partio-*.pgn")):
+    for src in sorted(ROOT.glob("videos/[0-9]*-partio-*/partio-*.pgn")):
         n = int(re.search(r"partio-(\d+)\.pgn$", src.name).group(1))
         with open(src, encoding="utf-8") as f:
             game = chess.pgn.read_game(f)

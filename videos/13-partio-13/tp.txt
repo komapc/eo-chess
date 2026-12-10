@@ -1,0 +1,14 @@
+# toki pona tawa musi nanpa 13 — tools/musi_site.py. «tawa | toki». sona li tan analizo.pgn.
+0 | musi nanpa 13. jan Sintalo li walo. jan Kukesi li pimeja. jan Sintalo li jo e 7, jan Kukesi li jo e 5. musi 14 li lon. jan li kama jo e nanpa 7½ la, ona li jan nanpa wan pi ma ale. musi sama li pona tawa jan Sintalo. jan Kukesi li wile anpa e jan Sintalo kepeken pimeja.
+1... c5 | open «Sicilian». jan Kukesi li tawa e ni lon tenpo nanpa wan lon utala ni.
+13... d5 | tawa sin! musi ni li lon ala lon musi pi jan wawa.
+18. Qe2 | ike lili. 18. Nh4 li pona.
+28... g6 | jan Kukesi li toki insa lon tenpo suli: 39 min 48 s.
+39... Bf8 | jan Kukesi li jo e tenpo 5 min 29 s taso tawa tawa 40.
+43. Qb5 | pona! tawa ante ale li ike.
+46. Nxf7 | pona! ni kin li tawa pona wan taso. soweli walo li moku e jan lili. jan lili d pimeja li tawa d1.
+54. Kg2 | musi li kama sama lon tenpo nanpa tu. tenpo nanpa tu wan la, musi li pini li sama — jan Sintalo li kama jan nanpa wan pi ma ale. jan Kukesi li wile ala e ni.
+54... d1=Q | jan lili li kama jan lawa meli! taso jan lawa meli walo li moku e ona.
+55. Nxg5+ | ike lili. 55. Qxd1 li pona.
+56... Qe4+ | ike! 56... Bf8 la, pimeja li jo e wawa suli. ni li ken pona pini tawa jan Kukesi.
+69. Kf2 | musi li sama. jan Sintalo li jo e 7½: ona li jan sin nanpa wan pi ma ale!
