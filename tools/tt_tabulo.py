@@ -150,15 +150,19 @@ def konfetoj(d, box, n=70, seed=21):
             d.polygon([(x - a, y - b), (x + a, y - b + rnd.uniform(-5, 5)), (x + a, y + b), (x - a, y + b)], fill=c)
 
 
-def capelo(d, cx, top):
-    """Праздничный колпак: вершина (cx, top), основание на голове фото."""
-    base_l, base_r, apex = (cx - 70, top + 150), (cx + 62, top + 128), (cx - 2, top)
+def capelo(d, base_l=(122, 392), base_r=(246, 378), apex=(172, 258)):
+    """Праздничный колпак, сидит на голове (основание — по линии волос на фото 240 px в (60, 330))."""
     d.polygon([base_l, base_r, apex], fill=(226, 72, 58), outline=(30, 20, 20), width=3)
     for k in range(1, 4):                               # полоски
         f = k / 4
         l = (apex[0] + (base_l[0] - apex[0]) * f, apex[1] + (base_l[1] - apex[1]) * f)
         r = (apex[0] + (base_r[0] - apex[0]) * f, apex[1] + (base_r[1] - apex[1]) * f)
         d.line([l, r], fill=(255, 214, 92), width=9)
+    d.line([base_l, base_r], fill=(250, 250, 250), width=16)   # пушистый край
+    for k in range(9):
+        f = k / 8
+        x, y = base_l[0] + (base_r[0] - base_l[0]) * f, base_l[1] + (base_r[1] - base_l[1]) * f
+        d.ellipse([x - 9, y - 9, x + 9, y + 9], fill=(250, 250, 250))
     d.ellipse([apex[0] - 17, apex[1] - 17, apex[0] + 17, apex[1] + 17], fill=(255, 214, 92), outline=(30, 20, 20), width=3)
 
 
@@ -185,7 +189,7 @@ def kuko(img, x0, y0, numero="21"):
 def naskigxtago_dekoro(img, st):
     """День рождения: колпак на фото; true/"kuko" — конфетти по фону зоны текста (буквы не задевают); "kuko" — торт."""
     if st.get("foto"):
-        capelo(ImageDraw.Draw(img), 150, 228)
+        capelo(ImageDraw.Draw(img))
     if st["naskigxtago"] in (True, "kuko"):
         lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         konfetoj(ImageDraw.Draw(lay), (300, 290, 1020, 610))
@@ -333,6 +337,27 @@ def render(out, st, title, game_boards, qpaths, fotoj, credit):
     if credit:
         d.text((W // 2, BY + BS + 13), credit, font=font(18), fill=MUTED, anchor="mm")
     img.convert("RGB").save(out)
+
+
+def sxako_marko(st, b, last):
+    """Шах — ВСЕГДА красная стрелка от шахующей фигуры к королю (ход — своей стрелкой, как раньше).
+    Мат — поля вокруг короля: красные под боем со стрелками «кто бьёт», синие — свои фигуры (если не задано вручную)."""
+    if st.get("_anim") or st.get("damoj") or not b.is_check():
+        return st
+    from video_partio import mato_reto
+    ks, nm = b.king(b.turn), chess.square_name
+    sag = list(st.get("sagoj") or ([last.uci()[:4]] if last else []))
+    have = {s.split(":")[0] for s in sag}
+    for c in b.checkers():
+        if nm(c) + nm(ks) not in have:
+            sag.append(nm(c) + nm(ks) + ":r")
+    st = {**st, "sagoj": sag}
+    if b.is_checkmate() and not st.get("lumoj"):
+        own, need, arrows = mato_reto(b)
+        have = {s.split(":")[0] for s in st["sagoj"]}
+        st["sagoj"] += [a for a in arrows if a not in have]
+        st["lumoj"] = need + [x + ":b" for x in own]
+    return st
 
 
 def linio(st, game, mainline):
@@ -523,6 +548,7 @@ def main(args):
     files, todo = [], {}
     for t, st in states:
         bb = boards_of(st)
+        st = sxako_marko(st, *bb)
         key = h(kadra_versio(st), cfg["titolo"], credit, json.dumps(st, ensure_ascii=False, sort_keys=True),
                 bb[0].fen(), bb[1].uci() if bb[1] else "")
         f = kas / f"{key}.png"
