@@ -23,7 +23,7 @@ Kolono „Gütter": ✓ = la formo estas en la listo (kontrolita per la teksto d
 | мат | **mato / ŝakmato** | ✓ | | |
 | шах | **ŝako** (ŝak!) | ✓ | | |
 | сдаться | **rezigni** | ✓ | | |
-| тай-брейк | **tajbreko** | † | | el *tajbreka partio* (a) ✓ |
+| тай-брейк | **„tajbreko“ (decidaj partioj)** | † | decidaj partioj (Nicola, Ulriko — Telegram „Ŝakludantoj“: „tajbreko“ aĉa) | el *tajbreka partio* (a) ✓ |
 | рапид / блиц | **rapida ŝako / fulma ŝako** | ✓ | | |
 | контроль времени | **tempokontrolo** | † | tempa kontrolo (W) ✓ | en la listo nur „tempa kontrolo" |
 | рейтинг Эло | **Elo-nombro** | † | | en la listo: Elo-listo (a) |
