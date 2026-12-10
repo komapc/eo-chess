@@ -10,7 +10,7 @@ Ekde 8.12: afiŝi la version kun kovrilo-hoko `*-k.mp4` (`tools/kovrilo.py`), ki
 Statistiko 9.12 (TikTok Studio, ekrankopio de la aŭtoro):
 | afiŝo | spektoj | ŝatoj | YouTube Short (sama filmeto) |
 |---|---|---|---|
-| tp musi 12 (10.12 ~19:00) | — | — | RCBM0JyCsE4 (tp-kanalo) |
+| tp musi 12 (10.12 ~19:00, tiktok.com/@sxakludo/video/7717717330913938708) | — | — | RCBM0JyCsE4 (tp-kanalo) |
 | remiso (8.12 23:48) | 132 | 0 | 1 |
 | sola «kion vi ludus?» (7.12 23:19) | 224 | 3 | 3 |
 | kaptilo p1 (7.12 11:51) | 122 | 1 | — |
