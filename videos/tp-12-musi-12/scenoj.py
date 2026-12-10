@@ -117,7 +117,7 @@ def main():
 
     MATO = {"variajxo": K, "lumoj": ["b2", "a4", "b4", "a2:b", "b3:b"],
             "sagoj": ["a5a3:r", "a5b4", "d7a4", "e2b2"]}
-    cfg = {"titolo": "musi nanpa 12 · toki pona", "radiko": ".", "rapido": 1.15, "sono": "musi12-provo.wav", "scenoj": [
+    cfg = {"titolo": "musi nanpa 12 · toki pona", "radiko": ".", "rapido": 1.3, "sono": "musi12-provo.wav", "scenoj": [
         {"peco": "0.1", "ply": 0, "sinsekvo": [
             {"grande": "toki!", "grando": 220, "grande2": "(hello!)"},
             {"je": j("0.1", "musi"), "grande": "musi nanpa 12", "grando": 120,
