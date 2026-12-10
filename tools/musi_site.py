@@ -208,7 +208,7 @@ def day_of(*paths):
 
 def main():
     items = []
-    for src in sorted(ROOT.glob("videos/*/partio-*.pgn")):
+    for src in sorted(ROOT.glob("videos/[0-9]*-partio-*/partio-*.pgn")):
         tp = src.parent / "tp.txt"
         if not tp.exists():
             continue

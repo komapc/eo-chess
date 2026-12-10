@@ -1,0 +1,157 @@
+[Event "FIDE World Championship Match 2026"]
+[Site "Cologny (Ĝenevo), Svislando"]
+[Date "2026.12.10"]
+[Round "13"]
+[White "Sindarov, Javokhir"]
+[Black "Gukesh D"]
+[Result "1/2-1/2"]
+[Annotator "Ŝakludo (eo.chess.lipu.dev)"]
+[WhiteElo "2782"]
+[BlackElo "2710"]
+[WhiteFideId "14205483"]
+[BlackFideId "46616543"]
+[TimeControl "120'/40m + 30'/end, 30/move from move 41"]
+[ECO "B22"]
+[Opening "Sicilian Defense: Alapin Variation"]
+
+{ Partio 13 de la matĉo por la mondĉampioneco 2026 (Ĝenevo, 10.12.2026).
+Blanke ludas la defianto Sindarov, kiu gvidas 7:5; nigre — la mondĉampiono
+Gukesh. La matĉo daŭras 14 partiojn, do por venki necesas 7½ poentoj: al
+Sindarov sufiĉas remiso. Gukesh devas venki per la nigraj pecoj.
+Komentoj: laŭ la unuaj raportoj (Chess.com, ANI, IANS, ABC News) kaj la
+gazetara konferenco post la partio. Tempoj: laŭ la elsendo de Lichess; malnovaj partioj: laŭ
+la majstra datumbazo de Lichess; taksoj: Sesse (analysis.sesse.net), la
+nubo de Lichess kaj Stockfish. }
+1. e4 { [%clk 1:59:58] } 1... c5
+{ La unua Sicilia defendo de Gukesh en la matĉo. En la 6-a partio
+Sindarov ludis ĝin per la nigraj pecoj kaj venkis. [%clk 1:59:54] }
+2. c3
+{ La Alapin-varianto: blanko preparas d2–d4 kaj evitas la plej
+konatajn teoriajn liniojn de la Sicilia defendo. Laŭ ANI, ĝin ŝatas
+ludi la eksa mondĉampiono Magnus Carlsen. [%clk 1:59:53] }
+2... Nf6 { [%clk 1:59:47] } 3. e5 { [%clk 1:59:41] } 3... Nd5
+{ [%clk 1:59:40] } 4. Nf3 { [%clk 1:58:33] } 4... Nc6 { [%clk 1:59:34] } 5. d4
+{ [%clk 1:58:28] } 5... d6 { [%clk 1:59:28] } 6. Bc4 { [%clk 1:55:53] } 6...
+Nb6 { [%clk 1:59:20] } 7. Bb5 { [%clk 1:55:42] } 7... cxd4 { [%clk 1:59:13] }
+8. cxd4 { [%clk 1:55:32] } 8... a6
+{ Malofta movo: en la majstra datumbazo de Lichess, post 8. cxd4 estas
+2423 partioj; 8... a6 aperas nur en 39 (8... dxe5 — en 1778). [%clk 1:59:07] }
+9. Bxc6+ { [%clk 1:54:06] } 9... bxc6
+{ Blanko donas la kurieron kontraŭ la ĉevalo kaj difektas la nigrajn
+peonojn; nigro ricevas la du kurierojn. [%clk 1:59:01] }
+10. O-O { [%clk 1:52:49] } 10... Bg4 { [%clk 1:58:57] } 11. h3
+{ [%clk 1:50:31] } 11... Bh5 { [%clk 1:58:51] } 12. Nc3 { [%clk 1:43:53] }
+12... e6 { [%clk 1:57:54] } 13. Ne4 { [%clk 1:36:30] } 13... d5
+{ Nova movo laŭ la majstra datumbazo de Lichess: antaŭe la pozicio aperis
+en nur unu partio (Boudry – Alexakis, 2022), kie nigro ludis 13... h6.
+Post la malfermo nigro havas la du kurierojn kaj aktivan ĉevalon (ANI). [%clk 1:50:02] }
+14. Ng3 { [%clk 1:35:56] } 14... Bg6 { [%clk 1:48:32] } 15. Bg5
+{ [%clk 1:32:53] } 15... Qd7 { [%clk 1:40:58] } 16. Rc1 { [%clk 1:32:23] }
+16... h6 { [%clk 1:40:30] } 17. Be3 { [%clk 1:22:50] } 17... Nc4
+{ [%clk 1:38:58] } 18. Qe2 $6
+{ Malpreciza movo (ANI). Laŭ la komputilo pli bona estis 18. Nh4 — la
+ĉevalo minacas preni la kurieron g6. Nun nigro ricevas iom pli bonan
+pozicion. [%clk 1:21:46] }
+( 18. Nh4 Bh7 19. Nh5 ) 18... Be7 { [%clk 1:37:57] } 19. b3
+{ 17 minutoj kaj 46 sekundoj — la plej longa pensado de Sindarov en la
+partio. [%clk 1:04:00] }
+19... Nxe3 { [%clk 1:37:33] } 20. Qxe3 { [%clk 1:03:47] } 20... O-O
+{ [%clk 1:36:54] } 21. Ne2 { [%clk 1:03:24] } 21... Rfc8 { [%clk 1:24:23] } 22.
+Nf4 { [%clk 1:02:57] } 22... Bh7 { [%clk 1:23:47] } 23. Nd3 { [%clk 0:56:07] }
+23... Bxd3 { [%clk 1:20:21] } 24. Qxd3 { [%clk 0:56:05] } 24... c5
+{ [%clk 1:19:42] } 25. dxc5 { [%clk 0:55:42] } 25... Bxc5 { [%clk 1:19:37] }
+26. Rc2 { [%clk 0:50:52] } 26... Ba3 { [%clk 1:14:13] } 27. Rxc8+
+{ [%clk 0:47:12] } 27... Qxc8 { [%clk 1:14:08] } 28. g4 { [%clk 0:43:54] }
+28... g6
+{ Gukesh pensis 39 minutojn kaj 48 sekundojn — la plej longa pensado en
+la tuta matĉo (la dua: 36 minutoj kaj 14 sekundoj, ankaŭ de Gukesh, en
+la 1-a partio). Post tio li havis nur 34 minutojn por 12 movoj. [%clk 0:34:20] }
+29. Re1 { [%clk 0:38:31] } 29... a5 { [%clk 0:26:20] } 30. Kg2
+{ [%clk 0:31:41] } 30... Bf8 { [%clk 0:18:02] } 31. Re2 { [%clk 0:29:26] }
+31... Ra7 { [%clk 0:17:25] } 32. Rc2 { [%clk 0:28:18] } 32... Rc7
+{ [%clk 0:17:21] } 33. Rxc7 { [%clk 0:25:40] } 33... Qxc7
+{ Ĉiuj turoj forlasis la tabulon. Restas damoj, po unu malpeza peco kaj
+peonoj — la taksoj montras egalecon. [%clk 0:17:20] }
+34. Qb5 { [%clk 0:24:53] } 34... Bb4 { [%clk 0:16:20] } 35. Qe2
+{ [%clk 0:21:53] } 35... Kg7 { [%clk 0:15:18] } 36. Nd4 { [%clk 0:20:13] }
+36... g5 { [%clk 0:10:39] } 37. Nb5 { [%clk 0:08:38] } 37... Qc6
+{ [%clk 0:07:44] } 38. a4 { [%clk 0:08:02] } 38... Kg8 { [%clk 0:06:03] } 39.
+Qf3 { [%clk 0:07:46] } 39... Bf8
+{ Gukesh havas nur 5 minutojn kaj 29 sekundojn por la 40-a movo. [%clk 0:05:29] }
+40. Qe3 { La 40-a movo: ambaŭ ricevas 30 pliajn minutojn. [%clk 0:36:35] }
+40... Bg7 { [%clk 0:33:52] } 41. Nd6 { [%clk 0:31:49] } 41... Qc7
+{ [%clk 0:28:13] } 42. Qe2 { [%clk 0:29:53] } 42... Qc3
+{ 12 minutoj kaj 34 sekundoj. Gukesh decidas preni la peonon e5. [%clk 0:16:09] }
+43. Qb5 $1
+{ La sola bona movo: post 43. Qd1 aŭ 43. Qf3 nigro estus multe pli bona. [%clk 0:23:17] }
+( 43. Qf3 Qxf3+ 44. Kxf3 Bxe5 ) 43... Qxe5 { [%clk 0:16:24] } 44. Qe8+
+{ [%clk 0:23:43] } 44... Kh7 { [%clk 0:16:51] } 45. Qd7 $1
+{ Denove la sola movo (ANI), trovita en 6 sekundoj. [%clk 0:24:07] } 45... d4
+{ [%clk 0:14:03] } 46. Nxf7
+{ La plej forta movo: post 46. Qc6 aŭ 46. Nc4 nigro estus pli bona. La
+blanka ĉevalo manĝas peonojn, la nigra peono d kuras al d1. [%clk 0:23:12] }
+( 46. Nc4 $2 Qe4+ ) 46... Qe4+ { [%clk 0:14:25] } 47. Kg1 { [%clk 0:23:04] }
+47... d3 { [%clk 0:11:03] } 48. Nd8 { [%clk 0:22:18] } 48... Qe1+
+{ [%clk 0:10:04] } 49. Kg2 { [%clk 0:22:13] } 49... d2 { [%clk 0:09:44] } 50.
+Nxe6 { [%clk 0:22:07] } 50... Qe4+ { [%clk 0:09:47] } 51. Kh2
+{ [%clk 0:18:01] } 51... Qe5+ { [%clk 0:10:12] } 52. Kg2 { [%clk 0:18:27] }
+52... Qe4+ { [%clk 0:09:41] } 53. Kh2 { [%clk 0:18:48] } 53... Qe5+
+{ [%clk 0:10:10] } 54. Kg2
+{ La pozicio aperas la duan fojon. Post 54... Qe4+ 55. Kh2 Qe5+ 56. Kg2 ĝi
+aperus la trian fojon: remiso — kaj Sindarov estus mondĉampiono. Gukesh
+devas ludi alie. [%clk 0:19:11] }
+54... d1=Q
+{ La peono iĝas damo! Sed ĝi tuj pereas: la blanka damo d7 gardas la
+kampon d1. Tamen la pozicio estas danĝera por blanko: laŭ Sesse, el 29
+eblaj movoj nur 3 ne perdas — la aliaj kondukas al mato. [%clk 0:10:34] }
+55. Nxg5+ $6
+{ Ludita en 20 sekundoj. Laŭ la komputilo pli bona estis 55. Qxd1 Qe4+
+56. Kg1 Qxe6: la ĉevalo pereas same, sed blanko staras pli bone. Nun la
+ĉevalo pereas kontraŭ unu peono. ANI: „Sindarov donis al Gukesh ŝancon
+ŝteli la partion.“ [%clk 0:19:21] }
+( 55. Qxd1 Qe4+ 56. Kg1 Qxe6 ) 55... hxg5 { [%clk 0:10:59] } 56. Qxd1
+{ [%clk 0:19:46] } 56... Qe4+ $6
+{ Ludita en 12 sekundoj — kaj tio estis la lasta ŝanco de Gukesh. Post
+56... Bf8! la kuriero revenas, la nigra reĝo kaŝiĝas sur h6, kaj la
+kuriero d6 haltigas la ŝakojn. Nigro havus pecon kontraŭ tri peonoj kaj
+grandan avantaĝon (Sesse: −2,0; la nubo de Lichess: −2,6). IANS:
+„Gukesh maltrafis la kurieran movon, kiu povus gajnigi al li la
+partion.“ [%clk 0:11:17] }
+( 56... Bf8 $1 57. Qd3+ Kg7 58. Qd7+ Kh6 59. Qc6+ Bd6 ) 57. f3 $1
+{ La sola movo! Post ĉiuj aliaj nigro havus grandan avantaĝon (Sesse). Sindarov pensis 1 minuton kaj
+50 sekundojn. Laŭ ABC News, Gukesh kredis, ke post 56... Qe4+ li havas
+ŝancon venki, sed 57. f3 — simpla, sed malfacile trovebla movo —
+forigis ĝin. Gukesh: „Mi ne kredas, ke mi povas kulpigi min pro tio.
+Foje estas home malfacile kompreni, kio gajnas kaj kio estas remiso.“ [%clk 0:18:26] }
+57... Qd4 { [%clk 0:10:54] } 58. Qc2+ { [%clk 0:17:12] } 58... Kh6
+{ [%clk 0:11:14] } 59. h4 $1
+{ Denove la sola movo: post ĉiuj aliaj nigro havus gajnantan avantaĝon
+(la nubo de Lichess: −5 aŭ pli). Sindarov pensis 4 minutojn. [%clk 0:13:38] }
+59... gxh4 { [%clk 0:10:56] } 60. Qc1+ { [%clk 0:12:26] } 60... Kh7
+{ [%clk 0:10:30] } 61. Qg5 { [%clk 0:12:20] } 61... Bf6 { [%clk 0:07:07] } 62.
+Qxa5
+{ Blanko reprenas la peonon a5. Nun blanko havas kvar peonojn, nigro —
+kurieron kaj unu peonon. La taksoj: egaleco. [%clk 0:11:36] }
+62... Be5 { [%clk 0:06:49] } 63. Qe1 { [%clk 0:04:50] } 63... Qb2+
+{ [%clk 0:07:15] } 64. Kf1 { [%clk 0:05:17] } 64... Qh2 { [%clk 0:06:31] } 65.
+Qe4+ { [%clk 0:04:38] } 65... Kg7 { [%clk 0:06:43] } 66. f4 { [%clk 0:05:02] }
+66... Qh3+ { [%clk 0:03:55] } 67. Kf2 { [%clk 0:03:41] } 67... Qg3+
+{ [%clk 0:03:48] } 68. Kf1 { [%clk 0:04:09] } 68... Qh3+ { [%clk 0:02:20] } 69.
+Kf2
+{ La ludantoj interkonsentis pri remiso (la pozicio aperis nur la duan
+fojon). Kun 69 movoj, la plej longa partio de la matĉo.
+
+Sindarov gajnas la matĉon 7½:5½, unu partion antaŭ la fino — la 14-a
+partio ne estos ludata. Li estas la 19-a nediskutebla mondĉampiono de
+ŝako kaj la unua el Uzbekio (Rustam Kasimĝanov estis FIDE-ĉampiono en
+2004–2005, kiam la titolo estis dividita). Je 21 jaroj kaj 2 tagoj li
+estas la dua plej juna mondĉampiono — post Gukesh, kiu gajnis la titolon
+18-jara en 2024.
+
+Sindarov: „Ĉiuj ludas ŝakon por iĝi mondĉampiono, kaj hodiaŭ mi vere
+atingis tion.“ Pri la partio: „Gukesh ludis mirindan partion. […] Kun
+blanko oni havis neniun ideon krom stari kaj defendi.“ (ABC News)
+
+Gukesh: „Mi ĉiam batalis ĝis la fino en mia kariero; se mi devis fali,
+mi falos batalante.“ (IANS) [%clk 0:04:34] }
+1/2-1/2
