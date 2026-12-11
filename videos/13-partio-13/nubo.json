@@ -61,5 +61,17 @@
   "cp": -79,
   "mate": null,
   "pv": "g6b6 c4e4 h7g8 e4d5 g8f8 d5a8 f8e7 a8e4 b6e6 e4b7"
+ },
+ "4Q3/5Nbk/4p2p/p5p1/P2pq1P1/1P5P/5P2/5K2 w - -": {
+  "depth": 44,
+  "cp": -377,
+  "mate": null,
+  "pv": "f7d6 e4d5 d6c4 d4d3 f1g1 d3d2 c4d2 d5d2 e8e6 d2b4"
+ },
+ "8/7k/8/p1b3p1/P5P1/1P4KP/5P2/8 w - -": {
+  "depth": 21,
+  "cp": -587,
+  "mate": null,
+  "pv": "f2f3 c5b4 g3f2 b4d6 f2e3 h7g6 e3d4 g6f6 b3b4 d6b4"
  }
 }
