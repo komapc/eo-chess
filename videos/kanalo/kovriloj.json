@@ -206,6 +206,29 @@
      "kredito": "TheBoburshokh, CC BY 4.0"
     }
    ]
+  },
+  "kuriero13": {
+   "supro": "MONDĈAMPIONECO 2026 · PARTIO 13",
+   "pgn": "videos/13-partio-13/partio-13.pgn",
+   "ply": 111,
+   "sagoj": [
+    "g7f8"
+   ],
+   "signo": "Bf8!",
+   "grande": "UNU KURIERO",
+   "plato": "ĈU VI TROVUS ĜIN?",
+   "fotoj": [
+    {
+     "dosiero": "videos/13-partio-13/bildoj/fotoj/gukesh.jpg",
+     "nomo": "GUKEŜ",
+     "kredito": "Foto: Frans Peeters, CC BY-SA 2.0"
+    },
+    {
+     "dosiero": "videos/13-partio-13/bildoj/fotoj/sindarov.jpg",
+     "nomo": "SINDAROV",
+     "kredito": "TheBoburshokh, CC BY 4.0"
+    }
+   ]
   }
  },
  "videoj": {
@@ -224,6 +247,8 @@
   "videos/mallongaj/short/video/short-tt.mp4": "nul",
   "videos/12-partio-12/video/short-remiso-tt.mp4": "remiso12",
   "videos/12-partio-12/video/short-remiso-yt.mp4": "remiso12",
-  "videos/tp-12-musi-12/video/short-musi12-tt.mp4": "musi12"
+  "videos/tp-12-musi-12/video/short-musi12-tt.mp4": "musi12",
+  "videos/13-partio-13/video/short-kuriero-tt.mp4": "kuriero13",
+  "videos/13-partio-13/video/short-kuriero-yt.mp4": "kuriero13"
  }
 }

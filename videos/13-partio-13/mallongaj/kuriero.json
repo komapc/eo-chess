@@ -1,0 +1,311 @@
+{
+ "titolo": "La kuriero · partio 13",
+ "rapido": 1.4,
+ "scenoj": [
+  {
+   "peco": "1.1",
+   "ply": 111,
+   "linio": "56. Qxd1",
+   "sinsekvo": [
+    {
+     "je": 0,
+     "grande": "Partio 13",
+     "grande2": "Sindarov – Gukeŝ"
+    },
+    {
+     "je": 0.2,
+     "grande": "7 : 5",
+     "grande2": "al Sindarov sufiĉas remiso"
+    },
+    {
+     "je": 0.503,
+     "grande": "½",
+     "grando": 260,
+     "grande2": "= mondĉampiono"
+    },
+    {
+     "je": 0.698,
+     "foto": "gukesh",
+     "grande": "Ŝanco!",
+     "grande2": "por Gukeŝ"
+    }
+   ]
+  },
+  {
+   "peco": "1.2",
+   "ply": 111,
+   "linio": "56. Qxd1",
+   "sinsekvo": [
+    {
+     "je": 0,
+     "grande": "10:59",
+     "grande2": "Gukeŝ: horloĝo"
+    },
+    {
+     "je": 0.384,
+     "grande": "12 s",
+     "ruga": true,
+     "grande2": "kaj li ludas…"
+    },
+    {
+     "je": 0.756,
+     "variajxo": [
+      "Qe4+"
+     ],
+     "linio": "56… Qe4+",
+     "grande": "56… Qe4+",
+     "grande2": "damo e4 — ŝako!"
+    }
+   ]
+  },
+  {
+   "peco": "1.3",
+   "ply": 111,
+   "linio": "56. Qxd1",
+   "sinsekvo": [
+    {
+     "je": 0,
+     "grande": "Sed…",
+     "grande2": "la forta movo estis alia"
+    },
+    {
+     "je": 0.179,
+     "variajxo": [
+      "Bf8"
+     ],
+     "linio": "56… Bf8!",
+     "grande": "56… Bf8!",
+     "grande2": "kuriero f8!"
+    },
+    {
+     "je": 0.299,
+     "variajxo": [
+      "Bf8",
+      "Qd3+"
+     ],
+     "linio": "56… Bf8! 57. Qd3+",
+     "grande": "57. Qd3+",
+     "grande2": "la kuriero revenas"
+    },
+    {
+     "je": 0.472,
+     "variajxo": [
+      "Bf8",
+      "Qd3+",
+      "Kg7",
+      "Qd7+",
+      "Kh6"
+     ],
+     "lumoj": [
+      "h6:o"
+     ],
+     "linio": "… 57… Kg7 58. Qd7+ Kh6",
+     "grande": "58… Kh6",
+     "grande2": "la reĝo kaŝiĝas sur h6"
+    },
+    {
+     "je": 0.66,
+     "variajxo": [
+      "Bf8",
+      "Qd3+",
+      "Kg7",
+      "Qd7+",
+      "Kh6",
+      "Qc6+",
+      "Bd6"
+     ],
+     "lumoj": [
+      "d6:b",
+      "h6:o"
+     ],
+     "linio": "… 58… Kh6 59. Qc6+ Bd6",
+     "grande": "59… Bd6",
+     "grande2": "la kuriero kovras la reĝon"
+    },
+    {
+     "je": 0.833,
+     "variajxo": [
+      "Bf8",
+      "Qd3+",
+      "Kg7",
+      "Qd7+",
+      "Kh6",
+      "Qc6+",
+      "Bd6"
+     ],
+     "lumoj": [
+      "d6:b",
+      "h6:o"
+     ],
+     "linio": "56… Bf8! — Sesse",
+     "grande": "–2,0",
+     "grando": 200,
+     "grande2": "granda avantaĝo por nigro"
+    }
+   ]
+  },
+  {
+   "peco": "1.4",
+   "ply": 111,
+   "variajxo": [
+    "Bf8"
+   ],
+   "linio": "56… Bf8!",
+   "sinsekvo": [
+    {
+     "je": 0,
+     "foto": "gukesh",
+     "grande": "„Ĝi estas tre komputila venko.“",
+     "grando": 76,
+     "grande2": "— Gukeŝ"
+    }
+   ]
+  },
+  {
+   "peco": "1.5",
+   "ply": 112,
+   "linio": "56… Qe4+",
+   "sinsekvo": [
+    {
+     "je": 0,
+     "foto": "sindarov",
+     "grande": "56… Qe4+",
+     "grande2": "kaj nun Sindarov…"
+    },
+    {
+     "je": 0.436,
+     "foto": "sindarov",
+     "grande": "3",
+     "grando": 260,
+     "grande2": "solaj movoj sinsekve"
+    }
+   ]
+  },
+  {
+   "peco": "1.6",
+   "ply": 112,
+   "linio": "56… Qe4+",
+   "sinsekvo": [
+    {
+     "je": 0,
+     "grande": "1",
+     "grando": 200,
+     "grande2": "sola movo"
+    },
+    {
+     "je": 0.105,
+     "ply": 113,
+     "linio": "57. f3!",
+     "grande": "57. f3!",
+     "grande2": "1 · sola movo"
+    },
+    {
+     "je": 0.295,
+     "ply": 114,
+     "variajxo": [
+      "Qc2+"
+     ],
+     "linio": "57… Qd4 58. Qc2+!",
+     "grande": "58. Qc2+!",
+     "grande2": "2 · sola movo — ŝako!"
+    },
+    {
+     "je": 0.179,
+     "ply": 116,
+     "linio": "58… Kh6",
+     "grande": "3",
+     "grando": 200,
+     "grande2": "kaj tri…"
+    },
+    {
+     "je": 0.678,
+     "ply": 117,
+     "linio": "59. h4!!",
+     "ruga": true,
+     "grande": "59. h4!!",
+     "grande2": "3 · sola movo"
+    },
+    {
+     "je": 0.849,
+     "ply": 117,
+     "linio": "59. h4!!",
+     "ruga": true,
+     "lumoj": [
+      "h4"
+     ],
+     "grande": "59. h4!!",
+     "grande2": "ofero! · Sesse: 0,00"
+    }
+   ]
+  },
+  {
+   "peco": "1.7",
+   "ply": 117,
+   "linio": "59. h4!!",
+   "lumoj": [
+    "h4"
+   ],
+   "sinsekvo": [
+    {
+     "je": 0,
+     "foto": "gukesh",
+     "grande": "„Mi tute maltrafis, ke li havas h4.“",
+     "grando": 76,
+     "grande2": "— Gukeŝ"
+    }
+   ]
+  },
+  {
+   "peco": "1.8",
+   "ply": 137,
+   "linio": "69. Kf2 · ½–½",
+   "sinsekvo": [
+    {
+     "je": 0,
+     "grande": "+10",
+     "grande2": "movojn poste"
+    },
+    {
+     "je": 0.208,
+     "grande": "½ – ½",
+     "grande2": "69 movoj"
+    },
+    {
+     "je": 0.436,
+     "foto": "sindarov",
+     "grande": "7½ : 5½",
+     "grande2": "Sindarov venkas la matĉon"
+    },
+    {
+     "je": 0.618,
+     "foto": "sindarov",
+     "grande": "19",
+     "grando": 260,
+     "grande2": "la 19-a mondĉampiono!"
+    }
+   ]
+  },
+  {
+   "peco": "1.9",
+   "ply": 111,
+   "linio": "56… ?",
+   "sagoj": [
+    "g7f8:r"
+   ],
+   "sinsekvo": [
+    {
+     "je": 0,
+     "grande": "Ĉu vi trovus Bf8?",
+     "grando": 100,
+     "grande2": ""
+    },
+    {
+     "je": 0.546,
+     "grande": "Ĉu vi trovus Bf8?",
+     "grando": 100,
+     "grande2": "Skribu en la komentoj!"
+    }
+   ]
+  }
+ ]
+}
