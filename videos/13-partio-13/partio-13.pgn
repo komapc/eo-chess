@@ -18,10 +18,11 @@
 Blanke ludas la defianto Sindarov, kiu gvidas 7:5; nigre — la mondĉampiono
 Gukesh. La matĉo daŭras 14 partiojn, do por venki necesas 7½ poentoj: al
 Sindarov sufiĉas remiso. Gukesh devas venki per la nigraj pecoj.
-Komentoj: laŭ la unuaj raportoj (Chess.com, ANI, IANS, ABC News) kaj la
-gazetara konferenco post la partio. Tempoj: laŭ la elsendo de Lichess; malnovaj partioj: laŭ
-la majstra datumbazo de Lichess; taksoj: Sesse (analysis.sesse.net), la
-nubo de Lichess kaj Stockfish. }
+Komentoj: laŭ Yannick Pelletier (FIDE), Mark Crowther (TWIC), Anthony
+Levin (Chess.com), la raportoj de ANI, IANS kaj ABC News kaj la gazetara
+konferenco post la partio. Tempoj: laŭ la elsendo de Lichess; malnovaj
+partioj: laŭ la majstra datumbazo de Lichess kaj TWIC; taksoj: Sesse
+(analysis.sesse.net), la nubo de Lichess kaj Stockfish. }
 1. e4 { [%clk 1:59:58] } 1... c5
 { La unua Sicilia defendo de Gukesh en la matĉo. En la 6-a partio
 Sindarov ludis ĝin per la nigraj pecoj kaj venkis. [%clk 1:59:54] }
@@ -42,91 +43,144 @@ peonojn; nigro ricevas la du kurierojn. [%clk 1:59:01] }
 10. O-O { [%clk 1:52:49] } 10... Bg4 { [%clk 1:58:57] } 11. h3
 { [%clk 1:50:31] } 11... Bh5 { [%clk 1:58:51] } 12. Nc3 { [%clk 1:43:53] }
 12... e6 { [%clk 1:57:54] } 13. Ne4 { [%clk 1:36:30] } 13... d5
-{ Nova movo laŭ la majstra datumbazo de Lichess: antaŭe la pozicio aperis
-en nur unu partio (Boudry – Alexakis, 2022), kie nigro ludis 13... h6.
-Post la malfermo nigro havas la du kurierojn kaj aktivan ĉevalon (ANI). [%clk 1:50:02] }
-14. Ng3 { [%clk 1:35:56] } 14... Bg6 { [%clk 1:48:32] } 15. Bg5
-{ [%clk 1:32:53] } 15... Qd7 { [%clk 1:40:58] } 16. Rc1 { [%clk 1:32:23] }
-16... h6 { [%clk 1:40:30] } 17. Be3 { [%clk 1:22:50] } 17... Nc4
-{ [%clk 1:38:58] } 18. Qe2 $6
-{ Malpreciza movo (ANI). Laŭ la komputilo pli bona estis 18. Nh4 — la
-ĉevalo minacas preni la kurieron g6. Nun nigro ricevas iom pli bonan
-pozicion. [%clk 1:21:46] }
+{ La unua longa pensado de Gukesh: 7½ minutoj. Li fermas la centron.
+Laŭ Crowther (TWIC) tio estas pli batalema ol 13... dxe5. Laŭ Levin
+(Chess.com) — la plej akra elekto, kun peona strukturo kiel en la franca
+defendo, sed kun la kuriero h5 ekster la peona ĉeno. [%clk 1:50:02] }
+( 13... dxe5 ) 14. Ng3 { [%clk 1:35:56] } 14... Bg6 { [%clk 1:48:32] } 15. Bg5
+{ La nova movo laŭ TWIC. La pozicio post 14... Bg6 jam aperis en
+amatora partio (Panagiotakos – Tsangaropoulos, Ateno, 2007), kie blanko
+ludis 15. Be3. [%clk 1:32:53] }
+15... Qd7 { [%clk 1:40:58] } 16. Rc1 $6
+{ Laŭ TWIC kaj Chess.com pli forta estis 16. Nh4: la ĉevalo atakas la
+kurieron g6, kaj blanko povas pelpuŝi la peonon f4–f5. [%clk 1:32:23] }
+( 16. Nh4 c5 17. Nxg6 hxg6 18. Ne2 ) 16... h6 { [%clk 1:40:30] } 17. Be3
+{ [%clk 1:22:50] } 17... Nc4 { [%clk 1:38:58] } 18. Qe2 $6
+{ Malpreciza movo (ANI, TWIC, Chess.com). Pli bona estis 18. Nh4 — la
+ĉevalo denove atakas la kurieron g6 kaj poste saltas al h5, kontraŭ la
+peono g7. Nun nigro ricevas la du kurierojn kaj iom pli bonan pozicion
+— kaj preskaŭ 20 minutojn pli sur la horloĝo (Chess.com). [%clk 1:21:46] }
 ( 18. Nh4 Bh7 19. Nh5 ) 18... Be7 { [%clk 1:37:57] } 19. b3
 { 17 minutoj kaj 46 sekundoj — la plej longa pensado de Sindarov en la
 partio. [%clk 1:04:00] }
 19... Nxe3 { [%clk 1:37:33] } 20. Qxe3 { [%clk 1:03:47] } 20... O-O
 { [%clk 1:36:54] } 21. Ne2 { [%clk 1:03:24] } 21... Rfc8 { [%clk 1:24:23] } 22.
 Nf4 { [%clk 1:02:57] } 22... Bh7 { [%clk 1:23:47] } 23. Nd3 { [%clk 0:56:07] }
-23... Bxd3 { [%clk 1:20:21] } 24. Qxd3 { [%clk 0:56:05] } 24... c5
-{ [%clk 1:19:42] } 25. dxc5 { [%clk 0:55:42] } 25... Bxc5 { [%clk 1:19:37] }
-26. Rc2 { [%clk 0:50:52] } 26... Ba3 { [%clk 1:14:13] } 27. Rxc8+
-{ [%clk 0:47:12] } 27... Qxc8 { [%clk 1:14:08] } 28. g4 { [%clk 0:43:54] }
+23... Bxd3
+{ Laŭ Pelletier (FIDE), Gukesh lerte fordonis la du kurierojn, por ke
+nigro povu liberigi sin per ...c5. Laŭ Chess.com, Sindarov devigis tion
+per la manovro de la ĉevalo al d3. [%clk 1:20:21] }
+24. Qxd3 { [%clk 0:56:05] } 24... c5
+{ Gukesh pri sia plano (Chess.com): „Se mi sukcesus ludi ...c5, mi eble
+tute transprenus la ludon — kaj tio iom okazis.“ Post 25 movoj nigro
+havis la pli bonan peonan strukturon, la pli aktivajn pecojn kaj 25
+minutojn pli sur la horloĝo (FIDE). [%clk 1:19:42] }
+25. dxc5 { [%clk 0:55:42] } 25... Bxc5 { [%clk 1:19:37] } 26. Rc2
+{ [%clk 0:50:52] } 26... Ba3 $1
+{ La sola movo, kiu konservas la avantaĝon (TWIC): nun blanko ne povas
+interŝanĝi ĉiujn turojn. Sindarov poste diris, ke tiun pozicion li tute
+ne volis — „mi nur provis perdi kiel eble plej malrapide“ (TWIC). [%clk 1:14:13] }
+27. Rxc8+ { [%clk 0:47:12] } 27... Qxc8 { [%clk 1:14:08] } 28. g4 $6
+{ „Pseŭdo-aktiva“ movo (Pelletier, FIDE). Gukesh mem nomis ĝin „tre bona
+praktika provo“ (Chess.com). [%clk 0:43:54] }
 28... g6
 { Gukesh pensis 39 minutojn kaj 48 sekundojn — la plej longa pensado en
 la tuta matĉo (la dua: 36 minutoj kaj 14 sekundoj, ankaŭ de Gukesh, en
-la 1-a partio). Post tio li havis nur 34 minutojn por 12 movoj. [%clk 0:34:20] }
-29. Re1 { [%clk 0:38:31] } 29... a5 { [%clk 0:26:20] } 30. Kg2
-{ [%clk 0:31:41] } 30... Bf8 { [%clk 0:18:02] } 31. Re2 { [%clk 0:29:26] }
-31... Ra7 { [%clk 0:17:25] } 32. Rc2 { [%clk 0:28:18] } 32... Rc7
-{ [%clk 0:17:21] } 33. Rxc7 { [%clk 0:25:40] } 33... Qxc7
-{ Ĉiuj turoj forlasis la tabulon. Restas damoj, po unu malpeza peco kaj
+la 1-a partio). Laŭ Pelletier, la movo g4 havis „grandegan psikologian
+efikon“: Gukesh pripensis eblan blankan atakon. Post tio li havis nur 34
+minutojn por 12 movoj. FIDE kaj TWIC preferas 28... a5, kun la ideo
+interŝanĝi la damojn post 29. g5 Qa6 — tiu finalo estus tre malagrabla
+por Sindarov. Chess.com proponas 28... Bc1!, sed Gukesh vidis variantojn,
+en kiuj blanko sin savas. [%clk 0:34:20] }
+( 28... a5 29. g5 Qa6 ) 29. Re1 { [%clk 0:38:31] } 29... a5 { [%clk 0:26:20] }
+30. Kg2 { [%clk 0:31:41] } 30... Bf8
+{ Nigro volis ludi 30... Ra7, sed tiam venas 31. Qe3, kaj la damo atakas
+samtempe la turon a7 kaj la peonon h6 (Chess.com). [%clk 0:18:02] }
+( 30... Ra7 $6 31. Qe3 ) 31. Re2 { [%clk 0:29:26] } 31... Ra7
+{ [%clk 0:17:25] } 32. Rc2 { [%clk 0:28:18] } 32... Rc7 { [%clk 0:17:21] } 33.
+Rxc7 { [%clk 0:25:40] } 33... Qxc7
+{ Ĉiuj turoj forlasis la tabulon. Laŭ Pelletier, en tia pozicio nigro
+prefere konservu la turojn. Restas damoj, po unu malpeza peco kaj
 peonoj — la taksoj montras egalecon. [%clk 0:17:20] }
 34. Qb5 { [%clk 0:24:53] } 34... Bb4 { [%clk 0:16:20] } 35. Qe2
 { [%clk 0:21:53] } 35... Kg7 { [%clk 0:15:18] } 36. Nd4 { [%clk 0:20:13] }
 36... g5 { [%clk 0:10:39] } 37. Nb5 { [%clk 0:08:38] } 37... Qc6
 { [%clk 0:07:44] } 38. a4 { [%clk 0:08:02] } 38... Kg8 { [%clk 0:06:03] } 39.
-Qf3 { [%clk 0:07:46] } 39... Bf8
+Qf3
+{ „La plej malbona ŝajnas pasinta por Sindarov, sed Gukesh plu kreas
+problemojn“ (TWIC). [%clk 0:07:46] }
+39... Bf8
 { Gukesh havas nur 5 minutojn kaj 29 sekundojn por la 40-a movo. [%clk 0:05:29] }
-40. Qe3 { La 40-a movo: ambaŭ ricevas 30 pliajn minutojn. [%clk 0:36:35] }
+40. Qe3
+{ La 40-a movo: ambaŭ ricevas 30 pliajn minutojn. Ŝajnis, ke blanko
+regas ĉion (FIDE). [%clk 0:36:35] }
 40... Bg7 { [%clk 0:33:52] } 41. Nd6 { [%clk 0:31:49] } 41... Qc7
-{ [%clk 0:28:13] } 42. Qe2 { [%clk 0:29:53] } 42... Qc3
+{ [%clk 0:28:13] } 42. Qe2
+{ Laŭ Chess.com — la decido, kiu difinis la tutan pluan partion: la
+blanka damo forlasas e3, kaj la nigra damo eniras c3 kaj atakas la
+peonon e5. La komputilo tamen montras egalecon. [%clk 0:29:53] }
+42... Qc3
 { 12 minutoj kaj 34 sekundoj. Gukesh decidas preni la peonon e5. [%clk 0:16:09] }
 43. Qb5 $1
 { La sola bona movo: post 43. Qd1 aŭ 43. Qf3 nigro estus multe pli bona. [%clk 0:23:17] }
 ( 43. Qf3 Qxf3+ 44. Kxf3 Bxe5 ) 43... Qxe5 { [%clk 0:16:24] } 44. Qe8+
 { [%clk 0:23:43] } 44... Kh7 { [%clk 0:16:51] } 45. Qd7 $1
-{ Denove la sola movo (ANI), trovita en 6 sekundoj. [%clk 0:24:07] } 45... d4
-{ [%clk 0:14:03] } 46. Nxf7
+{ Denove la sola movo, trovita en 6 sekundoj. Pelletier: Sindarov
+„trovis la solan manieron resti en la ludo“. [%clk 0:24:07] }
+45... d4 { [%clk 0:14:03] } 46. Nxf7
 { La plej forta movo: post 46. Qc6 aŭ 46. Nc4 nigro estus pli bona. La
 blanka ĉevalo manĝas peonojn, la nigra peono d kuras al d1. [%clk 0:23:12] }
 ( 46. Nc4 $2 Qe4+ ) 46... Qe4+ { [%clk 0:14:25] } 47. Kg1 { [%clk 0:23:04] }
-47... d3 { [%clk 0:11:03] } 48. Nd8 { [%clk 0:22:18] } 48... Qe1+
-{ [%clk 0:10:04] } 49. Kg2 { [%clk 0:22:13] } 49... d2 { [%clk 0:09:44] } 50.
-Nxe6 { [%clk 0:22:07] } 50... Qe4+ { [%clk 0:09:47] } 51. Kh2
-{ [%clk 0:18:01] } 51... Qe5+ { [%clk 0:10:12] } 52. Kg2 { [%clk 0:18:27] }
-52... Qe4+ { [%clk 0:09:41] } 53. Kh2 { [%clk 0:18:48] } 53... Qe5+
-{ [%clk 0:10:10] } 54. Kg2
+47... d3 { [%clk 0:11:03] } 48. Nd8 $1
+{ Pelletier laŭdas ankaŭ ĉi tiun movon. La ĉevalo iras al e6 — de tie ĝi
+poste atingos g5. [%clk 0:22:18] }
+48... Qe1+ { [%clk 0:10:04] } 49. Kg2 { [%clk 0:22:13] } 49... d2
+{ [%clk 0:09:44] } 50. Nxe6 { [%clk 0:22:07] } 50... Qe4+ { [%clk 0:09:47] }
+51. Kh2 { [%clk 0:18:01] } 51... Qe5+ { [%clk 0:10:12] } 52. Kg2
+{ [%clk 0:18:27] } 52... Qe4+ { [%clk 0:09:41] } 53. Kh2 { [%clk 0:18:48] }
+53... Qe5+ { [%clk 0:10:10] } 54. Kg2
 { La pozicio aperas la duan fojon. Post 54... Qe4+ 55. Kh2 Qe5+ 56. Kg2 ĝi
 aperus la trian fojon: remiso — kaj Sindarov estus mondĉampiono. Gukesh
 devas ludi alie. [%clk 0:19:11] }
 54... d1=Q
-{ La peono iĝas damo! Sed ĝi tuj pereas: la blanka damo d7 gardas la
-kampon d1. Tamen la pozicio estas danĝera por blanko: laŭ Sesse, el 29
-eblaj movoj nur 3 ne perdas — la aliaj kondukas al mato. [%clk 0:10:34] }
-55. Nxg5+ $6
-{ Ludita en 20 sekundoj. Laŭ la komputilo pli bona estis 55. Qxd1 Qe4+
-56. Kg1 Qxe6: la ĉevalo pereas same, sed blanko staras pli bone. Nun la
-ĉevalo pereas kontraŭ unu peono. ANI: „Sindarov donis al Gukesh ŝancon
-ŝteli la partion.“ [%clk 0:19:21] }
-( 55. Qxd1 Qe4+ 56. Kg1 Qxe6 ) 55... hxg5 { [%clk 0:10:59] } 56. Qxd1
-{ [%clk 0:19:46] } 56... Qe4+ $6
-{ Ludita en 12 sekundoj — kaj tio estis la lasta ŝanco de Gukesh. Post
-56... Bf8! la kuriero revenas, la nigra reĝo kaŝiĝas sur h6, kaj la
-kuriero d6 haltigas la ŝakojn. Nigro havus pecon kontraŭ tri peonoj kaj
-grandan avantaĝon (Sesse: −2,0; la nubo de Lichess: −2,6). IANS:
-„Gukesh maltrafis la kurieran movon, kiu povus gajnigi al li la
-partion.“ [%clk 0:11:17] }
+{ La peono iĝas damo — la sola promocio en la tuta matĉo! Sed ĝi tuj
+pereas: la blanka damo d7 gardas la kampon d1. Tamen la pozicio estas
+danĝera por blanko: laŭ Sesse, el 29 eblaj movoj nur 3 ne perdas — la
+aliaj kondukas al mato. [%clk 0:10:34] }
+55. Nxg5+ $2
+{ „Strikte eraro, sed tre malfacile videbla por ambaŭ“ (TWIC). Ludita en
+20 sekundoj. Sindarov poste klarigis (FIDE): la ĉevalo pereus ĉiukaze,
+do kial ne preni per ĝi trian peonon, post f7 kaj e6? La varianton
+55. Qxd1 Qxe6 56. Qd3+ Qg6 57. Qc4 li vidis kaj opiniis, ke ankaŭ ĝi
+tenas — kaj laŭ la komputilo ĝi vere tenas
+(FIDE; Sesse: 0,00). ANI: „Sindarov donis al Gukesh
+ŝancon ŝteli la partion.“ [%clk 0:19:21] }
+( 55. Qxd1 Qxe6 56. Qd3+ Qg6 57. Qc4 ) 55... hxg5 { [%clk 0:10:59] } 56. Qxd1
+{ [%clk 0:19:46] } 56... Qe4+ $2
+{ Ludita en 12 sekundoj, kun pli ol 11 minutoj sur la horloĝo — kaj tio
+estis la lasta ŝanco de Gukesh. Laŭ TWIC li antaŭkalkulis tiun ŝakon de
+malproksime, sed ne vidis la blankan defendon. Post 56... Bf8! la
+kuriero revenas, la nigra reĝo kaŝiĝas sur h6, kaj la kuriero haltigas
+la ŝakojn (sur e7 aŭ d6). Nigro havus pecon kontraŭ tri peonoj kaj
+grandan avantaĝon (Sesse: −2,0; la nubo de Lichess: −2,6), kvankam
+„ankoraŭ certe ne klaran venkon“ (TWIC). Gukesh: „Mi povus paŭzi kaj
+pensi iom, sed mi ankoraŭ ne certas, ke mi trovus ...Bf8 — ĝi estas tre
+komputila venko.“ (Chess.com) [%clk 0:11:17] }
 ( 56... Bf8 $1 57. Qd3+ Kg7 58. Qd7+ Kh6 59. Qc6+ Bd6 ) 57. f3 $1
-{ La sola movo! Post ĉiuj aliaj nigro havus grandan avantaĝon (Sesse). Sindarov pensis 1 minuton kaj
-50 sekundojn. Laŭ ABC News, Gukesh kredis, ke post 56... Qe4+ li havas
-ŝancon venki, sed 57. f3 — simpla, sed malfacile trovebla movo —
-forigis ĝin. Gukesh: „Mi ne kredas, ke mi povas kulpigi min pro tio.
-Foje estas home malfacile kompreni, kio gajnas kaj kio estas remiso.“ [%clk 0:18:26] }
-57... Qd4 { [%clk 0:10:54] } 58. Qc2+ { [%clk 0:17:12] } 58... Kh6
-{ [%clk 0:11:14] } 59. h4 $1
-{ Denove la sola movo: post ĉiuj aliaj nigro havus gajnantan avantaĝon
-(la nubo de Lichess: −5 aŭ pli). Sindarov pensis 4 minutojn. [%clk 0:13:38] }
+{ La sola movo! Post ĉiuj aliaj nigro havus grandan avantaĝon (Sesse,
+TWIC). Sindarov pensis 1 minuton kaj 50 sekundojn. Laŭ ABC News, Gukesh
+kredis, ke post 56... Qe4+ li havas ŝancon venki, sed 57. f3 — simpla,
+sed malfacile trovebla movo — forigis ĝin. Gukesh: „Mi ne kredas, ke mi
+povas kulpigi min pro tio. Foje estas home malfacile kompreni, kio
+gajnas kaj kio estas remiso.“ [%clk 0:18:26] }
+57... Qd4 { [%clk 0:10:54] } 58. Qc2+ $1
+{ Ankaŭ ĉi tiu ŝako estas la sola movo (TWIC). [%clk 0:17:12] } 58... Kh6
+{ [%clk 0:11:14] } 59. h4 $3
+{ La tria sola movo sinsekve — kaj ofero de peono, kiu malfermas la
+nigran reĝon (Chess.com: „brila ofero“). Post ĉiuj aliaj nigro havus
+gajnantan avantaĝon (la nubo de Lichess: −5 aŭ pli). Sindarov pensis 4
+minutojn. Gukesh poste konfesis, ke ĝuste ĉi tiun movon li ne vidis
+(FIDE, TWIC). [%clk 0:13:38] }
 59... gxh4 { [%clk 0:10:56] } 60. Qc1+ { [%clk 0:12:26] } 60... Kh7
 { [%clk 0:10:30] } 61. Qg5 { [%clk 0:12:20] } 61... Bf6 { [%clk 0:07:07] } 62.
 Qxa5
@@ -134,24 +188,34 @@ Qxa5
 kurieron kaj unu peonon. La taksoj: egaleco. [%clk 0:11:36] }
 62... Be5 { [%clk 0:06:49] } 63. Qe1 { [%clk 0:04:50] } 63... Qb2+
 { [%clk 0:07:15] } 64. Kf1 { [%clk 0:05:17] } 64... Qh2 { [%clk 0:06:31] } 65.
-Qe4+ { [%clk 0:04:38] } 65... Kg7 { [%clk 0:06:43] } 66. f4 { [%clk 0:05:02] }
+Qe4+ { [%clk 0:04:38] } 65... Kg7 { [%clk 0:06:43] } 66. f4
+{ Sindarov: „Nur post f4. Nur post f4.“ Nur ĉi tie li estis certa, ke
+li tenos la remison (FIDE, TWIC, Chess.com). [%clk 0:05:02] }
 66... Qh3+ { [%clk 0:03:55] } 67. Kf2 { [%clk 0:03:41] } 67... Qg3+
 { [%clk 0:03:48] } 68. Kf1 { [%clk 0:04:09] } 68... Qh3+ { [%clk 0:02:20] } 69.
 Kf2
 { La ludantoj interkonsentis pri remiso (la pozicio aperis nur la duan
-fojon). Kun 69 movoj, la plej longa partio de la matĉo.
+fojon); laŭ Chess.com, Gukesh antaŭe ridetis al si. Kun 69 movoj, la
+plej longa partio de la matĉo.
 
 Sindarov gajnas la matĉon 7½:5½, unu partion antaŭ la fino — la 14-a
 partio ne estos ludata. Li estas la 19-a nediskutebla mondĉampiono de
 ŝako kaj la unua el Uzbekio (Rustam Kasimĝanov estis FIDE-ĉampiono en
 2004–2005, kiam la titolo estis dividita). Je 21 jaroj kaj 2 tagoj li
 estas la dua plej juna mondĉampiono — post Gukesh, kiu gajnis la titolon
-18-jara en 2024.
+18-jara en 2024. La fermo de la matĉo: la 12-an de decembro en CERN.
 
 Sindarov: „Ĉiuj ludas ŝakon por iĝi mondĉampiono, kaj hodiaŭ mi vere
 atingis tion.“ Pri la partio: „Gukesh ludis mirindan partion. […] Kun
-blanko oni havis neniun ideon krom stari kaj defendi.“ (ABC News)
+blanko oni havis neniun ideon krom stari kaj defendi.“ (ABC News) Pri
+Gukesh: „Post du malvenkoj sinsekve reveni kaj ludi tiel forte — mi
+neniam vidis iun kiel li.“ (Chess.com)
 
 Gukesh: „Mi ĉiam batalis ĝis la fino en mia kariero; se mi devis fali,
-mi falos batalante.“ (IANS) [%clk 0:04:34] }
+mi falos batalante.“ (IANS) „Estas iom triste, kaj samtempe mi
+sentas faciliĝon.“ (Chess.com) Antaŭ la unua demando de la gazetara konferenco
+li gratulis Sindarov, kaj poste iris al la spektantoj, kiuj restis ĝis
+la fino.
+Pelletier (FIDE) memorigas la malnovan sportan regulon: „Venku kun gracio
+kaj malvenku kun digno.“ [%clk 0:04:34] }
 1/2-1/2
