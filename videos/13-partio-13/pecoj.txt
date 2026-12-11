@@ -1,0 +1,142 @@
+Pecoj por registrado — 13-partio-13. Dosiernomo: <peco>-<preno>.wav, ekz. 1.3-a.wav, 1.3-b.wav
+
+
+0. TEASERO
+[0.1]  ~9 s
+Tridek naŭ minutoj por unu sola movo — la plej longa pensado en la tuta matĉo.
+[0.2]  ~9 s
+Poste — ĉirkaŭ dek kvin solaj movoj sinsekve. Unu eraro, kaj la partio estas perdita.
+[0.3]  ~8 s
+Kaj unu kuriero, kiu povis ŝanĝi ĉion. Ĉu hodiaŭ ni konos la novan mondĉampionon?
+
+1. ENKONDUKO
+[1.1]  ~6 s
+Saluton, karaj ŝakemaj geesperantistoj, kaj bonvenon al la kanalo Ŝakludo!
+[1.2]  ~18 s
+Post dek du partioj Sindarov gvidas per sep kontraŭ kvin. Restas du partioj. Por venki en la matĉo necesas sep poentoj kaj duono — do al Sindarov sufiĉas unu remiso.
+[1.3]  ~12 s
+Gukeŝ devas venki per la nigraj pecoj — kaj poste venki denove. Nur tiel li povas egaligi kaj savi sian titolon.
+
+2. MALFERMO: LA SICILIA DEFENDO
+[2.1]  ~18 s
+Peono e kvar — kaj Gukeŝ respondas per peono co kvin: la Sicilia defendo, la unuan fojon en la matĉo. Ĝuste per ĝi Sindarov venkis lin en la sesa partio.
+[2.2]  ~11 s
+Sed Sindarov ne iras en la akrajn teoriajn liniojn. Peono co tri — la Alapin-varianto, trankvila kaj fidinda.
+[2.3]  ~15 s
+Post kelkaj movoj Gukeŝ elektas maloftan movon: peono a ses. En la majstra datumbazo, el pli ol du mil kvarcent partioj — nur tridek naŭ.
+[2.4]  ~11 s
+Blanko donas sian kurieron kontraŭ la ĉevalo. La nigraj peonoj nun estas difektitaj, sed nigro ricevas la du kurierojn.
+[2.5]  ~29 s
+Gukeŝ pensas sep minutojn kaj duonon, kaj fermas la centron: peono do kvin. Li poste diris, ke li konis la teorion ĝis la dek-unua movo, kaj ĝojis pri la malekvilibra pozicio. La komputilo ne tre ŝatas ĝin, sed tian pozicion estas multe pli malfacile ludi — precipe por blanko.
+[2.6]  ~8 s
+Kuriero go kvin — nova movo. Kaj tuj poste venas la unua malprecizaĵo.
+[2.7]  ~19 s
+Turo co unu — ludita preskaŭ tuj. Pli forta estis ĉevalo ho kvar: la ĉevalo atakas la kurieron go ses, kaj blanko povus puŝi la peonon fo al fo kvin kaj fo kvin.
+[2.8]  ~20 s
+Du movojn poste — damo e du, kaj denove ĉevalo ho kvar estis pli bona. Nun nigro havas la iom pli bonan pozicion — kaj pli ol dek kvin minutojn pli sur la horloĝo.
+
+3. STARI KAJ DEFENDI
+[3.1]  ~21 s
+Sindarov pensas preskaŭ dek ok minutojn por la plej simpla movo: peono bo tri. Sed ĉi tiu paŭzo estis ĝusta. Li akceptis la novan realon: de nun — neniuj aktivaj movoj. Nur atendi kaj precize defendi.
+[3.2]  ~20 s
+Gukeŝ fordonas unu kurieron kontraŭ ĉevalo — por povi ludi sian ŝatatan movon: peono co kvin. „Se mi sukcesas ludi co kvin, mi eble tute transprenos la ludon“, li diris. Kaj tio iom okazis.
+[3.3]  ~12 s
+Kuriero a tri! La sola movo, kiu konservas la avantaĝon: la kuriero malhelpas blankon interŝanĝi ĉiujn turojn sur la linio co.
+[3.4]  ~16 s
+Sindarov poste konfesis: „En ĉi tiu pozicio estas tiel triste ludi per blanko. Li havas neniun ideon — nur stari kaj defendi. Mi nur provis ne perdi rapide.“
+[3.5]  ~24 s
+Kaj tiam li faras movon, pri kiu la fakuloj malkonsentas: peono go kvar. Por iuj — pseŭdo-aktiva movo, kiu nur malfortigas la reĝon. Por aliaj — rimarkinda praktika provo, kiu donas kontraŭludon. Gukeŝ mem nomis ĝin tre bona praktika provo.
+[3.6]  ~12 s
+Ĉar Gukeŝ nun pensas tridek naŭ minutojn kaj kvardek ok sekundojn — la plej longa pensado en la tuta matĉo.
+[3.7]  ~16 s
+Li longe kalkulis kurieron co unu kaj ŝatis ĝin. Sed li vidis, ke blanko ricevas sufiĉe da ludo por la peono: „Mi ne kredas, ke tio estis gajnebla.“
+[3.8]  ~16 s
+Do li ludis peonon go ses — malvolonte, ĉar nun la peono ho ses estas malforta. La komentistoj preferis peonon a kvin, kun la ideo interŝanĝi la damojn.
+[3.9]  ~9 s
+Post peono go kvin venus damo a ses, kaj la finalo estus tre malagrabla por blanko.
+[3.10]  ~11 s
+Nu, ĉiuj turoj forlasas la tabulon. Restas la damoj, po unu malpeza peco kaj peonoj. La komputilo montras egalecon.
+[3.11]  ~18 s
+Sed la horloĝo malpleniĝas. Post la tridek-naŭa movo Sindarov havas malpli ol ok minutojn, Gukeŝ — kvin minutojn kaj duonon. Ambaŭ atingas la kvardekan movon kaj ricevas tridek pliajn minutojn.
+
+4. UNU MOVO TRO AKTIVA
+[4.1]  ~17 s
+Kvardek unu movoj. Ĉio ŝajnas trankvila. La blanka damo staras sur e tri kaj gardas ĉion. Sindarov havas duonhoron — kaj povas simple movi la reĝon tien kaj reen.
+[4.2]  ~15 s
+Sed post nur du minutoj li ludas damon e du. Objektive — ankoraŭ remiso. Sed de nun blanko devos trovi ĉirkaŭ dek kvin solajn movojn sinsekve.
+[4.3]  ~25 s
+Gukeŝ tuj kaptas la ŝancon. Li pensas dek du minutojn kaj kalkulas ĝis ĉirkaŭ la kvindeka movo. Damo co tri — kaj la peono e kvin falos. Ŝanco, kiu eble ne revenos: en la sekva movo Sindarov remetus la damon al e tri.
+
+5. LA SOVAĜA FAZO
+[5.1]  ~18 s
+La sola bona movo: damo bo kvin! Se damo fo tri, post la interŝanĝo de la damoj nigro prenas la peonon e kvin — kaj liaj peonoj kuras al la promocio.
+[5.2]  ~15 s
+Nigro prenas la peonon e kvin. Damo e ok, ŝako; reĝo ho sep. Kaj nun la natura movo — ĉevalo prenas fo sep — perdas tuj!
+[5.3]  ~14 s
+Post la ŝako de e kvar la blanka reĝo ne havas bonan kampon. Sindarov trovas la solan movon en ses sekundoj: damo do sep!
+[5.4]  ~18 s
+Nun komenciĝas la vetkuro. La nigra peono do kuras al la promocio; la blanka ĉevalo manĝas la peonojn ĉirkaŭ la nigra reĝo. Ĉevalo do ok — alie blanko povus tuj rezigni.
+[5.5]  ~19 s
+La nigra damo donas ŝakojn: e kvar, e kvin, e kvar, e kvin. La sama pozicio aperas la duan fojon. Ankoraŭ unu fojon — kaj la partio estas remiso, kaj Sindarov estas mondĉampiono.
+[5.6]  ~9 s
+Gukeŝ ne ripetas. Peono do unu — iĝas damo! La sola promocio en la tuta matĉo.
+[5.7]  ~10 s
+La nova damo tuj pereas — la blanka damo gardas do unu. Sed la pozicio estas danĝera.
+[5.8]  ~8 s
+Blanko havas dudek naŭ eblajn movojn. Laŭ la komputilo, nur tri ne perdas.
+
+6. LA KURIERO
+[6.1]  ~14 s
+Sindarov elektas en dudek sekundoj: ĉevalo prenas go kvin, ŝako. La ĉevalo pereus ĉiukaze — do kial ne preni per ĝi ankoraŭ unu peonon?
+[6.2]  ~26 s
+De malproksime li planis alian vojon — preni la novan damon tuj. Tiu varianto tenas. Sed li pensis: „Kun tri peonoj kontraŭ la kuriero ne eblas perdi.“ Kaj poste li konfesis: „Mi eraris. Se li trovus kuriero fo ok, mi estus en granda danĝero.“
+[6.3]  ~14 s
+Peono prenas go kvin, damo prenas do unu. Gukeŝ havas dek unu minutojn. Kaj nun venas la decida momento de la tuta matĉo.
+[6.4]  ~7 s
+Post dek du sekundoj: damo e kvar, ŝako. La movo aspektas gajnanta.
+[6.5]  ~21 s
+Sed la forta movo estis alia: kuriero fo ok! La kuriero revenas, la reĝo kaŝiĝas sur ho ses, kaj la kuriero kovras ĝin kontraŭ la ŝakoj. La komputilo montras minus du — granda avantaĝo por nigro.
+[6.6]  ~12 s
+Gukeŝ: „Mi povus paŭzi kaj pensi iom, sed mi ne certas, ke mi trovus ĝin. Ĝi estas tre komputila venko.“
+[6.7]  ~25 s
+Li vidis la pozicion multajn movojn antaŭe. Li timis nur, ke blanko interŝanĝos la damojn — sed trovis belan ruzon: post la interŝanĝo la nigra kuriero venas al do kvar kaj co kvin, kaj la finalo estas perdita por blanko. „Mi pensis: finite.“
+
+7. TRI SOLAJ MOVOJ
+[7.1]  ~15 s
+Sed Sindarov devas trovi tri solajn movojn sinsekve. Unu: peono fo tri! Nun la damo ne povas eniri e unu, kaj la reĝo havas kampojn.
+[7.2]  ~4 s
+Du: damo co du — ŝako!
+[7.3]  ~13 s
+Kaj tri: peono ho kvar! Ofero! Sindarov pensas kvar minutojn kaj fordonas peonon, por malfermi la nigran reĝon. Ĉiuj aliaj movoj perdas.
+[7.4]  ~10 s
+Gukeŝ: „Kiel blanko povus travivi post fo tri? Sed mi tute maltrafis, ke li havas ho kvar.“
+[7.5]  ~14 s
+Kaj Sindarov: „Nun mi sentis min pli komforte. Almenaŭ estas iom da kontraŭludo. Antaŭe mi ĉiam pensis, ke mi povas perdi per unu movo.“
+[7.6]  ~24 s
+De ĉi tie Sindarov ludas perfekte. Damo go kvin atakas du peonojn; damo prenas a kvin. Nun blanko havas kvar peonojn kontraŭ kuriero kaj peono. La nigraj damo kaj kuriero staras tiel, ke blanko ne povas doni eĉ unu ŝakon.
+[7.7]  ~15 s
+Sindarov havas dek unu minutojn — kaj uzas sep por unu movo: damo e unu. La damo revenas al sia reĝo, kaj li kalkulis ĝin perfekte.
+[7.8]  ~12 s
+Peono fo kvar. Sindarov poste diris: „Nur post fo kvar. Nur post fo kvar mi sciis, ke mi ne perdos.“
+[7.9]  ~10 s
+Tri movojn poste Gukeŝ proponas remison. Sesdek naŭ movoj — la plej longa partio de la matĉo.
+
+8. FINO: LA NOVA MONDĈAMPIONO
+[8.1]  ~11 s
+Sindarov gajnas la matĉon per sep kaj duono kontraŭ kvin kaj duono. La dek-kvara partio ne plu necesas.
+[8.2]  ~16 s
+Javokhir Sindarov estas la dek-naŭa mondĉampiono de ŝako — la unua el Uzbekio. Li estas dudek unu-jara: pli juna estis nur Gukeŝ, kiu gajnis la titolon dek ok-jara.
+[8.3]  ~18 s
+Kaj en la tuta jaro du mil dudek ses Sindarov perdis nur kvar el pli ol sesdek klasikaj partioj. „Ĉi tiu jaro estas mia plej bona jaro en ŝako“, li diris.
+[8.4]  ~7 s
+„Ĉiuj ludas ŝakon por iĝi mondĉampiono, kaj hodiaŭ mi vere atingis tion.“
+[8.5]  ~21 s
+Gukeŝ gratulis lin antaŭ la unua demando de la gazetara konferenco. „Estas iom triste, kaj samtempe mi sentas faciliĝon“, li diris. „Se mi devis fali, mi falos batalante.“ Kaj li vere batalis ĝis la lasta movo.
+[8.6]  ~13 s
+Sindarov respondis: „Iujn aferojn, kiujn vi havas, laŭ mi neniu havas. Mi esperas, ke vi ripozos, revenos kaj denove disbatos nin ĉiujn.“
+[8.7]  ~19 s
+Kaj Peter Svidler resumis: „Ni jam sciis, ke li estas eble la plej danĝera atakanto en la mondo. Sed se li nun povas ankaŭ tiel defendi, iĝas tre malklare, kiel oni venku lin.“
+[8.8]  ~14 s
+Ĉiujn dek tri partiojn de la matĉo, kun komentoj en Esperanto, vi trovos en nia retejo — la ligilo estas en la priskribo.
+[8.9]  ~12 s
+Se la video plaĉis al vi, ŝatu ĝin kaj abonu la kanalon. Ĝis la venonta video — kaj bonan ŝakludon!
