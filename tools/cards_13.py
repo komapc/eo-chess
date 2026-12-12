@@ -152,18 +152,18 @@ def card_database(out, F):
     img, d = canvas()
     header(d, HDR)
     b = pos(16)
-    bp = board_png(b, 760, lastmove=b.peek())
-    img.paste(bp, (96, 170), bp)
-    d.text((940, 170), "Malofta movo", font=font(72, True), fill=TEXT)
-    d.text((944, 265), "Lichess: majstraj partioj post 8. cxd4", font=font(40), fill=ACCENT)
+    bp = board_png(b, 880, lastmove=b.peek())   # как доска в video_partio.py (BOARD, BX, BY): не прыгает
+    img.paste(bp, (180, 150), bp)
+    d.text((1110, 150), "Malofta movo", font=font(72, True), fill=TEXT)
+    d.text((1114, 240), "Lichess: majstraj partioj post 8. cxd4", font=font(40), fill=ACCENT)
     y = 350
     for mv, cnt, col in rows:
-        d.rounded_rectangle([934, y - 10, 1830, y + 76], radius=14, fill=PANEL)
-        d.text((964, y + 6), mv, font=font(46, True), fill=col)
-        d.text((1360, y + 12), f"{cnt} el 2423", font=font(42, col == ACCENT2), fill=col)
+        d.rounded_rectangle([1100, y - 10, 1880, y + 76], radius=14, fill=PANEL)
+        d.text((1124, y + 6), mv, font=font(46, True), fill=col)
+        d.text((1440, y + 12), f"{cnt} el 2423", font=font(42, col == ACCENT2), fill=col)
         y += 100
-    d.text((944, y + 14), "8… a6 — nur 39 partioj", font=font(40, True), fill=ACCENT2)
-    d.text((96, 990), "Fonto: Lichess, majstraj partioj (klasikaj, de 2200)", font=font(28), fill=MUTED)
+    d.text((1114, y + 14), "8… a6 — nur 39 partioj", font=font(40, True), fill=ACCENT2)
+    d.text((1114, 1040), "Fonto: Lichess, majstraj partioj (klasikaj, de 2200)", font=font(28), fill=MUTED)
     img.save(out / "03-datumbazo.png")
 
 
@@ -175,18 +175,18 @@ def card_thinks(out, F):
     img, d = canvas()
     header(d, HDR)
     b = pos(56)
-    bp = board_png(b, 760, lastmove=b.peek())
-    img.paste(bp, (96, 170), bp)
-    d.text((940, 170), "La plej longaj pensadoj", font=font(64, True), fill=TEXT)
-    d.text((944, 258), "en la tuta matĉo — ĉiuj de Gukeŝ", font=font(40), fill=ACCENT)
+    bp = board_png(b, 880, lastmove=b.peek())   # как доска в video_partio.py (BOARD, BX, BY): не прыгает
+    img.paste(bp, (180, 150), bp)
+    d.text((1110, 150), "La plej longaj pensadoj", font=font(56, True), fill=TEXT)
+    d.text((1114, 236), "en la tuta matĉo — ĉiuj de Gukeŝ", font=font(40), fill=ACCENT)
     y = 340
     for t, mv, p, col in rows:
-        d.rounded_rectangle([934, y - 10, 1830, y + 86], radius=14, fill=PANEL)
-        d.text((964, y), t, font=font(64 if col == ACCENT2 else 52, True), fill=col)
-        d.text((1250, y + 14), mv, font=font(44, True), fill=col)
-        d.text((1560, y + 18), p, font=font(38), fill=MUTED)
+        d.rounded_rectangle([1100, y - 10, 1880, y + 86], radius=14, fill=PANEL)
+        d.text((1124, y), t, font=font(64 if col == ACCENT2 else 52, True), fill=col)
+        d.text((1340, y + 14), mv, font=font(44, True), fill=col)
+        d.text((1640, y + 18), p, font=font(38), fill=MUTED)
         y += 110
-    d.text((96, 990), "Fonto: horloĝoj de la elsendo (Lichess)", font=font(28), fill=MUTED)
+    d.text((1114, 1040), "Fonto: horloĝoj de la elsendo (Lichess)", font=font(28), fill=MUTED)
     img.save(out / "05-pensado.png")
 
 
@@ -195,17 +195,17 @@ def card_clock(out, F):
     img, d = canvas()
     header(d, HDR)
     b = pos(78)
-    bp = board_png(b, 760, lastmove=b.peek())
-    img.paste(bp, (96, 170), bp)
-    d.text((940, 170), "La horloĝo", font=font(72, True), fill=TEXT)
-    d.text((944, 265), "post la 39-a movo", font=font(40), fill=ACCENT)
+    bp = board_png(b, 880, lastmove=b.peek())   # как доска в video_partio.py (BOARD, BX, BY): не прыгает
+    img.paste(bp, (180, 150), bp)
+    d.text((1110, 150), "La horloĝo", font=font(72, True), fill=TEXT)
+    d.text((1114, 240), "post la 39-a movo", font=font(40), fill=ACCENT)
     for i, (nomo, tempo, col) in enumerate([("Sindarov · blanke", "7:46", TEXT), ("Gukeŝ · nigre", "5:29", ACCENT2)]):
         y = 350 + i * 250
-        d.rounded_rectangle([934, y, 1830, y + 220], radius=18, fill=PANEL)
-        d.text((964, y + 20), nomo, font=font(40, True), fill=MUTED)
-        d.text((964, y + 70), tempo, font=font(120, True), fill=col)
-    d.text((944, 870), "post la 40-a movo: + 30 minutoj", font=font(44, True), fill=ACCENT2)
-    d.text((944, 940), "28… g6 — 39:48", font=font(40), fill=TEXT)
+        d.rounded_rectangle([1100, y, 1880, y + 220], radius=18, fill=PANEL)
+        d.text((1124, y + 20), nomo, font=font(40, True), fill=MUTED)
+        d.text((1124, y + 70), tempo, font=font(120, True), fill=col)
+    d.text((1114, 870), "post la 40-a movo: + 30 minutoj", font=font(44, True), fill=ACCENT2)
+    d.text((1114, 940), "28… g6 — 39:48", font=font(40), fill=TEXT)
     img.save(out / "06-horlogxo-39.png")
 
 

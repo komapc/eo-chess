@@ -232,7 +232,7 @@ Peono prenas go kvin, damo prenas do unu. Gukeŝ havas dek unu minutojn. Kaj nun
 Post dek du sekundoj: damo e kvar, ŝako. La movo aspektas gajnanta.
 
 [EKRANO: tabulo #111 → #150 — 56… Bf8! 57. Qd3+ Kg7 58. Qd7+ Kh6 59. Qc6+ Bd6; ekde „Sed la forta“]
-[EKRANO: jaro -2,0 „Sesse“ ĉe „minus du“ dum 3]
+[EKRANO: jaro -2.0 „Sesse“ ĉe „minus du“ dum 3]
 
 Sed la forta movo estis alia: kuriero fo ok! La kuriero revenas, la reĝo kaŝiĝas sur ho ses, kaj la kuriero kovras ĝin kontraŭ la ŝakoj. La komputilo montras minus du — granda avantaĝo por nigro.
 
