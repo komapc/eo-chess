@@ -42,17 +42,17 @@ Post dek du partioj Sindarov gvidas per sep kontraŭ kvin. Restas du partioj. Po
 
 [EKRANO: tabulo #0]
 
-Gukeŝ devas venki per la nigraj pecoj — kaj poste venki denove. Nur tiel li povas egaligi kaj savi sian titolon.
+Gukeŝ devas venki per la nigraj pecoj — kaj poste venki denove. Nur tiel li povas egaligi kaj atingi la „tajbrekon“.
 
 ---
 
 ## 2. Malfermo: la Sicilia defendo  (~2:00)
-*RU: 1…c5 — первая сицилианская Гукеша в матче; в 6-й партии Синдаров сыграл её чёрными и выиграл. 2.c3 — Алапин, надёжная репутация (Свидлер). 8…a6 — редкий: 39 из 2423 (база мастеров Lichess). 9.Bxc6+ bxc6 — два слона у чёрных, пешки сдвоены. 13…d5 — 7½ мин; Гукеш знал теорию до 11.h3 Bh5; Свидлер: «гораздо лучший практический выбор». 15.Bg5 — новинка (TWIC). 16.Rc1?! — почти мгновенно (Свидлер), лучше 16.Nh4 (#174–#178). 18.Qe2?! — лучше 18.Nh4 (#171–#173); у чёрных лучше позиция и ~17 мин больше (после 19.b3 — ~34).*
+*RU: 1…c5 — первая сицилианская Гукеша в матче; в 6-й партии Синдаров сыграл её чёрными и выиграл. 2.c3 — Алапин, надёжная репутация (Свидлер). 8…a6 — редкий: 39 из 2423 (база мастеров Lichess). 9.Bxc6+ bxc6 — два слона у чёрных, пешка a6 изолирована. 13…d5 — 7:52 (без добавки до 40-го хода); Гукеш знал теорию до 11.h3 Bh5; Свидлер: «гораздо лучший практический выбор». 15.Bg5 — новинка (TWIC). 16.Rc1?! — почти мгновенно (Свидлер), лучше 16.Nh4 (#174–#178). 18.Qe2?! — лучше 18.Nh4 (#171–#173); у чёрных лучше позиция и ~17 мин больше (после 19.b3 — ~34).*
 
 [EKRANO: tabulo #0 → #2 — 1. e4 c5]
 [EKRANO: bildoj/02b-malfermoj.png ĉe „la unuan fojon“ dum 5]
 
-Peono e kvar — kaj Gukeŝ respondas per peono co kvin: la Sicilia defendo, la unuan fojon en la matĉo. Ĝuste per ĝi Sindarov venkis lin en la sesa partio.
+Peono e kvar — kaj Gukeŝ respondas per peono co kvin: lia unua Sicilia defendo en la matĉo. Ĝuste per ĝi Sindarov venkis lin en la sesa partio.
 
 [EKRANO: tabulo #3 — 2. c3]
 
@@ -67,9 +67,9 @@ Post kelkaj movoj Gukeŝ elektas maloftan movon: peono a ses. En la majstra datu
 
 Blanko donas sian kurieron kontraŭ la ĉevalo. La nigraj peonoj nun estas difektitaj, sed nigro ricevas la du kurierojn.
 
-[EKRANO: tabulo #26 — 13… d5; grande „7½ min“]
+[EKRANO: tabulo #26 — 13… d5; grande „~8 min“]
 
-Gukeŝ pensas sep minutojn kaj duonon, kaj fermas la centron: peono do kvin. Li poste diris, ke li konis la teorion ĝis la dek-unua movo, kaj ĝojis pri la malekvilibra pozicio. La komputilo ne tre ŝatas ĝin, sed tian pozicion estas multe pli malfacile ludi — precipe por blanko.
+Gukeŝ pensas preskaŭ ok minutojn, kaj fermas la centron: peono do kvin. Li poste diris, ke li konis la teorion ĝis la dek-unua movo, kaj ĝojis pri la malekvilibra pozicio. La komputilo ne tre ŝatas ĝin, sed tian pozicion estas multe pli malfacile ludi — precipe por blanko.
 
 [EKRANO: tabulo #29 — 15. Bg5; grande „NOVA MOVO“]
 
@@ -77,7 +77,7 @@ Kuriero go kvin — nova movo. Kaj tuj poste venas la unua malprecizaĵo.
 
 [EKRANO: tabulo #31 — 16. Rc1?!; poste #174 → #178]
 
-Turo co unu — ludita preskaŭ tuj. Pli forta estis ĉevalo ho kvar: la ĉevalo atakas la kurieron go ses, kaj blanko povus puŝi la peonon fo al fo kvin kaj fo kvin.
+Turo co unu — ludita preskaŭ tuj. Pli forta estis ĉevalo ho kvar: la ĉevalo atakas la kurieron go ses, kaj blanko povus puŝi la peonon fo antaŭen — al fo kvar kaj fo kvin.
 
 [EKRANO: tabulo #35 — 18. Qe2?!; poste #171 → #173]
 [EKRANO: bildoj/04-horlogxo-18.png ĉe „dek kvin minutojn“ dum 4]
@@ -95,7 +95,7 @@ Sindarov pensas preskaŭ dek ok minutojn por la plej simpla movo: peono bo tri. 
 
 [EKRANO: tabulo #46 → #48 — 23… Bxd3 24. Qxd3 c5]
 
-Gukeŝ fordonas unu kurieron kontraŭ ĉevalo — por povi ludi sian ŝatatan movon: peono co kvin. „Se mi sukcesas ludi co kvin, mi eble tute transprenos la ludon“, li diris. Kaj tio iom okazis.
+Gukeŝ fordonas unu kurieron kontraŭ ĉevalo — por povi ludi la liberigan movon: peono co kvin. „Se mi sukcesus ludi co kvin, mi eble tute transprenus la ludon“, li diris. Kaj tio iom okazis.
 
 [EKRANO: tabulo #52 — 26… Ba3!; sago a3→c1]
 
@@ -103,15 +103,15 @@ Kuriero a tri! La sola movo, kiu konservas la avantaĝon: la kuriero malhelpas b
 
 [EKRANO: foto sindarov + citaĵo]
 
-Sindarov poste konfesis: „En ĉi tiu pozicio estas tiel triste ludi per blanko. Li havas neniun ideon — nur stari kaj defendi. Mi nur provis ne perdi rapide.“
+Sindarov poste konfesis: „En ĉi tiu pozicio estas tiel triste ludi per blanko. Blanko havas neniun ideon — nur stari kaj defendi. Mi nur provis ne perdi tre rapide.“
 
 [EKRANO: tabulo #55 — 28. g4!?]
 
-Kaj tiam li faras movon, pri kiu la fakuloj malkonsentas: peono go kvar. Por iuj — pseŭdo-aktiva movo, kiu nur malfortigas la reĝon. Por aliaj — rimarkinda praktika provo, kiu donas kontraŭludon. Gukeŝ mem nomis ĝin tre bona praktika provo.
+Kaj tiam li faras movon, pri kiu la fakuloj malkonsentas: peono go kvar. Por iuj — pseŭdo-aktiva movo. Por aliaj — rimarkinda kaj tre bona: blanko ricevas kontraŭludon. Gukeŝ mem nomis ĝin tre bona praktika provo.
 
 [EKRANO: bildoj/05-pensado.png]
 
-Ĉar Gukeŝ nun pensas tridek naŭ minutojn kaj kvardek ok sekundojn — la plej longa pensado en la tuta matĉo.
+Kaj Gukeŝ nun pensas tridek naŭ minutojn kaj kvardek ok sekundojn — la plej longa pensado en la tuta matĉo.
 
 [EKRANO: tabulo #55 + sago f8→c1 (kuriero co unu)]
 
@@ -148,7 +148,7 @@ Sed post nur du minutoj li ludas damon e du. Objektive — ankoraŭ remiso. Sed 
 
 [EKRANO: tabulo #84 — 42… Qc3; sago c3→e5; grande „12:34“]
 
-Gukeŝ tuj kaptas la ŝancon. Li pensas dek du minutojn kaj kalkulas ĝis ĉirkaŭ la kvindeka movo. Damo co tri — kaj la peono e kvin falos. Ŝanco, kiu eble ne revenos: en la sekva movo Sindarov remetus la damon al e tri.
+Gukeŝ kaptas la ŝancon. Li pensas dek du minutojn kaj kalkulas ĝis ĉirkaŭ la kvindeka movo. Damo co tri — kaj la peono e kvin falos. Ŝanco, kiu eble ne revenos: en la sekva movo Sindarov remetus la damon al e tri.
 
 ---
 
@@ -157,7 +157,7 @@ Gukeŝ tuj kaptas la ŝancon. Li pensas dek du minutojn kaj kalkulas ĝis ĉirka
 
 [EKRANO: tabulo #85 — 43. Qb5!; poste #162 → #165]
 
-La sola bona movo: damo bo kvin! Se damo fo tri, post la interŝanĝo de la damoj nigro prenas la peonon e kvin — kaj liaj peonoj kuras al la promocio.
+La sola bona movo: damo bo kvin! Se damo fo tri, post la interŝanĝo de la damoj nigro prenas la peonon e kvin — kaj la finalo estas perdita por blanko.
 
 [EKRANO: tabulo #88 — 44… Kh7]
 
@@ -198,7 +198,7 @@ Sindarov elektas en dudek sekundoj: ĉevalo prenas go kvin, ŝako. La ĉevalo pe
 
 [EKRANO: tabulo #151 → #155]
 
-De malproksime li planis alian vojon — preni la novan damon tuj. Tiu varianto tenas. Sed li pensis: „Kun tri peonoj kontraŭ la kuriero ne eblas perdi.“ Kaj poste li konfesis: „Mi eraris. Se li trovus kuriero fo ok, mi estus en granda danĝero.“
+De malproksime li planis alian vojon — preni la novan damon tuj. Tiu varianto tenas. Sed li pensis: „Kun tri peonoj kontraŭ la kuriero ne eblas perdi.“ Kaj poste li konfesis: „Mi eraris. Se li trovus kurieron fo ok, mi estus en granda danĝero.“
 
 [EKRANO: tabulo #111 — 56. Qxd1; grande „10:59“]
 
@@ -227,7 +227,7 @@ Li vidis la pozicion multajn movojn antaŭe. Li timis nur, ke blanko interŝanĝ
 
 [EKRANO: tabulo #113 — 57. f3!; grande „1“]
 
-Sed Sindarov devas trovi tri solajn movojn sinsekve. Unu: peono fo tri! Nun la damo ne povas eniri e unu, kaj la reĝo havas kampojn.
+Sed Sindarov devas trovi tri solajn movojn sinsekve. Unu: peono fo tri! Simpla movo, sed malfacile trovebla — kaj la sola.
 
 [EKRANO: tabulo #115 — 58. Qc2+!; grande „2“]
 
@@ -255,7 +255,7 @@ Sindarov havas dek unu minutojn — kaj uzas sep por unu movo: damo e unu. La da
 
 [EKRANO: tabulo #131 — 66. f4]
 
-Peono fo kvar. Sindarov poste diris: „Nur post fo kvar. Nur post fo kvar mi sciis, ke mi ne perdos.“
+Peono fo kvar. Sindarov poste diris: „Nur post fo kvar. Nur post fo kvar.“ Nur tiam li estis certa, ke li tenos la remison.
 
 [EKRANO: tabulo #137 — 69. Kf2; grande „½ – ½“, „69“]
 
@@ -272,11 +272,11 @@ Sindarov gajnas la matĉon per sep kaj duono kontraŭ kvin kaj duono. La dek-kva
 
 [EKRANO: bildoj/10-cxampiono.png]
 
-Javokhir Sindarov estas la dek-naŭa mondĉampiono de ŝako — la unua el Uzbekio. Li estas dudek unu-jara: pli juna estis nur Gukeŝ, kiu gajnis la titolon dek ok-jara.
+Javokhir Sindarov estas la dek-naŭa mondĉampiono de ŝako — la unua nediskutebla mondĉampiono el Uzbekio. Li estas dudek unu-jara: pli juna estis nur Gukeŝ, kiu gajnis la titolon dek ok-jara.
 
 [EKRANO: bildoj/11-2026.png]
 
-Kaj en la tuta jaro du mil dudek ses Sindarov perdis nur kvar el pli ol sesdek klasikaj partioj. „Ĉi tiu jaro estas mia plej bona jaro en ŝako“, li diris.
+Kaj li rakontis, ke en la tuta jaro du mil dudek ses li perdis nur kvar el pli ol sesdek klasikaj partioj. „Ĉi tiu jaro estas mia plej bona jaro en ŝako“, li diris.
 
 [EKRANO: foto sindarov + citaĵo]
 
@@ -309,7 +309,7 @@ Se la video plaĉis al vi, ŝatu ĝin kaj abonu la kanalon. Ĝis la venonta vide
 - ✓ **1… c5 — la unua Sicilia de Gukeŝ**; la 6-a: Gukeŝ – Sindarov 0–1, Sicilia (Hyperaccelerated Dragon) — `analizo.pgn`.
 - ✓ **8… a6: 39 el 2423** — `esploro/masters.json` (post 8. cxd4).
 - ✓ **15. Bg5 — nova movo** — TWIC (Panagiotakos – Tsangaropoulos 2007: 15. Be3).
-- ✓ **Horloĝoj** — `faktoj.md`, `partio-13.pgn`: 13… d5 7½ min; 19. b3 17:46; 28… g6 39:48 (la dua: 36:14, partio 1); post la 39-a: Sindarov 7:46, Gukeŝ 5:29; 42. Qe2 ~2:26; 42… Qc3 12:34; 45. Qd7 6 s; 55. Nxg5+ 20 s; post 55… hxg5 Gukeŝ 10:59, 56… Qe4+ 12 s; 57. f3 1:50; 59. h4 ~4 min; 63. Qe1 ~7 min (11:36 → 4:50).
+- ✓ **Horloĝoj** — `faktoj.md`, `partio-13.pgn`: 13… d5 7:52 (`analizo.pgn`: „7½“ — korektu ĉe la venonta ĝisdatigo de la retejo); 19. b3 17:46; 28… g6 39:48 (la dua: 36:14, partio 1); post la 39-a: Sindarov 7:46, Gukeŝ 5:29; 42. Qe2 ~2:26; 42… Qc3 12:34; 45. Qd7 6 s; 55. Nxg5+ 20 s; post 55… hxg5 Gukeŝ 10:59, 56… Qe4+ 12 s; 57. f3 1:50; 59. h4 ~4 min; 63. Qe1 ~7 min (11:36 → 4:50).
 - ✓ **„pli ol dek kvin minutojn pli“ post 18. Qe2** — horloĝoj: Sindarov 81:46, Gukeŝ 98:58 → ~17 min (Chess.com: „preskaŭ 20“); post 19. b3 — ~34 min.
 - ✓ **„ĉirkaŭ dek kvin solaj movoj“** — Svidler („like 15 only moves in a row“) — hiperbolo, tial „ĉirkaŭ“.
 - ✓ **3 el 29** — Sesse post 54… d1=Q (`analizo.pgn`).
