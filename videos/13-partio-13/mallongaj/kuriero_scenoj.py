@@ -102,7 +102,7 @@ def main():
             {"je": j("1.3", "kovr", fb=0.62), "variajxo": BF, "lumoj": ["d6:b", "h6:o"], "linio": "… 58… Kh6 59. Qc6+ Bd6",
              "grande": "59… Bd6", "grande2": "la kuriero kovras la reĝon"},
             {"je": j("1.3", "nigro", fb=0.8), "variajxo": BF, "lumoj": ["d6:b", "h6:o"], "linio": "56… Bf8! — Sesse",
-             "grande": "–2,0", "grando": 200, "grande2": "granda avantaĝo por nigro"}]},
+             "grande": "–2.0", "grando": 200, "grande2": "granda avantaĝo por nigro"}]},
         {"peco": "1.4", "ply": 111, "variajxo": BF[:1], "linio": "56… Bf8!", "sinsekvo": [
             {"je": 0, "foto": "gukesh", "grande": "„Ĝi estas tre komputila venko.“", "grando": 76, "grande2": "— Gukeŝ"}]},
         {"peco": "1.5", "ply": 112, "linio": "56… Qe4+", "sinsekvo": [
