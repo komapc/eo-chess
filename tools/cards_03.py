@@ -91,7 +91,7 @@ def game(n, ply=None):
     """Позиция партии n из трансляции (после ply полуходов; по умолчанию — конечная) и последний ход."""
     with PGN.open(encoding="utf-8") as f:
         while (g := chess.pgn.read_game(f)) is not None:
-            if g.headers["Round"].startswith(f"{n}."):
+            if g.headers["Round"].split(".")[0] == str(n):
                 break
     b = g.board()
     moves = list(g.mainline_moves())[:ply]
