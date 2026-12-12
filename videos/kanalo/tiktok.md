@@ -36,6 +36,7 @@ Sume 682 en 3 tagoj (meze 136); komentoj 0. TikTok donas ~120 al ĉiu afiŝo, Yo
 | 14 | `videos/10-partio-10/video/short-damoj-tt-k.mp4` | partio 10, aktuala (tekstoj: `videos/10-partio-10/mallongaj/tiktok.md`) |
 | 15 | `videos/12-partio-12/video/short-remiso-tt-k.mp4` | partio 12, YouTube Short publika 8.12 ~23:40; ✓ TikTok AFIŜITA 8.12 ~23:47 «Now» (aŭtoro mem; kontrolo trapasita; dosiero -yt-k = identa al -tt-k) |
 | 16 | `videos/tp-12-musi-12/video/short-musi12-tt-k.mp4` | tokipona (unua ne-esperanta provo sur @sxakludo); ✓ AFIŜITA 10.12 ~19:00 «Now» de Claude per TikTok Studio (loka Chrome); priskribo: `videos/tp-12-musi-12/youtube.md` «TikTok» |
+| 17 | `videos/13-partio-13/video/short-kuriero-tt-k.mp4` | partio 13, YouTube Short HSrho1QlJgM publika 12.12 16:52; ✓ AFIŜITA 12.12 ~17:30 «Now» de Claude per TikTok Studio (loka Chrome); priskribo: `videos/13-partio-13/mallongaj/tiktok.md` |
 
 Afiŝita jam: `videos/09-partio-9/video/short-pesilo-tt.mp4` (6.12 20:33).
 
