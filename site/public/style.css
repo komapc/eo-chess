@@ -39,13 +39,24 @@ p { margin: 0 0 8px; }
 .note { color: var(--muted); font-size: 14px; margin-top: 10px; }
 
 .top { padding: 24px 0 8px; }
-.nav { display: flex; flex-wrap: wrap; column-gap: 18px; row-gap: 6px; font-size: 15px; margin-bottom: 14px; }
-.nav::before { content: ""; width: 30px; height: 30px; margin: -5px -6px -5px 0; align-self: center;
-  background: url(/logo.png) center / contain no-repeat; }                    /* логотип ŝakludo (tools/logo.py) */
+.nav { display: flex; flex-wrap: wrap; align-items: center; column-gap: 18px; row-gap: 6px; font-size: 15px; margin-bottom: 14px; }
 .nav a { color: var(--muted); text-decoration: none; padding-bottom: 3px; border-bottom: 2px solid transparent; white-space: nowrap; }
 @media (max-width: 400px) { .nav { column-gap: 12px; } }
 .nav a:hover { color: var(--text); }
 .nav a[aria-current="page"] { color: var(--text); border-bottom-color: var(--accent); }
+/* menuo de 14.12.2026 (tools/navo.py): logotipo + nomo = ĉefpaĝo; dekstre la ŝaltilo EO|TP */
+.nav .marko { display: inline-flex; align-items: center; gap: 8px; color: var(--text); font-weight: 700; }
+.nav .marko::before { content: ""; width: 30px; height: 30px; margin: -5px 0; flex: none;
+  background: url(/logo.png) center / contain no-repeat; }                    /* логотип ŝakludo (tools/logo.py) */
+.nav .marko[aria-current="page"] { border-bottom-color: transparent; }
+.nav .lingvoj { margin-left: auto; display: flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; font-size: 13px; }
+.nav .lingvoj > * { padding: 2px 9px; border: 0; }
+.nav .lingvoj a { color: var(--muted); }
+.nav .lingvoj a:hover { color: var(--text); background: var(--panel); }
+.nav .lingvoj .nun { background: var(--accent); color: #0b130f; font-weight: 700; }
+@media (max-width: 480px) {
+  .nav .marko span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
 .kicker { color: var(--accent); font-weight: 700; letter-spacing: .04em; text-transform: uppercase; font-size: 14px; }
 .kicker a { text-decoration: none; }
 .sub { color: var(--muted); }
@@ -275,6 +286,14 @@ th[aria-sort="descending"] .ord::after { content: " ▼"; opacity: 1; color: var
 .afisxoj .karto h2 { font-size: 20px; line-height: 1.3; margin: 2px 0 6px; }
 .karto .dato { color: var(--muted); font-size: 13px; margin: 0 0 4px; }
 .speco { color: var(--accent2); }
+/* la plej nova afiŝo sur la ĉefpaĝo (tools/blogo_site.py: elstara) */
+.karto.elstara { display: grid; grid-template-columns: 240px 1fr; gap: 20px; align-items: start; padding: 18px 20px; }
+.elstara-tabulo img { display: block; width: 100%; height: auto; border-radius: 4px; }
+.karto.elstara h3 { font-size: 22px; margin: 2px 0 8px; }
+.karto.elstara p { color: var(--text); margin-bottom: 8px; }
+.karto.elstara p.dato { color: var(--muted); }
+.karto.elstara .pli { margin: 12px 0 0; }
+@media (max-width: 600px) { .karto.elstara { grid-template-columns: 1fr; } .elstara-tabulo { max-width: 240px; } }
 .afisxo { max-width: 720px; font-size: 17px; line-height: 1.65; margin-top: 12px; }
 .afisxo h2 { font-size: 22px; margin: 30px 0 10px; }
 .afisxo h3 { font-size: 18px; margin: 24px 0 8px; }

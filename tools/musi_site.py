@@ -104,7 +104,7 @@ def head(title, desc, url):
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/style.css?v=20261129d">
+<link rel="stylesheet" href="/style.css?v=20261214a">
 <script defer src="/wiki.js?v=20261129a"></script>
 <script defer src="https://geo.lipu.dev/consent.js" data-ga="G-FJK1YTK2XB" data-notice="off" data-accent="var(--accent)" data-msg="lipu ni li kepeken ilo Google Analytics (kuki) la, mi sona e nanpa pi jan lukin."></script>
 </head>
@@ -113,8 +113,10 @@ def head(title, desc, url):
 '''
 
 
+# ŝaltilo EO|TP kiel en tools/navo.py: EO kondukas al la sama paĝo en eo.chess.lipu.dev
 NAV = ('<nav class="nav" aria-label="lipu"><a href="/">utala</a><a href="/musi/"{cur}>musi</a>'
-       '<a href="https://eo.chess.lipu.dev/" hreflang="eo" lang="eo">esperante</a></nav>')
+       '<span class="lingvoj" aria-label="toki"><a href="https://eo.chess.lipu.dev{eo}" hreflang="eo" lang="eo" '
+       'title="Esperanto">EO</a><span class="nun" lang="tok" title="toki pona">TP</span></span></nav>')
 FOOT = '''
 <footer>
   <p>lipu ni li lipu lawa ala. lipu ni li lon <a href="https://lipu.dev/">lipu.dev</a>.</p>
@@ -147,7 +149,7 @@ def game_page(n, game, pgn_name):
             f"World Chess Championship 2026, game {n}: annotated in Toki Pona.")
     return head(title, desc, url) + f'''
 <header class="top">
-  {NAV.format(cur=' aria-current="page"')}
+  {NAV.format(cur=' aria-current="page"', eo=f'/partioj/{n}/')}
   <p class="kicker"><a href="/musi/">musi</a> · {date_tp(h["Date"])}</p>
   <h1>musi nanpa {n}: {w} – {b}, {res}</h1>
   <p class="sub">walo: {w} ({h.get("WhiteElo", "")}). pimeja: {b} ({h.get("BlackElo", "")}). toki pona lon tawa, en nasin ante, en tenpo.</p>
@@ -190,7 +192,7 @@ def index_page(items):
                 "World Chess Championship 2026, Gukesh vs Sindarov: annotated games in Toki Pona.",
                 f"{BASE}/musi/").replace("</head>", LD_MUSI + "\n</head>", 1) + f'''
 <header class="top">
-  {NAV.format(cur=' aria-current="page"')}
+  {NAV.format(cur=' aria-current="page"', eo='/partioj/')}
   <p class="kicker"><a href="https://www.youtube.com/@musi-pi-jan-lawa-moli">musi pi jan lawa moli</a> · <a href="{WIKI}toki_pona">toki pona</a></p>
   <h1>musi ale</h1>
   <p class="sub">musi ale pi jan Kukesi en jan Sintalo, kepeken toki pona lili lon tawa.</p>
