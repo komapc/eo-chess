@@ -9,12 +9,16 @@
 import html
 import io
 import json
+import sys
 from pathlib import Path
 from urllib.parse import quote
 
 import chess
 import chess.pgn
 import chess.svg
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import navo  # noqa: E402  la menuo de la retejo
 
 RADIK = Path(__file__).resolve().parent.parent
 DATUMOJ = RADIK / "data" / "mallongaj.json"
@@ -142,7 +146,7 @@ def main():
 <div class="wrap">
 
 <header class="top">
-  <nav class="nav" aria-label="Paĝoj"><a href="/">Hejmo</a><a href="/partioj/">Matĉo 2026</a><a href="/glosaro/">Glosaro</a><a href="/mallongaj/" aria-current="page">Mallongaj partioj</a><a href="/tcec/">TCEC</a><a href="/tekstoj/">Tekstoj</a><a href="https://tp.chess.lipu.dev/" hreflang="tok" lang="tok">toki pona</a></nav>
+  {navo.html("/mallongaj/")}
   <p class="kicker"><a href="https://www.youtube.com/@%C5%9Dakludo">ŝakludo</a> · ŝako esperante</p>
   <h1>La plej mallongaj partioj de la mondĉampionecoj</h1>
   <p class="sub">La <a href="/partioj/6/">sesa partio</a> de la matĉo 2026 daŭris nur 25 movojn — post 25… Qxc4 Gukeŝ rezignis. Ĉu tio estas rekordo? Tute ne: en la matĉoj por la titolo de 1886 ĝis 2026 dek unu rezultaj partioj estis eĉ pli mallongaj. Kaj la remisoj kaj la partioj sen eĉ unu movo estas aparta historio.</p>

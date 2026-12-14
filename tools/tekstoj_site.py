@@ -22,6 +22,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import navo  # noqa: E402  la menuo de la retejo
 from numeroj import ciferoj  # noqa: E402  числа цифрами (сценарий для чтения — словами)
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -240,7 +241,6 @@ VIDEOS = [
     },
 ]
 
-NAV = ('<nav class="nav" aria-label="Paĝoj"><a href="/">Hejmo</a><a href="/partioj/">Matĉo 2026</a><a href="/glosaro/">Glosaro</a><a href="/mallongaj/">Mallongaj partioj</a><a href="/tcec/">TCEC</a><a href="/tekstoj/" aria-current="page">Tekstoj</a><a href="https://tp.chess.lipu.dev/" hreflang="tok" lang="tok">toki pona</a></nav>')
 
 def ld_pagxo(nomo, url):
     """JSON-LD por paĝo de la retejo (WebPage → WebSite, eldonas la kanalo ŝakludo); kiel en partioj_site.py."""
@@ -419,7 +419,7 @@ def page():
 <div class="wrap">
 
 <header class="top">
-  {NAV}
+  {navo.html("/tekstoj/")}
   <p class="kicker"><a href="https://www.youtube.com/@%C5%9Dakludo">ŝakludo</a> · ŝako esperante</p>
   <h1>Tekstoj de la videoj</h1>
   <p class="sub">Kion ni diras en la videoj, por legi, kontroli aŭ uzi por lerni Esperanton.</p>
