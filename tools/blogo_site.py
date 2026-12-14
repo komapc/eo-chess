@@ -31,7 +31,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import navo  # noqa: E402  la menuo de la retejo
 
 BASE = "https://eo.chess.lipu.dev"
-CSS_V = "20261214h"
+CSS_V = "20261215a"
 MONATOJ = ["januaro", "februaro", "marto", "aprilo", "majo", "junio", "julio", "aŭgusto",
            "septembro", "oktobro", "novembro", "decembro"]
 SPECOJ = {"artikolo": "Artikolo", "prelego": "Prelego"}
@@ -271,8 +271,9 @@ def fontoj(korpo, dosiero, md):
             reen = "↑ " + " ".join(f'<a class="reen" href="#ref-{n}-{k}" aria-label="Reen al la teksto ({k})">{chr(96 + k)}</a>'
                                    for k in range(1, uzoj[n] + 1))
         eroj.append(f'<li id="fonto-{n}">{reen} {md.renderInline(difinoj[n])}</li>')
-    return korpo, ('<section class="fontoj" aria-labelledby="fontoj-title">\n<h2 id="fontoj-title">Fontoj</h2>\n<ol>\n'
-                   + "\n".join(eroj) + "\n</ol>\n</section>\n")
+    # faldita bloko (laŭ peto): la retumilo mem malfaldas ĝin, kiam oni alklakas [1] (#fonto-…)
+    return korpo, (f'<details class="fontoj" id="fontoj">\n<summary><h2>Fontoj <span class="nombro">({len(ordo)})</span></h2></summary>\n<ol>\n'
+                   + "\n".join(eroj) + "\n</ol>\n</details>\n")
 
 
 def bildigi(a):

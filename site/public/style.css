@@ -298,8 +298,11 @@ th[aria-sort="descending"] .ord::after { content: " ▼"; opacity: 1; color: var
 /* referencoj kiel en Vikipedio (tools/blogo_site.py: fontoj) */
 .afisxo sup.ref { font-size: 0.72em; line-height: 0; margin-left: 1px; }
 .afisxo sup.ref a { text-decoration: none; }
-.afisxo .fontoj { border-top: 1px solid var(--line); margin-top: 32px; }
-.afisxo .fontoj h2 { font-size: 19px; }
+.afisxo details.fontoj { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 0; margin: 32px 0 14px; }
+.afisxo details.fontoj summary { color: var(--text); padding: 16px 0 4px; margin: 0; }
+.afisxo details.fontoj summary h2 { display: inline; font-size: 19px; margin: 0; }
+.afisxo details.fontoj summary::marker { color: var(--accent); }
+.afisxo details.fontoj .nombro { color: var(--muted); font-weight: 400; font-size: 15px; }
 .afisxo .fontoj ol { font-size: 14px; line-height: 1.5; color: var(--muted); padding-left: 26px; }
 .afisxo .fontoj li { margin: 3px 0; }
 .afisxo .fontoj li:target { background: var(--panel); border-radius: 4px; }
