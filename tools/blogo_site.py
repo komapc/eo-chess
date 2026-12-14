@@ -30,7 +30,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import navo  # noqa: E402  la menuo de la retejo
 
 BASE = "https://eo.chess.lipu.dev"
-CSS_V = "20261214d"
+CSS_V = "20261214e"
 MONATOJ = ["januaro", "februaro", "marto", "aprilo", "majo", "junio", "julio", "aŭgusto",
            "septembro", "oktobro", "novembro", "decembro"]
 SPECOJ = {"artikolo": "Artikolo", "prelego": "Prelego"}
@@ -180,9 +180,54 @@ def kontroli_csp(dosiero, h):
                            "metu la dosieron en blogo/AAAA-MM-TT-nomo/")
 
 
+REF_RE = re.compile(r"\[\^([\w-]+)\](?!:)")
+FONTO_RE = re.compile(r"^\[\^([\w-]+)\]:[ \t]*(.+)$", re.M)
+
+
+def fontoj(korpo, dosiero, md):
+    """Referencoj kiel en Vikipedio: «…teksto.[^nomo]» kaj ie en la dosiero (kutime ĉe la fino) la linio
+    «[^nomo]: [Titolo](url) (angle). Retejo, dato.» → [1] en la teksto kaj la sekcio «Fontoj» ĉe la fino.
+    Unu fonto povas esti citita plurfoje (↑ a b, kiel en Vikipedio)."""
+    difinoj = {}
+    for m in FONTO_RE.finditer(korpo):
+        if m.group(1) in difinoj:
+            eraro(dosiero, f"[^{m.group(1)}] difinita dufoje")
+        difinoj[m.group(1)] = m.group(2).strip()
+    korpo = FONTO_RE.sub("", korpo)
+    ordo, uzoj = [], {}
+
+    def ref(m):
+        n = m.group(1)
+        if n not in difinoj:
+            eraro(dosiero, f"[^{n}] sen la linio «[^{n}]: …»")
+        if n not in uzoj:
+            ordo.append(n)
+            uzoj[n] = 0
+        uzoj[n] += 1
+        return f'<sup class="ref" id="ref-{n}-{uzoj[n]}"><a href="#fonto-{n}">[{ordo.index(n) + 1}]</a></sup>'
+
+    korpo = REF_RE.sub(ref, korpo)
+    if set(difinoj) - set(ordo):
+        eraro(dosiero, f"fontoj sen [^…] en la teksto: {sorted(set(difinoj) - set(ordo))}")
+    if not ordo:
+        return korpo, ""
+    eroj = []
+    for n in ordo:
+        if uzoj[n] == 1:
+            reen = f'<a class="reen" href="#ref-{n}-1" aria-label="Reen al la teksto">↑</a>'
+        else:
+            reen = "↑ " + " ".join(f'<a class="reen" href="#ref-{n}-{k}" aria-label="Reen al la teksto ({k})">{chr(96 + k)}</a>'
+                                   for k in range(1, uzoj[n] + 1))
+        eroj.append(f'<li id="fonto-{n}">{reen} {md.renderInline(difinoj[n])}</li>')
+    return korpo, ('<section class="fontoj" aria-labelledby="fontoj-title">\n<h2 id="fontoj-title">Fontoj</h2>\n<ol>\n'
+                   + "\n".join(eroj) + "\n</ol>\n</section>\n")
+
+
 def bildigi(a):
     env = {"dosiero": a["dosiero"], "diagramoj": []}
-    h = md_por(a["dosiero"]).render(a["korpo"], env)
+    md = md_por(a["dosiero"])
+    korpo, fontoj_html = fontoj(a["korpo"], a["dosiero"], md)
+    h = md.render(korpo, env) + fontoj_html
     if re.search(r"<h1\b", h):
         eraro(a["dosiero"], "uzu ## por subtitoloj: # estas la titolo de la afiŝo")
     kontroli_csp(a["dosiero"], h)
