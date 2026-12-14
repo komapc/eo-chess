@@ -14,7 +14,15 @@ c = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(c)
 
 
+def nomo_poentoj(d, y, nomo, poentoj, size, color):
+    """Nomo maldekstre, poentoj dekstre-ĝisrandigitaj ĉe x=620 (antaŭ la tabulo)."""
+    f = c.font(size, True)
+    d.text((50, y), nomo, font=f, fill=color)
+    d.text((620 - d.textlength(poentoj, font=f), y), poentoj, font=f, fill=color)
+
+
 def main(out):
+    """Arkivo de la matĉo (ekde 14.12.2026): fina poentaro kaj la nova mondĉampiono."""
     img, d = c.canvas((1200, 630))
     board = c.board_png(chess.Board(), 470)
     img.paste(board, (1200 - 470 - 40, 80), board)
@@ -22,13 +30,11 @@ def main(out):
     d.text((50, 44), "ŜAKLUDO · ŜAKO ESPERANTE", font=c.font(28, True), fill=c.ACCENT)
     d.text((50, 100), "Matĉo por la ŝaka", font=c.font(40, True), fill=c.TEXT)
     d.text((50, 148), "mondĉampioneco 2026", font=c.font(40, True), fill=c.TEXT)
-    d.text((50, 236), "GUKESH", font=c.font(78, True), fill=c.TEXT)
-    d.text((50, 330), "SINDAROV", font=c.font(78, True), fill=c.TEXT)
-    y = 452
-    for line in ("Poentaro · Kalendaro laŭ via horo", "Rekta tabulo · Glosaro"):
-        d.text((50, y), line, font=c.font(30), fill=c.ACCENT2)
-        y += 44
-    d.text((50, 566), "Ĝenevo · 24.11 – 12.12.2026", font=c.font(26), fill=c.MUTED)
+    nomo_poentoj(d, 236, "GUKESH", "5½", 72, c.MUTED)
+    nomo_poentoj(d, 330, "SINDAROV", "7½", 72, c.ACCENT2)
+    d.text((50, 452), "Sindarov — la 19-a mondĉampiono", font=c.font(30, True), fill=c.TEXT)
+    d.text((50, 496), "13 partioj komentitaj · video-analizoj", font=c.font(30), fill=c.ACCENT2)
+    d.text((50, 566), "Ĝenevo · 24.11 – 10.12.2026", font=c.font(26), fill=c.MUTED)
     img.save(out)
 
 
@@ -41,13 +47,11 @@ def main_tp(out):
     d.text((50, 44), "MUSI PI JAN LAWA MOLI · TOKI PONA", font=c.font(28, True), fill=c.ACCENT)
     d.text((50, 100), "utala pi jan nanpa wan", font=c.font(40, True), fill=c.TEXT)
     d.text((50, 148), "2026", font=c.font(40, True), fill=c.TEXT)
-    d.text((50, 236), "jan Kukesi", font=c.font(72, True), fill=c.TEXT)
-    d.text((50, 330), "jan Sintalo", font=c.font(72, True), fill=c.TEXT)
-    y = 452
-    for line in ("nanpa · tenpo musi · supa musi", "musi ale kepeken toki pona"):
-        d.text((50, y), line, font=c.font(30), fill=c.ACCENT2)
-        y += 44
-    d.text((50, 566), "ma tomo Sene · 24.11 – 11.12.2026", font=c.font(26), fill=c.MUTED)
+    nomo_poentoj(d, 236, "jan Kukesi", "5½", 68, c.MUTED)
+    nomo_poentoj(d, 330, "jan Sintalo", "7½", 68, c.ACCENT2)
+    d.text((50, 452), "jan nanpa wan sin: jan Sintalo", font=c.font(30, True), fill=c.TEXT)
+    d.text((50, 496), "musi ale · supa musi", font=c.font(30), fill=c.ACCENT2)
+    d.text((50, 566), "ma tomo Sene · 24.11 – 10.12.2026", font=c.font(26), fill=c.MUTED)
     img.save(out)
 
 
