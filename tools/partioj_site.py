@@ -73,9 +73,23 @@ FONTOJ = {
          "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-9/gBI5kKDi/ACwXN5MX")],
 }
 
-NAV = ('<nav class="nav" aria-label="Paĝoj"><a href="/">Matĉo</a><a href="/partioj/"{cur}>Partioj</a>'
-       '<a href="/tekstoj/">Tekstoj</a><a href="/glosaro/">Glosaro</a>'
+NAV = ('<nav class="nav" aria-label="Paĝoj"><a href="/">Hejmo</a><a href="/partioj/"{cur}>Matĉo 2026</a>'
+       '<a href="/glosaro/">Glosaro</a><a href="/mallongaj/">Mallongaj partioj</a><a href="/tcec/">TCEC</a>'
+       '<a href="/tekstoj/">Tekstoj</a>'
        '<a href="https://tp.chess.lipu.dev/" hreflang="tok" lang="tok">toki pona</a></nav>')
+CSS_V = "20261214a"   # = style.css?v= на главной
+WD_SHORT = ["lu", "ma", "me", "ĵa", "ve", "sa", "di"]   # date.weekday(): 0 = lundo
+
+
+def ld_pagxo(nomo, url):
+    """JSON-LD por paĝo de la retejo (WebPage → WebSite, eldonas la kanalo ŝakludo)."""
+    js = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": nomo, "url": url,
+                     "inLanguage": "eo",
+                     "isPartOf": {"@type": "WebSite", "name": "Ŝako en Esperanto · ŝakludo", "url": f"{BASE}/"},
+                     "publisher": {"@type": "Organization", "name": "ŝakludo", "url": f"{BASE}/",
+                                   "sameAs": ["https://www.youtube.com/@%C5%9Dakludo"]}},
+                    ensure_ascii=False, separators=(",", ":"))
+    return f'<script type="application/ld+json">{js}</script>'
 
 
 def clean(comment):
@@ -300,27 +314,30 @@ def game_page(n, game, pgn_name, v=None):
 
 
 def index_page(items):
-    lis = "".join(f'<li><a href="/partioj/{n}/">Partio {n}: {w} – {b}</a> '
-                  f'<span class="muted">· {d}</span>'
-                  + (f' · <a href="https://youtu.be/{v}">▶ video</a>' if v else "") + '</li>'
-                  for n, w, b, res, d, v in items)
-    return head("Partioj: Gukeŝ (Gukesh) – Sindarov 2026 · Games in Esperanto",   # как «musi ale: …» на tp-сайте
-                "Komentitaj partioj de la matĉo por la mondĉampioneco pri ŝako 2026 (Gukesh – Sindarov), esperante, "
-                "kun video-analizoj. World Chess Championship 2026, Gukesh vs Sindarov: annotated games, "
-                "chess analysis and video commentary in Esperanto.",
-                f"{BASE}/partioj/") + f'''
-<header class="top">
-  {NAV.format(cur=' aria-current="page"')}
-  <p class="kicker"><a href="https://www.youtube.com/@%C5%9Dakludo">ŝakludo</a> · ŝako esperante</p>
-  <h1>Komentitaj partioj</h1>
-  <p class="sub">La partioj de la matĉo kun komentoj esperante: tabulo, ĉefaj variantoj kaj tempoj sur la horloĝoj.</p>
-  <p class="sub en" lang="en">World Chess Championship 2026, Gukesh vs Sindarov: every game annotated in Esperanto, with chess analysis and video commentary.</p>
-</header>
+    """La paĝo de la matĉo 2026 (ekde 14.12.2026 — /partioj/, la ĉefpaĝo estas portalo).
 
-<section class="partioj">
-  <ul class="p-listo">{lis}</ul>
-</section>
-''' + FOOT
+    Ŝablono: tools/partioj_matcxo.html. La tabelo de partioj estas jam en la HTML (por serĉiloj kaj sen JS);
+    /app.js poste anstataŭigas ĝin per la interaga (butonoj por la tabulo, loka horo).
+    """
+    import datetime
+    vicoj, antaua = [], None
+    for n, w, b, res, d, v, iso in sorted(items):
+        tago = datetime.date.fromisoformat(iso.replace(".", "-"))
+        if antaua and (tago - antaua).days > 1:
+            vicoj.append(f'<tr class="rest"><td colspan="5">ripoztago{"j" if (tago - antaua).days > 2 else ""}</td></tr>')
+        antaua = tago
+        r = res.replace("-", "–")
+        ligiloj = f' <a class="kom" href="/partioj/{n}/">komentoj →</a>' + (
+            f' <a class="kom" href="https://youtu.be/{v}">▶ video</a>' if v else "")
+        vicoj.append(f'<tr><td>{n}</td><td>{WD_SHORT[tago.weekday()]} {tago.day}.{tago.month:02d}</td><td>15:00</td>'
+                     f'<td><a href="/partioj/{n}/">{w} – {b}</a></td><td class="res">{r}{ligiloj}</td></tr>')
+    s = (ROOT / "tools" / "partioj_matcxo.html").read_text(encoding="utf-8")
+    for k, val in {"{{NAV}}": NAV.format(cur=' aria-current="page"'), "{{CSS_V}}": CSS_V,
+                   "{{VICOJ}}": "".join("\n        " + x for x in vicoj),
+                   "{{LD}}": ld_pagxo("Ŝaka mondĉampioneco Gukesh–Sindarov 2026: ĉiuj partioj", f"{BASE}/partioj/")}.items():
+        assert s.count(k) == 1, k
+        s = s.replace(k, val)
+    return s
 
 
 def main():
@@ -339,7 +356,7 @@ def main():
                                         encoding="utf-8")  # для главной: доска с комментариями вместо Lichess
         h = game.headers
         items.append((n, NAMES.get(h["White"], h["White"]), NAMES.get(h["Black"], h["Black"]),
-                      h["Result"].replace("1/2", "½"), date_eo(h["Date"]), vid))
+                      h["Result"].replace("1/2", "½"), date_eo(h["Date"]), vid, h["Date"]))
         print(f"preta: {d / 'index.html'}")
     (PUBLIC / "partioj" / "index.html").write_text(index_page(items), encoding="utf-8")
     (PUBLIC / "partioj" / "listo.json").write_text(json.dumps(sorted(i[0] for i in items)), encoding="utf-8")  # для главной: «komentoj →»

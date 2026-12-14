@@ -10,11 +10,12 @@
 Картинки: подсказки «[EKRANO: bildoj/X.png]» и «[EKRANO: site/public/bildoj/X.png]» из skripto.md
 вставляются перед абзацем, к которому относятся (остальные подсказки — Lichess, скриншоты — пропускаются,
 повторы тоже). Картинки ролика копируются в site/public/tekstoj/<id>/ (PNG 1920×1080 + WebP 1280×720),
-картинки сайта берутся из site/public/bildoj/ вместе с alt из index.html. Для картинок ролика alt — в «alt».
+картинки сайта берутся из site/public/bildoj/ вместе с alt со страницы матча partioj/index.html. Для картинок ролика alt — в «alt».
 Поля в тексте («bo kvin») пишутся нотацией («b5»): kampoj().
 Нужен Pillow (есть и в системном python3, и в .venv).
 """
 import html
+import json
 import re
 import shutil
 import sys
@@ -239,9 +240,19 @@ VIDEOS = [
     },
 ]
 
-NAV = ('<nav class="nav" aria-label="Paĝoj"><a href="/">Matĉo</a><a href="/partioj/">Partioj</a>'
-       '<a href="/tekstoj/" aria-current="page">Tekstoj</a><a href="/glosaro/">Glosaro</a>'
-       '<a href="https://tp.chess.lipu.dev/" hreflang="tok" lang="tok">toki pona</a></nav>')
+NAV = ('<nav class="nav" aria-label="Paĝoj"><a href="/">Hejmo</a><a href="/partioj/">Matĉo 2026</a><a href="/glosaro/">Glosaro</a><a href="/mallongaj/">Mallongaj partioj</a><a href="/tcec/">TCEC</a><a href="/tekstoj/" aria-current="page">Tekstoj</a><a href="https://tp.chess.lipu.dev/" hreflang="tok" lang="tok">toki pona</a></nav>')
+
+def ld_pagxo(nomo, url):
+    """JSON-LD por paĝo de la retejo (WebPage → WebSite, eldonas la kanalo ŝakludo); kiel en partioj_site.py."""
+    js = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": nomo, "url": url,
+                     "inLanguage": "eo",
+                     "isPartOf": {"@type": "WebSite", "name": "Ŝako en Esperanto · ŝakludo",
+                                  "url": "https://eo.chess.lipu.dev/"},
+                     "publisher": {"@type": "Organization", "name": "ŝakludo", "url": "https://eo.chess.lipu.dev/",
+                                   "sameAs": ["https://www.youtube.com/@%C5%9Dakludo"]}},
+                    ensure_ascii=False, separators=(",", ":"))
+    return f'<script type="application/ld+json">{js}</script>'
+
 
 
 def sections(video_dir):
@@ -293,10 +304,20 @@ def screens(video_dir):
     return out, counts
 
 
+# La bildo de la „tajbreko“ ne plu estas sur la paĝo de la matĉo (14.12.2026: ĝi ne necesis), sed ĝi restas en la teksto de video 0.
+TAJBREKO_ALT = ("„Tajbreko“ (decidaj partioj) ĉe 7 : 7, la 12-an de decembro: 1. kvar rapidaj partioj, 15 minutoj plus "
+                "10 sekundoj; 2. du rapidaj partioj, 10 minutoj plus 5 sekundoj; 3. du fulmaj partioj, 3 minutoj plus "
+                "2 sekundoj; 4. fulmaj partioj, 3 minutoj plus 2 sekundoj, ĝis la unua venko. Ĉiu sekva paŝo nur se "
+                "la poentaro ankoraŭ estas egala.")
+
+
 def site_alts():
-    page = (PUBLIC / "index.html").read_text(encoding="utf-8")
-    return {m.group(1): html.unescape(m.group(2))
-            for m in re.finditer(r'<img src="bildoj/([\w-]+)\.webp"[^>]*? alt="([^"]*)"', page)}
+    """alt de la bildoj de la retejo — el la paĝo de la matĉo (ekde 14.12.2026 /partioj/)."""
+    page = (PUBLIC / "partioj" / "index.html").read_text(encoding="utf-8")
+    alts = {m.group(1): html.unescape(m.group(2))
+            for m in re.finditer(r'<img src="/?bildoj/([\w-]+)\.webp"[^>]*? alt="([^"]*)"', page)}
+    alts.setdefault("tajbreko", TAJBREKO_ALT)
+    return alts
 
 
 def publish_image(v, path, alts):
@@ -321,7 +342,7 @@ def publish_image(v, path, alts):
         if not (PUBLIC / "bildoj" / f"{stem}.{ext}").exists():
             raise SystemExit(f"mankas site/public/bildoj/{stem}.{ext} — rulu tools/bildoj_site.py")
     if stem not in alts:
-        raise SystemExit(f"mankas alt por bildoj/{stem}.webp en site/public/index.html")
+        raise SystemExit(f"mankas alt por bildoj/{stem}.webp en site/public/partioj/index.html")
     return f"/bildoj/{stem}.webp", f"/bildoj/{stem}.png", alts[stem]
 
 
@@ -392,6 +413,7 @@ def page():
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/style.css">
 <script defer src="https://geo.lipu.dev/consent.js" data-ga="G-5YPG95DL5B" data-notice="off" data-accent="var(--accent)"></script>
+{ld_pagxo("Tekstoj de la videoj", "https://eo.chess.lipu.dev/tekstoj/")}
 </head>
 <body>
 <div class="wrap">

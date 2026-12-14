@@ -26,6 +26,8 @@ import partioj_site as P  # noqa: E402
 ROOT = P.ROOT
 PUBLIC = ROOT / "site-tp" / "public"
 BASE = "https://tp.chess.lipu.dev"
+LD_MUSI = ('<script type="application/ld+json">'
+           '{"@context":"https://schema.org","@type":"WebPage","name":"musi ale: jan Kukesi – jan Sintalo 2026","url":"https://tp.chess.lipu.dev/musi/","inLanguage":"tok","isPartOf":{"@type":"WebSite","name":"musi pi jan lawa moli · toki pona","url":"https://tp.chess.lipu.dev/"},"publisher":{"@type":"Organization","name":"musi pi jan lawa moli","url":"https://tp.chess.lipu.dev/","sameAs":["https://www.youtube.com/@musi-pi-jan-lawa-moli"]}}</script>')  # JSON-LD por /musi/
 NAMES = {"Sindarov, Javokhir": "jan Sintalo", "Gukesh D": "jan Kukesi"}
 TAG = re.compile(r"\[%[^\]]*\]")
 VIDILO_TP = [("'Komenca pozicio'", "'open musi'"),
@@ -186,7 +188,7 @@ def index_page(items):
     return head("musi ale: jan Kukesi – jan Sintalo 2026 · Games in Toki Pona",
                 "musi ale lon utala pi jan nanpa wan 2026 (jan Kukesi – jan Sintalo) kepeken toki pona. "
                 "World Chess Championship 2026, Gukesh vs Sindarov: annotated games in Toki Pona.",
-                f"{BASE}/musi/") + f'''
+                f"{BASE}/musi/").replace("</head>", LD_MUSI + "\n</head>", 1) + f'''
 <header class="top">
   {NAV.format(cur=' aria-current="page"')}
   <p class="kicker"><a href="https://www.youtube.com/@musi-pi-jan-lawa-moli">musi pi jan lawa moli</a> · <a href="{WIKI}toki_pona">toki pona</a></p>

@@ -18,6 +18,18 @@ RADIK = Path(__file__).resolve().parent.parent
 D = json.loads((RADIK / "data/tcec.json").read_text(encoding="utf-8"))
 ELIGO = RADIK / "site/public/tcec/index.html"
 URL = "https://eo.chess.lipu.dev/tcec/"
+
+
+def ld_pagxo(nomo, url):
+    """JSON-LD por paĝo de la retejo (WebPage → WebSite, eldonas la kanalo ŝakludo); kiel en partioj_site.py."""
+    js = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": nomo, "url": url,
+                     "inLanguage": "eo",
+                     "isPartOf": {"@type": "WebSite", "name": "Ŝako en Esperanto · ŝakludo",
+                                  "url": "https://eo.chess.lipu.dev/"},
+                     "publisher": {"@type": "Organization", "name": "ŝakludo", "url": "https://eo.chess.lipu.dev/",
+                                   "sameAs": ["https://www.youtube.com/@%C5%9Dakludo"]}},
+                    ensure_ascii=False, separators=(",", ":"))
+    return f'<script type="application/ld+json">{js}</script>'
 NOMOJ = {"LCZero": "Leela (LCZero)", "KomodoDragon": "Komodo Dragon"}
 VIKI = {"Stockfish": "https://eo.wikipedia.org/wiki/Stockfish",
         "LCZero": "https://en.wikipedia.org/wiki/Leela_Chess_Zero", "Komodo": "https://en.wikipedia.org/wiki/Komodo_(chess)",
@@ -144,12 +156,13 @@ def main():
 <script defer src="https://geo.lipu.dev/consent.js" data-ga="G-5YPG95DL5B" data-notice="off" data-accent="var(--accent)"></script>
 <script type="application/json" id="tcec-datumoj">{datumoj}</script>
 <script defer src="/mallongaj/tabulo.js"></script>
+{ld_pagxo("TCEC: la plej mallongaj kaj plej longaj partioj de la ŝakprogramoj", URL)}
 </head>
 <body>
 <div class="wrap">
 
 <header class="top">
-  <nav class="nav" aria-label="Paĝoj"><a href="/">Matĉo</a><a href="/partioj/">Partioj</a><a href="/tekstoj/">Tekstoj</a><a href="/glosaro/">Glosaro</a><a href="https://tp.chess.lipu.dev/" hreflang="tok" lang="tok">toki pona</a></nav>
+  <nav class="nav" aria-label="Paĝoj"><a href="/">Hejmo</a><a href="/partioj/">Matĉo 2026</a><a href="/glosaro/">Glosaro</a><a href="/mallongaj/">Mallongaj partioj</a><a href="/tcec/" aria-current="page">TCEC</a><a href="/tekstoj/">Tekstoj</a><a href="https://tp.chess.lipu.dev/" hreflang="tok" lang="tok">toki pona</a></nav>
   <p class="kicker"><a href="https://www.youtube.com/@%C5%9Dakludo">ŝakludo</a> · ŝako esperante</p>
   <h1>TCEC: la plej mallongaj kaj plej longaj partioj de la programoj</h1>
   <p class="sub"><a href="{TCEC_WIKI}">TCEC</a> (Top Chess Engine Championship) estas la neoficiala mondĉampioneco de la ŝakprogramoj. Ekde 2011 la du plej fortaj programoj de ĉiu sezono ludas la Superfinalon — nun 100 partiojn. Programoj ne rezignas: ili ludas ĝis la fino, aŭ TCEC juĝas la rezulton. Ĉu do iliaj partioj estas pli mallongaj aŭ pli longaj ol la homaj? Ni kalkulis ĉiujn {su["partioj"]} partiojn de la Superfinaloj (S1–S29).</p>
