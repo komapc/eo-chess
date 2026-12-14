@@ -31,7 +31,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import navo  # noqa: E402  la menuo de la retejo
 
 BASE = "https://eo.chess.lipu.dev"
-CSS_V = "20261214f"
+CSS_V = "20261214h"
 MONATOJ = ["januaro", "februaro", "marto", "aprilo", "majo", "junio", "julio", "aŭgusto",
            "septembro", "oktobro", "novembro", "decembro"]
 SPECOJ = {"artikolo": "Artikolo", "prelego": "Prelego"}
@@ -152,7 +152,7 @@ def diagramo(enhavo, opcioj, env):
 
 def foto(img, env, sola):
     """Unu ![alt](dosiero.webp "subskribo"): la atribuo (aŭtoro, permesilo) venas el bildoj.json de la afiŝo,
-    kiun skribas tools/commons_bildo.py. Alta bildo sola → dekstre, kiel «thumb» en Vikipedio."""
+    kiun skribas tools/commons_bildo.py. Bildo sola → dekstre, kiel «thumb» en Vikipedio (larĝa bildo: pli larĝe)."""
     src, alt, sub = img.attrGet("src") or "", img.content.strip(), (img.attrGet("title") or "").strip()
     e = html.escape
     if not alt:
@@ -174,7 +174,7 @@ def foto(img, env, sola):
     else:
         atribuo = ""
     cap = f"<figcaption>{e(sub)}{atribuo}</figcaption>" if sub or atribuo else ""
-    klaso = "foto dekstre" if sola and w and h and h > w else "foto"
+    klaso = ("foto dekstre" + (" larga" if w and h and w > h else "")) if sola else "foto"
     dim = f' width="{w}" height="{h}"' if w else ""
     return f'<figure class="{klaso}"><img src="{e(src)}"{dim} alt="{e(alt)}" loading="lazy" decoding="async">{cap}</figure>'
 
