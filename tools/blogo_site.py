@@ -30,7 +30,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import navo  # noqa: E402  la menuo de la retejo
 
 BASE = "https://eo.chess.lipu.dev"
-CSS_V = "20261214b"
+CSS_V = "20261214c"
 MONATOJ = ["januaro", "februaro", "marto", "aprilo", "majo", "junio", "julio", "aŭgusto",
            "septembro", "oktobro", "novembro", "decembro"]
 SPECOJ = {"artikolo": "Artikolo", "prelego": "Prelego"}
