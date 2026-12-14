@@ -69,8 +69,8 @@
 &lt;li&gt;&lt;strong&gt;27 decembro:&lt;/strong&gt; eksterordinara Ĝenerala Asembleo de FIDE, interrete — ĉefe pri la buĝeto por 2027.⁠&lt;sup class=&quot;ref&quot; id=&quot;ref-fide-ega-1&quot;&gt;&lt;a href=&quot;#fonto-fide-ega&quot;&gt;[17]&lt;/a&gt;&lt;/sup&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Ĝis la venonta lundo! Abonu la blogon per &lt;a href=&quot;https://eo.chess.lipu.dev/blogo/atom.xml&quot;&gt;RSS&lt;/a&gt; aŭ la kanalon &lt;a href=&quot;https://www.youtube.com/@%C5%9Dakludo&quot;&gt;ŝakludo&lt;/a&gt; ĉe YouTube.&lt;/p&gt;
-&lt;section class=&quot;fontoj&quot; aria-labelledby=&quot;fontoj-title&quot;&gt;
-&lt;h2 id=&quot;fontoj-title&quot;&gt;Fontoj&lt;/h2&gt;
+&lt;details class=&quot;fontoj&quot; id=&quot;fontoj&quot;&gt;
+&lt;summary&gt;&lt;h2&gt;Fontoj &lt;span class=&quot;nombro&quot;&gt;(17)&lt;/span&gt;&lt;/h2&gt;&lt;/summary&gt;
 &lt;ol&gt;
 &lt;li id=&quot;fonto-cc11&quot;&gt;&lt;a class=&quot;reen&quot; href=&quot;#ref-cc11-1&quot; aria-label=&quot;Reen al la teksto&quot;&gt;↑&lt;/a&gt; &lt;a href=&quot;https://www.chess.com/news/view/sindarov-world-champion-gukesh-11-conclusions&quot;&gt;„Sindarov Beats Gukesh To Become Chess World Champion: 11 Conclusions“&lt;/a&gt; (angle). Chess.com, 12-a de decembro 2026.&lt;/li&gt;
 &lt;li id=&quot;fonto-fide-cern&quot;&gt;&lt;a class=&quot;reen&quot; href=&quot;#ref-fide-cern-1&quot; aria-label=&quot;Reen al la teksto&quot;&gt;↑&lt;/a&gt; &lt;a href=&quot;https://www.fide.com/salesforce-fide-world-championship-match-2026-a-new-chapter-in-chess-history-closes-under-the-sign-of-science/&quot;&gt;„Salesforce FIDE World Championship Match 2026: A new chapter in chess history closes under the sign of science“&lt;/a&gt; (angle). FIDE, 12-a de decembro 2026.&lt;/li&gt;
@@ -90,7 +90,7 @@
 &lt;li id=&quot;fonto-fide-istanbul&quot;&gt;&lt;a class=&quot;reen&quot; href=&quot;#ref-fide-istanbul-1&quot; aria-label=&quot;Reen al la teksto&quot;&gt;↑&lt;/a&gt; &lt;a href=&quot;https://www.fide.com/istanbul-prepares-for-a-spectacular-end-to-the-chess-year/&quot;&gt;„Istanbul prepares for a spectacular end to the chess year“&lt;/a&gt; (angle). FIDE, 14-a de decembro 2026.&lt;/li&gt;
 &lt;li id=&quot;fonto-fide-ega&quot;&gt;&lt;a class=&quot;reen&quot; href=&quot;#ref-fide-ega-1&quot; aria-label=&quot;Reen al la teksto&quot;&gt;↑&lt;/a&gt; &lt;a href=&quot;https://www.fide.com/fide-extraordinary-general-assembly-27-december-2026-development-funding-and-key-priorities/&quot;&gt;„FIDE Extraordinary General Assembly, 27 December 2026: Development funding and key priorities“&lt;/a&gt; (angle). FIDE, 30-a de novembro 2026.&lt;/li&gt;
 &lt;/ol&gt;
-&lt;/section&gt;
+&lt;/details&gt;
 </content>
   </entry>
 </feed>
