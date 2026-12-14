@@ -7,6 +7,9 @@
   const q = new URLSearchParams(location.search);
   const TOUR = /^[A-Za-z0-9]{8}$/.test(q.get('tour') || '') ? q.get('tour') : DEFAULT_TOUR;
   const IS_DEFAULT = TOUR === DEFAULT_TOUR;
+  // La matĉo 2026 finiĝis: ĝiaj datumoj estas kopio el Lichess (/partioj/elsendo.*), sen petoj al Lichess.
+  const SRC = IS_DEFAULT ? { info: '/partioj/elsendo.json', pgn: '/partioj/elsendo.pgn' }
+    : { info: API + TOUR, pgn: `${API}${TOUR}.pgn` };
   const WIN = 7.5;
   const GENEVA = 'Europe/Zurich';
 
@@ -188,9 +191,10 @@
     if (!m.scoreOk) {
       el.textContent = 'Ne eblis kalkuli la poentaron el la datumoj de Lichess; vidu la rezultojn en la tabelo.';
     } else if (m.winner) {
-      const [a, b] = m.ids.map((id) => fmtScore(m.score[id]));
+      const loserId = m.ids.find((id) => id !== m.winner);
+      const [a, b] = [m.winner, loserId].map((id) => fmtScore(m.score[id]));
       let s = `${m.names[m.winner]} gajnis la matĉon per ${a} : ${b} post ${m.decidedAt} partioj.`;
-      if (IS_DEFAULT) s += m.winner === DEFAULT_ORDER[0] ? ' Gukesh restas mondĉampiono.' : ' Sindarov estas la nova mondĉampiono!';
+      if (IS_DEFAULT) s += m.winner === DEFAULT_ORDER[0] ? ' Gukesh restas mondĉampiono.' : ' Sindarov iĝis la 19-a mondĉampiono.';
       el.textContent = s;
     } else if (m.live) {
       const dot = document.createElement('span');
@@ -307,7 +311,7 @@
     const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
     $('tz-note').textContent = (pre ? '' : 'Unue la ludanto kun la blankaj pecoj. ') + 'Dato kaj horo laŭ via horzono'
       + (tz ? ` (${tz})` : '') + '.'
-      + (gvaTimes.size === 1 ? ` En Ĝenevo ĉiuj partioj komenciĝas je ${[...gvaTimes][0]}.` : '');
+      + (gvaTimes.size === 1 ? ` En Ĝenevo ĉiuj partioj komenciĝ${m.winner ? 'is' : 'as'} je ${[...gvaTimes][0]}.` : '');
     markSelected();
   }
 
@@ -394,8 +398,8 @@
     lastFetch = Date.now();
     let delay = 15 * 6e4;
     try {
-      const info = await get(API + TOUR, 'application/json');
-      const pgn = await get(`${API}${TOUR}.pgn`, 'application/x-chess-pgn');
+      const info = await get(SRC.info, 'application/json');
+      const pgn = await get(SRC.pgn, 'application/x-chess-pgn');
       if (!KOM) KOM = new Set(await fetch('/partioj/listo.json').then((r) => (r.ok ? r.json() : [])).catch(() => []));
       if (!KOM.vid) { KOM.vid = 1; VID = await fetch('/partioj/videoj.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})); }
       model = build(info.tour, info.rounds || [], parsePgn(pgn));
@@ -407,6 +411,7 @@
       if (model.live) delay = 6e4;
       else if (model.next) delay = Math.min(delay, Math.max(6e4, model.next.r.startsAt - Date.now() + 3e4));
       if (model.winner || (model.allPlayed && !IS_DEFAULT)) delay = 60 * 6e4;
+      if (IS_DEFAULT) return; // arkivo: nenio plu ŝanĝiĝos
     } catch (e) {
       delay = e.rate ? 3 * 6e4 : 6e4;
       if (!model) $('status').textContent = 'Ne eblis ŝargi la datumojn de Lichess. Ni reprovos post minuto.';
@@ -416,7 +421,7 @@
 
   document.addEventListener('visibilitychange', () => {
     // ne pli ofte ol unufoje en 30 s, eĉ se oni ofte ŝanĝas la langeton
-    if (!document.hidden && Date.now() - lastFetch > 3e4) refresh();
+    if (!document.hidden && !(IS_DEFAULT && model) && Date.now() - lastFetch > 3e4) refresh();
   });
   setInterval(() => { if (model && !document.hidden) renderCountdown(model); }, 1000);
   refresh();

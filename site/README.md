@@ -1,6 +1,8 @@
 # eo.chess.lipu.dev — страница матча Gukesh – Sindarov 2026 на эсперанто
 
-Статический сайт в `public/`, без сервера и без сборки. Счёт, таблица партий и местное время берутся в браузере из публичного API Lichess (трансляция `qfkdt8mn`: `/api/broadcast/qfkdt8mn` и `.pgn`). Доска — встроенный виджет Lichess (`/embed/broadcast/...`). Google Analytics: свойство `chess-eo`, ID `G-5YPG95DL5B` (аккаунт GA «komapc»), подключён на всех страницах через общий `https://geo.lipu.dev/consent.js` (баннер согласия на эсперанто встроен; в ЕС — Allow/Decline, в остальных странах — уведомление с «Malaliĝi»). Ссылка «Agordoj pri kuketoj» в подвале снова открывает баннер. CSP в `_headers` разрешает geo.lipu.dev, googletagmanager и google-analytics, а `style-src` — `'unsafe-inline'`: баннер добавляет свой `<style>`. Для токипоны заведено отдельное свойство `chess-tp`, ID `G-FJK1YTK2XB`.
+Статический сайт в `public/`, без сервера и без сборки. Счёт, таблица партий и местное время берутся в браузере из публичного API Lichess (трансляция `qfkdt8mn`: `/api/broadcast/qfkdt8mn` и `.pgn`).
+
+**Архив (14.12.2026).** Матч закончился 10.12 (Sindarov 7½ : 5½ после 13 партий), главная — архив в прошедшем времени. Данные матча 2026 больше не запрашиваются у Lichess: копия лежит в `public/partioj/elsendo.json` и `.pgn` (только заголовки партий; на tp — `site-tp/public/musi/elsendo.*`), опроса нет. `?tour=<id>` по-прежнему ходит в живой API. Итоговые счёт и статус продублированы в `index.html`, чтобы не мигали «0 : 0». План: когда выйдет первый ролик не про матч, главная eo станет порталом «ŝako en Esperanto», а матч переедет на `/partioj/`; tp остаётся архивом. Доска — встроенный виджет Lichess (`/embed/broadcast/...`). Google Analytics: свойство `chess-eo`, ID `G-5YPG95DL5B` (аккаунт GA «komapc»), подключён на всех страницах через общий `https://geo.lipu.dev/consent.js` (баннер согласия на эсперанто встроен; в ЕС — Allow/Decline, в остальных странах — уведомление с «Malaliĝi»). Ссылка «Agordoj pri kuketoj» в подвале снова открывает баннер. CSP в `_headers` разрешает geo.lipu.dev, googletagmanager и google-analytics, а `style-src` — `'unsafe-inline'`: баннер добавляет свой `<style>`. Для токипоны заведено отдельное свойство `chess-tp`, ID `G-FJK1YTK2XB`.
 
 ## Проверка локально
 ```
@@ -36,7 +38,7 @@ cd site && npx wrangler deploy
 8. Пост в r/Esperanto — твой текст.
 
 ## Что обновлять вручную
-- **Тай-брейк 12.12.** Строка «T» статична, пока Lichess не добавит раунд тай-брейка. Его партии в счёт не идут, поэтому при 7 : 7 итоговый статус нужно поправить руками в `app.js` (`renderStatus`).
+- ~~Тай-брейк 12.12~~ — не понадобился: матч решился в 13-й партии.
 - **Elo и места.** Список FIDE, ноябрь 2026 (`index.html`).
 - **Факты на странице.** Только из `videos/00-antaurigardo/fontoj.md`.
 - **Глоссарий** — отдельная страница `public/glosaro/index.html` (`/glosaro/`). Строки только из `glosaro.md`. Пометка † значит, что слова нет в списке Гюттера или это наша производная форма.

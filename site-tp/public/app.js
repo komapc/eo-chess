@@ -7,6 +7,9 @@
   const q = new URLSearchParams(location.search);
   const TOUR = /^[A-Za-z0-9]{8}$/.test(q.get('tour') || '') ? q.get('tour') : DEFAULT_TOUR;
   const IS_DEFAULT = TOUR === DEFAULT_TOUR;
+  // La matĉo 2026 finiĝis: ĝiaj datumoj estas kopio el Lichess (/musi/elsendo.*), sen petoj al Lichess.
+  const SRC = IS_DEFAULT ? { info: '/musi/elsendo.json', pgn: '/musi/elsendo.pgn' }
+    : { info: API + TOUR, pgn: `${API}${TOUR}.pgn` };
   const WIN = 7.5;
   const GENEVA = 'Europe/Zurich';
 
@@ -181,9 +184,9 @@
     if (!m.scoreOk) {
       el.textContent = 'mi ken ala sona e nanpa tan sona pi Lichess. o lukin e pini lon lipu anpa.';
     } else if (m.winner) {
-      const [a, b] = m.ids.map((id) => fmtScore(m.score[id]));
-      const loser = m.ids.find((id) => id !== m.winner);
-      let s = `${m.names[m.winner]} li anpa e ${m.names[loser]}: ${a} : ${b} lon musi ${m.decidedAt}.`;
+      const loserId = m.ids.find((id) => id !== m.winner);
+      const [a, b] = [m.winner, loserId].map((id) => fmtScore(m.score[id]));
+      let s = `${m.names[m.winner]} li anpa e ${m.names[loserId]}: ${a} : ${b} lon musi ${m.decidedAt}.`;
       if (IS_DEFAULT) s += m.winner === DEFAULT_ORDER[0] ? ' jan Kukesi li awen jan nanpa wan pi ma ale.' : ' jan Sintalo li kama jan nanpa wan pi ma ale!';
       el.textContent = s;
     } else if (m.live) {
@@ -354,8 +357,8 @@
     lastFetch = Date.now();
     let delay = 15 * 6e4;
     try {
-      const info = await get(API + TOUR, 'application/json');
-      const pgn = await get(`${API}${TOUR}.pgn`, 'application/x-chess-pgn');
+      const info = await get(SRC.info, 'application/json');
+      const pgn = await get(SRC.pgn, 'application/x-chess-pgn');
       if (!KOM) KOM = new Set(await fetch('/musi/listo.json').then((r) => (r.ok ? r.json() : [])).catch(() => []));
       model = build(info.tour, info.rounds || [], parsePgn(pgn));
       renderScore(model);
@@ -366,6 +369,7 @@
       if (model.live) delay = 6e4;
       else if (model.next) delay = Math.min(delay, Math.max(6e4, model.next.r.startsAt - Date.now() + 3e4));
       if (model.winner || (model.allPlayed && !IS_DEFAULT)) delay = 60 * 6e4;
+      if (IS_DEFAULT) return; // arkivo: nenio plu ŝanĝiĝos
     } catch (e) {
       delay = e.rate ? 3 * 6e4 : 6e4;
       if (!model) $('status').textContent = 'mi ken ala kama jo e sona tan Lichess. mi lukin sin lon tenpo lili.';
@@ -375,7 +379,7 @@
 
   document.addEventListener('visibilitychange', () => {
     // ne pli ofte ol unufoje en 30 s, eĉ se oni ofte ŝanĝas la langeton
-    if (!document.hidden && Date.now() - lastFetch > 3e4) refresh();
+    if (!document.hidden && !(IS_DEFAULT && model) && Date.now() - lastFetch > 3e4) refresh();
   });
   setInterval(() => { if (model && !document.hidden) renderCountdown(model); }, 1000);
   refresh();
