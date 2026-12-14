@@ -23,6 +23,9 @@ import chess
 import chess.pgn
 import chess.svg
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import navo  # noqa: E402  la menuo de la retejo
+
 ROOT = Path(__file__).resolve().parent.parent
 PUBLIC = ROOT / "site" / "public"
 BASE = "https://eo.chess.lipu.dev"
@@ -73,11 +76,7 @@ FONTOJ = {
          "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-9/gBI5kKDi/ACwXN5MX")],
 }
 
-NAV = ('<nav class="nav" aria-label="Paĝoj"><a href="/">Hejmo</a><a href="/partioj/"{cur}>Matĉo 2026</a>'
-       '<a href="/glosaro/">Glosaro</a><a href="/mallongaj/">Mallongaj partioj</a><a href="/tcec/">TCEC</a>'
-       '<a href="/tekstoj/">Tekstoj</a>'
-       '<a href="https://tp.chess.lipu.dev/" hreflang="tok" lang="tok">toki pona</a></nav>')
-CSS_V = "20261214a"   # = style.css?v= на главной
+CSS_V = "20261214b"   # = style.css?v= на главной
 WD_SHORT = ["lu", "ma", "me", "ĵa", "ve", "sa", "di"]   # date.weekday(): 0 = lundo
 
 
@@ -273,7 +272,7 @@ def game_page(n, game, pgn_name, v=None):
 '''
     return head(title, desc, url, video_ld(v, n, desc, url) if v else "") + f'''
 <header class="top">
-  {NAV.format(cur=' aria-current="page"')}
+  {navo.html('/partioj/')}
   <p class="kicker"><a href="/partioj/">Partioj</a> · {date_eo(h["Date"])}</p>
   <h1>Partio {n}: {w} – {b}, {res}</h1>
   <p class="sub">Blanke: {w} ({h.get("WhiteElo", "")}), nigre: {b} ({h.get("BlackElo", "")}). Komentoj esperante, kun la ĉefaj variantoj kaj la tempoj sur la horloĝoj.</p>
@@ -332,7 +331,7 @@ def index_page(items):
         vicoj.append(f'<tr><td>{n}</td><td>{WD_SHORT[tago.weekday()]} {tago.day}.{tago.month:02d}</td><td>15:00</td>'
                      f'<td><a href="/partioj/{n}/">{w} – {b}</a></td><td class="res">{r}{ligiloj}</td></tr>')
     s = (ROOT / "tools" / "partioj_matcxo.html").read_text(encoding="utf-8")
-    for k, val in {"{{NAV}}": NAV.format(cur=' aria-current="page"'), "{{CSS_V}}": CSS_V,
+    for k, val in {"{{NAV}}": navo.html("/partioj/"), "{{CSS_V}}": CSS_V,
                    "{{VICOJ}}": "".join("\n        " + x for x in vicoj),
                    "{{LD}}": ld_pagxo("Ŝaka mondĉampioneco Gukesh–Sindarov 2026: ĉiuj partioj", f"{BASE}/partioj/")}.items():
         assert s.count(k) == 1, k

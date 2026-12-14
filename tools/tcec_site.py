@@ -7,12 +7,16 @@
 import html
 import io
 import json
+import sys
 from pathlib import Path
 from urllib.parse import quote
 
 import chess
 import chess.pgn
 import chess.svg
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import navo  # noqa: E402  la menuo de la retejo
 
 RADIK = Path(__file__).resolve().parent.parent
 D = json.loads((RADIK / "data/tcec.json").read_text(encoding="utf-8"))
@@ -163,7 +167,7 @@ def main():
 <div class="wrap">
 
 <header class="top">
-  <nav class="nav" aria-label="Paĝoj"><a href="/">Hejmo</a><a href="/partioj/">Matĉo 2026</a><a href="/glosaro/">Glosaro</a><a href="/mallongaj/">Mallongaj partioj</a><a href="/tcec/" aria-current="page">TCEC</a><a href="/tekstoj/">Tekstoj</a><a href="https://tp.chess.lipu.dev/" hreflang="tok" lang="tok">toki pona</a></nav>
+  {navo.html("/tcec/")}
   <p class="kicker"><a href="https://www.youtube.com/@%C5%9Dakludo">ŝakludo</a> · ŝako esperante</p>
   <h1>TCEC: la plej mallongaj kaj plej longaj partioj de la programoj</h1>
   <p class="sub"><a href="{TCEC_WIKI}">TCEC</a> (Top Chess Engine Championship) estas la neoficiala mondĉampioneco de la ŝakprogramoj. Ekde 2011 la du plej fortaj programoj de ĉiu sezono ludas la Superfinalon — nun 100 partiojn. Programoj ne rezignas: ili ludas ĝis la fino, aŭ TCEC juĝas la rezulton. Ĉu do iliaj partioj estas pli mallongaj aŭ pli longaj ol la homaj? Ni kalkulis ĉiujn {su["partioj"]} partiojn de la Superfinaloj (S1–S29).</p>
