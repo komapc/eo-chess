@@ -291,3 +291,6 @@ th[aria-sort="descending"] .ord::after { content: " ▼"; opacity: 1; color: var
 .afisxo-navo { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 18px; max-width: 720px;
   margin-top: 32px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 15px; }
 .malneto { display: inline-block; background: var(--live); color: #fff; padding: 4px 10px; border-radius: 6px; font-weight: 700; }
+.afisxo details { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; margin: 0 0 14px; }
+.afisxo summary { cursor: pointer; color: var(--accent); font-weight: 600; }
+.afisxo details[open] summary { margin-bottom: 8px; }
