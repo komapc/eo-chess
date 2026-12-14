@@ -5,7 +5,7 @@
 
 Rezulto: blogo/<afiŝo>/sindarov.webp kaj ero en blogo/<afiŝo>/bildoj.json (aŭtoro, permesilo, paĝo en Commons,
 grandeco). En la teksto: ![Javokhir Sindarov](sindarov.webp "Javokhir Sindarov en 2026") — blogo_site.py
-mem aldonas «Foto: aŭtoro · permesilo». Portreto (alta bildo) → 480 px larĝa, alia → 960 px.
+mem aldonas «Foto: aŭtoro · permesilo». Portreto (alta bildo) → 400 px larĝa, alia → 640 px.
 Nur liberaj permesiloj (CC BY, CC BY-SA, CC0, publika havaĵo): alie la skripto rifuzas.
 """
 import argparse
@@ -57,7 +57,7 @@ def main():
     if not auxtoro:
         raise SystemExit("Commons ne donas aŭtoron: donu --auxtoro")
     im = Image.open(io.BytesIO(curl(ii.get("thumburl") or ii["url"]))).convert("RGB")
-    larg = 480 if im.height > im.width else 960
+    larg = 400 if im.height > im.width else 640   # «thumb» 190/280 px → 2× por retina
     if im.width > larg:
         im = im.resize((larg, round(im.height * larg / im.width)), Image.LANCZOS)
     arg.afisxo.mkdir(parents=True, exist_ok=True)
