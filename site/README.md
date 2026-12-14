@@ -2,15 +2,17 @@
 
 Статический сайт в `public/`, без сервера и без сборки. Счёт, таблица партий и местное время берутся в браузере из публичного API Lichess (трансляция `qfkdt8mn`: `/api/broadcast/qfkdt8mn` и `.pgn`).
 
-**Архив (14.12.2026).** Матч закончился 10.12 (Sindarov 7½ : 5½ после 13 партий), главная — архив в прошедшем времени. Данные матча 2026 больше не запрашиваются у Lichess: копия лежит в `public/partioj/elsendo.json` и `.pgn` (только заголовки партий; на tp — `site-tp/public/musi/elsendo.*`), опроса нет. `?tour=<id>` по-прежнему ходит в живой API. Итоговые счёт и статус продублированы в `index.html`, чтобы не мигали «0 : 0». План: когда выйдет первый ролик не про матч, главная eo станет порталом «ŝako en Esperanto», а матч переедет на `/partioj/`; tp остаётся архивом. Доска — встроенный виджет Lichess (`/embed/broadcast/...`). Google Analytics: свойство `chess-eo`, ID `G-5YPG95DL5B` (аккаунт GA «komapc»), подключён на всех страницах через общий `https://geo.lipu.dev/consent.js` (баннер согласия на эсперанто встроен; в ЕС — Allow/Decline, в остальных странах — уведомление с «Malaliĝi»). Ссылка «Agordoj pri kuketoj» в подвале снова открывает баннер. CSP в `_headers` разрешает geo.lipu.dev, googletagmanager и google-analytics, а `style-src` — `'unsafe-inline'`: баннер добавляет свой `<style>`. Для токипоны заведено отдельное свойство `chess-tp`, ID `G-FJK1YTK2XB`.
+**Архив (14.12.2026).** Матч закончился 10.12 (Sindarov 7½ : 5½ после 13 партий), страница матча — архив в прошедшем времени. Данные матча 2026 больше не запрашиваются у Lichess: копия лежит в `public/partioj/elsendo.json` и `.pgn` (только заголовки партий; на tp — `site-tp/public/musi/elsendo.*`), опроса нет. `?tour=<id>` по-прежнему ходит в живой API. Итоговые счёт, статус и таблица партий уже есть в HTML (без JS тоже видны, для поисковиков); `app.js` потом перестраивает таблицу (кнопки для доски, местное время).
+
+**Портал (14.12.2026).** Главная `/` — портал «Ŝako en Esperanto» (ручной `public/index.html`: матч, глоссарий, mallongaj, tcec, tekstoj, сообщество). Страница матча переехала на `/partioj/`: её собирает `tools/partioj_site.py` из шаблона `tools/partioj_matcxo.html` (подставляет меню, строки таблицы и JSON-LD) — править шаблон, а не `public/partioj/index.html`. Меню одинаковое во всех генераторах (`partioj_site.py`, `mallongaj_site.py`, `tcec_site.py`, `tekstoj_site.py`) и в ручных `index.html` и `glosaro/index.html`. Везде есть JSON-LD (WebPage → WebSite «Ŝako en Esperanto · ŝakludo»). `public/sitemap.xml` правится руками. tp остаётся архивом матча (таблица тоже в HTML). Доска — встроенный виджет Lichess (`/embed/broadcast/...`). Google Analytics: свойство `chess-eo`, ID `G-5YPG95DL5B` (аккаунт GA «komapc»), подключён на всех страницах через общий `https://geo.lipu.dev/consent.js` (баннер согласия на эсперанто встроен; в ЕС — Allow/Decline, в остальных странах — уведомление с «Malaliĝi»). Ссылка «Agordoj pri kuketoj» в подвале снова открывает баннер. CSP в `_headers` разрешает geo.lipu.dev, googletagmanager и google-analytics, а `style-src` — `'unsafe-inline'`: баннер добавляет свой `<style>`. Для токипоны заведено отдельное свойство `chess-tp`, ID `G-FJK1YTK2XB`.
 
 ## Проверка локально
 ```
 cd site/public && python3 -m http.server 8643 --bind 127.0.0.1
 ```
-- http://127.0.0.1:8643/ — матч 2026.
-- http://127.0.0.1:8643/?tour=n3yHJI5Y — завершённый матч 2024: должно быть 7½ : 6½ и «Gukesh gajnis la matĉon…».
-- `#p3` в адресе открывает на доске 3-ю партию.
+- http://127.0.0.1:8643/ — портал; http://127.0.0.1:8643/partioj/ — матч 2026.
+- http://127.0.0.1:8643/partioj/?tour=n3yHJI5Y — завершённый матч 2024: должно быть 7½ : 6½ и «Gukesh gajnis la matĉon…».
+- `/partioj/#p3` открывает на доске 3-ю партию.
 - Под статусом — обратный отсчёт до следующей партии (тикает каждую секунду, `renderCountdown` в `app.js`). Скрыт во время партии, после решения матча и когда следующей партии в Lichess нет. Проверка: `?case=pre`, `three` (виден), `live`, `win11`, `tie` (скрыт) в `fixture/stub.js`.
 - До начала 1-й партии (ни одного раунда с `startsAt` в прошлом, результатом или `ongoing`) страница показывает только «Kalendaro»: без доски, без колонки «Rezulto», и виджет Lichess не загружается. С первой партии появляются доска и «Partioj». Проверка обоих состояний — тестовые данные `?case=pre` и `?case=kickoff` в `fixture/stub.js`.
 

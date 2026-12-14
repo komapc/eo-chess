@@ -20,6 +20,18 @@ RADIK = Path(__file__).resolve().parent.parent
 DATUMOJ = RADIK / "data" / "mallongaj.json"
 ELIGO = RADIK / "site" / "public" / "mallongaj" / "index.html"
 URL = "https://eo.chess.lipu.dev/mallongaj/"
+
+
+def ld_pagxo(nomo, url):
+    """JSON-LD por paĝo de la retejo (WebPage → WebSite, eldonas la kanalo ŝakludo); kiel en partioj_site.py."""
+    js = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": nomo, "url": url,
+                     "inLanguage": "eo",
+                     "isPartOf": {"@type": "WebSite", "name": "Ŝako en Esperanto · ŝakludo",
+                                  "url": "https://eo.chess.lipu.dev/"},
+                     "publisher": {"@type": "Organization", "name": "ŝakludo", "url": "https://eo.chess.lipu.dev/",
+                                   "sameAs": ["https://www.youtube.com/@%C5%9Dakludo"]}},
+                    ensure_ascii=False, separators=(",", ":"))
+    return f'<script type="application/ld+json">{js}</script>'
 VIKI = {   # artikoloj pri la matĉoj en la angla Vikipedio (titoloj kontrolitaj per la API, 1.12.2026)
     "1886": "World Chess Championship 1886", "1889": "World Chess Championship 1889",
     "1890–91": "World Chess Championship 1890–1891", "1892": "World Chess Championship 1892",
@@ -124,12 +136,13 @@ def main():
 <script defer src="https://geo.lipu.dev/consent.js" data-ga="G-5YPG95DL5B" data-notice="off" data-accent="var(--accent)"></script>
 <script type="application/json" id="mallongaj-datumoj">{datumoj}</script>
 <script defer src="/mallongaj/tabulo.js"></script>
+{ld_pagxo("La plej mallongaj partioj de la ŝakaj mondĉampionecoj", URL)}
 </head>
 <body>
 <div class="wrap">
 
 <header class="top">
-  <nav class="nav" aria-label="Paĝoj"><a href="/">Matĉo</a><a href="/partioj/">Partioj</a><a href="/tekstoj/">Tekstoj</a><a href="/glosaro/">Glosaro</a><a href="https://tp.chess.lipu.dev/" hreflang="tok" lang="tok">toki pona</a></nav>
+  <nav class="nav" aria-label="Paĝoj"><a href="/">Hejmo</a><a href="/partioj/">Matĉo 2026</a><a href="/glosaro/">Glosaro</a><a href="/mallongaj/" aria-current="page">Mallongaj partioj</a><a href="/tcec/">TCEC</a><a href="/tekstoj/">Tekstoj</a><a href="https://tp.chess.lipu.dev/" hreflang="tok" lang="tok">toki pona</a></nav>
   <p class="kicker"><a href="https://www.youtube.com/@%C5%9Dakludo">ŝakludo</a> · ŝako esperante</p>
   <h1>La plej mallongaj partioj de la mondĉampionecoj</h1>
   <p class="sub">La <a href="/partioj/6/">sesa partio</a> de la matĉo 2026 daŭris nur 25 movojn — post 25… Qxc4 Gukeŝ rezignis. Ĉu tio estas rekordo? Tute ne: en la matĉoj por la titolo de 1886 ĝis 2026 dek unu rezultaj partioj estis eĉ pli mallongaj. Kaj la remisoj kaj la partioj sen eĉ unu movo estas aparta historio.</p>
