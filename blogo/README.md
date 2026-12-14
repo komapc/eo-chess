@@ -53,3 +53,25 @@ iframe — только youtube-nocookie и lichess, `<script>` нельзя (CS
 `sitemap.xml` (между `<!-- blogo -->` и `<!-- /blogo -->`) и пункт «Blogo» в меню всех страниц
 (`tools/navo.py`). Пока нет ни одного опубликованного поста, ничего этого на сайте нет.
 Повторный запуск ничего не меняет (даты только из файлов).
+
+## После выкладки: анонсы
+
+Площадки (решено 14.12.2026): агрегатор blogoj.gemelo.org, Mastodon, посты на YouTube-канале.
+Facebook и Medium — нет.
+
+```
+.venv/bin/python -I tools/blogo_anonci.py              # показать, что будет объявлено
+.venv/bin/python -I tools/blogo_anonci.py --afisxi     # опубликовать в Mastodon
+.venv/bin/python -I tools/blogo_anonci.py --youtube    # текст и картинка для поста на YouTube
+```
+
+- **Mastodon** — аккаунт блога на esperanto.masto.host (на сервере пишут только по-эсперанто,
+  правило сервера: «Ne forgesu la akuzativon»). Скрипт берёт только живую ленту
+  `https://eo.chess.lipu.dev/blogo/atom.xml`, проверяет, что страница отвечает 200, и пишет
+  объявленное в `blogo/anoncitaj.json` (коммитить), поэтому повторный запуск ничего не удваивает.
+  Токен (только `write:statuses`) лежит вне репозитория: `~/keys/mastodon-sxakludo.token`.
+- **YouTube** — API для постов канала нет: текст печатает `--youtube`, пост делается руками или
+  Claude через Chrome, только после «да».
+- **blogoj.gemelo.org** — один раз: попросить владельца (Neil Roberts, @bpeel@esperanto.masto.host)
+  добавить ленту `https://eo.chess.lipu.dev/blogo/atom.xml`. Дальше агрегатор сам рассылает новые
+  посты в Telegram t.me/blogaro, Mastodon @blogaro@tvitero.com, Twitter @blogeroj и fb.me/blogoj.
