@@ -148,9 +148,10 @@ def main():
 <meta property="og:url" content="{URL}">
 <meta property="og:title" content="TCEC: la plej mallongaj kaj plej longaj partioj de la ŝakprogramoj">
 <meta property="og:description" content="33 movoj, 379 movoj, kaj kial programoj neniam rezignas.">
-<meta property="og:image" content="https://eo.chess.lipu.dev/og.png">
+<meta property="og:image" content="https://eo.chess.lipu.dev/og-portalo.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ŝako en Esperanto: komentitaj partioj, video-analizoj kaj ŝaka glosaro; ĉiuj 13 partioj de la mondĉampioneco 2026.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/style.css">
 <script defer src="https://geo.lipu.dev/consent.js" data-ga="G-5YPG95DL5B" data-notice="off" data-accent="var(--accent)"></script>
