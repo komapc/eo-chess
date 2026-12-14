@@ -52,8 +52,8 @@ def main_portalo(out):
         (196, "Esperanto", c.font(84, True), c.TEXT),
         (330, "komentitaj partioj", c.font(32), c.ACCENT2),
         (374, "video-analizoj · ŝaka glosaro", c.font(32), c.ACCENT2),
-        (452, "Mondĉampioneco 2026:", c.font(28, True), c.TEXT),
-        (490, "ĉiuj 13 partioj Gukeŝ–Sindarov", c.font(28), c.TEXT),
+        (452, "Ĉiusemajne:", c.font(28, True), c.TEXT),
+        (490, "ŝakaj novaĵoj kaj pozicioj por solvi", c.font(28), c.TEXT),
         (566, "eo.chess.lipu.dev", c.font(26), c.MUTED),
     ]
     for y, teksto, f, koloro in linioj:

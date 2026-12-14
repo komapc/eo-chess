@@ -134,7 +134,7 @@ def main():
 <meta property="og:image" content="https://eo.chess.lipu.dev/og-portalo.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Ŝako en Esperanto: komentitaj partioj, video-analizoj kaj ŝaka glosaro; ĉiuj 13 partioj de la mondĉampioneco 2026.">
+<meta property="og:image:alt" content="Ŝako en Esperanto: komentitaj partioj, video-analizoj kaj ŝaka glosaro; ĉiusemajne ŝakaj novaĵoj kaj pozicioj por solvi.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/style.css">
 <script defer src="https://geo.lipu.dev/consent.js" data-ga="G-5YPG95DL5B" data-notice="off" data-accent="var(--accent)"></script>

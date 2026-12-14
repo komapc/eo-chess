@@ -76,7 +76,7 @@ FONTOJ = {
          "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-9/gBI5kKDi/ACwXN5MX")],
 }
 
-CSS_V = "20261214c"   # = style.css?v= на главной
+CSS_V = "20261214d"   # = style.css?v= на главной
 WD_SHORT = ["lu", "ma", "me", "ĵa", "ve", "sa", "di"]   # date.weekday(): 0 = lundo
 
 
@@ -272,7 +272,7 @@ def game_page(n, game, pgn_name, v=None):
 '''
     return head(title, desc, url, video_ld(v, n, desc, url) if v else "") + f'''
 <header class="top">
-  {navo.html('/partioj/')}
+  {navo.html(f'/partioj/{n}/')}
   <p class="kicker"><a href="/partioj/">Partioj</a> · {date_eo(h["Date"])}</p>
   <h1>Partio {n}: {w} – {b}, {res}</h1>
   <p class="sub">Blanke: {w} ({h.get("WhiteElo", "")}), nigre: {b} ({h.get("BlackElo", "")}). Komentoj esperante, kun la ĉefaj variantoj kaj la tempoj sur la horloĝoj.</p>

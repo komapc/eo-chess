@@ -30,13 +30,22 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import navo  # noqa: E402  la menuo de la retejo
 
 BASE = "https://eo.chess.lipu.dev"
-CSS_V = "20261214c"
+CSS_V = "20261214d"
 MONATOJ = ["januaro", "februaro", "marto", "aprilo", "majo", "junio", "julio", "aŭgusto",
            "septembro", "oktobro", "novembro", "decembro"]
 SPECOJ = {"artikolo": "Artikolo", "prelego": "Prelego"}
 SXLOSILOJ = {"titolo", "priskribo", "speco", "video", "gxisdatigita", "malneto", "fen"}
 NOMO_RE = re.compile(r"(\d{4}-\d{2}-\d{2})-([a-z0-9]+(?:-[a-z0-9]+)*)\.md")
 BLOGO_NOMO = "Blogo · Ŝako en Esperanto"
+# la longaj tekstoj de la retejo, kiuj ne estas afiŝoj: ili aperas en /blogo/ (sekcio «Artikoloj»),
+# kaj en la menuo ilia sekcio estas «Blogo» (tools/navo.py)
+ARTIKOLOJ = [
+    ("/mallongaj/", "La plej mallongaj partioj de la mondĉampionecoj",
+     "La plej mallongaj venkoj kaj remisoj en la matĉoj por la titolo de 1886 ĝis 2026 — kaj la partioj sen eĉ unu movo."),
+    ("/tcec/", "TCEC: rekordoj de la ŝakprogramoj",
+     "Ĉiuj Superfinaloj 2011–2026: la plej mallongaj kaj la plej longaj partioj. Programoj ne rezignas — kiel do finiĝas iliaj partioj?"),
+    ("/tekstoj/", "Tekstoj de la videoj", "La plenaj tekstoj de niaj videoj esperante, kun la bildoj el ili."),
+]
 BLOGO_PRISKRIBO = ("Ĉiusemajne nova afiŝo pri ŝako esperante: partioj, ideoj, historio kaj novaĵoj "
                    "el la ŝaka mondo. Iuj afiŝoj estas prelegoj kun video.")
 TABULO_KOLOROJ = {"square light": "#EEEED2", "square dark": "#769656", "margin": "#101613", "coord": "#A0B0A7"}
@@ -179,6 +188,7 @@ def bildigi(a):
     kontroli_csp(a["dosiero"], h)
     a["html"], a["diagramoj"] = h, env["diagramoj"]
     a["og_fen"] = a["fen"] or env.get("unua_fen") or chess.STARTING_FEN
+    a["havas_tabulon"] = bool(a["fen"] or env.get("unua_fen"))   # por la granda karto sur la ĉefpaĝo
 
 
 # ---------- paĝoj ----------
@@ -303,8 +313,10 @@ def indekso_pagxo(afisxoj, blogo_en_menuo):
                     blogPost=[{"@type": "BlogPosting", "headline": a["titolo"], "url": a["url"],
                                "datePublished": a["dato"].isoformat()} for a in afisxoj])
     eroj = "\n  ".join(listero(a) for a in afisxoj)
+    artikoloj = "\n    ".join(f'<li class="karto"><h3><a href="{u}">{html.escape(t)}</a></h3><p>{html.escape(p)}</p></li>'
+                               for u, t, p in ARTIKOLOJ)
     return (kapo_html("Blogo: ŝako esperante ĉiusemajne · ŝakludo", "Blogo: ŝako esperante ĉiusemajne", BLOGO_PRISKRIBO, f"{BASE}/blogo/",
-                      f"{BASE}/og-portalo.png", "Ŝako en Esperanto: komentitaj partioj, video-analizoj kaj ŝaka glosaro.",
+                      f"{BASE}/og-portalo.png", "Ŝako en Esperanto: komentitaj partioj, video-analizoj kaj ŝaka glosaro; ĉiusemajne ŝakaj novaĵoj kaj pozicioj por solvi.",
                       "website", ld(ld_blogo) + "\n")
             + f'''
 <body>
@@ -318,11 +330,19 @@ def indekso_pagxo(afisxoj, blogo_en_menuo):
   <p class="sub en" lang="en">Weekly chess blog in Esperanto.</p>
 </header>
 
-<section aria-label="Afiŝoj">
+<section aria-labelledby="afisxoj-title">
+  <h2 id="afisxoj-title">Afiŝoj</h2>
   <ul class="afisxoj">
   {eroj}
   </ul>
   <p class="note">Abonu per <a href="/blogo/atom.xml">RSS (Atom)</a>.</p>
+</section>
+
+<section aria-labelledby="artikoloj-title">
+  <h2 id="artikoloj-title">Artikoloj</h2>
+  <ul class="kartoj">
+    {artikoloj}
+  </ul>
 </section>
 
 ''' + PIEDO)
@@ -402,19 +422,43 @@ def anstatauxi_blokon(s, komenco, fino, enhavo, dosiero):
     return s[:i + len(komenco)] + enhavo + s[j:]
 
 
+def elstara(a):
+    """La plej nova afiŝo sur la ĉefpaĝo: granda karto kun la tabulo (la pozicio de la semajno)."""
+    u = f'/blogo/{a["nomo"]}/'
+    bildo = (f'<a class="elstara-tabulo" href="{u}" tabindex="-1" aria-hidden="true">'
+             f'<img src="{u}tabulo.svg" width="240" height="240" alt=""></a>\n    ') if a["havas_tabulon"] else ""
+    return f'''<article class="karto elstara">
+    {bildo}<div>
+      <p class="dato">{tempo(a["dato"])} · <span class="speco">{SPECOJ[a["speco"]]}</span></p>
+      <h3><a href="{u}">{html.escape(a["titolo"])}</a></h3>
+      <p>{html.escape(a["priskribo"])}</p>
+      <p class="pli"><a href="{u}">Legi la afiŝon →</a></p>
+    </div>
+  </article>'''
+
+
 def cxefpagxo(public, afisxoj):
     p = public / "index.html"
     s = p.read_text(encoding="utf-8")
     bloko = ""
     if afisxoj:
-        eroj = "\n    ".join(listero(a, "h3") for a in afisxoj[:3])
+        ligiloj = '<p class="note"><a href="/blogo/">Ĉiuj afiŝoj →</a> · <a href="/blogo/atom.xml">RSS (Atom)</a></p>'
         bloko = f'''
+<section aria-labelledby="cxi-semajne-title">
+  <h2 id="cxi-semajne-title">Ĉi-semajne</h2>
+  {elstara(afisxoj[0])}
+  {"" if len(afisxoj) > 1 else ligiloj}
+</section>
+'''
+        if len(afisxoj) > 1:
+            eroj = "\n    ".join(listero(a, "h3") for a in afisxoj[1:4])
+            bloko += f'''
 <section aria-labelledby="blogo-title">
   <h2 id="blogo-title">Blogo</h2>
   <ul class="kartoj">
     {eroj}
   </ul>
-  <p class="note"><a href="/blogo/">Ĉiuj afiŝoj →</a> · <a href="/blogo/atom.xml">RSS (Atom)</a></p>
+  {ligiloj}
 </section>
 '''
     s = anstatauxi_blokon(s, "<!-- blogo:komenco -->", "<!-- blogo:fino -->", bloko, p)
@@ -466,6 +510,9 @@ def main():
                                                        afisxoj[i + 1] if i + 1 < len(afisxoj) else None, aktiva),
                                           encoding="utf-8")
             og_bildo(a, d)
+            if a["havas_tabulon"]:
+                (d / "tabulo.svg").write_text(chess.svg.board(chess.Board(a["og_fen"]), size=240, coordinates=False,
+                                                              colors=TABULO_KOLOROJ), encoding="utf-8")
         (blogo_dir / "index.html").write_text(indekso_pagxo(afisxoj, aktiva), encoding="utf-8")
         (blogo_dir / "atom.xml").write_text(atom(afisxoj), encoding="utf-8")
     cxefpagxo(arg.celo, afisxoj)
