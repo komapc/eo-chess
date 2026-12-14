@@ -25,12 +25,13 @@ from pathlib import Path
 import chess
 import chess.svg
 from markdown_it import MarkdownIt
+from markdown_it.token import Token
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import navo  # noqa: E402  la menuo de la retejo
 
 BASE = "https://eo.chess.lipu.dev"
-CSS_V = "20261214e"
+CSS_V = "20261214f"
 MONATOJ = ["januaro", "februaro", "marto", "aprilo", "majo", "junio", "julio", "aŭgusto",
            "septembro", "oktobro", "novembro", "decembro"]
 SPECOJ = {"artikolo": "Artikolo", "prelego": "Prelego"}
@@ -149,8 +150,59 @@ def diagramo(enhavo, opcioj, env):
             f'loading="lazy">{cap}</figure>\n')
 
 
+def foto(img, env, sola):
+    """Unu ![alt](dosiero.webp "subskribo"): la atribuo (aŭtoro, permesilo) venas el bildoj.json de la afiŝo,
+    kiun skribas tools/commons_bildo.py. Alta bildo sola → dekstre, kiel «thumb» en Vikipedio."""
+    src, alt, sub = img.attrGet("src") or "", img.content.strip(), (img.attrGet("title") or "").strip()
+    e = html.escape
+    if not alt:
+        eraro(env["dosiero"], f"bildo {src!r} sen alt-teksto: ![kio estas sur la bildo](…)")
+    meta = env["bildoj"].get(src, {})
+    w, h = meta.get("largxo"), meta.get("alto")
+    if not re.match(r"[a-z]+:|//|/", src, re.I):
+        loka = env["aldonoj"] / src if env["aldonoj"] else None
+        if not loka or not loka.is_file():
+            eraro(env["dosiero"], f"bildo {src!r} ne troviĝas en {env['dosiero'].with_suffix('')}/")
+        if not w:
+            from PIL import Image
+            with Image.open(loka) as im:
+                w, h = im.size
+    if meta:
+        lic = (f'<a href="{e(meta["permesilo_url"])}" rel="license">{e(meta["permesilo"])}</a>'
+               if meta.get("permesilo_url") else e(meta["permesilo"]))
+        atribuo = f'<span class="atribuo">Foto: <a href="{e(meta["pagxo"])}">{e(meta["auxtoro"])}</a> · {lic}</span>'
+    else:
+        atribuo = ""
+    cap = f"<figcaption>{e(sub)}{atribuo}</figcaption>" if sub or atribuo else ""
+    klaso = "foto dekstre" if sola and w and h and h > w else "foto"
+    dim = f' width="{w}" height="{h}"' if w else ""
+    return f'<figure class="{klaso}"><img src="{e(src)}"{dim} alt="{e(alt)}" loading="lazy" decoding="async">{cap}</figure>'
+
+
+def fotoj_regulo(state):
+    """Alineo el nur bildoj → <figure> (unu bildo) aŭ galerio <div class="fotoj"> (pluraj, po linio)."""
+    t, nova, i = state.tokens, [], 0
+    while i < len(t):
+        if (t[i].type == "paragraph_open" and not t[i].hidden and i + 2 < len(t) and t[i + 1].type == "inline"
+                and t[i + 2].type == "paragraph_close"):
+            eroj = [c for c in t[i + 1].children or []
+                    if not (c.type == "softbreak" or (c.type == "text" and not c.content.strip()))]
+            if eroj and all(c.type == "image" for c in eroj):
+                tok = Token("html_block", "", 0)
+                figuroj = "".join(foto(c, state.env, len(eroj) == 1) for c in eroj)
+                tok.content = (figuroj if len(eroj) == 1 else f'<div class="fotoj">{figuroj}</div>') + "\n"
+                tok.map, tok.block = t[i].map, True
+                nova.append(tok)
+                i += 3
+                continue
+        nova.append(t[i])
+        i += 1
+    state.tokens = nova
+
+
 def md_por(dosiero):
     md = MarkdownIt("commonmark", {"html": True, "typographer": False}).enable(["table", "strikethrough"])
+    md.core.ruler.after("inline", "fotoj", fotoj_regulo)
     defauxlta = md.renderer.rules.get("fence")
 
     def fence(_renderer, tokens, idx, options, env):
@@ -204,7 +256,7 @@ def fontoj(korpo, dosiero, md):
             ordo.append(n)
             uzoj[n] = 0
         uzoj[n] += 1
-        return f'<sup class="ref" id="ref-{n}-{uzoj[n]}"><a href="#fonto-{n}">[{ordo.index(n) + 1}]</a></sup>'
+        return f'\u2060<sup class="ref" id="ref-{n}-{uzoj[n]}"><a href="#fonto-{n}">[{ordo.index(n) + 1}]</a></sup>'
 
     korpo = REF_RE.sub(ref, korpo)
     if set(difinoj) - set(ordo):
@@ -224,7 +276,9 @@ def fontoj(korpo, dosiero, md):
 
 
 def bildigi(a):
-    env = {"dosiero": a["dosiero"], "diagramoj": []}
+    bj = a["aldonoj"] / "bildoj.json" if a["aldonoj"] else None
+    env = {"dosiero": a["dosiero"], "diagramoj": [], "aldonoj": a["aldonoj"],
+           "bildoj": json.loads(bj.read_text(encoding="utf-8")) if bj and bj.exists() else {}}
     md = md_por(a["dosiero"])
     korpo, fontoj_html = fontoj(a["korpo"], a["dosiero"], md)
     h = md.render(korpo, env) + fontoj_html
@@ -546,7 +600,7 @@ def main():
         for i, a in enumerate(afisxoj):
             d = blogo_dir / a["nomo"]
             if a["aldonoj"]:
-                shutil.copytree(a["aldonoj"], d)
+                shutil.copytree(a["aldonoj"], d, ignore=shutil.ignore_patterns("bildoj.json"))
             else:
                 d.mkdir()
             for n, svg in enumerate(a["diagramoj"], 1):

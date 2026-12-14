@@ -154,6 +154,8 @@ td { padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top
 .glossary .scroll { overflow-x: auto; }
 .glossary td:first-child { font-weight: 600; }
 .glossary td:first-child .muted { font-weight: 400; }
+.glossary tr.grupo th { text-align: left; padding-top: 22px; color: var(--accent); font-size: 13px; text-transform: uppercase; letter-spacing: .04em; }
+.glossary tr:target td { background: var(--panel); }
 
 /* Tekstoj */
 .script { max-width: 680px; margin-top: 28px; }
@@ -312,6 +314,21 @@ th[aria-sort="descending"] .ord::after { content: " ▼"; opacity: 1; color: var
 .afisxo pre { background: var(--panel); padding: 12px 14px; border-radius: 8px; overflow-x: auto; }
 .afisxo pre code { padding: 0; background: none; }
 .afisxo img { max-width: 100%; height: auto; }
+/* fotoj (tools/blogo_site.py: foto, fotoj_regulo): «thumb» dekstre kiel en Vikipedio, galerioj en vico */
+.afisxo .foto { margin: 6px 0 18px; }
+.afisxo .foto img { display: block; width: 100%; height: auto; border-radius: 8px; background: var(--panel); }
+.afisxo .foto figcaption { font-size: 14px; line-height: 1.45; color: var(--muted); margin-top: 6px; }
+.afisxo .foto .atribuo { display: block; font-size: 12px; opacity: .85; }
+.afisxo .foto .atribuo a { color: inherit; }
+.afisxo .foto.dekstre { float: right; width: 220px; margin: 6px 0 14px 22px; }
+.afisxo .fotoj { clear: both; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; margin: 6px 0 18px; }
+.afisxo .fotoj .foto { margin: 0; }
+.afisxo .fotoj img { aspect-ratio: 3 / 4; object-fit: cover; }
+.afisxo h2, .afisxo h3, .afisxo .fontoj { clear: both; }
+.afisxo ul, .afisxo ol { display: flow-root; }
+@media (max-width: 560px) {
+  .afisxo .foto.dekstre { float: none; width: auto; max-width: 280px; margin: 6px auto 18px; }
+}
 .afisxo .video-kadro { margin: 4px 0 22px; }
 .diagramo { margin: 6px 0 20px; }
 .diagramo img { display: block; width: 100%; max-width: 360px; height: auto; border-radius: 6px; }
