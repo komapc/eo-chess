@@ -335,7 +335,7 @@ def kapo_html(titolo, og_titolo, priskribo, url, og_bildo, og_alt, og_tipo, ekst
 
 
 PIEDO = '''<footer>
-  <p>Neoficiala retejo de la kanalo <a href="https://www.youtube.com/@%C5%9Dakludo">ŝakludo</a>. Parto de <a href="https://lipu.dev/">lipu.dev</a>.</p>
+  <p>Neoficiala retejo de la kanalo <a href="https://www.youtube.com/@%C5%9Dakludo">ŝakludo</a>. Parto de <a href="https://lipu.dev/">lipu.dev</a>. Sekvu nin ankaŭ ĉe <a rel="me" href="https://esperanto.masto.host/@komap">Mastodon</a>.</p>
   <p>Ĉi tiu retejo ekzistas ankaŭ en <a href="https://eo.wikipedia.org/wiki/Tokipono">tokipono</a>: <a href="https://tp.chess.lipu.dev/" hreflang="tok">tp.chess.lipu.dev</a>.</p>
   <p lang="en" class="muted">Weekly chess blog in Esperanto: games, ideas, history and lectures.</p>
   <p class="muted"><a href="#" data-lipu-consent-open>Agordoj pri kuketoj</a></p>
