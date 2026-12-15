@@ -200,8 +200,8 @@ async function revoko(req, env, url) {
     console.error("id_token", pl && { aud: pl.aud, iss: pl.iss, exp: pl.exp });
     return al("#ensaluto-eraro");
   }
-  // Komenca nomo: nur la persona nomo (given_name), ne la plena; la uzanto povas ŝanĝi ĝin.
-  const nomo = purigiNomon(pl.given_name || pl.name || "") || "Leganto";
+  // Komenca nomo: nur la persona nomo (given_name), neniam la plena; la uzanto povas ŝanĝi ĝin.
+  const nomo = purigiNomon(pl.given_name || "") || "Leganto";
   await env.DB.prepare("INSERT INTO uzantoj (google_sub, nomo, kreita) VALUES (?, ?, ?) ON CONFLICT(google_sub) DO NOTHING")
     .bind(String(pl.sub), nomo, new Date().toISOString()).run();
   const u = await env.DB.prepare("SELECT id FROM uzantoj WHERE google_sub = ?").bind(String(pl.sub)).first();
