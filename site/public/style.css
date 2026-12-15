@@ -345,6 +345,24 @@ th[aria-sort="descending"] .ord::after { content: " ▼"; opacity: 1; color: var
 .diagramo { margin: 6px 0 20px; }
 .diagramo img { display: block; width: 100%; max-width: 360px; height: auto; border-radius: 6px; }
 .diagramo figcaption { color: var(--muted); font-size: 14px; margin-top: 6px; max-width: 360px; }
+
+/* Enigmoj: la diagramo iĝas tabulo por solvi (site/public/enigmo.js) */
+.enigmo svg { display: block; width: 100%; max-width: 360px; height: auto; border-radius: 6px;
+  user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.enigmo svg.e-ludebla { cursor: pointer; }
+.enigmo use.mia { cursor: grab; touch-action: none; }
+.enigmo .e-lasta { fill: rgba(255, 214, 0, 0.42); }
+.enigmo .e-elektita { fill: rgba(35, 165, 90, 0.55); }
+.enigmo .e-erara { fill: rgba(229, 72, 77, 0.6); }
+.enigmo .e-celo { fill: rgba(16, 22, 19, 0.28); pointer-events: none; }
+.enigmo .e-preno { fill: none; stroke: rgba(16, 22, 19, 0.32); stroke-width: 4; pointer-events: none; }
+.enigmo-regiloj { display: flex; align-items: center; gap: 10px; max-width: 360px; margin-top: 8px; min-height: 30px; }
+.enigmo-stato { margin: 0; flex: 1; font-size: 15px; font-weight: 600; }
+.enigmo.e-ok .enigmo-stato { color: var(--accent); }
+.enigmo.e-ne .enigmo-stato { color: var(--live); }
+.enigmo-regiloj button { background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 6px;
+  padding: 4px 10px; font: inherit; font-size: 14px; cursor: pointer; }
+.enigmo-regiloj button:hover { border-color: var(--accent); }
 .afisxo-navo { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 18px; max-width: 720px;
   margin-top: 32px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 15px; }
 .malneto { display: inline-block; background: var(--live); color: #fff; padding: 4px 10px; border-radius: 6px; font-weight: 700; }

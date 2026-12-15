@@ -31,11 +31,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import navo  # noqa: E402  la menuo de la retejo
 
 BASE = "https://eo.chess.lipu.dev"
-CSS_V = "20261215b"
+CSS_V = "20261215c"
 MONATOJ = ["januaro", "februaro", "marto", "aprilo", "majo", "junio", "julio", "aŭgusto",
            "septembro", "oktobro", "novembro", "decembro"]
 SPECOJ = {"artikolo": "Artikolo", "prelego": "Prelego"}
-SXLOSILOJ = {"titolo", "priskribo", "speco", "video", "gxisdatigita", "malneto", "fen"}
+ENIGMO_SKRIPTO = '<script src="/enigmo.js?v=1" defer></script>\n'     # site/public/enigmo.js, por ```fen kun «solvo:»
+SXLOSILOJ = {"titolo","priskribo", "speco", "video", "gxisdatigita", "malneto", "fen"}
 NOMO_RE = re.compile(r"(\d{4}-\d{2}-\d{2})-([a-z0-9]+(?:-[a-z0-9]+)*)\.md")
 BLOGO_NOMO = "Blogo · Ŝako en Esperanto"
 # la longaj tekstoj de la retejo, kiuj ne estas afiŝoj: ili aperas en /blogo/ (sekcio «Artikoloj»),
@@ -129,9 +130,11 @@ def diagramo(enhavo, opcioj, env):
         tabulo = chess.Board(linioj[0]) if " " in linioj[0] else chess.Board(f"{linioj[0]} w - - 0 1")
     except ValueError:
         eraro(env["dosiero"], f"nevalida FEN: {linioj[0]!r}")
-    sagoj, subskribo = [], []
+    sagoj, subskribo, enigmo = [], [], None
     for li in linioj[1:]:
-        if li.startswith("sagoj:"):
+        if li.startswith("solvo:"):
+            enigmo = solvo(tabulo, li[6:], env)
+        elif li.startswith("sagoj:"):
             for s in li[6:].split():
                 if not re.fullmatch(r"[a-h][1-8][a-h][1-8]", s):
                     eraro(env["dosiero"], f"sago {s!r}: skribu kiel e2e4")
@@ -146,8 +149,42 @@ def diagramo(enhavo, opcioj, env):
     teksto = " ".join(subskribo)
     alt = html.escape(teksto or f"Ŝaka diagramo {n}", quote=True)
     cap = f"<figcaption>{html.escape(teksto)}</figcaption>" if teksto else ""
-    return (f'<figure class="diagramo"><img src="diagramo-{n}.svg" width="360" height="360" alt="{alt}" '
+    atributoj = 'class="diagramo"'
+    if enigmo:      # site/public/enigmo.js faras el la bildo tabulon por solvi; sen JS kaj en Atom restas la bildo
+        datumoj = html.escape(json.dumps(enigmo, separators=(",", ":")), quote=True)
+        atributoj = f'class="diagramo enigmo" data-enigmo="{datumoj}"'
+        env["enigmoj"] = env.get("enigmoj", 0) + 1
+    return (f'<figure {atributoj}><img src="diagramo-{n}.svg" width="360" height="360" alt="{alt}" '
             f'loading="lazy">{cap}</figure>\n')
+
+
+def solvo(tabulo, teksto, env):
+    """«solvo: 40… exd3+ 41. Kg1 Rg2+» — la movoj de la solvanto kaj la respondoj (la leganto movas por la flanko,
+    kiu movas en la FEN). La lasta movo povas havi alternativojn: «Rg2+/Qxe3». Por enigmo.js: ĉiu movo kiel UCI kun
+    la FEN poste, kaj ĉe la movoj de la solvanto ĉiuj laŭleĝaj movoj (por ne akcepti nelaŭleĝajn)."""
+    movoj = [re.sub(r"^\d+(?:\.\.\.|\.|…)", "", m) for m in teksto.split()]
+    movoj = [m for m in movoj if m]
+    if not movoj or len(movoj) % 2 == 0:
+        eraro(env["dosiero"], f"solvo: {teksto.strip()!r} — la lasta movo estu de la solvanto (nepara nombro da movoj)")
+    b = tabulo.copy(stack=False)
+    pasxoj = []
+    for i, m in enumerate(movoj):
+        variantoj = m.split("/")
+        if len(variantoj) > 1 and i != len(movoj) - 1:
+            eraro(env["dosiero"], f"solvo: alternativoj ({m}) nur ĉe la lasta movo")
+        try:
+            uci = [b.parse_san(v).uci() for v in variantoj]
+        except ValueError:
+            eraro(env["dosiero"], f"solvo: nelaŭleĝa movo {m!r} en {b.fen()}")
+        p = {"u": uci[0]}
+        if i % 2 == 0:
+            p["l"] = sorted(mv.uci() for mv in b.legal_moves)
+        if uci[1:]:
+            p["a"] = uci[1:]
+        b.push_uci(uci[0])
+        p["f"] = b.board_fen()
+        pasxoj.append(p)
+    return {"f": tabulo.board_fen(), "k": "w" if tabulo.turn == chess.WHITE else "b", "p": pasxoj}
 
 
 def foto(img, env, sola):
@@ -286,7 +323,7 @@ def bildigi(a):
     if re.search(r"<h1\b", h):
         eraro(a["dosiero"], "uzu ## por subtitoloj: # estas la titolo de la afiŝo")
     kontroli_csp(a["dosiero"], h)
-    a["html"], a["diagramoj"] = h, env["diagramoj"]
+    a["html"], a["diagramoj"], a["enigmoj"] = h, env["diagramoj"], env.get("enigmoj", 0)
     a["og_fen"] = a["fen"] or env.get("unua_fen") or chess.STARTING_FEN
     a["havas_tabulon"] = bool(a["fen"] or env.get("unua_fen"))   # por la granda karto sur la ĉefpaĝo
 
@@ -406,7 +443,7 @@ def afisxo_pagxo(a, pli_nova, pli_malnova, blogo_en_menuo):
 
 <article class="afisxo">
 {video_kadro(a) if a["video"] else ""}{a["html"]}</article>
-
+{ENIGMO_SKRIPTO if a["enigmoj"] else ""}
 {komentoj_bloko(a)}<nav class="afisxo-navo" aria-label="Aliaj afiŝoj">{"".join(f"<span>{n}</span>" for n in navigo)}</nav>
 
 ''' + PIEDO)
@@ -472,6 +509,7 @@ def atom(afisxoj):
     eroj = []
     for a in afisxoj:
         enhavo = absolutaj((video_kadro(a) if a["video"] else "") + a["html"], a["url"])
+        enhavo = re.sub(r' data-enigmo="[^"]*"', "", enhavo)     # en legiloj de fluoj la enigmo estas nur bildo
         eroj.append(f'''  <entry>
     <title>{e(a["titolo"])}</title>
     <link href="{a["url"]}"/>

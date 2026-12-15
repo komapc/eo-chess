@@ -15,3 +15,20 @@ Subskribo sub la tabulo.
 ```
 
 Teksto post la diagramo.
+
+## Pozicioj de la semajno
+
+```fen
+rnbqkbnr/pppp1ppp/8/4p3/6P1/5P2/PPPPP2P/RNBQKBNR b KQkq - 0 2
+solvo: 2… Qh4#
+Nigro ludas kaj matigas per unu movo.
+```
+
+Kiel nigro ludu?
+
+<details>
+<summary>Respondo</summary>
+
+**2… Qh4#** — la «mato de la stultulo».
+
+</details>
