@@ -162,8 +162,10 @@ def solvo(tabulo, teksto, env):
     """«solvo: 40… exd3+ 41. Kg1 Rg2+» — la movoj de la solvanto kaj la respondoj (la leganto movas por la flanko,
     kiu movas en la FEN). La lasta movo povas havi alternativojn: «Rg2+/Qxe3». Por enigmo.js: ĉiu movo kiel UCI kun
     la FEN poste, kaj ĉe la movoj de la solvanto ĉiuj laŭleĝaj movoj (por ne akcepti nelaŭleĝajn)."""
-    movoj = [re.sub(r"^\d+(?:\.\.\.|\.|…)", "", m) for m in teksto.split()]
+    movoj = [re.sub(r"[!?]+", "", re.sub(r"^\d+(?:\.\.\.|\.|…)", "", m)) for m in teksto.split()]
     movoj = [m for m in movoj if m]
+    # enigmo.js prenas la bildojn de la pecoj el diagramo-N.svg, kiu havas nur la pecojn de la komenca pozicio
+    komencaj = {(p.color, p.piece_type) for p in tabulo.piece_map().values()}
     if not movoj or len(movoj) % 2 == 0:
         eraro(env["dosiero"], f"solvo: {teksto.strip()!r} — la lasta movo estu de la solvanto (nepara nombro da movoj)")
     b = tabulo.copy(stack=False)
@@ -176,6 +178,10 @@ def solvo(tabulo, teksto, env):
             uci = [b.parse_san(v).uci() for v in variantoj]
         except ValueError:
             eraro(env["dosiero"], f"solvo: nelaŭleĝa movo {m!r} en {b.fen()}")
+        promocio = chess.Move.from_uci(uci[0]).promotion
+        if promocio and (b.turn, promocio) not in komencaj:
+            eraro(env["dosiero"], f"solvo: {m} — promocio al peco, kiun la komenca pozicio ne havas (enigmo.js ne "
+                                  "povas ĝin desegni)")
         p = {"u": uci[0]}
         if i % 2 == 0:
             p["l"] = sorted(mv.uci() for mv in b.legal_moves)

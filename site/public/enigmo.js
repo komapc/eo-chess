@@ -171,6 +171,8 @@
     }
 
     function provi(de, al) {
+      clearTimeout(tempilo);       // la malĝusta movo antaŭe ne redesegnu la tabulon poste
+      erara = null;
       const m = legalaj().filter((x) => x.slice(0, 4) === de + al);
       elektita = null;
       if (!m.length) { desegni(); return; }                   // nelaŭleĝa: nenio okazas
