@@ -20,5 +20,5 @@
   ],
   // "jes" ŝaltas la komentojn por ĉiuj; "provo" — nur por retumiloj, kiuj malfermis afiŝon kun ?provo; "ne" — for.
   // Krome necesas la sekretoj GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, SESSION_SECRET.
-  "vars": { "KOMENTOJ": "provo" }
+  "vars": { "KOMENTOJ": "jes" }
 }
