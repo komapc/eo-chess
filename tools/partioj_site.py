@@ -76,7 +76,7 @@ FONTOJ = {
          "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-9/gBI5kKDi/ACwXN5MX")],
 }
 
-CSS_V = "20261215a"   # = style.css?v= на главной
+CSS_V = "20261215b"   # = style.css?v= на главной
 WD_SHORT = ["lu", "ma", "me", "ĵa", "ve", "sa", "di"]   # date.weekday(): 0 = lundo
 
 

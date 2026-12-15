@@ -31,7 +31,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import navo  # noqa: E402  la menuo de la retejo
 
 BASE = "https://eo.chess.lipu.dev"
-CSS_V = "20261215a"
+CSS_V = "20261215b"
 MONATOJ = ["januaro", "februaro", "marto", "aprilo", "majo", "junio", "julio", "aŭgusto",
            "septembro", "oktobro", "novembro", "decembro"]
 SPECOJ = {"artikolo": "Artikolo", "prelego": "Prelego"}
@@ -339,7 +339,7 @@ PIEDO = '''<footer>
   <p>Neoficiala retejo de la kanalo <a href="https://www.youtube.com/@%C5%9Dakludo">ŝakludo</a>. Parto de <a href="https://lipu.dev/">lipu.dev</a>. Sekvu nin ankaŭ ĉe <a rel="me" href="https://esperanto.masto.host/@komap">Mastodon</a>.</p>
   <p>Ĉi tiu retejo ekzistas ankaŭ en <a href="https://eo.wikipedia.org/wiki/Tokipono">tokipono</a>: <a href="https://tp.chess.lipu.dev/" hreflang="tok">tp.chess.lipu.dev</a>.</p>
   <p lang="en" class="muted">Weekly chess blog in Esperanto: games, ideas, history and lectures.</p>
-  <p class="muted"><a href="#" data-lipu-consent-open>Agordoj pri kuketoj</a></p>
+  <p class="muted"><a href="/privateco/">Privateco</a> · <a href="#" data-lipu-consent-open>Agordoj pri kuketoj</a></p>
 </footer>
 
 </div>
@@ -353,6 +353,17 @@ def video_kadro(a):
             f'title="{html.escape(a["titolo"], quote=True)} (YouTube)" loading="lazy" '
             f'allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen '
             f'referrerpolicy="strict-origin-when-cross-origin"></iframe></div>\n')
+
+
+def komentoj_bloko(a):
+    """Malplena bloko por site/public/komentoj.js (API: site/src/index.js). Kaŝita, ĝis la API diras, ke la komentoj
+    funkcias; ekster la artikolo, do ne en la Atom-fluo. Malnetoj ne havas komentojn."""
+    if a["malneto"]:
+        return ""
+    return (f'<section class="komentoj" id="komentoj" data-afisxo="{a["nomo"]}" aria-labelledby="komentoj-titolo" hidden>\n'
+            '<h2 id="komentoj-titolo">Komentoj</h2>\n<div class="komentoj-listo"></div>\n'
+            '<p class="komento-mesagxo" role="status" hidden></p>\n<div class="komentoj-formo"></div>\n</section>\n'
+            '<script src="/komentoj.js?v=1" defer></script>\n\n')
 
 
 def afisxo_pagxo(a, pli_nova, pli_malnova, blogo_en_menuo):
@@ -396,7 +407,7 @@ def afisxo_pagxo(a, pli_nova, pli_malnova, blogo_en_menuo):
 <article class="afisxo">
 {video_kadro(a) if a["video"] else ""}{a["html"]}</article>
 
-<nav class="afisxo-navo" aria-label="Aliaj afiŝoj">{"".join(f"<span>{n}</span>" for n in navigo)}</nav>
+{komentoj_bloko(a)}<nav class="afisxo-navo" aria-label="Aliaj afiŝoj">{"".join(f"<span>{n}</span>" for n in navigo)}</nav>
 
 ''' + PIEDO)
 

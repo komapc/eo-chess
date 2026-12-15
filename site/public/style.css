@@ -351,3 +351,25 @@ th[aria-sort="descending"] .ord::after { content: " ▼"; opacity: 1; color: var
 .afisxo details { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; margin: 0 0 14px; }
 .afisxo summary { cursor: pointer; color: var(--accent); font-weight: 600; }
 .afisxo details[open] summary { margin-bottom: 8px; }
+
+/* Komentoj sub la afiŝoj (komentoj.js) */
+.komentoj { border-top: 1px solid var(--line); margin-top: 32px; padding-top: 6px; max-width: 720px; }
+.komentoj h2 { font-size: 19px; }
+.komento { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; margin: 0 0 10px; }
+.komento.mia { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+.komento-kapo { margin: 0 0 4px; font-size: 14px; color: var(--muted); }
+.komento-kapo strong { color: var(--text); }
+.komento-teksto { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.komento-formo textarea, .komento-nomo input { width: 100%; box-sizing: border-box; background: var(--bg); color: var(--text);
+  border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; font: inherit; resize: vertical; }
+.komento-nomo input { width: auto; max-width: 100%; padding: 6px 10px; }
+.komento-formo textarea:focus, .komento-nomo input:focus { outline: none; border-color: var(--accent); }
+.komento-agoj { display: flex; gap: 12px; align-items: center; margin-top: 8px; }
+.komentoj .butono { display: inline-block; background: var(--accent); color: #fff; border: 0; border-radius: 8px;
+  padding: 8px 16px; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
+.komentoj .butono:hover, .komentoj .butono:focus-visible { filter: brightness(1.1); }
+.komentoj .butono:disabled { opacity: .6; cursor: default; }
+.komentoj .ligila { background: none; border: 0; padding: 0; font: inherit; color: var(--accent); cursor: pointer;
+  text-decoration: underline; }
+.komento-konto, .komento-ensaluto p { font-size: 14px; }
+.komento-mesagxo { color: #f0b46a; }

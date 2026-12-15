@@ -34,3 +34,7 @@ videos/**/sono/kasxo-bruo/
 videos/**/bildoj/vikipedio/
 videos/**/video/.sono-kasxo/
 videos/**/sono/.*.kasxo.json
+
+# Cloudflare: lokaj sekretoj kaj la loka D1
+site/.dev.vars
+site/.wrangler/
