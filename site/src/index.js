@@ -5,6 +5,8 @@
 //
 // Ŝaltilo: vars.KOMENTOJ = "jes" en wrangler.jsonc KAJ ĉiuj tri sekretoj (GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET,
 // SESSION_SECRET); alie GET /api/komentoj respondas {sxaltita:false}, kaj komentoj.js ne montras la blokon.
+// "provo": la API funkcias plene, sed komentoj.js montras la blokon nur en retumilo, kiu iam malfermis afiŝon kun
+// ?provo (por provi la veran ensaluton antaŭ ol ŝalti por ĉiuj).
 // Administranto: uzantoj.admin = 1 (wrangler d1 execute), ne en la kodo.
 
 const SESIO = "__Host-sesio";
@@ -32,7 +34,7 @@ export default {
 };
 
 function sxaltita(env) {
-  return env.KOMENTOJ === "jes" && !!(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET && env.SESSION_SECRET && env.DB);
+  return (env.KOMENTOJ === "jes" || env.KOMENTOJ === "provo") && !!(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET && env.SESSION_SECRET && env.DB);
 }
 
 async function api(req, env, url) {
@@ -66,6 +68,7 @@ async function listi(req, env, url) {
      WHERE k.afisxo = ? ORDER BY k.kreita, k.id LIMIT 500`).bind(afisxo).all();
   return json({
     sxaltita: true,
+    provo: env.KOMENTOJ === "provo",
     mi: mi ? { nomo: mi.nomo, admin: !!mi.admin } : null,
     komentoj: results.map((r) => publika(r, mi)),
   });

@@ -9,6 +9,13 @@
                    "oktobro", "novembro", "decembro"];
   const MAKS = 2000;
   let stato = { mi: null, komentoj: [] };
+  // Provreĝimo (KOMENTOJ = "provo"): la bloko videblas nur post ?provo en ĉi tiu retumilo; ?provo=ne forgesigas.
+  const provo = new URLSearchParams(location.search).get("provo");
+  try {
+    if (provo === "ne") localStorage.removeItem("komentoj-provo");
+    else if (provo !== null) localStorage.setItem("komentoj-provo", "1");
+  } catch { /* sen localStorage */ }
+  const provanto = () => { try { return localStorage.getItem("komentoj-provo") === "1"; } catch { return false; } };
   let mesagxo = location.hash === "#ensaluto-eraro" ? "La ensaluto ne sukcesis. Provu denove." : "";
 
   function el(etikedo, eco, ...idoj) {
@@ -155,6 +162,7 @@
     let d;
     try { d = await api("GET", `/api/komentoj?afisxo=${encodeURIComponent(afisxo)}`); } catch { return; }
     if (!d || !d.sxaltita) return;
+    if (d.provo && !provanto()) return;
     stato = { mi: d.mi, komentoj: d.komentoj };
     sek.hidden = false;
     montri();
