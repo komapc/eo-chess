@@ -6,7 +6,18 @@
   "routes": [
     { "pattern": "eo.chess.lipu.dev", "custom_domain": true }
   ],
+  // Komentoj de la blogo (src/index.js). Statikaj dosieroj iras rekte al ASSETS; la Worker — nur /api/*
+  // kaj adresoj sen dosiero.
+  "main": "src/index.js",
   "assets": {
-    "directory": "./public"
-  }
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "chess-eo-komentoj", "database_id": "58844160-a113-4b67-9100-4066a27f0129",
+      "migrations_dir": "migrations" }
+  ],
+  // "jes" ŝaltas la komentojn (krome necesas la sekretoj GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, SESSION_SECRET)
+  "vars": { "KOMENTOJ": "ne" }
 }
