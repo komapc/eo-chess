@@ -18,6 +18,7 @@
     { "binding": "DB", "database_name": "chess-eo-komentoj", "database_id": "58844160-a113-4b67-9100-4066a27f0129",
       "migrations_dir": "migrations" }
   ],
-  // "jes" ŝaltas la komentojn (krome necesas la sekretoj GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, SESSION_SECRET)
-  "vars": { "KOMENTOJ": "ne" }
+  // "jes" ŝaltas la komentojn por ĉiuj; "provo" — nur por retumiloj, kiuj malfermis afiŝon kun ?provo; "ne" — for.
+  // Krome necesas la sekretoj GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, SESSION_SECRET.
+  "vars": { "KOMENTOJ": "provo" }
 }

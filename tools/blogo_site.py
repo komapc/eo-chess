@@ -363,7 +363,7 @@ def komentoj_bloko(a):
     return (f'<section class="komentoj" id="komentoj" data-afisxo="{a["nomo"]}" aria-labelledby="komentoj-titolo" hidden>\n'
             '<h2 id="komentoj-titolo">Komentoj</h2>\n<div class="komentoj-listo"></div>\n'
             '<p class="komento-mesagxo" role="status" hidden></p>\n<div class="komentoj-formo"></div>\n</section>\n'
-            '<script src="/komentoj.js?v=1" defer></script>\n\n')
+            '<script src="/komentoj.js?v=2" defer></script>\n\n')
 
 
 def afisxo_pagxo(a, pli_nova, pli_malnova, blogo_en_menuo):
