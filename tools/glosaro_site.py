@@ -19,7 +19,7 @@ RADIK = Path(__file__).resolve().parent.parent
 FONTO = RADIK / "glosaro.md"
 ELIGO = RADIK / "site" / "public" / "glosaro" / "index.html"
 URL = "https://eo.chess.lipu.dev/glosaro/"
-CSS_V = "20261217a"   # style.css?v=
+CSS_V = "20261217b"   # style.css?v=
 JS_V = "1"            # sercxo.js?v=
 KOLUMNOJ = ["id", "Esperante", "Krome", "English", "По-русски", "viki eo", "viki en", "Notoj"]
 GUTTER = "https://www.esperanto.de/sites/default/files/esperanto.de/DEB_OG_Muenchen/schach2026.pdf"
