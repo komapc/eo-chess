@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ŝaka glosaro esperanta–angla–rusa · Esperanto chess glossary</title>
-<meta name="description" content="Ŝakaj terminoj en Esperanto kun angla kaj rusa tradukoj: matĉo, remiso, fulma ŝako, Ŝako960, „tajbreko“ (decidaj partioj), forko, aroko, peona finludo kaj aliaj vortoj el la videoj kaj la blogo de la kanalo ŝakludo. Esperanto chess terms with English and Russian translations.">
+<meta name="description" content="Ŝakaj terminoj en Esperanto kun angla kaj rusa tradukoj: pecoj, tabulo, malfermoj, taktiko, konkursoj — remiso, aroko, forko, interŝanĝo, eterna ŝako, „tajbreko“ (decidaj partioj) kaj aliaj vortoj el la videoj kaj la blogo de la kanalo ŝakludo. Esperanto chess terms with English and Russian translations.">
 <link rel="canonical" href="https://eo.chess.lipu.dev/glosaro/">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="96x96"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#101613">
@@ -20,8 +20,9 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Ŝako en Esperanto: komentitaj partioj, video-analizoj kaj ŝaka glosaro; ĉiusemajne ŝakaj novaĵoj kaj pozicioj por solvi.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/style.css?v=20261215b">
+<link rel="stylesheet" href="/style.css?v=20261217a">
 <script defer src="https://geo.lipu.dev/consent.js" data-ga="G-5YPG95DL5B" data-notice="off" data-accent="var(--accent)"></script>
+<script defer src="/glosaro/sercxo.js?v=1"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Ŝaka glosaro esperanta–angla–rusa","url":"https://eo.chess.lipu.dev/glosaro/","inLanguage":"eo","isPartOf":{"@type":"WebSite","name":"Ŝako en Esperanto · ŝakludo","url":"https://eo.chess.lipu.dev/"},"publisher":{"@type":"Organization","name":"ŝakludo","url":"https://eo.chess.lipu.dev/","sameAs":["https://www.youtube.com/@%C5%9Dakludo"]}}</script>
 </head>
 <body>
@@ -34,12 +35,16 @@
   <p class="sub">La vortoj, kiujn ni uzas en la videoj kaj sur ĉi tiu retejo — esperante, angle kaj ruse.</p>
 </header>
 
-<section class="glossary" aria-label="Glosaro">
-  <div class="scroll">
+<section class="glossary glosaro" aria-label="Glosaro">
+  <div class="sercxo" hidden>
+    <input type="search" id="sercxo" aria-label="Serĉi terminon esperante, angle aŭ ruse" placeholder="Serĉi: forko, pin, ничья…" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <p class="note" id="sercxo-stato" role="status"></p>
+  </div>
+  <ul class="toc" aria-label="Sekcioj"><li><a href="#s-konkursoj-kaj-titoloj">Konkursoj kaj titoloj</a></li><li><a href="#s-specoj-de-sxako-kaj-tempo">Specoj de ŝako kaj tempo</a></li><li><a href="#s-pecoj">Pecoj</a></li><li><a href="#s-la-tabulo">La tabulo</a></li><li><a href="#s-rezulto">Rezulto</a></li><li><a href="#s-la-partio">La partio</a></li><li><a href="#s-malfermoj">Malfermoj</a></li><li><a href="#s-taktiko">Taktiko</a></li></ul>
   <table>
     <thead><tr><th scope="col" lang="eo">Esperante</th><th scope="col" lang="en">English</th><th scope="col" lang="ru">По-русски</th></tr></thead>
     <tbody>
-      <tr class="grupo"><th colspan="3" scope="colgroup">Konkursoj kaj titoloj</th></tr>
+      <tr class="grupo" id="s-konkursoj-kaj-titoloj"><th colspan="3" scope="rowgroup">Konkursoj kaj titoloj</th></tr>
       <tr id="matcxo"><td>matĉo&nbsp;†</td><td lang="en">match</td><td lang="ru">матч</td></tr>
       <tr id="partio"><td>partio</td><td lang="en">game</td><td lang="ru">партия</td></tr>
       <tr id="mondcxampioneco"><td><a href="https://eo.wikipedia.org/wiki/Monda_%C5%9Caka_%C4%88ampionumo">mondĉampioneco</a> <span class="muted">(la titolo)</span></td><td lang="en"><a href="https://en.wikipedia.org/wiki/World_Chess_Championship">world championship (title)</a></td><td lang="ru">звание чемпиона мира</td></tr>
@@ -51,53 +56,34 @@
       <tr id="turniro-de-kandidatoj"><td>Turniro de Kandidatoj</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Candidates_Tournament">Candidates Tournament</a></td><td lang="ru">турнир претендентов</td></tr>
       <tr id="monda-pokalo"><td>Monda Pokalo&nbsp;†</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Chess_World_Cup">World Cup</a></td><td lang="ru">Кубок мира</td></tr>
       <tr id="sxak-olimpiko"><td><a href="https://eo.wikipedia.org/wiki/%C5%9Cakolimpiko">ŝak-olimpiko</a></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Chess_Olympiad">Chess Olympiad</a></td><td lang="ru">шахматная олимпиада</td></tr>
-      <tr id="rondo"><td>rondo</td><td lang="en">round</td><td lang="ru">тур</td></tr>
+      <tr id="rondo"><td>rondo&nbsp;† <span class="muted">(el: nokaŭta rondo)</span></td><td lang="en">round</td><td lang="ru">тур</td></tr>
       <tr id="rondosistemo"><td>rondosistemo <span class="muted">(ankaŭ: ĉiu kontraŭ ĉiu&nbsp;†)</span></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Round-robin_tournament">round robin</a></td><td lang="ru">круговая система</td></tr>
       <tr id="svisa-sistemo"><td><a href="https://eo.wikipedia.org/wiki/Svisa_sistemo">svisa sistemo</a>&nbsp;†</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Swiss-system_tournament">Swiss system</a></td><td lang="ru">швейцарская система</td></tr>
       <tr id="nokauxta-turniro"><td><a href="https://eo.wikipedia.org/wiki/Rektelimina_konkurso">nokaŭta turniro, rekte elimina turniro</a></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Single-elimination_tournament">knockout tournament</a></td><td lang="ru">турнир на выбывание</td></tr>
       <tr id="enreta-turniro"><td>enreta turniro; areno&nbsp;† <span class="muted">(ĉe Lichess)</span></td><td lang="en">online tournament; arena</td><td lang="ru">онлайн-турнир; арена</td></tr>
       <tr id="tajbreko"><td>„tajbreko“&nbsp;† (decidaj partioj) <span class="muted">(el: tajbreka partio)</span></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Tiebreaker">tiebreak</a></td><td lang="ru">тай-брейк</td></tr>
+      <tr id="poento"><td>poento</td><td lang="en">point</td><td lang="ru">очко</td></tr>
+      <tr id="premia-fonduso"><td>premia fonduso&nbsp;†</td><td lang="en">prize fund</td><td lang="ru">призовой фонд</td></tr>
       <tr id="grandmajstro"><td><a href="https://eo.wikipedia.org/wiki/Grandmajstro">grandmajstro, grandmajstrino</a></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Grandmaster_(chess)">grandmaster, woman grandmaster</a></td><td lang="ru">гроссмейстер; гроссмейстер среди женщин</td></tr>
       <tr id="internacia-majstro"><td>internacia majstro, internacia majstrino</td><td lang="en"><a href="https://en.wikipedia.org/wiki/International_Master">International Master, Woman International Master</a></td><td lang="ru">международный мастер; международный мастер среди женщин</td></tr>
-      <tr id="elo-nombro"><td><a href="https://eo.wikipedia.org/wiki/Elo-nombro">Elo-nombro</a>&nbsp;† <span class="muted">(el: Elo-listo)</span></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Elo_rating_system">Elo rating</a></td><td lang="ru">рейтинг Эло</td></tr>
+      <tr id="elo-nombro"><td><a href="https://eo.wikipedia.org/wiki/Elo-nombro">Elo-nombro</a></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Elo_rating_system">Elo rating</a></td><td lang="ru">рейтинг Эло</td></tr>
       <tr id="arbitracianto"><td>arbitracianto</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Arbiter_(chess)">arbiter</a></td><td lang="ru">арбитр</td></tr>
       <tr id="sekundanto"><td>sekundanto</td><td lang="en">second</td><td lang="ru">секундант</td></tr>
-      <tr class="grupo"><th colspan="3" scope="colgroup">Specoj de ŝako kaj tempo</th></tr>
+    </tbody>
+    <tbody>
+      <tr class="grupo" id="s-specoj-de-sxako-kaj-tempo"><th colspan="3" scope="rowgroup">Specoj de ŝako kaj tempo</th></tr>
       <tr id="rapida-sxako"><td>rapida ŝako</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Fast_chess">rapid</a></td><td lang="ru">рапид, быстрые шахматы</td></tr>
       <tr id="fulma-sxako"><td><a href="https://eo.wikipedia.org/wiki/Fulmo%C5%9Dako">fulma ŝako</a></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Fast_chess">blitz</a></td><td lang="ru">блиц</td></tr>
-      <tr id="sxako960"><td>Ŝako960&nbsp;† <span class="muted">(ankaŭ: Fischer-ŝako)</span></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Chess960">Chess960, Fischer Random</a></td><td lang="ru">шахматы Фишера, шахматы-960</td></tr>
+      <tr id="sxako960"><td>Ŝako960&nbsp;† <span class="muted">(ankaŭ: Fischer-ŝako&nbsp;†)</span></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Chess960">Chess960, Fischer Random</a></td><td lang="ru">шахматы Фишера, шахматы-960</td></tr>
       <tr id="liberstila-sxako"><td>liberstila ŝako <span class="muted">(„Freestyle“)</span></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Freestyle_Chess_Grand_Slam_Tour">Freestyle Chess</a></td><td lang="ru">фристайл-шахматы</td></tr>
       <tr id="koresponda-sxako"><td><a href="https://eo.wikipedia.org/wiki/Koresponda_%C5%9Dako">koresponda ŝako</a></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Correspondence_chess">correspondence chess</a></td><td lang="ru">игра по переписке</td></tr>
       <tr id="simultana-sxako"><td>simultana ŝako</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Simultaneous_exhibition">simul, simultaneous exhibition</a></td><td lang="ru">сеанс одновременной игры</td></tr>
-      <tr id="tempa-kontrolo"><td>tempa kontrolo, tempokontrolo&nbsp;†</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Time_control">time control</a></td><td lang="ru">контроль времени</td></tr>
+      <tr id="tempa-kontrolo"><td>tempokontrolo&nbsp;† <span class="muted">(ankaŭ: tempa kontrolo)</span></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Time_control">time control</a></td><td lang="ru">контроль времени</td></tr>
       <tr id="sxakhorlogxo"><td><a href="https://eo.wikipedia.org/wiki/%C5%9Cakhorlo%C4%9Do">ŝakhorloĝo</a></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Chess_clock">chess clock</a></td><td lang="ru">шахматные часы</td></tr>
       <tr id="tempomanko"><td>tempomanko</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Time_trouble">time trouble</a></td><td lang="ru">цейтнот</td></tr>
-      <tr class="grupo"><th colspan="3" scope="colgroup">Rezulto</th></tr>
-      <tr id="remiso"><td><a href="https://eo.wikipedia.org/wiki/Remiso">remiso</a></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Draw_(chess)">draw</a></td><td lang="ru">ничья</td></tr>
-      <tr id="pato"><td>pato</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Stalemate">stalemate</a></td><td lang="ru">пат</td></tr>
-      <tr id="mato"><td><a href="https://eo.wikipedia.org/wiki/%C5%9Cakmato">mato, ŝakmato</a></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Checkmate">checkmate</a></td><td lang="ru">мат</td></tr>
-      <tr id="sxak"><td>ŝak!</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Check_(chess)">check!</a></td><td lang="ru">шах!</td></tr>
-      <tr id="rezigni"><td>rezigni</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Resignation_(chess)">to resign</a></td><td lang="ru">сдаться</td></tr>
-      <tr id="kvindekmova-regulo"><td>kvindekmova regulo</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Fifty-move_rule">fifty-move rule</a></td><td lang="ru">правило 50 ходов</td></tr>
-      <tr class="grupo"><th colspan="3" scope="colgroup">La partio</th></tr>
-      <tr id="malfermo"><td><a href="https://eo.wikipedia.org/wiki/%C5%9Caka_malfermo">malfermo</a></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Chess_opening">opening</a></td><td lang="ru">дебют</td></tr>
-      <tr id="mezludo"><td>mezludo</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Chess_middlegame">middlegame</a></td><td lang="ru">миттельшпиль</td></tr>
-      <tr id="finludo"><td>finludo, peona finludo</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Chess_endgame">endgame, pawn endgame</a></td><td lang="ru">эндшпиль, пешечный эндшпиль</td></tr>
-      <tr id="movo"><td>movo</td><td lang="en">move</td><td lang="ru">ход</td></tr>
-      <tr id="sxangxo"><td>ŝanĝo</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Exchange_(chess)">exchange, trade</a></td><td lang="ru">размен</td></tr>
-      <tr id="aroko"><td><a href="https://eo.wikipedia.org/wiki/Aroko">aroko</a></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Castling">castling</a></td><td lang="ru">рокировка</td></tr>
-      <tr id="preterpasa-preno"><td><a href="https://eo.wikipedia.org/wiki/Preterpasa_preno">preterpasa preno</a></td><td lang="en"><a href="https://en.wikipedia.org/wiki/En_passant">en passant</a></td><td lang="ru">взятие на проходе</td></tr>
-      <tr id="peona-promocio"><td>peona promocio</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Promotion_(chess)">promotion</a></td><td lang="ru">превращение пешки</td></tr>
-      <tr id="libera-peono"><td>libera peono</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Passed_pawn">passed pawn</a></td><td lang="ru">проходная пешка</td></tr>
-      <tr class="grupo"><th colspan="3" scope="colgroup">Taktiko</th></tr>
-      <tr id="ofero"><td>ofero</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Sacrifice_(chess)">sacrifice</a></td><td lang="ru">жертва</td></tr>
-      <tr id="forko"><td>forko</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Fork_(chess)">fork</a></td><td lang="ru">вилка</td></tr>
-      <tr id="katenado"><td>katenado</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Pin_(chess)">pin</a></td><td lang="ru">связка</td></tr>
-      <tr id="malkovrita-sxako"><td>malkovro, malkovrita ŝako&nbsp;†</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Discovered_attack">discovered attack, discovered check</a></td><td lang="ru">вскрытое нападение, вскрытый шах</td></tr>
-      <tr id="duobla-sxako"><td>duobla ŝako</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Double_check">double check</a></td><td lang="ru">двойной шах</td></tr>
-      <tr id="intermovo"><td>intermovo</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Zwischenzug">in-between move (zwischenzug)</a></td><td lang="ru">промежуточный ход</td></tr>
-      <tr id="mov-devigo"><td>mov-devigo</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Zugzwang">zugzwang</a></td><td lang="ru">цугцванг</td></tr>
-      <tr class="grupo"><th colspan="3" scope="colgroup">Pecoj</th></tr>
+    </tbody>
+    <tbody>
+      <tr class="grupo" id="s-pecoj"><th colspan="3" scope="rowgroup">Pecoj</th></tr>
       <tr id="figuro"><td><a href="https://eo.wikipedia.org/wiki/%C5%9Cakpeco">figuro, peco</a></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Chess_piece">piece</a></td><td lang="ru">фигура</td></tr>
       <tr id="malpeza-figuro"><td>malpeza figuro, peza figuro</td><td lang="en">minor piece, major piece</td><td lang="ru">лёгкая фигура, тяжёлая фигура</td></tr>
       <tr id="regxo"><td><a href="https://eo.wikipedia.org/wiki/Re%C4%9Do_(%C5%9Dako)">reĝo</a></td><td lang="en"><a href="https://en.wikipedia.org/wiki/King_(chess)">king</a></td><td lang="ru">король</td></tr>
@@ -106,11 +92,74 @@
       <tr id="kuriero"><td><a href="https://eo.wikipedia.org/wiki/Kuriero_(%C5%9Dako)">kuriero</a></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Bishop_(chess)">bishop</a></td><td lang="ru">слон</td></tr>
       <tr id="cxevalo"><td><a href="https://eo.wikipedia.org/wiki/%C4%88evalo_(%C5%9Dako)">ĉevalo</a> <span class="muted">(ankaŭ: kavaliro)</span></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Knight_(chess)">knight</a></td><td lang="ru">конь</td></tr>
       <tr id="peono"><td><a href="https://eo.wikipedia.org/wiki/Peono_(%C5%9Dako)">peono</a></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Pawn_(chess)">pawn</a></td><td lang="ru">пешка</td></tr>
-      <tr id="blankulo"><td>blankulo, nigrulo <span class="muted">(ankaŭ: blanko, nigro&nbsp;†)</span></td><td lang="en"><a href="https://en.wikipedia.org/wiki/White_and_Black_in_chess">White, Black (the players)</a></td><td lang="ru">белые, чёрные</td></tr>
+      <tr id="blankulo"><td>blanko&nbsp;†, nigro&nbsp;† <span class="muted">(ankaŭ: blankulo, nigrulo)</span></td><td lang="en"><a href="https://en.wikipedia.org/wiki/White_and_Black_in_chess">White, Black (the players)</a></td><td lang="ru">белые, чёрные</td></tr>
+    </tbody>
+    <tbody>
+      <tr class="grupo" id="s-la-tabulo"><th colspan="3" scope="rowgroup">La tabulo</th></tr>
+      <tr id="sxaktabulo"><td>ŝaktabulo</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Chessboard">chessboard</a></td><td lang="ru">шахматная доска</td></tr>
+      <tr id="kampo"><td>kampo&nbsp;† <span class="muted">(ankaŭ: fako, ĉelo)</span></td><td lang="en">square</td><td lang="ru">поле</td></tr>
+      <tr id="vertikalo"><td>vertikalo <span class="muted">(ankaŭ: kolumno)</span></td><td lang="en">file</td><td lang="ru">вертикаль</td></tr>
+      <tr id="horizontalo"><td>horizontalo <span class="muted">(ankaŭ: vico)</span></td><td lang="en">rank</td><td lang="ru">горизонталь</td></tr>
+      <tr id="diagonalo"><td>diagonalo</td><td lang="en">diagonal</td><td lang="ru">диагональ</td></tr>
+      <tr id="centro"><td>centro</td><td lang="en">centre</td><td lang="ru">центр</td></tr>
+      <tr id="regxa-flanko"><td>reĝa flanko <span class="muted">(ankaŭ: reĝflanko&nbsp;†)</span></td><td lang="en">kingside</td><td lang="ru">королевский фланг</td></tr>
+      <tr id="damflanko"><td>damflanko&nbsp;† <span class="muted">(ankaŭ: dama flanko)</span></td><td lang="en">queenside</td><td lang="ru">ферзевый фланг</td></tr>
+    </tbody>
+    <tbody>
+      <tr class="grupo" id="s-rezulto"><th colspan="3" scope="rowgroup">Rezulto</th></tr>
+      <tr id="remiso"><td><a href="https://eo.wikipedia.org/wiki/Remiso">remiso</a></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Draw_(chess)">draw</a></td><td lang="ru">ничья</td></tr>
+      <tr id="eterna-sxako"><td>eterna ŝako&nbsp;† <span class="muted">(ankaŭ: senfina ŝako, daŭra ŝako)</span></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Perpetual_check">perpetual check</a></td><td lang="ru">вечный шах</td></tr>
+      <tr id="trifoja-ripetado"><td>trifoja ripetado <span class="muted">(de la pozicio)</span></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Threefold_repetition">threefold repetition</a></td><td lang="ru">троекратное повторение</td></tr>
+      <tr id="fortikajxo"><td>fortikaĵo&nbsp;†</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Fortress_(chess)">fortress</a></td><td lang="ru">крепость</td></tr>
+      <tr id="pato"><td>pato</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Stalemate">stalemate</a></td><td lang="ru">пат</td></tr>
+      <tr id="mato"><td><a href="https://eo.wikipedia.org/wiki/%C5%9Cakmato">mato, ŝakmato</a></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Checkmate">checkmate</a></td><td lang="ru">мат</td></tr>
+      <tr id="sxak"><td>ŝak!</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Check_(chess)">check!</a></td><td lang="ru">шах!</td></tr>
+      <tr id="rezigni"><td>rezigni</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Resignation_(chess)">to resign</a></td><td lang="ru">сдаться</td></tr>
+      <tr id="kvindekmova-regulo"><td>kvindekmova regulo</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Fifty-move_rule">fifty-move rule</a></td><td lang="ru">правило 50 ходов</td></tr>
+    </tbody>
+    <tbody>
+      <tr class="grupo" id="s-la-partio"><th colspan="3" scope="rowgroup">La partio</th></tr>
+      <tr id="malfermo"><td><a href="https://eo.wikipedia.org/wiki/%C5%9Caka_malfermo">malfermo</a></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Chess_opening">opening</a></td><td lang="ru">дебют</td></tr>
+      <tr id="novajxo"><td>novaĵo&nbsp;† <span class="muted">(nova movo en konata malfermo)</span></td><td lang="en">novelty</td><td lang="ru">новинка</td></tr>
+      <tr id="varianto"><td>varianto</td><td lang="en">variation, line</td><td lang="ru">вариант</td></tr>
+      <tr id="mezludo"><td>mezludo</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Chess_middlegame">middlegame</a></td><td lang="ru">миттельшпиль</td></tr>
+      <tr id="finludo"><td>finludo, peona finludo</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Chess_endgame">endgame, pawn endgame</a></td><td lang="ru">эндшпиль, пешечный эндшпиль</td></tr>
+      <tr id="movo"><td>movo</td><td lang="en">move</td><td lang="ru">ход</td></tr>
+      <tr id="takso"><td>takso&nbsp;† <span class="muted">(de la pozicio)</span></td><td lang="en">evaluation</td><td lang="ru">оценка</td></tr>
+      <tr id="sxangxo"><td>interŝanĝo <span class="muted">(ankaŭ: ŝanĝo)</span></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Exchange_(chess)">exchange, trade</a></td><td lang="ru">размен</td></tr>
+      <tr id="kvalito"><td>kvalito <span class="muted">(turo kontraŭ kuriero aŭ ĉevalo)</span></td><td lang="en"><a href="https://en.wikipedia.org/wiki/The_exchange_(chess)">the exchange (rook for a minor piece)</a></td><td lang="ru">качество</td></tr>
+      <tr id="aroko"><td><a href="https://eo.wikipedia.org/wiki/Aroko">aroko</a></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Castling">castling</a></td><td lang="ru">рокировка</td></tr>
+      <tr id="preterpasa-preno"><td><a href="https://eo.wikipedia.org/wiki/Preterpasa_preno">preterpasa preno</a></td><td lang="en"><a href="https://en.wikipedia.org/wiki/En_passant">en passant</a></td><td lang="ru">взятие на проходе</td></tr>
+      <tr id="peona-promocio"><td>peona promocio</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Promotion_(chess)">promotion</a></td><td lang="ru">превращение пешки</td></tr>
+      <tr id="libera-peono"><td>libera peono</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Passed_pawn">passed pawn</a></td><td lang="ru">проходная пешка</td></tr>
+      <tr id="duobla-peono"><td>duobla peono</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Doubled_pawns">doubled pawn</a></td><td lang="ru">сдвоенная пешка</td></tr>
+      <tr id="kuriera-duopo"><td>kuriera duopo</td><td lang="en">bishop pair</td><td lang="ru">два слона</td></tr>
+    </tbody>
+    <tbody>
+      <tr class="grupo" id="s-malfermoj"><th colspan="3" scope="rowgroup">Malfermoj</th></tr>
+      <tr id="hispana-malfermo"><td><a href="https://eo.wikipedia.org/wiki/Hispana_malfermo">hispana malfermo</a>&nbsp;†</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Ruy_Lopez">Ruy Lopez, Spanish Opening</a></td><td lang="ru">испанская партия</td></tr>
+      <tr id="berlina-defendo"><td>berlina defendo&nbsp;† <span class="muted">(ankaŭ: berlina muro&nbsp;†)</span></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Berlin_Defence">Berlin Defence</a></td><td lang="ru">берлинская защита</td></tr>
+      <tr id="rusa-defendo"><td><a href="https://eo.wikipedia.org/wiki/Defendo_Petrov">rusa defendo</a>&nbsp;† <span class="muted">(ankaŭ: Petrov-defendo&nbsp;†)</span></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Petrov&#x27;s_Defence">Petrov's Defence, Russian Defence</a></td><td lang="ru">русская партия, защита Петрова</td></tr>
+      <tr id="sicilia-defendo"><td><a href="https://eo.wikipedia.org/wiki/Sicilia_defendo">sicilia defendo</a>&nbsp;†</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Sicilian_Defence">Sicilian Defence</a></td><td lang="ru">сицилианская защита</td></tr>
+      <tr id="franca-defendo"><td><a href="https://eo.wikipedia.org/wiki/Franca_defendo">franca defendo</a>&nbsp;†</td><td lang="en"><a href="https://en.wikipedia.org/wiki/French_Defence">French Defence</a></td><td lang="ru">французская защита</td></tr>
+      <tr id="angla-malfermo"><td>angla malfermo&nbsp;†</td><td lang="en"><a href="https://en.wikipedia.org/wiki/English_Opening">English Opening</a></td><td lang="ru">английское начало</td></tr>
+      <tr id="londona-sistemo"><td>londona sistemo&nbsp;†</td><td lang="en"><a href="https://en.wikipedia.org/wiki/London_System">London System</a></td><td lang="ru">лондонская система</td></tr>
+    </tbody>
+    <tbody>
+      <tr class="grupo" id="s-taktiko"><th colspan="3" scope="rowgroup">Taktiko</th></tr>
+      <tr id="ofero"><td>ofero</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Sacrifice_(chess)">sacrifice</a></td><td lang="ru">жертва</td></tr>
+      <tr id="minaco"><td>minaco</td><td lang="en">threat</td><td lang="ru">угроза</td></tr>
+      <tr id="kaptilo"><td>kaptilo&nbsp;† <span class="muted">(ankaŭ: embusko)</span></td><td lang="en"><a href="https://en.wikipedia.org/wiki/List_of_chess_traps">trap</a></td><td lang="ru">ловушка</td></tr>
+      <tr id="forko"><td>forko</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Fork_(chess)">fork</a></td><td lang="ru">вилка</td></tr>
+      <tr id="katenado"><td>katenado <span class="muted">(la peco estas katenita; ankaŭ: ligita&nbsp;†)</span></td><td lang="en"><a href="https://en.wikipedia.org/wiki/Pin_(chess)">pin</a></td><td lang="ru">связка</td></tr>
+      <tr id="malkovrita-sxako"><td>malkovro, malkovrita ŝako&nbsp;†</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Discovered_attack">discovered attack, discovered check</a></td><td lang="ru">вскрытое нападение, вскрытый шах</td></tr>
+      <tr id="duobla-sxako"><td>duobla ŝako</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Double_check">double check</a></td><td lang="ru">двойной шах</td></tr>
+      <tr id="intermovo"><td>intermovo</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Zwischenzug">in-between move (zwischenzug)</a></td><td lang="ru">промежуточный ход</td></tr>
+      <tr id="sola-movo"><td>sola movo&nbsp;† <span class="muted">(ĉiuj aliaj perdas aŭ ne sufiĉas)</span></td><td lang="en">only move</td><td lang="ru">единственный ход</td></tr>
+      <tr id="mov-devigo"><td>mov-devigo</td><td lang="en"><a href="https://en.wikipedia.org/wiki/Zugzwang">zugzwang</a></td><td lang="ru">цугцванг</td></tr>
     </tbody>
   </table>
-  </div>
-  <p class="note">Referenco: Norbert Gütter, <a href="https://www.esperanto.de/sites/default/files/esperanto.de/DEB_OG_Muenchen/schach2026.pdf"><i>Fachwortliste Schach / Terminaro Ŝako</i></a> (Esperanto-Klub München, 2026). Ĉi tie estas nur nia elekto, ne kopio de la listo. † = ne troviĝas en la listo aŭ estas nia propra derivaĵo. Ligiloj kondukas al Vikipedio: esperanta termino — al la esperanta artikolo, se ĝi ekzistas; angla — al la angla.</p>
+  <p class="note">Referenco: Norbert Gütter, <a href="https://www.esperanto.de/sites/default/files/esperanto.de/DEB_OG_Muenchen/schach2026.pdf"><i>Fachwortliste Schach / Terminaro Ŝako</i></a> (Esperanto-Klub München, 2026). Ĉi tie estas nur nia elekto, ne kopio de la listo. Unue staras la formo, kiun ni uzas; en krampoj — aliaj formoj kaj klarigoj. † = ne troviĝas en la listo aŭ estas nia propra derivaĵo. Ligiloj kondukas al Vikipedio: esperanta termino — al la esperanta artikolo, se ĝi ekzistas; angla — al la angla.</p>
 </section>
 
 <footer>

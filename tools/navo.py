@@ -2,8 +2,8 @@
 
     .venv/bin/python -I tools/navo.py      # переписать <nav class="nav"> во всех site/public/**/index.html
 
-Генераторы (partioj_site, mallongaj_site, tcec_site, tekstoj_site, blogo_site) зовут navo.html(pagxo)
-с адресом страницы ("/partioj/5/"); ручные index.html и glosaro/index.html правит команда выше
+Генераторы (partioj_site, mallongaj_site, tcec_site, tekstoj_site, blogo_site, glosaro_site) зовут navo.html(pagxo)
+с адресом страницы ("/partioj/5/"); ручной index.html правит команда выше
 (blogo_site зовёт её сам).
 
 Меню (с 14.12.2026): логотип + «Ŝako en Esperanto» (= главная) · Blogo · Partioj · Glosaro · справа

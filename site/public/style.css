@@ -157,6 +157,28 @@ td { padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top
 .glossary tr.grupo th { text-align: left; padding-top: 22px; color: var(--accent); font-size: 13px; text-transform: uppercase; letter-spacing: .04em; }
 .glossary tr:target td { background: var(--panel); }
 
+/* /glosaro/ (tools/glosaro_site.py): serĉo, ligiloj al sekcioj; en telefono ĉiu termino estas karto, ne tri mallarĝaj kolumnoj */
+.glosaro .sercxo { margin-bottom: 4px; }
+.glosaro .sercxo input { width: 100%; max-width: 420px; padding: 10px 12px; font: inherit; color: var(--text);
+  background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+.glosaro .sercxo input:focus { outline: none; border-color: var(--accent); }
+.glosaro .sercxo .note { margin: 6px 0 0; }
+.glosaro .sercxo .note:empty { display: none; }
+.glosaro table { table-layout: fixed; }
+.glosaro thead th:first-child { width: 40%; }
+.glosaro tr[id] { scroll-margin-top: 24px; }
+.glosaro tbody[hidden], .glosaro tr[hidden], .glosaro .toc[hidden] { display: none; }
+@media (max-width: 620px) {
+  .glosaro thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .glosaro table, .glosaro tbody, .glosaro tr, .glosaro tr.grupo th, .glosaro td:first-child { display: block; }
+  .glosaro tr.grupo th { padding-left: 8px; }
+  .glosaro tbody tr:not(.grupo) { padding: 7px 8px; border-bottom: 1px solid var(--line); line-height: 1.45; }
+  .glosaro td { display: inline; padding: 0; border: 0; }
+  .glosaro td:first-child { font-size: 16px; }
+  .glosaro td:nth-child(2)::after { content: " · "; color: var(--muted); }
+  .glosaro tr:target { background: var(--panel); }
+}
+
 /* Tekstoj */
 .script { max-width: 680px; margin-top: 28px; }
 .script h2 { font-size: 24px; }
