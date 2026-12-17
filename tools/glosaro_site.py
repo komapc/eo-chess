@@ -2,7 +2,7 @@
 
 Запуск: .venv/bin/python -I tools/glosaro_site.py
 Данные: glosaro.md (единственный источник; правила колонок — в его шапке).
-Пишет site/public/glosaro/index.html. Поиск и разделы — site/public/glosaro/sercxo.js, стили — .glosaro в style.css.
+Пишет site/public/glosaro/index.html и доски site/public/glosaro/<id>.svg (таблица «Tabuloj»). Поиск и разделы — site/public/glosaro/sercxo.js, стили — .glosaro в style.css.
 При ошибке в таблице (повтор id, пустой перевод, лишняя колонка) сборка останавливается.
 """
 import html
@@ -10,6 +10,9 @@ import re
 import sys
 from pathlib import Path
 from urllib.parse import quote
+
+import chess
+import chess.svg
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import navo  # noqa: E402  la menuo de la retejo
@@ -19,15 +22,38 @@ RADIK = Path(__file__).resolve().parent.parent
 FONTO = RADIK / "glosaro.md"
 ELIGO = RADIK / "site" / "public" / "glosaro" / "index.html"
 URL = "https://eo.chess.lipu.dev/glosaro/"
-CSS_V = "20261217b"   # style.css?v=
-JS_V = "1"            # sercxo.js?v=
-KOLUMNOJ = ["id", "Esperante", "Krome", "English", "По-русски", "viki eo", "viki en", "Notoj"]
+CSS_V = "20261217c"   # style.css?v=
+JS_V = "2"            # sercxo.js?v=
+KOLUMNOJ = ["id", "Esperante", "Krome", "Difino", "English", "По-русски", "viki eo", "viki en", "Notoj"]
+TABULOJ = ["id", "FEN", "Sagoj", "Subskribo"]
+TABULO_KOLOROJ = {"square light": "#EEEED2", "square dark": "#769656", "margin": "#101613", "coord": "#A0B0A7"}   # kiel en la blogo
 GUTTER = "https://www.esperanto.de/sites/default/files/esperanto.de/DEB_OG_Muenchen/schach2026.pdf"
 X = str.maketrans({"ĉ": "cx", "ĝ": "gx", "ĥ": "hx", "ĵ": "jx", "ŝ": "sx", "ŭ": "ux", " ": "-"})
 
 
+def legi_tabulojn(teksto, idoj):
+    """La lasta sekcio «Tabuloj» → {id: (chess.Board, [sagoj], subskribo)}."""
+    out = {}
+    for linio in teksto.splitlines():
+        cxeloj = [c.strip() for c in linio.strip().removeprefix("|").removesuffix("|").split("|")]
+        if not linio.startswith("|") or cxeloj == TABULOJ or set("".join(cxeloj)) == {"-"}:
+            continue
+        if len(cxeloj) != len(TABULOJ) or cxeloj[0] not in idoj or cxeloj[0] in out:
+            sys.exit(f"glosaro.md, Tabuloj: malbona vico «{linio}»")
+        tabulo = chess.Board(cxeloj[1])
+        if not tabulo.is_valid():
+            sys.exit(f"glosaro.md, Tabuloj: nevalida pozicio de «{cxeloj[0]}»")
+        out[cxeloj[0]] = (tabulo, cxeloj[2].split(), cxeloj[3])
+    return out
+
+
 def legi(teksto):
-    """glosaro.md → [(titolo, [dict laŭ KOLUMNOJ])]."""
+    """glosaro.md → [(titolo, [dict laŭ KOLUMNOJ; «tabulo» = subskribo aŭ None])]."""
+    return legi_cxion(teksto)[0]
+
+
+def legi_cxion(teksto):
+    teksto, _, tab = teksto.partition("\n## Tabuloj\n")
     sekcioj, idoj = [], set()
     for n, linio in enumerate(teksto.splitlines(), 1):
         if linio.startswith("## "):
@@ -45,7 +71,12 @@ def legi(teksto):
                 sys.exit(f"glosaro.md:{n}: mankas termino aŭ traduko")
             idoj.add(v["id"])
             sekcioj[-1][1].append(v)
-    return sekcioj
+    return sekcioj, legi_tabulojn(tab, idoj)
+
+
+def bildo(tabulo, sagoj):
+    return chess.svg.board(tabulo, size=360, coordinates=True, colors=TABULO_KOLOROJ, arrows=[
+        chess.svg.Arrow(chess.parse_square(s[:2]), chess.parse_square(s[2:]), color="#e8a33dcc") for s in sagoj])
 
 
 def teksto(s):
@@ -61,9 +92,19 @@ def ligilo(s, lingvo, titolo):
     return f'<a href="{html.escape(url)}">{teksto(kerno)}</a>{teksto(fino)}'
 
 
-def vico(v):
+def difino(v, tabuloj):
+    """Difino kaj (en <details>) malgranda tabulo sub la termino."""
+    d = f'<p class="difino">{teksto(v["Difino"])}</p>' if v["Difino"] else ""
+    if v["id"] in tabuloj:
+        s = html.escape(tabuloj[v["id"]][2])
+        d += (f'<details class="tabuleto"><summary>Montri sur la tabulo</summary><img src="/glosaro/{v["id"]}.svg" width="240" '
+              f'height="240" alt="{s}" loading="lazy"><p class="difino">{s}</p></details>')
+    return d
+
+
+def vico(v, tabuloj):
     krome = f' <span class="muted">({teksto(v["Krome"])})</span>' if v["Krome"] else ""
-    return (f'      <tr id="{v["id"]}"><td>{ligilo(v["Esperante"], "eo", v["viki eo"])}{krome}</td>'
+    return (f'      <tr id="{v["id"]}"><td>{ligilo(v["Esperante"], "eo", v["viki eo"])}{krome}{difino(v, tabuloj)}</td>'
             f'<td lang="en">{ligilo(v["English"], "en", v["viki en"])}</td><td lang="ru">{teksto(v["По-русски"])}</td></tr>')
 
 
@@ -71,12 +112,12 @@ def ankro(titolo):
     return "s-" + titolo.lower().translate(X)
 
 
-def pagxo(sekcioj):
+def pagxo(sekcioj, tabuloj):
     nl = "\n"
     toc = "".join(f'<li><a href="#{ankro(t)}">{t}</a></li>' for t, _ in sekcioj)
     korpoj = nl.join(
         f'    <tbody>\n      <tr class="grupo" id="{ankro(t)}"><th colspan="3" scope="rowgroup">{t}</th></tr>\n'
-        + nl.join(vico(v) for v in vicoj) + "\n    </tbody>" for t, vicoj in sekcioj)
+        + nl.join(vico(v, tabuloj) for v in vicoj) + "\n    </tbody>" for t, vicoj in sekcioj)
     return f'''<!doctype html>
 <html lang="eo">
 <head>
@@ -141,6 +182,8 @@ def pagxo(sekcioj):
 
 
 if __name__ == "__main__":
-    sekcioj = legi(FONTO.read_text(encoding="utf-8"))
-    ELIGO.write_text(pagxo(sekcioj), encoding="utf-8")
-    print(f"{ELIGO.relative_to(RADIK)}: {sum(len(v) for _, v in sekcioj)} terminoj, {len(sekcioj)} sekcioj")
+    sekcioj, tabuloj = legi_cxion(FONTO.read_text(encoding="utf-8"))
+    ELIGO.write_text(pagxo(sekcioj, tabuloj), encoding="utf-8")
+    for i, (tabulo, sagoj, _) in tabuloj.items():
+        (ELIGO.parent / f"{i}.svg").write_text(bildo(tabulo, sagoj), encoding="utf-8")
+    print(f"{ELIGO.relative_to(RADIK)}: {sum(len(v) for _, v in sekcioj)} terminoj, {len(sekcioj)} sekcioj, {len(tabuloj)} tabuloj")
