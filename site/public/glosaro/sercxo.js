@@ -11,9 +11,16 @@
     .replace(/[\s\u2010-\u2015-]+/g, ' ').trim();
   const normigi = (t) => senSignoj(t.toLowerCase().replace(/([cghjsu])x/g, '$1'));
 
+  // la difinoj kaj tabuloj ne partoprenas: alie «damo» trovus duonon de la tabelo
+  const cxelo = (c) => {
+    const k = c.cloneNode(true);
+    k.querySelectorAll('.difino, .tabuleto').forEach((e) => e.remove());
+    return senSignoj(k.textContent);
+  };
+
   const sekcioj = [...document.querySelectorAll('.glosaro tbody')].map((el) => ({
     el, vicoj: [...el.querySelectorAll('tr:not(.grupo)')].map((tr) => (
-      { tr, t: [...tr.cells].map((c) => senSignoj(c.textContent)).join(' | ') })),
+      { tr, t: [...tr.cells].map(cxelo).join(' | ') })),
   }));
 
   function filtri() {

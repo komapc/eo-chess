@@ -167,6 +167,10 @@ td { padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top
 .glosaro table { table-layout: fixed; }
 .glosaro thead th:first-child { width: 40%; }
 .glosaro tr[id] { scroll-margin-top: 24px; }
+.glosaro .difino { margin: 2px 0 0; font-size: 14px; font-weight: 400; line-height: 1.45; color: var(--muted); }
+.glosaro .tabuleto { margin: 4px 0 2px; font-size: 14px; font-weight: 400; }
+.glosaro .tabuleto summary { cursor: pointer; color: var(--accent); }
+.glosaro .tabuleto img { display: block; width: 240px; height: auto; margin: 8px 0 4px; border-radius: 6px; }
 .glosaro tbody[hidden], .glosaro tr[hidden], .glosaro .toc[hidden] { display: none; }
 @media (max-width: 620px) {
   .glosaro thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }

@@ -13,4 +13,4 @@ https://eo.chess.lipu.dev/ and the helpers for the YouTube channel ŝakludo.
 - `data/`: PGNs from Lichess broadcasts, Natural Earth maps, Commons photos (`data/fotoj/FONTOJ.txt`).
 - `videos/`: scripts, YouTube texts and subtitles per video. Audio, video and images are not
   in git (see `.gitignore`).
-- `glosaro.md`: the chess terms used in the videos (Esperanto, English, Russian); the only source of https://eo.chess.lipu.dev/glosaro/, built with `tools/glosaro_site.py`.
+- `glosaro.md`: the chess terms used in the videos (Esperanto with short definitions, English, Russian; small boards for tactics); the only source of https://eo.chess.lipu.dev/glosaro/, built with `tools/glosaro_site.py`.
