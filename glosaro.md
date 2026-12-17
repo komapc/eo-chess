@@ -55,7 +55,7 @@ La listo estas „Alle Rechte vorbehalten": ĉi tie nur niaj elektoj, ne kopio. 
 | simultana-sxako | simultana ŝako | | Unu forta ludanto ludas samtempe kontraŭ multaj. | simul, simultaneous exhibition | сеанс одновременной игры | | Simultaneous exhibition | |
 | tempa-kontrolo | tempokontrolo† | ankaŭ: tempa kontrolo | Kiom da tempo havas ĉiu ludanto, ekzemple 120 minutoj por 40 movoj. „Post la tempokontrolo“ = post la 40-a movo. | time control | контроль времени | | Time control | tempa kontrolo (W) |
 | sxakhorlogxo | ŝakhorloĝo | | Horloĝo kun du tempoj: iras nur la tempo de tiu, kiu devas movi. | chess clock | шахматные часы | Ŝakhorloĝo | Chess clock | |
-| tempomanko | tempomanko | | Al la ludanto restas tre malmulte da tempo ĝis la tempokontrolo. | time trouble | цейтнот | | Time trouble | |
+| tempomanko | tempomanko | | Sur la horloĝo de la ludanto restas tre malmulte da tempo: necesas rapidi. | time trouble | цейтнот | | Time trouble | |
 
 ## Pecoj
 
@@ -138,7 +138,7 @@ La listo estas „Alle Rechte vorbehalten": ĉi tie nur niaj elektoj, ne kopio. 
 | minaco | minaco | | Io malbona, kio okazos, se la kontraŭulo ne reagos. | threat | угроза | | | |
 | kaptilo | kaptilo† | ankaŭ: embusko | Pozicio, en kiu natura movo perdas. | trap | ловушка | | List of chess traps | embusko (S) |
 | forko | forko | | Unu peco atakas samtempe du aŭ pli da pecoj. | fork | вилка | | Fork (chess) | |
-| katenado | katenado | la peco estas katenita; ankaŭ: ligita† | Peco ne povas foriri, ĉar malantaŭ ĝi staras la reĝo aŭ pli valora figuro. | pin | связка | | Pin (chess) | en la tekstoj „ligita"; ĉe Gütter „ligitaj peonoj" (a) = verbundene Bauern, do katenado restas unue; eo-viki „Katenado" ne temas pri ŝako, ne ligi |
+| katenado | katenado | la peco estas katenita; ankaŭ: ligita† | Peco ne povas foriri, ĉar malantaŭ ĝi staras la reĝo. Aŭ ĝi povas, sed tiam perdiĝos pli valora figuro malantaŭ ĝi. | pin | связка | | Pin (chess) | en la tekstoj „ligita"; ĉe Gütter „ligitaj peonoj" (a) = verbundene Bauern, do katenado restas unue; eo-viki „Katenado" ne temas pri ŝako, ne ligi |
 | malkovrita-sxako | malkovro, malkovrita ŝako† | | Peco foriras kaj malfermas la atakon de figuro malantaŭ ĝi. Se tiu atako trafas la reĝon, ĝi estas malkovrita ŝako. | discovered attack, discovered check | вскрытое нападение, вскрытый шах | | Discovered attack | malkovro (S) |
 | duobla-sxako | duobla ŝako | | Du pecoj donas ŝakon samtempe: la reĝo mem devas foriri. | double check | двойной шах | | Double check | |
 | intermovo | intermovo | | Neatendita movo antaŭ la atendata, ekzemple ŝako anstataŭ tuja repreno. | in-between move (zwischenzug) | промежуточный ход | | Zwischenzug | |
@@ -149,10 +149,10 @@ La listo estas „Alle Rechte vorbehalten": ĉi tie nur niaj elektoj, ne kopio. 
 
 | id | FEN | Sagoj | Subskribo |
 |---|---|---|---|
-| forko | r3k3/2N5/8/8/8/8/8/4K3 b - - 0 1 | c7e8 c7a8 | La ĉevalo atakas la reĝon kaj la turon. La reĝo foriros, kaj la ĉevalo prenos la turon. |
+| forko | 2r3k1/4Nppp/8/8/8/8/5PPP/6K1 b - - 0 1 | e7g8 e7c8 | La ĉevalo atakas la reĝon kaj la turon. La reĝo foriros, kaj la ĉevalo prenos la turon. |
 | katenado | 4k3/8/2n5/1B6/8/8/8/4K3 b - - 0 1 | b5e8 | La ĉevalo c6 ne povas moviĝi: malantaŭ ĝi staras la reĝo. |
-| malkovrita-sxako | 4k3/1q6/8/8/4N3/8/8/4R1K1 w - - 0 1 | e4c5 e1e8 | La ĉevalo iras al c5 kaj atakas la damon, kaj la turo donas malkovritan ŝakon. |
-| duobla-sxako | 4k3/6p1/5N2/8/8/8/8/4R1K1 b - - 0 1 | f6e8 e1e8 | Eĉ se la peono prenos la ĉevalon, restos la ŝako de la turo. Do la reĝo devas foriri. |
+| malkovrita-sxako | 4k2q/5ppp/8/4N3/8/8/5PPP/4R1K1 w - - 0 1 | e5g6 e1e8 | La ĉevalo iras al g6 kaj atakas la damon, kaj la turo donas malkovritan ŝakon. La reĝo foriros, kaj la ĉevalo prenos la damon. |
+| duobla-sxako | 4k3/6p1/5N2/8/8/8/8/4R1K1 b - - 0 1 | f6e8 e1e8 | Eĉ se la peono prenus la ĉevalon, restus la ŝako de la turo. Do la reĝo devas foriri. |
 | eterna-sxako | 4Q1k1/6p1/8/8/8/8/rq4PP/7K b - - 0 1 | e8h5 g8h7 | Blanko havas malpli da materialo, sed savas sin: Qe8+ Kh7, Qh5+ Kg8, Qe8+ — kaj tiel plu. |
 | pato | 7k/5Q2/6K1/8/8/8/8/8 b - - 0 1 | f7g8 f7g7 g6h7 | Nigro devas movi, sed la kampoj g8, g7 kaj h7 estas gardataj. Ŝako ne estas, do remiso. |
 | preterpasa-preno | 4k3/8/8/3pP3/8/8/8/4K3 w - d6 0 1 | d7d5 e5d6 | Nigro ĵus ludis d7–d5. Blanko prenas la peonon kaj venas al d6: exd6. |
