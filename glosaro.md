@@ -67,7 +67,7 @@ La listo estas „Alle Rechte vorbehalten": ĉi tie nur niaj elektoj, ne kopio. 
 | damo | damo | ankaŭ: reĝino | Iras rekte kaj diagonale, kiom ajn da kampoj. | queen | ферзь | Damo (ŝako) | Queen (chess) | ambaŭ en la listo |
 | turo | turo | | Iras laŭ vertikaloj kaj horizontaloj. | rook | ладья | Turo (ŝako) | Rook (chess) | |
 | kuriero | kuriero | | Iras laŭ diagonaloj, do ĉiam sur kampoj de la sama koloro. | bishop | слон | Kuriero (ŝako) | Bishop (chess) | |
-| cxevalo | ĉevalo | ankaŭ: kavaliro | Saltas du kampojn rekte kaj unu flanken; nur ĝi povas transsalti aliajn pecojn. | knight | конь | Ĉevalo (ŝako) | Knight (chess) | ambaŭ en la listo |
+| cxevalo | ĉevalo | ankaŭ: kavaliro | Saltas du kampojn rekte kaj unu flanken; ĝi povas transsalti aliajn pecojn. | knight | конь | Ĉevalo (ŝako) | Knight (chess) | ambaŭ en la listo |
 | peono | peono | | Iras unu kampon antaŭen (la unuan fojon unu aŭ du), sed prenas diagonale. | pawn | пешка | Peono (ŝako) | Pawn (chess) | |
 | blankulo | blanko†, nigro† | ankaŭ: blankulo, nigrulo | La du ludantoj. Blanko faras la unuan movon. | White, Black (the players) | белые, чёрные | | White and Black in chess | blankulo, nigrulo (S); en la tekstoj nur blanko, nigro |
 
@@ -106,7 +106,7 @@ La listo estas „Alle Rechte vorbehalten": ĉi tie nur niaj elektoj, ne kopio. 
 | novajxo | novaĵo† | | Nova movo en konata malfermo: en konataj partioj neniu ludis ĝin antaŭe. | novelty | новинка | | | |
 | varianto | varianto | | Eblaj sekvaj movoj, kiujn oni analizas; ankaŭ branĉo de malfermo. | variation, line | вариант | | | |
 | mezludo | mezludo | | La fazo post la malfermo: sur la tabulo ankoraŭ restas multaj figuroj. | middlegame | миттельшпиль | | Chess middlegame | en la listo mez-ludo (S) |
-| finludo | finludo, peona finludo | | La lasta fazo: restas malmultaj figuroj, kaj ankaŭ la reĝo iĝas aktiva. | endgame, pawn endgame | эндшпиль, пешечный эндшпиль | | Chess endgame | |
+| finludo | finludo, peona finludo | | La lasta fazo: restas malmultaj figuroj, kaj ankaŭ la reĝo iĝas aktiva. En peona finludo restas nur reĝoj kaj peonoj. | endgame, pawn endgame | эндшпиль, пешечный эндшпиль | | Chess endgame | |
 | movo | movo | | | move | ход | | | |
 | takso | takso† | de la pozicio | Kiu staras pli bone kaj kiom: +1,00 signifas, ke blanko havas avantaĝon de proksimume unu peono. | evaluation | оценка | | | |
 | sxangxo | interŝanĝo | ankaŭ: ŝanĝo | Ambaŭ ludantoj prenas pecojn de sama valoro. | exchange, trade | размен | | Exchange (chess) | interŝanĝo (S), ŝanĝo; en la tekstoj preskaŭ ĉiam interŝanĝo |
