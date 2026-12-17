@@ -227,6 +227,7 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
 .v-movoj .mvl { margin: 0 0 6px; line-height: 1.9; }
 .v-movoj .km { color: var(--muted); font-size: 15px; margin: 0 0 8px; }
 .v-movoj span.km { font-size: 14px; }
+.glos { color: inherit; text-decoration: underline dotted var(--accent); text-underline-offset: 3px; }   /* termino → /glosaro/ */
 .v-movoj .var { margin: 0 0 8px 12px; padding-left: 10px; border-left: 2px solid var(--line); font-size: 14px; line-height: 1.8; }
 .mv { background: none; border: 0; color: var(--text); font: inherit; padding: 1px 3px; border-radius: 4px; cursor: pointer; }
 .mv.main { font-weight: 600; }

@@ -173,7 +173,7 @@ def game_page(n, game, pgn_name):
       <p class="km-nuna" id="komento" aria-live="polite"></p>
     </div>
   </div>
-  <div class="v-movoj" id="movoj">{P.static_moves(game)}</div>
+  <div class="v-movoj" id="movoj">{P.static_moves(game, data)}</div>
 </section>
 <p class="note">tenpo: tenpo awen lon ilo tenpo, tan <a href="https://lichess.org/broadcast/fide-world-chess-championship-2026/qfkdt8mn">Lichess</a>. nasin ante li kule pimeja lili. nena: ← → Home End.</p>
 <p class="note"><a href="{pgn_name}" download>o kama jo e PGN</a> (tawa Lichess, ChessBase…)</p>

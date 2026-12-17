@@ -24,6 +24,7 @@ import chess.pgn
 import chess.svg
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import glosaro_ligiloj  # noqa: E402
 import navo  # noqa: E402  la menuo de la retejo
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -76,7 +77,8 @@ FONTOJ = {
          "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-9/gBI5kKDi/ACwXN5MX")],
 }
 
-CSS_V = "20261215b"   # = style.css?v= на главной
+CSS_V = "20261217b"     # style.css?v= на страницах раздела
+VIDILO_V = "20261217b"  # vidilo.js?v=
 WD_SHORT = ["lu", "ma", "me", "ĵa", "ve", "sa", "di"]   # date.weekday(): 0 = lundo
 
 
@@ -129,6 +131,21 @@ def nodes_of(game):
     return out
 
 
+def legordo(nodoj):
+    """Indeksoj de la nodoj en la ordo de legado (kiel PGN kaj vidilo.js): movo, ĝiaj variantoj, la sekva movo."""
+    out, stako = [], [0]
+    while stako:
+        i = stako.pop()
+        out.append(i)
+        p = nodoj[i]["p"]
+        fratoj = nodoj[p]["k"] if p >= 0 else [i]
+        if nodoj[i]["k"]:
+            stako.append(nodoj[i]["k"][0])
+        if fratoj[0] == i:
+            stako.extend(reversed(fratoj[1:]))
+    return out
+
+
 def date_eo(d):
     y, m, dd = d.split(".")
     return f"{int(dd)}-a de {MONATOJ[int(m) - 1]} {y}"
@@ -160,7 +177,7 @@ def head(title, desc, url, extra=""):
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">{extra}
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v={CSS_V}">
 <script defer src="/wiki.js?v=20261129a"></script>
 <script defer src="https://geo.lipu.dev/consent.js" data-ga="G-5YPG95DL5B" data-notice="off" data-accent="var(--accent)"></script>
 </head>
@@ -209,8 +226,31 @@ def video_ld(v, n, desc, url):
     return f'\n<script type="application/ld+json">{js}</script>'
 
 
-def static_moves(game):
+def glosaro_en(nodoj):
+    """Aldonas al nodoj «l» = [[komenco, fino, id], …]: ligiloj al /glosaro/ en la komento «c»; redonas {id: traduko}."""
+    ordo = legordo(nodoj)
+    tradukoj = {}
+    for i, listo in zip(ordo, glosaro_ligiloj.trovi([nodoj[i]["c"] for i in ordo])):
+        if listo:
+            assert max(map(ord, nodoj[i]["c"])) < 0x10000, "JS kalkulas laŭ UTF-16"
+            nodoj[i]["l"] = [[a, b, t] for a, b, t, _ in listo]
+            tradukoj.update({t: tr for _, _, t, tr in listo})
+    return tradukoj
+
+
+def komento_html(nodo, tradukoj):
+    """Kiel kom() en vidilo.js."""
+    out, p, c = "", 0, nodo["c"]
+    for a, b, t in nodo.get("l", []):
+        out += (html.escape(c[p:a]) + f'<a class="glos" href="/glosaro/#{t}" title="{html.escape(tradukoj[t])}">'
+                + html.escape(c[a:b]) + "</a>")
+        p = b
+    return out + html.escape(c[p:])
+
+
+def static_moves(game, D):
     """Текст партии (ходы, варианты, комментарии) прямо в HTML — для поисковиков и без JS; vidilo.js его заменяет."""
+    komentoj = iter([D["nodes"][i] for i in legordo(D["nodes"]) if D["nodes"][i]["c"]])
     g = copy.deepcopy(game)
     stack = [g]
     while stack:                                  # без [%clk]: иначе экспорт пишет «1. e4 1... e5»
@@ -221,17 +261,26 @@ def static_moves(game):
     out = []
     for i, part in enumerate(re.split(r"\{([^}]*)\}", pgn)):
         part = re.sub(r"\s+", " ", part).strip()
-        if part:
-            out.append(f'<p class="km">{html.escape(part)}</p>' if i % 2 else f'<p class="mvl">{html.escape(part)}</p>')
+        if part and i % 2:
+            nodo = next(komentoj)
+            assert nodo["c"] == part, (nodo["c"], part)
+            out.append(f'<p class="km">{komento_html(nodo, D.get("glosaro", {}))}</p>')
+        elif part:
+            out.append(f'<p class="mvl">{html.escape(part)}</p>')
     return "".join(out)
 
 
-def datumoj(game):
-    """Данные для vidilo.js: на странице партии — внутри HTML, для главной — partioj/N/datumoj.json."""
+def datumoj(game, glosaro=False):
+    """Данные для vidilo.js: на странице партии — внутри HTML, для главной — partioj/N/datumoj.json.
+
+    glosaro=True (только eo-сайт) — ссылки на /glosaro/ в комментариях; tools/musi_site.py зовёт без них."""
     h = game.headers
-    return {"w": NAMES.get(h["White"], h["White"]), "b": NAMES.get(h["Black"], h["Black"]),
+    D = {"w": NAMES.get(h["White"], h["White"]), "b": NAMES.get(h["Black"], h["Black"]),
             "result": h["Result"].replace("1/2", "½"), "nodes": nodes_of(game),
-            "pieces": list(chess.svg.PIECES.values())}
+         "pieces": list(chess.svg.PIECES.values())}
+    if glosaro:
+        D["glosaro"] = glosaro_en(D["nodes"])
+    return D
 
 
 def tp_ligilo(n):
@@ -260,7 +309,8 @@ def game_page(n, game, pgn_name, v=None):
     en = (f"World Chess Championship 2026, game {n}: {ew} vs {eb}. Annotated game with chess analysis in Esperanto"
           + (" and a video commentary (English subtitles)." if vid else "."))
     url = f"{BASE}/partioj/{n}/"
-    blob = json.dumps(datumoj(game), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    D = datumoj(game, glosaro=True)
+    blob = json.dumps(D, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     fontoj = "".join(f'<li><a href="{u}">{html.escape(t)}</a></li>' for t, u in FONTOJ.get(n, []))
     video = "" if not vid else f'''
 <section class="video" aria-labelledby="video-title">
@@ -296,7 +346,7 @@ def game_page(n, game, pgn_name, v=None):
       <p class="km-nuna" id="komento" aria-live="polite"></p>
     </div>
   </div>
-  <div class="v-movoj" id="movoj">{static_moves(game)}</div>
+  <div class="v-movoj" id="movoj">{static_moves(game, D)}</div>
 </section>
 <p class="note">Horloĝoj: la restanta tempo post la movo, laŭ la rekta elsendo ĉe Lichess; en variantoj — la horloĝoj de la partio (grize). Klavoj: ← → Home End.</p>
 <p class="note"><a href="{pgn_name}" download>Elŝuti la PGN</a> (por Lichess, ChessBase k. a.)</p>{tp_ligilo(n)}
@@ -308,7 +358,7 @@ def game_page(n, game, pgn_name, v=None):
 </section>
 
 <script type="application/json" id="partio-datumoj">{blob}</script>
-<script defer src="/partioj/vidilo.js"></script>
+<script defer src="/partioj/vidilo.js?v={VIDILO_V}"></script>
 ''' + FOOT
 
 
@@ -331,7 +381,7 @@ def index_page(items):
         vicoj.append(f'<tr><td>{n}</td><td>{WD_SHORT[tago.weekday()]} {tago.day}.{tago.month:02d}</td><td>15:00</td>'
                      f'<td><a href="/partioj/{n}/">{w} – {b}</a></td><td class="res">{r}{ligiloj}</td></tr>')
     s = (ROOT / "tools" / "partioj_matcxo.html").read_text(encoding="utf-8")
-    for k, val in {"{{NAV}}": navo.html("/partioj/"), "{{CSS_V}}": CSS_V,
+    for k, val in {"{{NAV}}": navo.html("/partioj/"), "{{CSS_V}}": CSS_V, "{{VIDILO_V}}": VIDILO_V,
                    "{{VICOJ}}": "".join("\n        " + x for x in vicoj),
                    "{{LD}}": ld_pagxo("Ŝaka mondĉampioneco Gukesh–Sindarov 2026: ĉiuj partioj", f"{BASE}/partioj/")}.items():
         assert s.count(k) == 1, k
@@ -351,7 +401,7 @@ def main():
         v = video_meta(src)
         vid = v["id"] if v else None
         (d / "index.html").write_text(game_page(n, game, src.name, v), encoding="utf-8")
-        (d / "datumoj.json").write_text(json.dumps(datumoj(game), ensure_ascii=False, separators=(",", ":")),
+        (d / "datumoj.json").write_text(json.dumps(datumoj(game, glosaro=True), ensure_ascii=False, separators=(",", ":")),
                                         encoding="utf-8")  # для главной: доска с комментариями вместо Lichess
         h = game.headers
         items.append((n, NAMES.get(h["White"], h["White"]), NAMES.get(h["Black"], h["Black"]),

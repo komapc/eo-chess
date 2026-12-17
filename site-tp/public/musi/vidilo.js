@@ -82,7 +82,7 @@
         html += moveBtn(idx, needNum) + ' ';
         needNum = false;
         if (n.c) {
-          html += inVar ? `<span class="km">${esc(n.c)}</span> ` : `</p><p class="km">${esc(n.c)}</p><p class="mvl">`;
+          html += inVar ? `<span class="km">${kom(n)}</span> ` : `</p><p class="km">${kom(n)}</p><p class="mvl">`;
           needNum = true;
         }
         const sibs = N[parent].k.slice(1);
@@ -98,10 +98,22 @@
 
     function esc(s) { return s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
 
+    // komento kun ligiloj al la glosaro: n.l = [[komenco, fino, id], …], D.glosaro = {id: traduko}
+    function kom(n) {
+      const c = n.c || '';
+      let out = '';
+      let p = 0;
+      for (const [a, b, id] of n.l || []) {
+        out += `${esc(c.slice(p, a))}<a class="glos" href="/glosaro/#${id}" title="${esc(D.glosaro[id])}">${esc(c.slice(a, b))}</a>`;
+        p = b;
+      }
+      return out + esc(c.slice(p));
+    }
+
     function renderMoves() {
       const root = N[0];
       let html = '';
-      if (root.c) html += `<p class="km">${esc(root.c)}</p>`;
+      if (root.c) html += `<p class="km">${kom(root)}</p>`;
       html += `<p class="mvl">${line(root.k[0], false)}</p>`;
       html += `<p class="res">${esc(D.result)}</p>`;
       const box = $('movoj');
@@ -117,7 +129,7 @@
       cur = Math.max(0, Math.min(N.length - 1, i));
       const n = N[cur];
       drawBoard(n);
-      $('komento').textContent = n.c || '';
+      $('komento').innerHTML = kom(n);
       $('nuna').textContent = cur === 0 ? 'open musi' : label(n) + (n.m ? '' : ' (nasin ante)');
       $('hw').textContent = hms(n.wc);
       $('hb').textContent = hms(n.bc);

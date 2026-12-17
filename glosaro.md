@@ -80,7 +80,7 @@ La listo estas „Alle Rechte vorbehalten": ĉi tie nur niaj elektoj, ne kopio. 
 | diagonalo | diagonalo | | diagonal | диагональ | | | |
 | centro | centro | | centre | центр | | | |
 | regxa-flanko | reĝa flanko | ankaŭ: reĝflanko† | kingside | королевский фланг | | | (a) |
-| damflanko | damflanko† | ankaŭ: dama flanko | queenside | ферзевый фланг | | | dama flanko (a) |
+| damflanko | dama flanko | ankaŭ: damflanko† | queenside | ферзевый фланг | | | (a) |
 
 ## Rezulto
 
