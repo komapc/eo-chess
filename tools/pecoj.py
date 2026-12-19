@@ -22,8 +22,8 @@ def main(video_dir):
         s = ln.strip()
         if not s:
             continue
-        m = re.match(r"^(\d+)\. ([A-ZĈĜĤĴŜŬ0-9 :,—–?!.„“-]+)$", s)
-        if m:
+        m = re.match(r"^(\d+)\. (.+)$", s)
+        if m and m.group(2) == m.group(2).upper() and re.search(r"[^\W\d_]", m.group(2)):   # «4. FINĚK …» — ankaŭ ne-esperantaj literoj
             sec, k = m.group(1), 0
             if len(out) > 3:
                 out.append("")
