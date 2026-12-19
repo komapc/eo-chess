@@ -31,11 +31,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import navo  # noqa: E402  la menuo de la retejo
 
 BASE = "https://eo.chess.lipu.dev"
-CSS_V = "20261215c"
+CSS_V = "20261219a"
 MONATOJ = ["januaro", "februaro", "marto", "aprilo", "majo", "junio", "julio", "aŭgusto",
            "septembro", "oktobro", "novembro", "decembro"]
 SPECOJ = {"artikolo": "Artikolo", "prelego": "Prelego"}
-ENIGMO_SKRIPTO = '<script src="/enigmo.js?v=1" defer></script>\n'     # site/public/enigmo.js, por ```fen kun «solvo:»
+ENIGMO_SKRIPTO = '<script src="/enigmo.js?v=2" defer></script>\n'     # site/public/enigmo.js, por ```fen kun «solvo:»
 SXLOSILOJ = {"titolo","priskribo", "speco", "video", "gxisdatigita", "malneto", "fen"}
 NOMO_RE = re.compile(r"(\d{4}-\d{2}-\d{2})-([a-z0-9]+(?:-[a-z0-9]+)*)\.md")
 BLOGO_NOMO = "Blogo · Ŝako en Esperanto"
@@ -154,6 +154,7 @@ def diagramo(enhavo, opcioj, env):
         datumoj = html.escape(json.dumps(enigmo, separators=(",", ":")), quote=True)
         atributoj = f'class="diagramo enigmo" data-enigmo="{datumoj}"'
         env["enigmoj"] = env.get("enigmoj", 0) + 1
+        env.setdefault("enigmo_tabuloj", []).append((tabulo.copy(stack=False), [p["u"] for p in enigmo["p"]]))
     return (f'<figure {atributoj}><img src="diagramo-{n}.svg" width="360" height="360" alt="{alt}" '
             f'loading="lazy">{cap}</figure>\n')
 
@@ -191,6 +192,132 @@ def solvo(tabulo, teksto, env):
         p["f"] = b.board_fen()
         pasxoj.append(p)
     return {"f": tabulo.board_fen(), "k": "w" if tabulo.turn == chess.WHITE else "b", "p": pasxoj}
+
+
+SAN = r"(?:O-O-O|O-O|[KQRBN][a-h]?[1-8]?x?[a-h][1-8]|[a-h]x[a-h][1-8](?:=[QRBN])?|[a-h][1-8](?:=[QRBN])?)[+#]?[!?]*"
+MOVO_RE = re.compile(rf"(?<![\w/.…])(?:(\d+)\s*(\.\.\.|…|\.)\s*)?({SAN})(?![\w/])")
+
+
+def ligi_movojn(h, env):
+    """En la «Respondo» (<details>) post ĉiu enigmo la movoj iĝas <span class="movo">: enigmo.js montras
+    la pozicion post la movo sur la tabulo de la enigmo. Ligiĝas nur ĉenoj, kiuj komenciĝas per numero
+    («32. Qxe5 Qxd1+»); nuda «e7» (kampo) restas teksto. Nova ĉeno: unue la linio de «solvo:», poste la
+    antaŭaj ĉenoj (la plej nova unue). Kio ne estas laŭleĝa aŭ ne desegnebla, restas simpla teksto."""
+    datumoj = env.get("enigmo_tabuloj", [])
+    if not datumoj:
+        return h
+    eroj, pos, n = [], 0, 0
+    for m in re.finditer(r'<figure class="diagramo enigmo"', h):
+        if m.start() < pos or n >= len(datumoj):
+            continue
+        tabulo, solvo_uci = datumoj[n]
+        n += 1
+        d = h.find("<details>", m.end())
+        if d < 0:
+            continue
+        inter = h[m.end():d]
+        if re.search(r"<h[1-6]\b|<figure class=\"diagramo enigmo\"", inter):
+            continue
+        f = h.find("</details>", d)
+        eroj.append(h[pos:d])
+        eroj.append(_ligi_respondon(h[d:f], tabulo, solvo_uci, env, n))
+        pos = f
+    eroj.append(h[pos:])
+    return "".join(eroj)
+
+
+def _ply(b):
+    return (b.fullmove_number - 1) * 2 + (0 if b.turn == chess.WHITE else 1)
+
+
+def _ligi_respondon(respondo, tabulo, solvo_uci, env, n):
+    komencaj = {(p.color, p.piece_type) for p in tabulo.piece_map().values()}
+    b = tabulo.copy(stack=False)
+    linio = {_ply(b): b.copy(stack=False)}       # ply → pozicio antaŭ la movo
+    solvo_movoj = {}
+    for u in solvo_uci:
+        solvo_movoj[_ply(b)] = chess.Move.from_uci(u)
+        b.push_uci(u)
+        linio[_ply(b)] = b.copy(stack=False)
+    cxenoj = [linio]
+    ligitaj, ne = [], []
+
+    def movo(b, san):
+        san = re.sub(r"[!?]+$", "", san)
+        try:
+            return b.parse_san(san)
+        except chess.AmbiguousMoveError:      # «Rxe5» kun du turoj: la movo de la solvo, se ĝi taŭgas
+            sm = solvo_movoj.get(_ply(b))
+            if sm and b.fen() == linio.get(_ply(b), chess.Board()).fen() and \
+                    re.sub(r"^([KQRBN])[a-h]?[1-8]?", r"\1", b.san(sm)) == san:
+                return sm
+        except ValueError:
+            pass
+        return None
+
+    def desegnebla(b, mv):
+        return not mv.promotion or (b.turn, mv.promotion) in komencaj
+
+    nuna, nuna_linio = None, None
+    rezulto, profundo = [], 0
+    for parto in re.split(r"(<[^>]+>)", respondo):
+        if parto.startswith("<"):
+            nomo = re.match(r"</?([a-z0-9]+)", parto)
+            if nomo and nomo.group(1) in ("a", "summary", "sup"):
+                profundo += -1 if parto.startswith("</") else 1
+            if nomo and nomo.group(1) not in ("strong", "em", "b", "i"):
+                nuna = None                   # alineo, ligilo ktp. finas la ĉenon
+            rezulto.append(parto)
+            continue
+        if profundo > 0:
+            rezulto.append(parto)
+            continue
+        el, lasta = [], 0
+        for m in MOVO_RE.finditer(parto):
+            num, punktoj, san = m.groups()
+            dauxras = nuna is not None and parto[lasta:m.start()].strip() == ""
+            mv, b = None, None
+            if num:
+                ply = (int(num) - 1) * 2 + (0 if punktoj == "." else 1)
+                if dauxras and _ply(nuna) == ply:
+                    b = nuna
+                    mv = movo(b, san)
+                if mv is None:
+                    dauxras = False
+                    for c in cxenoj[:1] + cxenoj[:0:-1]:
+                        if ply in c:
+                            kand = c[ply].copy(stack=False)
+                            mv = movo(kand, san)
+                            if mv:
+                                b = kand
+                                nuna_linio = {}
+                                cxenoj.append(nuna_linio)
+                                break
+            elif dauxras:
+                b = nuna
+                mv = movo(b, san)
+            if mv is None or not desegnebla(b, mv):
+                if num:
+                    ne.append(m.group(0))
+                nuna = None
+                continue
+            etikedo = f"{b.fullmove_number}{'.' if b.turn == chess.WHITE else '…'} {b.san(mv)}"
+            nuna_linio[_ply(b)] = b.copy(stack=False)
+            b.push(mv)
+            nuna_linio[_ply(b)] = b.copy(stack=False)
+            nuna = b
+            el.append(parto[lasta:m.start()])
+            el.append(f'<span class="movo" data-f="{b.board_fen()}" data-m="{mv.uci()[:4]}" '
+                      f'data-n="{html.escape(etikedo)}">{m.group(0)}</span>')
+            lasta = m.end()
+            ligitaj.append(etikedo)
+        el.append(parto[lasta:])
+        if nuna is not None and parto[lasta:].strip():
+            nuna = None                       # teksto post la lasta movo finas la ĉenon
+        rezulto.append("".join(el))
+    print(f"  {env['dosiero'].name}, enigmo {n}: {len(ligitaj)} movoj ligitaj"
+          + (f"; ne: {', '.join(ne)}" if ne else ""), file=sys.stderr)
+    return "".join(rezulto)
 
 
 def foto(img, env, sola):
@@ -325,7 +452,7 @@ def bildigi(a):
            "bildoj": json.loads(bj.read_text(encoding="utf-8")) if bj and bj.exists() else {}}
     md = md_por(a["dosiero"])
     korpo, fontoj_html = fontoj(a["korpo"], a["dosiero"], md)
-    h = md.render(korpo, env) + fontoj_html
+    h = ligi_movojn(md.render(korpo, env), env) + fontoj_html
     if re.search(r"<h1\b", h):
         eraro(a["dosiero"], "uzu ## por subtitoloj: # estas la titolo de la afiŝo")
     kontroli_csp(a["dosiero"], h)
