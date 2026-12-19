@@ -3,6 +3,8 @@
 // la solvon (UCI + FEN post ĉiu movo) kaj la laŭleĝajn movojn de la solvanto. Datumoj:
 //   { f: komenca FEN (nur pecoj), k: 'w'|'b' (kiu movas), p: [{ u: uci, f: FEN poste, l?: [laŭleĝaj], a?: [alternativoj] }] }
 // La SVG estas la sama dosiero kiel la bildo: kadro, koordinatoj kaj turnita tabulo («nigre») venas senpage.
+// En la respondo la movoj estas <span class="movo" data-f data-m data-n> (tools/blogo_site.py): alklako montras
+// la pozicion post la movo sur la tabulo.
 (() => {
   'use strict';
   const NS = 'http://www.w3.org/2000/svg';
@@ -13,6 +15,7 @@
     plu: 'Ĝuste! Kaj nun?',
     solvita: 'Ĝuste! Vi trovis la solvon.',
     montrita: 'Jen la solvo.',
+    post: (m) => `Post ${m}`,
     rekomenci: 'Rekomenci',
     tabulo: 'Ŝaktabulo por solvi la pozicion',
   };
@@ -100,6 +103,7 @@
     let erara = null;
     let tempilo = 0;
     let tiro = null;
+    let aktiva = null;            // la alklakita movo en la respondo
 
     const fen = () => (k === 0 ? D.f : D.p[k - 1].f);
     const miaVico = () => !fino && k % 2 === 0 && k < D.p.length;
@@ -156,6 +160,7 @@
     function komenci() {
       clearTimeout(tempilo);
       k = 0; fino = null; elektita = null; lastaMovo = null; erara = null;
+      aktiva?.classList.remove('on'); aktiva = null;
       butono.hidden = true;
       diri(T.komenco(flanko));
       desegni();
@@ -281,7 +286,30 @@
     };
     svg.addEventListener('pointerup', lasi);
     svg.addEventListener('pointercancel', lasi);
+    function vidi(sp) {          // alklako sur movo en la respondo: ĝia pozicio sur la tabulo
+      clearTimeout(tempilo);       // ankaŭ haltigas la aŭtomatan ludadon de montri()
+      tiro = null; elektita = null; erara = null;
+      if (!fino) fino = 'montrita';
+      butono.hidden = false;
+      aktiva?.classList.remove('on');
+      aktiva = sp; sp.classList.add('on');
+      lastaMovo = [sp.dataset.m.slice(0, 2), sp.dataset.m.slice(2, 4)];
+      diri(T.post(sp.dataset.n));
+      desegni(legiFen(sp.dataset.f));
+      const r = svg.getBoundingClientRect();
+      if (r.top < 0 || r.bottom > innerHeight) svg.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    }
+
     butono.addEventListener('click', komenci);
+    respondo?.querySelectorAll('span.movo[data-f][data-m]').forEach((sp) => {
+      sp.classList.add('mv');
+      sp.setAttribute('role', 'button');
+      sp.tabIndex = 0;
+      sp.addEventListener('click', () => vidi(sp));
+      sp.addEventListener('keydown', (ev) => {
+        if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); vidi(sp); }
+      });
+    });
     if (respondo) {
       respondo.addEventListener('toggle', () => {
         if (respondo.open && !fino) montri();

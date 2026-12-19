@@ -390,6 +390,8 @@ th[aria-sort="descending"] .ord::after { content: " ▼"; opacity: 1; color: var
 .enigmo-regiloj button { background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 6px;
   padding: 4px 10px; font: inherit; font-size: 14px; cursor: pointer; }
 .enigmo-regiloj button:hover { border-color: var(--accent); }
+/* movoj en la respondo: alklako montras la pozicion (enigmo.js aldonas .mv) */
+details span.movo.mv { border-bottom: 1px dotted var(--muted); border-radius: 4px 4px 0 0; white-space: nowrap; }
 .afisxo-navo { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 18px; max-width: 720px;
   margin-top: 32px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 15px; }
 .malneto { display: inline-block; background: var(--live); color: #fff; padding: 4px 10px; border-radius: 6px; font-weight: 700; }
