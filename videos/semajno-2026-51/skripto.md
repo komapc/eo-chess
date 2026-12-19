@@ -1,0 +1,167 @@
+# Video — La ŝaka semajno n-ro 2 (14–20 decembro 2026)
+
+> Titolo (proponoj): „La ŝaka semajno 2: la mondĉampiono denove lasas la damon | Ŝakaj novaĵoj en Esperanto“ (angle: „Chess week 2: the world champion hangs his queen again | Chess news in Esperanto“). Alternativoj: „…: la plej danĝera loko en la ŝaka mondo“, „…: Sindarov, Caruana kaj unu necesejo“.
+> MALNETO por via redaktado (19.12.2026). Fonto: la blogo `blogo/2026-12-19-semajno-2026-51.md` (https://eo.chess.lipu.dev/blogo/semajno-2026-51/) — sed la teksto estas reverkita por la orelo: sen piednotoj, pli mallongaj frazoj. Celo: ~7 minutoj (≈ 950 vortoj).
+> **Registru post la lunda ĝisdatigo** (21.12): `[ĜISDATIGI]` = la rezultoj de la semajnfino (Sindarov – Firouzja, se ludita; la areno Decembro III; Vroclavo). Ĝis tiam tiuj frazoj estas lokokupiloj.
+> **Tabuloj**: du pozicioj el du malsamaj partioj. `[EKRANO: enigmo 1 …]` kaj `[EKRANO: enigmo 2 …]` — NOVA speco de ekrano (video_partio.py konas nur unu `analizo.pgn`); decido ĉe la konstruado: aŭ du PGN-oj (`enigmo-1.pgn`, `enigmo-2.pgn` kun FEN), aŭ statikaj kartoj. La movoj parole — vorte, sur la ekrano — notacio (kiel ĉiam).
+> **Fotoj**: el la blogo (Commons; aŭtoroj kaj permesiloj — en la priskribo). La blogaj dosieroj estas 640 px → por la video elŝuti pli grandajn (`tools/commons_bildo.py`, la samaj `File:`). Kartoj — `tools/cards_s51.py` (ANKORAŬ NE FARITA, post via redaktado).
+> **Taksoj**: ĉi tiuj partioj ne estas ĉe Sesse → Stockfish (lokale, 90 s): enigmo 1 — −4,4; enigmo 2 — +5,2. Parole: „laŭ la komputilo“.
+> **Oferoj — ĉiam kun „!“**: 31… Rxe5!, 32… Qxd1+!, 29. Rxe7!.
+> Fakoj: a, bo, co, do, e, fo, go, ho. `⚠` = kontrolu. `✂` = forigebla.
+
+---
+
+## 0. Teasero  (~0:25)
+*RU: холодное начало, три крупные карточки поверх притушенной доски задачи 1 (как в v9–v13). Ответ на задачу НЕ даём — просим поставить паузу позже, в §2.*
+
+[EKRANO: enigmo 1 — la komenca pozicio, malhela]
+[EKRANO: bildoj/00a-ses-tagoj.png]
+
+Ses tagojn post la matĉo pri la titolo la nova mondĉampiono denove ludas — kaj denove lasas sian damon sub atako.
+
+[EKRANO: bildoj/00b-necesejo.png]
+
+La plej danĝera loko en la ŝaka mondo? La necesejo. Kaj ni rakontos kial.
+
+[EKRANO: bildoj/00c-medaloj.png]
+
+Kaj tridek unu medaloj por unu lando en Kairo.
+
+---
+
+## 1. Enkonduko  (~0:20)
+*RU: приветствие; что это за рубрика; ссылка на блог — в описании.*
+
+[EKRANO: bildoj/01-semajno.png]
+
+Saluton, karaj ŝakemaj geesperantistoj, kaj bonvenon al la kanalo Ŝakludo! La matĉo pri la titolo finiĝis, sed la ŝaka mondo ne dormas. Jen la dua numero de „La ŝaka semajno“ — la ĉefaj ŝakaj novaĵoj de la semajno, de la dek kvara ĝis la dudeka de decembro. La plenan tekston kun ĉiuj fontoj vi trovos en nia blogo — la ligilo estas sub la video.
+
+---
+
+## 2. La mondĉampiono en fulma ŝako  (~1:45)
+*RU: SCC Chess.com, 1/8 финала 16.12: Синдаров — Каруана 13½:8½, 22 партии, все три сегмента (5+1, 3+1, 1+1). Потом задача 1 с паузой и разбор. Ходы словами, нотация на экране.*
+
+[EKRANO: foto sindarov] [EKRANO: foto caruana ĉe „Fabiano Caruana“]
+
+Ses tagojn post la matĉo pri la titolo Javokhir Sindarov denove ludis — interrete, en la Speed Chess Championship de Chess.com. Lia kontraŭulo estis Fabiano Caruana.
+
+[EKRANO: bildoj/02-scc-formato.png]
+
+Ĉiu matĉo havas tri partojn: partioj kun kvin minutoj por ĉiu ludanto, poste kun tri minutoj, kaj fine kun nur unu minuto.
+
+[EKRANO: bildoj/02b-rezulto.png]
+
+Sindarov gajnis ĉiujn tri partojn kaj la tutan matĉon: dek tri kaj duono kontraŭ ok kaj duono. Kaj tio, kvankam laŭ ChessBase li tute ne ludis interretan fulman ŝakon, de kiam li kvalifikiĝis por la matĉo pri la titolo.
+
+[EKRANO: enigmo 1 — la pozicio post 31. Red1]
+
+Jen unu momento el tiu matĉo. Partioj kun tri minutoj. La blanka turo ĵus atakis la nigran damon sur do tri. Caruana pensis pri sia movo nur tri sekundojn. Kion ludis Sindarov? Haltigu la videon kaj pensu.
+
+[EKRANO: enigmo 1 — 31… Rxe5!]
+
+Turo prenas la kurieron sur e kvin! La damo restas sub atako — sed se blanko prenas ĝin, turo do tri, venas turo e unu, ŝako — kaj post turo prenas e unu, la alia turo prenas e unu: mato sur la lasta horizontalo.
+
+[EKRANO: enigmo 1 — 32. Qxe5 Qxd1+! 33. Rxd1 Rxe5]
+
+Kaj se la blanka damo prenas la turon sur e kvin, nigro unue prenas per sia damo sur do unu, kun ŝako, kaj nur poste reprenas sur e kvin. Nigro havas tutan pecon pli.
+
+[EKRANO: enigmo 1 — 32. f4 Qe3+ 33. Kh1 Qe1+]
+
+En la partio Caruana ludis peono fo kvar. Post damo e tri, ŝako, kaj damo e unu, ŝako, li rezignis.
+
+[EKRANO: foto sindarov]
+
+En la kvaronfinalo Sindarov ludos kontraŭ Alireza Firouzja. „Ŝajne mi devos iom trejni ŝakon,“ li diris, „kion mi vere tute ne emas fari.“ [ĜISDATIGI: la rezulto, se la matĉo jam okazis.] La finalo okazos en februaro en Londono.
+
+---
+
+## 3. La plej danĝera loko en la ŝaka mondo  (~2:00)
+*RU: Элиста-2006 (Крамник — Топалов, туалеты, 5-я партия засчитана поражением, Крамник всё равно выиграл) → Мелилья-2024 (Шевченко, телефон в туалете, дисквалификация, лишение титула ГМ, 3 года, 2 отбыты, до 18.10.2026) → извинение 16.12 → он секундант Синдарова. Здесь только рассказ, без досок.*
+
+[EKRANO: jaro 2006 „Elisto“ ĉe „du mil ses“ dum 3]
+[EKRANO: foto kramnik ĉe „Vladimir Kramnik“] [EKRANO: foto topalov ĉe „Veselin Topalov“]
+
+Necesejoj kaj ŝako — malnova kaj danĝera kombino. En du mil ses, dum la matĉo pri la titolo en Elisto, la teamo de Veselin Topalov plendis, ke Vladimir Kramnik tro ofte iras al sia necesejo. La organizantoj fermis la privatajn necesejojn de la ludantoj. Kramnik pro protesto ne venis al la kvina partio — kaj oni kalkulis ĝin kiel lian malvenkon. Poste la necesejojn oni remalfermis, kaj Kramnik tamen gajnis la matĉon.
+
+[EKRANO: jaro 2024 „Melilla“ ĉe „du mil dudek kvar“ dum 3]
+[EKRANO: foto sxevcxenko ĉe „Kirill Ŝevĉenko“]
+
+Sed en du mil dudek kvar, en Melilla, dum la teama ĉampionado de Hispanio, la necesejo vere kaŝis telefonon. La juna grandmajstro Kirill Ŝevĉenko ree kaj ree foriras de la tabulo — ĉiam al la sama kabino, ĉiam por longe. Reveninte, li rapide faras kelkajn movojn kaj denove foriras. Lia kontraŭulo, Francisco Vallejo, informis la arbitracianton. Kaj jen montriĝis, ke en la necesejo oni trovis poŝtelefonon kun noto — skribita per la mano de Ŝevĉenko.
+
+[EKRANO: bildoj/03-suspendo.png]
+
+Li konfesis, ke li kaŝis la telefonon kaj per ĝi eniris Lichess. FIDE prenis de li la titolon de grandmajstro kaj suspendis lin. La suspendo finiĝis en oktobro.
+
+[EKRANO: citajxo sxevcxenko „Mi ne petas, ke iu forgesu, kio okazis. Mi petas ŝancon reakiri la fidon per honesta ludo kaj honesta laboro.“]
+
+Kaj ĉi-semajne Ŝevĉenko publike pardonpetis — al Vallejo, al FIDE kaj al la tuta ŝaka komunumo. „Mi ne petas, ke iu forgesu, kio okazis,“ li skribis. „Mi petas ŝancon reakiri la fidon per honesta ludo kaj honesta laboro.“
+
+[EKRANO: foto sindarov]
+
+Kaj nun la surprizo. Dum la suspendo Javokhir Sindarov invitis Ŝevĉenkon en sian teamon — kaj tiu iĝis unu el la sekundantoj de la nova mondĉampiono. Ĉi-foje la komputilo estis tute laŭleĝa: sekundantoj ja preparas variantojn kun motoroj — sed hejme, ne en la necesejo.
+
+---
+
+## 4. Finěk venkis Navara  (~1:30)
+*RU: Прага, 17.12, 6 рапид-партий 15+5 за один день, Финек 3½:2½ (выиграл 1-ю и 4-ю, Навара 5-ю, 3 ничьи). Навара за 9 дней до этого стал чемпионом Европы по шахматам-960. Задача 2 с паузой.*
+
+[EKRANO: foto navara]
+
+En Prago la dek sepan de decembro du ĉeĥaj grandmajstroj, Václav Finěk kaj David Navara, ludis ses partiojn pri rapida ŝako — ĉiujn en unu tago. Nur naŭ tagojn pli frue Navara iĝis eŭropa ĉampiono pri Ŝako naŭcent sesdek. Sed ĉi-foje venkis Finěk: tri kaj duono kontraŭ du kaj duono.
+
+[EKRANO: enigmo 2 — la pozicio post 23… Rc8]
+
+Jen la unua partio. La nigra turo atakas la blankan kurieron sur co sep. Kiel blanko ne nur savas ĝin, sed ankaŭ gajnas materialon? Haltigu la videon.
+
+[EKRANO: enigmo 2 — 24. Rd7!]
+
+Turo al do sep! La turo defendas la kurieron — kaj samtempe katenas la nigran kurieron sur e sep: malantaŭ ĝi staras la reĝo. Ankaŭ la nigra ĉevalo estas katenita, de la kuriero sur bo tri, do ĝi ne povas preni sur co sep.
+
+[EKRANO: enigmo 2 — 24… f5 25. Bd6 Re8 26. Rxa7 Kf6 27. Ba4 Bxd6 28. Bxe8]
+
+Nigro ne povas liberigi sin. En la partio sekvis peono fo kvin, kuriero do ses, turo e ok — kaj post kelkaj movoj Finěk gajnis kvaliton kaj peonon, kaj poste la partion.
+
+---
+
+## 5. Junaj ĉampionoj en Kairo  (~0:35)
+*RU: ЧМ U7–U17 рапид+блиц, Каир, до 14.12; 29 стран, 24 группы. Таблица медалей на экране. Двойные чемпионы — три.*
+
+[EKRANO: foto kairo]
+
+En Kairo finiĝis la mondĉampionadoj de FIDE pri rapida kaj fulma ŝako por infanoj kaj junuloj, de sep ĝis dek sep jaroj. Ludis junuloj el dudek naŭ landoj.
+
+[EKRANO: bildoj/05-medaloj.png]
+
+La plej multajn medalojn gajnis Uzbekio — tridek unu, el ili naŭ orajn. Due — Kazaĥio kun dudek unu, trie — Rusio kun dek. Tri ludantoj gajnis oron en ambaŭ formoj: Mazen Fandy el Sirio, Alisa Yunker el Rusio kaj Khumoyun Begmuratov el Uzbekio.
+
+---
+
+## 6. Esperante  (~0:40)
+*RU: арена команды «Esperantistoj» на Lichess 19.12 (итог — после выходных); Мемориал Заменгофа в Белостоке 27–31.12, 45-й, с 1979 г., группа A Elo ≥ 2100, трансляция на Lichess.*
+
+[EKRANO: bildoj/06-areno.png]
+
+Kaj nun niaj, esperantaj novaĵoj. Sabate la teamo „Esperantistoj“ ĉe Lichess ludis sian decembran arenon. [ĜISDATIGI: kiu venkis kaj kiom da ludantoj.] Aliĝu al la teamo — la ligilo estas sub la video.
+
+[EKRANO: foto zamenhof-bjalistoko]
+
+Kaj de la dudek sepa ĝis la tridek unua de decembro en Bjalistoko, la naskiĝurbo de Zamenhof, okazos la kvardek kvina Ŝaka Memorialo de Ludoviko Zamenhof. La turniron oni ludas ekde mil naŭcent sepdek naŭ, kaj la partiojn de la plej forta grupo vi povos sekvi rekte ĉe Lichess.
+
+---
+
+## 7. Venontaj semajnoj  (~0:25)
+*RU: Стамбул 26–30.12 — ЧМ по рапиду и блицу; Карлсен защищает оба титула (⚠ проверить состав в пн). Вроцлав/Буэнос-Айрес — ✂ одной фразой.*
+
+[EKRANO: foto carlsen]
+
+Kaj tuj post Kristnasko, de la dudek sesa ĝis la trideka de decembro, en Istanbulo okazos la mondĉampionadoj pri rapida kaj fulma ŝako. Magnus Carlsen defendos ambaŭ titolojn. ⚠ Ĉu ludos ankaŭ Sindarov? [ĜISDATIGI]
+
+✂ [ĜISDATIGI: Vroclavo — la venkinto; Bonaero — Faustino Oro.]
+
+---
+
+## 8. Fino  (~0:15)
+
+[EKRANO: retejo]
+
+Ĉiujn novaĵojn kun fontoj, la du poziciojn por solvi rekte sur la tabulo kaj la ŝakan glosaron vi trovos ĉe eo punkto chess punkto lipu punkto dev. Se la video plaĉis al vi, ŝatu ĝin kaj abonu la kanalon. Ĝis la venonta semajno — kaj bonan ŝakludon!
