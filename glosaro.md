@@ -109,6 +109,7 @@ La listo estas „Alle Rechte vorbehalten": ĉi tie nur niaj elektoj, ne kopio. 
 | finludo | finludo, peona finludo | | La lasta fazo: restas malmultaj figuroj, kaj ankaŭ la reĝo iĝas aktiva. En peona finludo restas nur reĝoj kaj peonoj. | endgame, pawn endgame | эндшпиль, пешечный эндшпиль | | Chess endgame | |
 | movo | movo | | | move | ход | | | |
 | takso | takso† | de la pozicio | Kiu staras pli bone kaj kiom: +1,00 signifas, ke blanko havas avantaĝon de proksimume unu peono. | evaluation | оценка | | | |
+| motoro | motoro† | ankaŭ: ŝaka programo | Komputila programo, kiu serĉas la plej bonajn movojn kaj taksas la pozicion, ekzemple Stockfish. | chess engine | шахматный движок | | Chess engine | Gütter havas nur „ŝaka programo“ (W) kaj „ŝakkomputilo“ (W); „motoro“ — nia formo (laŭ „engine“), uzata en la videoj kaj la blogo |
 | sxangxo | interŝanĝo | ankaŭ: ŝanĝo | Ambaŭ ludantoj prenas pecojn de sama valoro. | exchange, trade | размен | | Exchange (chess) | interŝanĝo (S), ŝanĝo; en la tekstoj preskaŭ ĉiam interŝanĝo |
 | kvalito | kvalito | | La diferenco inter turo kaj malpeza figuro. „Oferi kvaliton“ = doni turon kontraŭ kuriero aŭ ĉevalo. | the exchange (rook for a minor piece) | качество | | The exchange (chess) | |
 | aroko | aroko | | La reĝo iras du kampojn al turo, kaj la turo transsaltas ĝin. Unu movo por du figuroj. | castling | рокировка | Aroko | Castling | mallonga, longa, malgranda, granda aroko (a) |
