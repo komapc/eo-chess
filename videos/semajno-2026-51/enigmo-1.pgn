@@ -1,0 +1,10 @@
+[Event "Speed Chess Championship 2026, okonfinalo, 3+1"]
+[Site "https://www.chess.com/game/live/189859676518"]
+[Date "2026.12.16"]
+[White "Caruana, Fabiano"]
+[Black "Sindarov, Javokhir"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "4r1k1/5pp1/p2Q3p/3bB3/P3r3/3q4/1P3PPP/R3R1K1 w - - 3 31"]
+
+31. Red1 R4xe5! 32. f4 (32. Rxd3 Re1+ 33. Rxe1 Rxe1#) (32. Qxe5 Qxd1+! 33. Rxd1 Rxe5) 32... Qe3+ 33. Kh1 Qe1+ 0-1

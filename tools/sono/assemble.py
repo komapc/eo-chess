@@ -43,6 +43,9 @@ clips = {}
 # вырезаем узкой полосой только на этом отрезке: sono/fiksoj.json {"fajfoj": [[клип, от, до, Гц], …]}
 _FX = Path(kdir).parent / "fiksoj.json"
 FAJFOJ = json.loads(_FX.read_text(encoding="utf-8")).get("fajfoj", []) if _FX.exists() else []
+# пауза-тишина перед куском (19.12, «La ŝaka semajno»: «Haltigu la videon» → счётчик на экране):
+# sono/fiksoj.json {"pauzoj": {"2.5": 5}} — 5 с room tone перед куском 2.5 (сверх обычной паузы)
+PAUZOJ = json.loads(_FX.read_text(encoding="utf-8")).get("pauzoj", {}) if _FX.exists() else {}
 # Кэш всей склейки (10.12): если не менялись ни дубли, ни EDL, ни fiksoj, ни сам скрипт — звук готов, выходим
 # сразу (иначе компрессор и лимитер по всей дорожке ~100 с при каждой правке карточки).
 _KASXO_DOS = Path(outdir) / f".{NAME}.kasxo.json"
@@ -193,7 +196,7 @@ for pid, segs in EDL:
     sec = pid.split(".")[0]
     if prev_sec is not None:
         g = GAP_SECTION if sec != prev_sec else GAP_PIECE
-        add_room(g)
+        add_room(g + float(PAUZOJ.get(pid, 0)))
     prev_sec = sec
     cues.append((pid, round(t, 2)))
     for n, (k, a, b) in enumerate(segs):

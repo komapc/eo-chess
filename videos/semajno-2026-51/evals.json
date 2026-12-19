@@ -1,0 +1,102 @@
+{
+"4r1k1/5pp1/p2Q3p/3bB3/P3r3/3q4/1P3PPP/R3R1K1 w - - 3 31": {
+"cp": 0,
+"mate": null
+},
+"4r1k1/5pp1/p2Q3p/3bB3/P3r3/3q4/1P3PPP/R2R2K1 b - - 4 31": {
+"cp": -417,
+"mate": null
+},
+"4r1k1/5pp1/p2Q3p/3br3/P7/3q4/1P3PPP/R2R2K1 w - - 0 32": {
+"cp": -427,
+"mate": null
+},
+"4r1k1/5pp1/p2Q3p/3br3/P4P2/3q4/1P4PP/R2R2K1 b - - 0 32": {
+"cp": null,
+"mate": -4
+},
+"4r1k1/5pp1/p2Q3p/3br3/P4P2/4q3/1P4PP/R2R2K1 w - - 1 33": {
+"cp": null,
+"mate": -3
+},
+"4r1k1/5pp1/p2Q3p/3br3/P4P2/4q3/1P4PP/R2R3K b - - 2 33": {
+"cp": null,
+"mate": -3
+},
+"4r1k1/5pp1/p2Q3p/3br3/P4P2/8/1P4PP/R2Rq2K w - - 3 34": {
+"cp": null,
+"mate": -2
+},
+"4r1k1/5pp1/p2Q3p/3br3/P7/3R4/1P3PPP/R5K1 b - - 0 32": {
+"cp": null,
+"mate": -2
+},
+"4r1k1/5pp1/p2Q3p/3b4/P7/3R4/1P3PPP/R3r1K1 w - - 1 33": {
+"cp": null,
+"mate": -1
+},
+"4r1k1/5pp1/p2Q3p/3b4/P7/3R4/1P3PPP/4R1K1 b - - 0 33": {
+"cp": null,
+"mate": -1
+},
+"4r1k1/5pp1/p6p/3bQ3/P7/3q4/1P3PPP/R2R2K1 b - - 0 32": {
+"cp": -422,
+"mate": null
+},
+"4r1k1/5pp1/p6p/3bQ3/P7/8/1P3PPP/R2q2K1 w - - 0 33": {
+"cp": -418,
+"mate": null
+},
+"4r1k1/5pp1/p6p/3bQ3/P7/8/1P3PPP/3R2K1 b - - 0 33": {
+"cp": -425,
+"mate": null
+},
+"6k1/5pp1/p6p/3br3/P7/8/1P3PPP/3R2K1 w - - 0 34": {
+"cp": -416,
+"mate": null
+},
+"7r/p1B1bk1p/1p2np2/6p1/8/PB4PP/1P3P2/3R2K1 b - - 1 23": {
+"cp": 411,
+"mate": null
+},
+"2r5/p1B1bk1p/1p2np2/6p1/8/PB4PP/1P3P2/3R2K1 w - - 2 24": {
+"cp": 478,
+"mate": null
+},
+"2r5/p1BRbk1p/1p2np2/6p1/8/PB4PP/1P3P2/6K1 b - - 3 24": {
+"cp": 484,
+"mate": null
+},
+"2r5/p1BRbk1p/1p2n3/5pp1/8/PB4PP/1P3P2/6K1 w - - 0 25": {
+"cp": 518,
+"mate": null
+},
+"2r5/p2Rbk1p/1p1Bn3/5pp1/8/PB4PP/1P3P2/6K1 b - - 1 25": {
+"cp": 512,
+"mate": null
+},
+"4r3/p2Rbk1p/1p1Bn3/5pp1/8/PB4PP/1P3P2/6K1 w - - 2 26": {
+"cp": 522,
+"mate": null
+},
+"4r3/R3bk1p/1p1Bn3/5pp1/8/PB4PP/1P3P2/6K1 b - - 0 26": {
+"cp": 524,
+"mate": null
+},
+"4r3/R3b2p/1p1Bnk2/5pp1/8/PB4PP/1P3P2/6K1 w - - 1 27": {
+"cp": 528,
+"mate": null
+},
+"4r3/R3b2p/1p1Bnk2/5pp1/B7/P5PP/1P3P2/6K1 b - - 2 27": {
+"cp": 533,
+"mate": null
+},
+"4r3/R6p/1p1bnk2/5pp1/B7/P5PP/1P3P2/6K1 w - - 0 28": {
+"cp": 534,
+"mate": null
+},
+"4B3/R6p/1p1bnk2/5pp1/8/P5PP/1P3P2/6K1 b - - 0 28": {
+"cp": 540,
+"mate": null
+}
+}

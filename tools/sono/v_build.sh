@@ -36,4 +36,8 @@ if [ -f "$V/analizo.pgn" ] && [ -z "${SEN_VIDEO:-}" ]; then   # SEN_VIDEO=1 — 
   [ -f "$V/evals.json" ] || "$R/.venv/bin/python" -I tools/evals.py "$1" > "$V/evals.log"
   "$R/.venv/bin/python" -I tools/video_partio.py "$1" "sono/$N-provo.wav" "$N"
   python3 -I tools/subtekstoj.py "$1" "video/$N.eo.srt"
+elif [ -f "$V/video.json" ] && [ -z "${SEN_VIDEO:-}" ]; then   # «La ŝaka semajno»: карточки + задачи enigmo-N.pgn
+  cd "$R"
+  "$R/.venv/bin/python" -I tools/video_semajno.py "$1" "sono/$N-provo.wav" "$N"
+  [ -n "${NUR_PLANO:-}" ] || python3 -I tools/subtekstoj.py "$1" "video/$N.eo.srt"
 fi

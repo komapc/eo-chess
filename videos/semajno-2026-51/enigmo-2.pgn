@@ -1,0 +1,10 @@
+[Event "Velmistrovský šachový festival 2026, 1-a partio, 15+5"]
+[Site "https://lichess.org/broadcast/velmistrovsky-sachovy-festival-2026/round-1/8vxdjwBy/HrvhCGAh"]
+[Date "2026.12.17"]
+[White "Finěk, Václav"]
+[Black "Navara, David"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "7r/p1B1bk1p/1p2np2/6p1/8/PB4PP/1P3P2/3R2K1 b - - 1 23"]
+
+23... Rc8 24. Rd7! f5 25. Bd6 Re8 26. Rxa7 Kf6 27. Ba4 Bxd6 28. Bxe8 1-0
