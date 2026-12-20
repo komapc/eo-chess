@@ -1,6 +1,6 @@
 # YouTube — La ŝaka semajno 2 (14–20.12.2026)
 
-Alŝutita la 20-an de decembro 2026 per API (privata): https://youtu.be/cTXHgOLg3dk — kun tekstoj, angla traduko, subtekstoj eo+en kaj miniaturo; ludlisto «La ŝaka semajno» ankoraŭ ne ekzistas.
+Publikigita la 20-an de decembro 2026 (23:35): https://youtu.be/cTXHgOLg3dk — ludlisto «La ŝaka semajno» (PLThAeydsr7sM); Studio: fina ekrano (abonu + plej bona por spektanto), karto 0:08 → partio 12, id-aŭtosubtekstoj forigitaj, elstara video de la kanalo; v13 fina ekrano = «plej lasta alŝuto».
 Dosieroj: `video/s51-rapida.mp4` (konstrui.sh, `RAPIDA=1.3`; 8:04; NE `video/s51.mp4`), subtekstoj `video/s51-rapida.eo.srt`, miniaturo `bildoj/miniaturo.png` (Sindarov + enigmo 1 post 31. Red1, „31… ?“, „DAMO SUB ATAKO?!“ — tools/miniaturoj.py s51).
 La solvoj de la du pozicioj — NE en la titolo, priskribo nek miniaturo. Ligiloj al fontoj — nur domajnoj; al Vikipedio — plenaj ligiloj.
 
