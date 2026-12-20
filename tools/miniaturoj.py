@@ -153,8 +153,35 @@ def mallongaj_short():
     print(out, f"{out.stat().st_size // 1024} KB")
 
 
+def semajno51():
+    """«La ŝaka semajno 2»: Sindarov + enigmo 1 (Caruana – Sindarov, post 31. Red1: la nigra damo sub atako), «31… ?»."""
+    vdir = ROOT / "videos/semajno-2026-51"
+    b = chess.Board("4r1k1/5pp1/p2Q3p/3bB3/P3r3/3q4/1P3PPP/R2R2K1 b - - 4 31")
+    img, d = canvas((1280, 720))
+    d.rectangle([0, 0, 1280, 10], fill=ACCENT)
+    arrows = [chess.svg.Arrow(chess.D1, chess.D3, color="#d64034dd")]
+    bp = board_png(b, 600, arrows=arrows, lastmove=chess.Move(chess.E1, chess.D1))
+    img.paste(bp, (650, 70), bp)
+    bx, by = LOKO.get("s51", (690, 150))
+    d.rounded_rectangle([bx, by, bx + 220, by + 76], radius=16, fill=RED, outline=TEXT, width=4)
+    d.text((bx + 110, by + 38), "31… ?", font=font(62, True), fill=TEXT, anchor="mm")
+    d.text((40, 28), "LA ŜAKA SEMAJNO 2 · 14–20.12", font=font(32, True), fill=ACCENT)
+    photo(img, vdir / "bildoj/fotoj/sindarov.jpg", 40, 82, 570, 360, top=0.10)
+    d.text((36, 462), "SINDAROV", font=fit(d, "SINDAROV", 118, 580), fill=TEXT, stroke_width=3, stroke_fill=BG)
+    hook = "DAMO SUB ATAKO?!"
+    f = fit(d, hook, 60, 540)
+    w = d.textlength(hook, font=f)
+    d.rounded_rectangle([40, 615, 40 + w + 52, 700], radius=16, fill=ACCENT2)
+    d.text((66, 657), hook, font=f, fill=BG, anchor="lm")
+    out = vdir / "bildoj/miniaturo.png"
+    img.save(out)
+    print(out, f"{out.stat().st_size // 1024} KB")
+
+
 if __name__ == "__main__":
-    if sys.argv[1:] == ["mallongaj"]:
+    if sys.argv[1:] == ["s51"]:
+        semajno51()
+    elif sys.argv[1:] == ["mallongaj"]:
         mallongaj()
     elif sys.argv[1:] == ["mallongaj-short"]:
         mallongaj_short()

@@ -36,6 +36,7 @@ FOTOJ = {
     "kairo": ("File:Cairo Skyline (2020).jpg", "Faris El-Gwely", 0.5),
     "zamenhof": ("File:Ludwig Zamenhof monument, Bialystok 1.jpg", "Ymblanter", 0.2),
     "carlsen": ("File:Magnus Carlsen in 2025.jpg", "Miroslav.vajdic", 0.10),
+    "maurizzi": ("File:MarcandriaMaurizzi23.jpg", "Stefan64", 0.10),
 }
 
 
@@ -254,7 +255,9 @@ def main():
           fotoj=[("sindarov", "Javokhir Sindarov", 0)])
     serio("02d", scc, "Kvaronfinalo: Sindarov – Firouzja",
           [("citajxo", "„Ŝajne mi devos iom trejni ŝakon — kion mi vere tute ne emas fari.“", 1),
-           ("forta", "Finalo: februaro, Londono", 2)],
+           ("forta", "Lunde, 21.12 · la gajninto kontraŭ Denis Lazavik", 2),
+           ("normala", "Duonfinaloj kaj finalo: 5–7.02.2027, Londono", 3),
+           ("malgranda", "Wijk aan Zee 2027 — sen Sindarov kaj Firouzja", 4)],
           fotoj=[("sindarov", "Javokhir Sindarov", 0)])
 
     serio("03a", "ELISTO, 2006 · MATĈO PRI LA TITOLO", "Kramnik – Topalov",
@@ -291,7 +294,8 @@ def main():
     medaloj()
 
     serio("06a", "LICHESS · TEAMO „ESPERANTISTOJ“", "Areno „Decembro III“",
-          [("normala", "Sabato, 19.12 · 2 horoj · 10 min + 10 s", 0), ("ligilo", "lichess.org/team/esperantistoj", 1)])
+          [("normala", "Sabato, 19.12 · 2 horoj · 10 min + 10 s", 0), ("forta", "Venkis: stopas · 4 poentoj", 1),
+           ("normala", "4 ludantoj", 2), ("ligilo", "lichess.org/team/esperantistoj", 3)])
     serio("06b", "BJALISTOKO · LA NASKIĜURBO DE ZAMENHOF", "27–31 decembro 2026",
           [("forta", "45-a Ŝaka Memorialo de Ludoviko Zamenhof", 1), ("normala", "Ekde 1979", 2),
            ("normala", "La plej forta grupo — rekte ĉe Lichess", 3)],
@@ -299,6 +303,9 @@ def main():
     serio("07", "ISTANBULO · 26–30.12.2026", "Mondĉampionadoj pri rapida kaj fulma ŝako",
           [("forta", "Magnus Carlsen defendas ambaŭ titolojn", 1)],
           fotoj=[("carlsen", "Magnus Carlsen", 0)])
+    serio("07b", "VROCLAVO · 14–20.12.2026", "Malfermita turniro A",
+          [("forta", "Francio", 0), ("granda", "7 / 9", 1)],
+          fotoj=[("maurizzi", "Marc'Andria Maurizzi", 0)])
     print("preta:", OUT)
 
 
