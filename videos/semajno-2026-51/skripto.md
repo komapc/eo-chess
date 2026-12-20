@@ -2,7 +2,7 @@
 
 > Titolo (proponoj): „La ŝaka semajno 2: la mondĉampiono denove lasas la damon | Ŝakaj novaĵoj en Esperanto“ (angle: „Chess week 2: the world champion hangs his queen again | Chess news in Esperanto“). Alternativoj: „…: la plej danĝera loko en la ŝaka mondo“, „…: Sindarov, Caruana kaj unu necesejo“.
 > MALNETO por via redaktado (19.12.2026). Fonto: la blogo `blogo/2026-12-19-semajno-2026-51.md` (https://eo.chess.lipu.dev/blogo/semajno-2026-51/) — sed la teksto estas reverkita por la orelo: sen piednotoj, pli mallongaj frazoj. Celo: ~7 minutoj (≈ 950 vortoj).
-> **Registru post la lunda ĝisdatigo** (21.12): `[ĜISDATIGI]` = la rezultoj de la semajnfino (Sindarov – Firouzja, se ludita; la areno Decembro III; Vroclavo). Ĝis tiam tiuj frazoj estas lokokupiloj.
+> **Ĝisdatigita 20.12** (vespere): Sindarov – Firouzja — lunde 21.12 (ankoraŭ ne ludita); areno Decembro III — stopas, 4 ludantoj; Vroclavo — Maurizzi 7/9. Bonaero — en la n-ro 3.
 > **Tabuloj**: `enigmo-1.pgn`, `enigmo-2.pgn` (FEN unu movon antaŭ la pozicio); `[EKRANO: enigmo N — movoj …]` — tools/video_semajno.py. Paŭzo por pensi (kalkulo 5…1) — `sono/fiksoj.json` „pauzoj“. La movoj parole — vorte, sur la ekrano — notacio (kiel ĉiam).
 > **Fotoj**: el la blogo (Commons; aŭtoroj kaj permesiloj — en la priskribo). La blogaj dosieroj estas 640 px → por la video elŝuti pli grandajn (`tools/commons_bildo.py`, la samaj `File:`). Kartoj — `tools/cards_s51.py` (serioj nomo-0, -1 …: ĉiu sekva aldonas fakton ĉe sia vorto).
 > **Taksoj**: ĉi tiuj partioj ne estas ĉe Sesse → Stockfish (lokale, 90 s): enigmo 1 — −4,4; enigmo 2 — +5,2. Parole: „laŭ la komputilo“.
@@ -76,9 +76,11 @@ En la partio Caruana ludis peono fo kvar. Post damo e tri, ŝako, kaj damo e unu
 
 [EKRANO: bildoj/02d-0.png]
 [EKRANO: bildoj/02d-1.png ĉe „Ŝajne mi devos“]
-[EKRANO: bildoj/02d-2.png ĉe „La finalo“]
+[EKRANO: bildoj/02d-2.png ĉe „La matĉo okazos“]
+[EKRANO: bildoj/02d-3.png ĉe „la duonfinalo“]
+[EKRANO: bildoj/02d-4.png ĉe „Wijk aan Zee“]
 
-En la kvaronfinalo Sindarov ludos kontraŭ Alireza Firouzja. „Ŝajne mi devos iom trejni ŝakon,“ li diris, „kion mi vere tute ne emas fari.“ [ĜISDATIGI: la rezulto, se la matĉo jam okazis.] La finalo okazos en februaro en Londono.
+En la kvaronfinalo Sindarov ludos kontraŭ Alireza Firouzja. „Ŝajne mi devos iom trejni ŝakon,“ li diris, „kion mi vere tute ne emas fari.“ La matĉo okazos lunde, la dudek unuan de decembro. La gajninto renkontos Denis Lazavik en la duonfinalo — en februaro en Londono, ne plu interrete, sed antaŭ publiko. Cetere, ĝuste ĉi-semajne kaj Sindarov kaj Firouzja rezignis pri la januara turniro en Wijk aan Zee.
 
 ---
 
@@ -174,9 +176,11 @@ La plej multajn medalojn gajnis Uzbekio — tridek unu, el ili naŭ orajn. Due �
 *RU: арена команды «Esperantistoj» на Lichess 19.12 (итог — после выходных); Мемориал Заменгофа в Белостоке 27–31.12, 45-й, с 1979 г., группа A Elo ≥ 2100, трансляция на Lichess.*
 
 [EKRANO: bildoj/06a-0.png]
-[EKRANO: bildoj/06a-1.png ĉe „Aliĝu al la teamo“]
+[EKRANO: bildoj/06a-1.png ĉe „Venkis stopas“]
+[EKRANO: bildoj/06a-2.png ĉe „nur kvar“]
+[EKRANO: bildoj/06a-3.png ĉe „Aliĝu al la teamo“]
 
-Kaj nun niaj, esperantaj novaĵoj. Sabate la teamo „Esperantistoj“ ĉe Lichess ludis sian decembran arenon. [ĜISDATIGI: kiu venkis kaj kiom da ludantoj.] Aliĝu al la teamo — la ligilo estas sub la video.
+Kaj nun niaj, esperantaj novaĵoj. Sabate la teamo „Esperantistoj“ ĉe Lichess ludis sian decembran arenon. Venkis stopas — jam la duan fojon ĉi-monate. Ludis nur kvar homoj, do venu ankaŭ vi! Aliĝu al la teamo — la ligilo estas sub la video.
 
 [EKRANO: bildoj/06b-0.png]
 [EKRANO: bildoj/06b-1.png ĉe „kvardek kvina“]
@@ -194,9 +198,12 @@ Kaj de la dudek sepa ĝis la tridek unua de decembro en Bjalistoko, la naskiĝur
 [EKRANO: bildoj/07-0.png]
 [EKRANO: bildoj/07-1.png ĉe „Magnus Carlsen“]
 
-Kaj tuj post Kristnasko, de la dudek sesa ĝis la trideka de decembro, en Istanbulo okazos la mondĉampionadoj pri rapida kaj fulma ŝako. Magnus Carlsen defendos ambaŭ titolojn. ⚠ Ĉu ludos ankaŭ Sindarov? [ĜISDATIGI]
+Kaj tuj post Kristnasko, de la dudek sesa ĝis la trideka de decembro, en Istanbulo okazos la mondĉampionadoj pri rapida kaj fulma ŝako. Magnus Carlsen defendos ambaŭ titolojn.
 
-✂ [ĜISDATIGI: Vroclavo — la venkinto; Bonaero — Faustino Oro.]
+[EKRANO: bildoj/07b-0.png]
+[EKRANO: bildoj/07b-1.png ĉe „sep poentoj“]
+
+✂ En Vroclavo la malfermitan turniron gajnis la franca grandmajstro Marc'Andria Maurizzi: sep poentoj el naŭ.
 
 ---
 

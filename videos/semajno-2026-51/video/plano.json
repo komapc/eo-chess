@@ -1,0 +1,1310 @@
+[
+{
+"t": 0.0,
+"kadro": "09761c490f4e.png",
+"k": "bildo",
+"f": "bildoj/00a-ses-tagoj.png"
+},
+{
+"t": 9.97,
+"kadro": "6d6e1de7f3f0.png",
+"k": "bildo",
+"f": "bildoj/00b-necesejo.png"
+},
+{
+"t": 17.5,
+"kadro": "731b9b0e36db.png",
+"k": "bildo",
+"f": "bildoj/00c-medaloj.png"
+},
+{
+"t": 22.92,
+"kadro": "f753975bc322.png",
+"k": "bildo",
+"f": "bildoj/01-semajno.png"
+},
+{
+"t": 54.69,
+"kadro": "b9ee0a214b80.png",
+"k": "bildo",
+"f": "bildoj/02a-0.png"
+},
+{
+"t": 68.03,
+"kadro": "7375d75d97b9.png",
+"k": "bildo",
+"f": "bildoj/02a-1.png"
+},
+{
+"t": 70.06,
+"kadro": "81c0b8fdf093.png",
+"k": "bildo",
+"f": "bildoj/02b-0.png"
+},
+{
+"t": 74.46,
+"kadro": "9a6ce61d4ca6.png",
+"k": "bildo",
+"f": "bildoj/02b-1.png"
+},
+{
+"t": 78.36,
+"kadro": "f27260ab4846.png",
+"k": "bildo",
+"f": "bildoj/02b-2.png"
+},
+{
+"t": 81.1,
+"kadro": "932baeb6b919.png",
+"k": "bildo",
+"f": "bildoj/02b-3.png"
+},
+{
+"t": 82.71,
+"kadro": "39a6ace86ef7.png",
+"k": "bildo",
+"f": "bildoj/02c-0.png"
+},
+{
+"t": 87.69,
+"kadro": "98acd3cb1159.png",
+"k": "bildo",
+"f": "bildoj/02c-1.png"
+},
+{
+"t": 94.37,
+"kadro": "fcee47a414bc.png",
+"k": "bildo",
+"f": "bildoj/02c-2.png"
+},
+{
+"t": 103.48,
+"kadro": "61937298eb45.png",
+"k": "tabulo",
+"n": 1,
+"s": [
+"d1d3"
+],
+"f": [],
+"c": ""
+},
+{
+"t": 112.84,
+"kadro": "157d114be58b.png",
+"k": "tabulo",
+"n": 1,
+"s": [
+"d1d3"
+],
+"f": [],
+"c": "",
+"fa": [
+"d3"
+],
+"fl": []
+},
+{
+"t": 114.85,
+"kadro": "a8454db67a71.png",
+"k": "tabulo",
+"n": 1,
+"s": [
+"d1d3",
+"d3d3"
+],
+"f": [
+"d3"
+],
+"c": "",
+"fa": [
+"d3"
+],
+"fl": []
+},
+{
+"t": 115.34,
+"kadro": "7c855a347283.png",
+"k": "tabulo",
+"n": 1,
+"s": [
+"d1d3",
+"d3d3"
+],
+"f": [
+"d3"
+],
+"c": "",
+"fa": [],
+"fl": []
+},
+{
+"t": 117.35,
+"kadro": "61937298eb45.png",
+"k": "tabulo",
+"n": 1,
+"s": [
+"d1d3"
+],
+"f": [],
+"c": ""
+},
+{
+"t": 126.69,
+"kadro": "bee4206d992e.png",
+"k": "tabulo",
+"n": 1,
+"s": [
+"d1d3"
+],
+"f": [],
+"c": "",
+"j": {
+"k": "jaro",
+"a": "5",
+"sub": "Haltigu la videon kaj pensu"
+}
+},
+{
+"t": 127.69,
+"kadro": "80bc084563f5.png",
+"k": "tabulo",
+"n": 1,
+"s": [
+"d1d3"
+],
+"f": [],
+"c": "",
+"j": {
+"k": "jaro",
+"a": "4",
+"sub": "Haltigu la videon kaj pensu"
+}
+},
+{
+"t": 128.69,
+"kadro": "96cdfce1155c.png",
+"k": "tabulo",
+"n": 1,
+"s": [
+"d1d3"
+],
+"f": [],
+"c": "",
+"j": {
+"k": "jaro",
+"a": "3",
+"sub": "Haltigu la videon kaj pensu"
+}
+},
+{
+"t": 129.69,
+"kadro": "8ec03357249f.png",
+"k": "tabulo",
+"n": 1,
+"s": [
+"d1d3"
+],
+"f": [],
+"c": "",
+"j": {
+"k": "jaro",
+"a": "2",
+"sub": "Haltigu la videon kaj pensu"
+}
+},
+{
+"t": 130.69,
+"kadro": "304e794a5c97.png",
+"k": "tabulo",
+"n": 1,
+"s": [
+"d1d3"
+],
+"f": [],
+"c": "",
+"j": {
+"k": "jaro",
+"a": "1",
+"sub": "Haltigu la videon kaj pensu"
+}
+},
+{
+"t": 131.69,
+"kadro": "61937298eb45.png",
+"k": "tabulo",
+"n": 1,
+"s": [
+"d1d3"
+],
+"f": [],
+"c": ""
+},
+{
+"t": 131.74,
+"kadro": "19b12291b0e2.png",
+"k": "tabulo",
+"n": 1,
+"s": []
+},
+{
+"t": 134.06,
+"kadro": "c5ef56dd8fef.png",
+"k": "tabulo",
+"n": 2,
+"s": []
+},
+{
+"t": 140.19,
+"kadro": "c455133647d9.png",
+"k": "tabulo",
+"n": 7,
+"s": []
+},
+{
+"t": 142.84,
+"kadro": "934744af68fa.png",
+"k": "tabulo",
+"n": 8,
+"s": []
+},
+{
+"t": 145.46,
+"kadro": "351793935e6b.png",
+"k": "tabulo",
+"n": 9,
+"s": []
+},
+{
+"t": 147.36,
+"kadro": "6b73553e8367.png",
+"k": "tabulo",
+"n": 10,
+"s": [
+"e1g1",
+"e1h1"
+],
+"f": [
+"f2",
+"g2",
+"h2"
+],
+"c": "",
+"fa": [],
+"fl": [
+"f1",
+"h1"
+]
+},
+{
+"t": 151.34,
+"kadro": "c5ef56dd8fef.png",
+"k": "tabulo",
+"n": 2,
+"s": []
+},
+{
+"t": 154.73,
+"kadro": "f15587a29a26.png",
+"k": "tabulo",
+"n": 11,
+"s": []
+},
+{
+"t": 156.86,
+"kadro": "1b234f61709b.png",
+"k": "tabulo",
+"n": 12,
+"s": []
+},
+{
+"t": 157.56,
+"kadro": "39e0518e454e.png",
+"k": "tabulo",
+"n": 13,
+"s": []
+},
+{
+"t": 158.06,
+"kadro": "a0e3070f0ebb.png",
+"k": "tabulo",
+"n": 14,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 158.71,
+"kadro": "8cf1ccf32c9b.png",
+"k": "tabulo",
+"n": 14,
+"s": [],
+"f": [
+"d1"
+],
+"c": "",
+"fa": [],
+"fl": []
+},
+{
+"t": 161.21,
+"kadro": "a0e3070f0ebb.png",
+"k": "tabulo",
+"n": 14,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 163.14,
+"kadro": "13f84f5c6994.png",
+"k": "tabulo",
+"n": 14,
+"s": [],
+"f": [
+"e5"
+],
+"c": "",
+"fa": [],
+"fl": []
+},
+{
+"t": 165.64,
+"kadro": "a0e3070f0ebb.png",
+"k": "tabulo",
+"n": 14,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 166.67,
+"kadro": "c5ef56dd8fef.png",
+"k": "tabulo",
+"n": 2,
+"s": []
+},
+{
+"t": 169.58,
+"kadro": "7ea5aae06730.png",
+"k": "tabulo",
+"n": 3,
+"s": []
+},
+{
+"t": 171.91,
+"kadro": "9161b6c9b524.png",
+"k": "tabulo",
+"n": 4,
+"s": []
+},
+{
+"t": 174.23,
+"kadro": "ec70f40dc7dc.png",
+"k": "tabulo",
+"n": 5,
+"s": []
+},
+{
+"t": 174.73,
+"kadro": "d637b0a01324.png",
+"k": "tabulo",
+"n": 6,
+"s": [],
+"f": [],
+"c": "Caruana rezignis"
+},
+{
+"t": 179.11,
+"kadro": "79d9b01b9062.png",
+"k": "bildo",
+"f": "bildoj/02d-0.png"
+},
+{
+"t": 184.05,
+"kadro": "142e6a89af0b.png",
+"k": "bildo",
+"f": "bildoj/02d-1.png"
+},
+{
+"t": 191.34,
+"kadro": "76aaad07f565.png",
+"k": "bildo",
+"f": "bildoj/02d-2.png"
+},
+{
+"t": 201.28,
+"kadro": "f435d08bbe03.png",
+"k": "bildo",
+"f": "bildoj/02d-3.png"
+},
+{
+"t": 218.96,
+"kadro": "18ef9e3528c3.png",
+"k": "bildo",
+"f": "bildoj/02d-4.png"
+},
+{
+"t": 221.12,
+"kadro": "21a91ae88fa4.png",
+"k": "bildo",
+"f": "bildoj/03a-0.png"
+},
+{
+"t": 226.84,
+"kadro": "7c76497a4a05.png",
+"k": "bildo",
+"f": "bildoj/03a-0.png",
+"j": {
+"k": "jaro",
+"a": "2006",
+"sub": "Elisto"
+}
+},
+{
+"t": 229.84,
+"kadro": "21a91ae88fa4.png",
+"k": "bildo",
+"f": "bildoj/03a-0.png"
+},
+{
+"t": 231.93,
+"kadro": "49fcae60b7c8.png",
+"k": "bildo",
+"f": "bildoj/03a-1.png"
+},
+{
+"t": 234.94,
+"kadro": "7428a81a8204.png",
+"k": "bildo",
+"f": "bildoj/03a-2.png"
+},
+{
+"t": 242.42,
+"kadro": "1c92bae1a4e3.png",
+"k": "bildo",
+"f": "bildoj/03a-3.png"
+},
+{
+"t": 248.52,
+"kadro": "0176be001a5f.png",
+"k": "bildo",
+"f": "bildoj/03a-4.png"
+},
+{
+"t": 259.51,
+"kadro": "1bbcf1aac3a2.png",
+"k": "bildo",
+"f": "bildoj/03a-5.png"
+},
+{
+"t": 262.3,
+"kadro": "194b869380de.png",
+"k": "bildo",
+"f": "bildoj/03b-0.png"
+},
+{
+"t": 263.52,
+"kadro": "39e266b67ecc.png",
+"k": "bildo",
+"f": "bildoj/03b-0.png",
+"j": {
+"k": "jaro",
+"a": "2024",
+"sub": "Melilla"
+}
+},
+{
+"t": 266.52,
+"kadro": "194b869380de.png",
+"k": "bildo",
+"f": "bildoj/03b-0.png"
+},
+{
+"t": 276.24,
+"kadro": "051adf62fafe.png",
+"k": "bildo",
+"f": "bildoj/03b-1.png"
+},
+{
+"t": 278.4,
+"kadro": "f3693d53d94d.png",
+"k": "bildo",
+"f": "bildoj/03b-2.png"
+},
+{
+"t": 295.77,
+"kadro": "5b536d07bad8.png",
+"k": "bildo",
+"f": "bildoj/03b-3.png"
+},
+{
+"t": 306.97,
+"kadro": "bd9101e64a66.png",
+"k": "bildo",
+"f": "bildoj/03b-4.png"
+},
+{
+"t": 312.36,
+"kadro": "592a3072bda4.png",
+"k": "bildo",
+"f": "bildoj/03c-0.png"
+},
+{
+"t": 318.26,
+"kadro": "4f3d7f3fc48a.png",
+"k": "bildo",
+"f": "bildoj/03c-1.png"
+},
+{
+"t": 325.73,
+"kadro": "501b6291087a.png",
+"k": "bildo",
+"f": "bildoj/03c-2.png"
+},
+{
+"t": 329.23,
+"kadro": "f5b3cc6add34.png",
+"k": "bildo",
+"f": "bildoj/03d-0.png"
+},
+{
+"t": 339.1,
+"kadro": "e60ad887cc67.png",
+"k": "bildo",
+"f": "bildoj/03d-1.png"
+},
+{
+"t": 344.62,
+"kadro": "ef85a711787f.png",
+"k": "bildo",
+"f": "bildoj/03d-2.png"
+},
+{
+"t": 352.45,
+"kadro": "b01fbe068d63.png",
+"k": "bildo",
+"f": "bildoj/03e-0.png"
+},
+{
+"t": 357.19,
+"kadro": "7bfcd78c049f.png",
+"k": "bildo",
+"f": "bildoj/03e-1.png"
+},
+{
+"t": 370.22,
+"kadro": "9c37ab035cee.png",
+"k": "bildo",
+"f": "bildoj/03e-2.png"
+},
+{
+"t": 379.71,
+"kadro": "34ea8fe4a7e5.png",
+"k": "bildo",
+"f": "bildoj/04a-0.png"
+},
+{
+"t": 390.01,
+"kadro": "ec82bc97f31c.png",
+"k": "bildo",
+"f": "bildoj/04a-1.png"
+},
+{
+"t": 397.05,
+"kadro": "72c5b08e032a.png",
+"k": "bildo",
+"f": "bildoj/04a-2.png"
+},
+{
+"t": 407.95,
+"kadro": "acddc1d69457.png",
+"k": "bildo",
+"f": "bildoj/04a-3.png"
+},
+{
+"t": 412.1,
+"kadro": "c91c26e12028.png",
+"k": "tabulo",
+"n": 16,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 416.3,
+"kadro": "62fcf7533cdc.png",
+"k": "tabulo",
+"n": 16,
+"s": [],
+"f": [],
+"c": "",
+"fa": [
+"c7"
+],
+"fl": []
+},
+{
+"t": 418.8,
+"kadro": "c91c26e12028.png",
+"k": "tabulo",
+"n": 16,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 419.43,
+"kadro": "e66b6d650a4a.png",
+"k": "tabulo",
+"n": 16,
+"s": [
+"c7c7"
+],
+"f": [
+"c7"
+],
+"c": "",
+"fa": [],
+"fl": []
+},
+{
+"t": 421.93,
+"kadro": "c91c26e12028.png",
+"k": "tabulo",
+"n": 16,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 428.58,
+"kadro": "28a4ca32d042.png",
+"k": "tabulo",
+"n": 16,
+"s": [],
+"f": [],
+"c": "",
+"j": {
+"k": "jaro",
+"a": "5",
+"sub": "Haltigu la videon kaj pensu"
+}
+},
+{
+"t": 429.58,
+"kadro": "2650ebf4f4cb.png",
+"k": "tabulo",
+"n": 16,
+"s": [],
+"f": [],
+"c": "",
+"j": {
+"k": "jaro",
+"a": "4",
+"sub": "Haltigu la videon kaj pensu"
+}
+},
+{
+"t": 430.58,
+"kadro": "0474650e9a32.png",
+"k": "tabulo",
+"n": 16,
+"s": [],
+"f": [],
+"c": "",
+"j": {
+"k": "jaro",
+"a": "3",
+"sub": "Haltigu la videon kaj pensu"
+}
+},
+{
+"t": 431.58,
+"kadro": "862cbffb12d0.png",
+"k": "tabulo",
+"n": 16,
+"s": [],
+"f": [],
+"c": "",
+"j": {
+"k": "jaro",
+"a": "2",
+"sub": "Haltigu la videon kaj pensu"
+}
+},
+{
+"t": 432.58,
+"kadro": "907b2d0acb67.png",
+"k": "tabulo",
+"n": 16,
+"s": [],
+"f": [],
+"c": "",
+"j": {
+"k": "jaro",
+"a": "1",
+"sub": "Haltigu la videon kaj pensu"
+}
+},
+{
+"t": 433.58,
+"kadro": "c91c26e12028.png",
+"k": "tabulo",
+"n": 16,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 433.63,
+"kadro": "eb17a28be6be.png",
+"k": "tabulo",
+"n": 16,
+"s": []
+},
+{
+"t": 434.71,
+"kadro": "875d0169357a.png",
+"k": "tabulo",
+"n": 17,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 440.13,
+"kadro": "d534d0919ac0.png",
+"k": "tabulo",
+"n": 17,
+"s": [
+"d7f7"
+],
+"f": [
+"f7"
+],
+"c": "",
+"fa": [
+"e7"
+],
+"fl": []
+},
+{
+"t": 440.43,
+"kadro": "e568fcad24ec.png",
+"k": "tabulo",
+"n": 17,
+"s": [
+"d7f7"
+],
+"f": [
+"f7"
+],
+"c": "",
+"fa": [],
+"fl": [
+"e7"
+]
+},
+{
+"t": 440.73,
+"kadro": "d534d0919ac0.png",
+"k": "tabulo",
+"n": 17,
+"s": [
+"d7f7"
+],
+"f": [
+"f7"
+],
+"c": "",
+"fa": [
+"e7"
+],
+"fl": []
+},
+{
+"t": 441.03,
+"kadro": "e568fcad24ec.png",
+"k": "tabulo",
+"n": 17,
+"s": [
+"d7f7"
+],
+"f": [
+"f7"
+],
+"c": "",
+"fa": [],
+"fl": [
+"e7"
+]
+},
+{
+"t": 441.33,
+"kadro": "d534d0919ac0.png",
+"k": "tabulo",
+"n": 17,
+"s": [
+"d7f7"
+],
+"f": [
+"f7"
+],
+"c": "",
+"fa": [
+"e7"
+],
+"fl": []
+},
+{
+"t": 441.63,
+"kadro": "e568fcad24ec.png",
+"k": "tabulo",
+"n": 17,
+"s": [
+"d7f7"
+],
+"f": [
+"f7"
+],
+"c": "",
+"fa": [],
+"fl": [
+"e7"
+]
+},
+{
+"t": 441.93,
+"kadro": "d534d0919ac0.png",
+"k": "tabulo",
+"n": 17,
+"s": [
+"d7f7"
+],
+"f": [
+"f7"
+],
+"c": "",
+"fa": [
+"e7"
+],
+"fl": []
+},
+{
+"t": 442.63,
+"kadro": "875d0169357a.png",
+"k": "tabulo",
+"n": 17,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 442.66,
+"kadro": "f404ed98af3f.png",
+"k": "tabulo",
+"n": 17,
+"s": [
+"e7e7"
+],
+"f": [
+"e7"
+],
+"c": "",
+"fa": [],
+"fl": []
+},
+{
+"t": 445.16,
+"kadro": "875d0169357a.png",
+"k": "tabulo",
+"n": 17,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 448.08,
+"kadro": "7591d750e747.png",
+"k": "tabulo",
+"n": 17,
+"s": [
+"b3f7"
+],
+"f": [
+"f7"
+],
+"c": "",
+"fa": [
+"e6"
+],
+"fl": []
+},
+{
+"t": 448.38,
+"kadro": "1a1ded0785fa.png",
+"k": "tabulo",
+"n": 17,
+"s": [
+"b3f7"
+],
+"f": [
+"f7"
+],
+"c": "",
+"fa": [],
+"fl": [
+"e6"
+]
+},
+{
+"t": 448.68,
+"kadro": "7591d750e747.png",
+"k": "tabulo",
+"n": 17,
+"s": [
+"b3f7"
+],
+"f": [
+"f7"
+],
+"c": "",
+"fa": [
+"e6"
+],
+"fl": []
+},
+{
+"t": 448.98,
+"kadro": "1a1ded0785fa.png",
+"k": "tabulo",
+"n": 17,
+"s": [
+"b3f7"
+],
+"f": [
+"f7"
+],
+"c": "",
+"fa": [],
+"fl": [
+"e6"
+]
+},
+{
+"t": 449.28,
+"kadro": "7591d750e747.png",
+"k": "tabulo",
+"n": 17,
+"s": [
+"b3f7"
+],
+"f": [
+"f7"
+],
+"c": "",
+"fa": [
+"e6"
+],
+"fl": []
+},
+{
+"t": 449.58,
+"kadro": "1a1ded0785fa.png",
+"k": "tabulo",
+"n": 17,
+"s": [
+"b3f7"
+],
+"f": [
+"f7"
+],
+"c": "",
+"fa": [],
+"fl": [
+"e6"
+]
+},
+{
+"t": 449.88,
+"kadro": "7591d750e747.png",
+"k": "tabulo",
+"n": 17,
+"s": [
+"b3f7"
+],
+"f": [
+"f7"
+],
+"c": "",
+"fa": [
+"e6"
+],
+"fl": []
+},
+{
+"t": 450.58,
+"kadro": "875d0169357a.png",
+"k": "tabulo",
+"n": 17,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 451.29,
+"kadro": "fc883d89abfb.png",
+"k": "tabulo",
+"n": 17,
+"s": [
+"b3b3"
+],
+"f": [
+"b3"
+],
+"c": "",
+"fa": [],
+"fl": []
+},
+{
+"t": 453.79,
+"kadro": "875d0169357a.png",
+"k": "tabulo",
+"n": 17,
+"s": [],
+"f": [],
+"c": ""
+},
+{
+"t": 454.54,
+"kadro": "34de1e8a0cec.png",
+"k": "tabulo",
+"n": 17,
+"s": [],
+"f": [
+"c7"
+],
+"c": "",
+"fa": [],
+"fl": []
+},
+{
+"t": 455.71,
+"kadro": "db7003f76122.png",
+"k": "tabulo",
+"n": 17,
+"s": []
+},
+{
+"t": 460.04,
+"kadro": "0dab7a9ff30b.png",
+"k": "tabulo",
+"n": 18,
+"s": []
+},
+{
+"t": 461.69,
+"kadro": "ef25afda1b40.png",
+"k": "tabulo",
+"n": 19,
+"s": []
+},
+{
+"t": 463.38,
+"kadro": "12e39801ed58.png",
+"k": "tabulo",
+"n": 20,
+"s": []
+},
+{
+"t": 464.08,
+"kadro": "9cc4b3aee744.png",
+"k": "tabulo",
+"n": 21,
+"s": []
+},
+{
+"t": 464.58,
+"kadro": "9d0cd3918cbe.png",
+"k": "tabulo",
+"n": 22,
+"s": []
+},
+{
+"t": 465.08,
+"kadro": "e6c31523a34e.png",
+"k": "tabulo",
+"n": 23,
+"s": []
+},
+{
+"t": 465.58,
+"kadro": "137c81cd6d7e.png",
+"k": "tabulo",
+"n": 24,
+"s": []
+},
+{
+"t": 466.08,
+"kadro": "9a2e364dbccd.png",
+"k": "tabulo",
+"n": 25,
+"s": [],
+"f": [],
+"c": "Finěk gajnis kvaliton kaj peonon"
+},
+{
+"t": 472.98,
+"kadro": "c4187d803153.png",
+"k": "bildo",
+"f": "bildoj/05a-0.png"
+},
+{
+"t": 482.18,
+"kadro": "2360d9627547.png",
+"k": "bildo",
+"f": "bildoj/05a-1.png"
+},
+{
+"t": 487.31,
+"kadro": "4059832636fa.png",
+"k": "bildo",
+"f": "bildoj/05a-2.png"
+},
+{
+"t": 489.76,
+"kadro": "d3375a9ecf88.png",
+"k": "bildo",
+"f": "bildoj/05-medaloj-0.png"
+},
+{
+"t": 491.9,
+"kadro": "d47d93a8c443.png",
+"k": "bildo",
+"f": "bildoj/05-medaloj-1.png"
+},
+{
+"t": 497.8,
+"kadro": "c49538f7a344.png",
+"k": "bildo",
+"f": "bildoj/05-medaloj-2.png"
+},
+{
+"t": 502.12,
+"kadro": "e9f7d51649af.png",
+"k": "bildo",
+"f": "bildoj/05-medaloj-3.png"
+},
+{
+"t": 509.35,
+"kadro": "05c190e8c60f.png",
+"k": "bildo",
+"f": "bildoj/05-medaloj-4.png"
+},
+{
+"t": 513.36,
+"kadro": "8ad967e8fdc1.png",
+"k": "bildo",
+"f": "bildoj/05-medaloj-5.png"
+},
+{
+"t": 516.68,
+"kadro": "1b41128e11b8.png",
+"k": "bildo",
+"f": "bildoj/05-medaloj-6.png"
+},
+{
+"t": 520.7,
+"kadro": "9e7e9a50d950.png",
+"k": "bildo",
+"f": "bildoj/06a-0.png"
+},
+{
+"t": 531.04,
+"kadro": "1db88182bed0.png",
+"k": "bildo",
+"f": "bildoj/06a-1.png"
+},
+{
+"t": 536.69,
+"kadro": "336367bb5eaa.png",
+"k": "bildo",
+"f": "bildoj/06a-2.png"
+},
+{
+"t": 540.38,
+"kadro": "35f85991cf9c.png",
+"k": "bildo",
+"f": "bildoj/06a-3.png"
+},
+{
+"t": 545.51,
+"kadro": "214029679208.png",
+"k": "bildo",
+"f": "bildoj/06b-0.png"
+},
+{
+"t": 557.02,
+"kadro": "1532f9462438.png",
+"k": "bildo",
+"f": "bildoj/06b-1.png"
+},
+{
+"t": 565.36,
+"kadro": "493460aa75c6.png",
+"k": "bildo",
+"f": "bildoj/06b-2.png"
+},
+{
+"t": 565.56,
+"kadro": "43f24a1e6153.png",
+"k": "bildo",
+"f": "bildoj/06b-2.png",
+"j": {
+"k": "jaro",
+"a": "1979",
+"sub": "la unua memorialo"
+}
+},
+{
+"t": 568.06,
+"kadro": "493460aa75c6.png",
+"k": "bildo",
+"f": "bildoj/06b-2.png"
+},
+{
+"t": 572.03,
+"kadro": "ec72b4298be7.png",
+"k": "bildo",
+"f": "bildoj/06b-3.png"
+},
+{
+"t": 574.99,
+"kadro": "626012a554f4.png",
+"k": "bildo",
+"f": "bildoj/07-0.png"
+},
+{
+"t": 586.88,
+"kadro": "90cb441bc2bc.png",
+"k": "bildo",
+"f": "bildoj/07-1.png"
+},
+{
+"t": 591.43,
+"kadro": "29e6ca6cf1bf.png",
+"k": "bildo",
+"f": "bildoj/07b-0.png"
+},
+{
+"t": 599.23,
+"kadro": "8afb7b96f403.png",
+"k": "bildo",
+"f": "bildoj/07b-1.png"
+},
+{
+"t": 603.33,
+"kadro": "dc3ddb0f88ff.png",
+"k": "fino"
+}
+]
