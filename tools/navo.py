@@ -7,8 +7,9 @@
 (blogo_site зовёт её сам).
 
 Меню (с 14.12.2026): логотип + «Ŝako en Esperanto» (= главная) · Blogo · Partioj · Glosaro · справа
-переключатель EO|TP. Тексты (mallongaj, tcec, tekstoj) — раздел «Blogo». TP ведёт на ту же партию на
-tp.chess.lipu.dev (/partioj/N/ → /musi/N/), иначе на главную tp. Обратный переключатель — tools/musi_site.py.
+переключатель EO|TP. Тексты (mallongaj, tcec, tekstoj) — раздел «Blogo». С 21.12.2026 переключатель только
+там, где есть версия на tp: /partioj/ → главная tp (архив матча), /partioj/N/ → /musi/N/; на главной, в блоге,
+глоссарии и текстах его нет (на tp их нет — ссылка вела бы не туда). Обратный переключатель — tools/musi_site.py.
 «Blogo» появляется в меню, только когда в blogo/ есть хотя бы одна опубликованная запись (не malneto).
 """
 import re
@@ -54,17 +55,20 @@ def eroj(blogo=None):
 
 
 def tp_por(pagxo):
-    """La sama paĝo en toki pona: /partioj/5/ → tp /musi/5/; ĉio alia → la ĉefpaĝo de tp."""
+    """La sama paĝo en toki pona: /partioj/ → la ĉefpaĝo de tp, /partioj/5/ → tp /musi/5/; alie None (sen ŝaltilo)."""
+    if pagxo == "/partioj/":
+        return f"{TP}/"
     m = re.fullmatch(r"/partioj/(\d+)/", pagxo)
-    return f"{TP}/musi/{m.group(1)}/" if m else f"{TP}/"
+    return f"{TP}/musi/{m.group(1)}/" if m else None
 
 
 def html(pagxo="/", blogo=None):
     cur = SEKCIOJ.get(pagxo.strip("/").split("/")[0])
     marko = f'<a class="marko" href="/"{AKTUALA if pagxo == "/" else ""}><span>Ŝako en Esperanto</span></a>'
     ligiloj = "".join(f'<a href="{h}"{AKTUALA if h == cur else ""}>{t}</a>' for h, t in eroj(blogo))
+    tp = tp_por(pagxo)
     lingvoj = ('<span class="lingvoj" aria-label="Lingvo"><span class="nun" lang="eo" title="Esperanto">EO</span>'
-               f'<a href="{tp_por(pagxo)}" hreflang="tok" lang="tok" title="toki pona">TP</a></span>')
+               f'<a href="{tp}" hreflang="tok" lang="tok" title="toki pona">TP</a></span>') if tp else ""
     return f'<nav class="nav" aria-label="Paĝoj">{marko}{ligiloj}{lingvoj}</nav>'
 
 
