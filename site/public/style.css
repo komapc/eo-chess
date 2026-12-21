@@ -420,3 +420,18 @@ details span.movo.mv { border-bottom: 1px dotted var(--muted); border-radius: 4p
   text-decoration: underline; }
 .komento-konto, .komento-ensaluto p { font-size: 14px; }
 .komento-mesagxo { color: #f0b46a; }
+
+/* /en/chess-pieces/ (tools/pecnomoj_site.py): nomoj de la pecoj en 20 lingvoj; la kolumno de lingvoj restas videbla dum rulumado */
+.pecnomoj table { min-width: 860px; }
+.pecnomoj thead th { white-space: nowrap; }
+.pecnomoj .fig { font-size: 18px; color: var(--text); }
+.pecnomoj tbody th { color: var(--text); font-size: 15px; background: var(--bg); }
+.pecnomoj tr > th:first-child { position: sticky; left: 0; z-index: 1; background: var(--bg); }
+.pecnomoj td:first-child, .pecnomoj td { font-weight: 400; }
+.pecnomoj .trans { display: block; font-size: 13px; font-weight: 400; color: var(--muted); }
+.pecnomoj .lit { white-space: nowrap; }
+.pecnomoj tr.nun td, .pecnomoj tr.nun > th:first-child { background: #23302a; }
+.pecnomoj dl { margin: 0; }
+.pecnomoj dt { font-weight: 600; color: var(--accent); margin-top: 10px; }
+.pecnomoj dd { margin: 0; }
+.pecnomoj + .glossary, .pecnomoj + .pecnomoj, .pecnomoj ~ .glossary { margin-top: 28px; }

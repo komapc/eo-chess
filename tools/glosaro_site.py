@@ -165,6 +165,7 @@ def pagxo(sekcioj, tabuloj):
     <thead><tr><th scope="col" lang="eo">Esperante</th><th scope="col" lang="en">English</th><th scope="col" lang="ru">По-русски</th></tr></thead>
 {korpoj}
   </table>
+  <p class="note">Vidu ankaŭ: <a href="/en/chess-pieces/" hreflang="en">nomoj de la ŝakpecoj en 20 lingvoj</a> (angle).</p>
   <p class="note">Referenco: Norbert Gütter, <a href="{GUTTER}"><i>Fachwortliste Schach / Terminaro Ŝako</i></a> (Esperanto-Klub München, 2026). Ĉi tie estas nur nia elekto, ne kopio de la listo. Unue kutime staras la formo, kiun ni uzas; en krampoj — aliaj formoj kaj klarigoj. † = ne troviĝas en la listo aŭ estas nia propra derivaĵo. Ligiloj kondukas al Vikipedio: esperanta termino — al la esperanta artikolo, se ĝi ekzistas; angla — al la angla.</p>
 </section>
 
