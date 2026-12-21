@@ -49,7 +49,7 @@ La listo estas „Alle Rechte vorbehalten": ĉi tie nur niaj elektoj, ne kopio. 
 |---|---|---|---|---|---|---|---|---|
 | rapida-sxako | rapida ŝako | | Ĉiu ludanto havas pli ol 10, sed malpli ol 60 minutojn por la partio. | rapid | рапид, быстрые шахматы | | Fast chess | |
 | fulma-sxako | fulma ŝako | | Ĉiu ludanto havas 10 minutojn aŭ malpli por la partio. | blitz | блиц | Fulmoŝako | Fast chess | |
-| sxako960 | Ŝako960† | ankaŭ: Fischer-ŝako† | La figuroj malantaŭ la peonoj staras en hazarda ordo: 960 eblaj komencaj pozicioj. | Chess960, Fischer Random | шахматы Фишера, шахматы-960 | | Chess960 | |
+| sxako960 | Ŝako960† | ankaŭ: Fischer-ŝako†, Fischer-hazarda ŝako† | La figuroj malantaŭ la peonoj staras en hazarda ordo: 960 eblaj komencaj pozicioj. | Chess960, Fischer Random | шахматы Фишера, шахматы-960 | | Chess960 | „Fischer Hazarda Ŝako“ — BrainKing (brainking.com/eo/GameRules?tp=67, eo-interfaco, 21.12.2026; tie ankaŭ ~35 nomoj de variaĵoj: Atoma Ŝako, Tri-ŝaka Ŝako, Senluma Ŝako…); uzita en la eo.wiki-artikolo pri Wesley So |
 | liberstila-sxako | liberstila ŝako | | Nomo de Ŝako960 en la turniroj „Freestyle Chess“. | Freestyle Chess | фристайл-шахматы | | Freestyle Chess Grand Slam Tour | |
 | koresponda-sxako | koresponda ŝako | | Oni sendas la movojn per poŝto aŭ reto kaj havas tagojn por pripensi. | correspondence chess | игра по переписке | Koresponda ŝako | Correspondence chess | |
 | simultana-sxako | simultana ŝako | | Unu forta ludanto ludas samtempe kontraŭ multaj. | simul, simultaneous exhibition | сеанс одновременной игры | | Simultaneous exhibition | |
