@@ -29,6 +29,7 @@ from markdown_it.token import Token
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import navo  # noqa: E402  la menuo de la retejo
+import yt_tempoj  # noqa: E402
 
 BASE = "https://eo.chess.lipu.dev"
 CSS_V = "20261219a"
@@ -544,7 +545,7 @@ def afisxo_pagxo(a, pli_nova, pli_malnova, blogo_en_menuo):
     if a["video"]:
         afisxo_ld["video"] = {"@type": "VideoObject", "name": a["titolo"], "description": a["priskribo"],
                               "thumbnailUrl": f"https://i.ytimg.com/vi/{a['video']}/hqdefault.jpg",
-                              "uploadDate": a["dato"].isoformat(), "inLanguage": "eo",
+                              "uploadDate": yt_tempoj.alsxuta_tempo(a["video"], a["dato"].isoformat()), "inLanguage": "eo",
                               "embedUrl": f"https://www.youtube.com/embed/{a['video']}",
                               "url": f"https://www.youtube.com/watch?v={a['video']}"}
     ekstra = ld(afisxo_ld) + "\n"

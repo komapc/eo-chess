@@ -26,6 +26,7 @@ import chess.svg
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import glosaro_ligiloj  # noqa: E402
 import navo  # noqa: E402  la menuo de la retejo
+import yt_tempoj  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 PUBLIC = ROOT / "site" / "public"
@@ -218,7 +219,7 @@ def video_ld(v, n, desc, url):
     """schema.org VideoObject — для видео-выдачи Google (ролик встроен в страницу)."""
     d = {"@context": "https://schema.org", "@type": "VideoObject", "name": v["title"] or f"Partio {n}",
          "description": desc, "thumbnailUrl": [f"https://i.ytimg.com/vi/{v['id']}/{q}.jpg" for q in ("maxresdefault", "hqdefault")],
-         "uploadDate": v["date"], "embedUrl": f"https://www.youtube.com/embed/{v['id']}",
+         "uploadDate": yt_tempoj.alsxuta_tempo(v["id"], v["date"]), "embedUrl": f"https://www.youtube.com/embed/{v['id']}",
          "url": f"https://www.youtube.com/watch?v={v['id']}", "inLanguage": "eo", "isPartOf": {"@type": "WebPage", "@id": url}}
     if v["dur"]:
         d["duration"] = v["dur"]
