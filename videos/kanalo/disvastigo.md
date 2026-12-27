@@ -34,3 +34,19 @@ Celo (uzanto, 9.12.2026): ~1000 spektoj por video. Kontroli la efikon per YouTub
 - Источники за 28 дней: похожие видео 248, подписчики 207, лента Shorts 111, внешние 56 (aperu.net 12, Telegram 20, Facebook 5, WhatsApp 4, Reddit 6, Discord 2), поиск 36.
 | Lichess «Esperantistoj» (lichess.org/team/esperantistoj) | 197 членов, открыта; лидеры LaPingvino (Joop Kiefte), amuzulo, TeoKajLibroj, Konrad_EO | субботние арены живы: окт.–дек. 2026 по 2–7 игроков (5.12 «Decembro I Arena», 6 игроков, 10+15); в описании — только Telegram; лидеры могут написать всем членам |
 | Lichess «Esperanto teamo» | 22 члена; лидеры Radioamatoro, SonjaLang, LaPingvino | SonjaLang — «formerly known as Sonja Lang», ссылка на @tokipona_org: автор токипоны и «Fakvortaro pri Ŝako» → контакт и для tp.chess.lipu.dev |
+
+## Ссылки на блог: кандидаты (проверено 27.12.2026)
+Никому не писать без «da». gemelo.org — после выпуска 4.
+
+| Где | Состояние | Как |
+|---|---|---|
+| Usona Esperantisto (bulteno.esperanto-usa.org) | жив, номера 2026; статьи 200–2000 слов, архив в сети | статья редакции, адрес на /kolofono/ |
+| esperantoworld.odoo.com (ligilaro) | список ligilaroj, просит присылать недостающее | Telegram @lululatortue |
+| Vikilibroj, «Katalogo de Esperanta rethaveno/Lokoj de blogoj» | один блог в списке; каталог правили 05.2026 | правка вики |
+| Scivolemo (scivolemo.wordpress.com) | живой научный блог | /contact/, обмен ссылками |
+| ligil.ujo.moe | Linkwarden, открывается | регистрация и права от админа (по данным поиска) |
+| Libera Folio | живо, но пишет о движении | только с новостным поводом; ссылка «kontakti la redakcion» битая |
+| aperu.net | роботы сами собирают esperantaĵojn; ролики уже дали 12 просмотров | формы для блога не нашли |
+
+Уже есть: eo.wikipedia «Esperanto kaj ŝako» (ссылки на сайт и глоссарий).
+Не годятся: lalder.esperanto.one (пауза, новое — 2021), awesome-esperanto (2019), Curlie (502), planedo.esperanto.org.uk (не отвечает).
