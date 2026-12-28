@@ -1,0 +1,11 @@
+[Event "Mondĉampionado pri rapida ŝako 2026, 1-a rondo"]
+[Site "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-1-30/round-1/NlCPBXB4/wvsLILLQ"]
+[Date "2026.12.26"]
+[Round "?"]
+[White "Nepomniachtchi, Ian"]
+[Black "Volokitin, Andrei"]
+[Result "1-0"]
+[FEN "r6r/ppkbQp2/1n1p2q1/2pPN2p/2P2B1R/2P5/P4PP1/4RK2 b - - 7 22"]
+[SetUp "1"]
+
+22... Qf5 23. Qxd6+ $3 Kxd6 ( 23... Kd8 24. Nc6+ bxc6 25. Qc7# ) 24. Nxf7# 1-0

@@ -1,0 +1,11 @@
+[Event "Mondĉampionado pri rapida ŝako 2026, 13-a rondo"]
+[Site "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-1-30/round-13/QPqdheug/NN5FmFiN"]
+[Date "2026.12.28"]
+[Round "?"]
+[White "Sarana, Alexey"]
+[Black "Dubov, Daniil"]
+[Result "1-0"]
+[FEN "5r1k/1p1R2b1/6Pp/2p4P/p1P1B3/qr3P2/1P1Q2R1/1K6 b - - 4 31"]
+[SetUp "1"]
+
+31... Qb4 32. Qxh6+ $3 Bxh6 ( 32... Kg8 33. Qxg7# ) 33. Rh7+ Kg8 34. Bd5+ Rf7 35. gxf7+ Kxh7 ( 35... Kf8 36. Rg8+ Ke7 37. f8=Q# ) 36. Be4+ Kh8 37. Rg8# 1-0

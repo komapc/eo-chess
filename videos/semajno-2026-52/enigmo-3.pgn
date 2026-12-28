@@ -1,0 +1,11 @@
+[Event "Memorialo Gashimov 2026, rapida ŝako"]
+[Site "https://lichess.org/broadcast/vugar-gashimov-memorial-2026-rapid/round-5/34jrV9ib/KeuL3WHs"]
+[Date "2026.12.19"]
+[Round "?"]
+[White "Erdogmus, Yagiz Kaan"]
+[Black "Sadhwani, Raunak"]
+[Result "1-0"]
+[FEN "br2q3/p6k/6pb/3nRp2/3p4/3B2QP/PPR2PP1/6K1 b - - 0 26"]
+[SetUp "1"]
+
+26... Qd8 27. Rxf5 $1 Rb6 ( 27... gxf5 28. Bxf5+ Kh8 29. Qg6 Qe7 30. Qxh6+ Kg8 31. Be6+ Qxe6 32. Qxe6+ ) 28. Rf7+ Bg7 29. Qe5 Rf6 30. Qh5+ Kg8 31. Bxg6 Rxf7 32. Bxf7+ Kf8 33. Be6 1-0
