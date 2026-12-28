@@ -1,0 +1,80 @@
+Pecoj por registrado — semajno-2026-52. Dosiernomo: <peco>-<preno>.wav, ekz. 1.3-a.wav, 1.3-b.wav
+
+
+0. TEASERO
+[0.1]  ~9 s
+Unu mondĉampionado, du oferitaj damoj: unu en la unua rondo, la alia en la lasta.
+[0.2]  ~5 s
+Magnus Carlsen havas gajnan pozicion — kaj ne gajnas.
+[0.3]  ~4 s
+Kaj unu sekundo decidas, kiu estos mondĉampionino.
+
+1. ENKONDUKO
+[1.1]  ~21 s
+Saluton, karaj ŝakemaj geesperantistoj, kaj bonvenon al la kanalo Ŝakludo! Jen la tria numero de „La ŝaka semajno“. La plenan tekston kun ĉiuj fontoj vi trovos en nia blogo — la ligilo estas sub la video.
+
+2. LA NOVA MONDĈAMPIONO
+[2.1]  ~22 s
+De la dudek sesa ĝis la dudek oka de decembro en Istanbulo okazis la mondĉampionado pri rapida ŝako. Ducent dudek ok ludantoj ludis dek tri rondojn, kun dek kvin minutoj por partio kaj dek sekundoj por ĉiu movo.
+[2.2]  ~26 s
+Post du tagoj gvidis ses ludantoj. Kvin el ili estis konataj grandmajstroj, inter ili Magnus Carlsen. La sesa estis Khagan Ahmad el Azerbajĝano: li havas dek kvin jarojn, kaj laŭ la komenca listo li estis nur la cent sesdeka! Fine li okupis la naŭan lokon.
+[2.3]  ~26 s
+Sed la titolon gajnis homo, kiun preskaŭ neniu atendis. Antaŭ la lasta rondo kvar ludantoj havis po naŭ poentojn: Carlsen, Nodirbek Abdusattorov kaj du hindoj el la sama urbo, Ĉenajo — Praggnanandhaa kaj Pranav. La du ĉenajanoj ludis unu kontraŭ la alia, kaj Pranav venkis.
+[2.4]  ~22 s
+Nun Carlsen devis venki Abdusattorov por atingi kromludon pri la titolo. Li ja havis gajnan pozicion. Sed iom post iom la avantaĝo malaperis, kaj fine la nigra damo trovis eternan ŝakon. Remiso — kaj la dua loko.
+[2.5]  ~19 s
+Do la nova mondĉampiono estas Pranav V. Li havas dudek jarojn, kaj laŭ la komenca listo li estis la kvardek kvina. Li finis kun dek poentoj el dek tri, sen eĉ unu malvenko.
+
+3. LA UNUA DAMO
+[3.1]  ~23 s
+Kaj nun la promesitaj damoj. La unua rondo: Ian Nepomniachtchi ludas per blanko kontraŭ Andrei Volokitin, kiu havas jam nur dek kvin sekundojn. La nigra reĝo staras en la centro. Kiel blanko devigas maton? Haltigu la videon kaj pensu.
+[3.2]  ~12 s
+Damo prenas sur do ses, ŝako! La reĝo prenas la damon — kaj la ĉevalo prenas sur fo sep: mato.
+[3.3]  ~24 s
+Rigardu la kampojn ĉirkaŭ la reĝo. La kuriero gardas e kvin kaj co sep, la turo gardas e ses kaj e sep, kaj la peonoj gardas la ceterajn. Kaj sur co kvin kaj do sep staras propraj pecoj de nigro.
+[3.4]  ~15 s
+Se la reĝo ne prenas la damon, sed iras al do ok, venas ĉevalo co ses, ŝako, peono prenas, kaj damo co sep: ankaŭ mato.
+
+4. LA DUA DAMO
+[4.1]  ~20 s
+La lasta rondo: Alexey Sarana kontraŭ Daniil Dubov. La nigra damo ĵus atakis la blankan. Blanko povus gajni trankvile, sed Sarana vidis maton en ses movoj. Ĉu ankaŭ vi vidas ĝin? Haltigu la videon.
+[4.2]  ~20 s
+Damo prenas sur ho ses, ŝako! La kuriero devas preni. Turo ho sep, ŝako: la reĝo iras al go ok. Kuriero do kvin, ŝako, kaj nigro povas nur meti la turon sur fo sep.
+[4.3]  ~23 s
+La peono prenas ĝin, denove kun ŝako, kaj nun blanko oferas ankaŭ la turon. La reĝo prenas sur ho sep, la kuriero revenas al e kvar, ŝako, la reĝo iras en la angulon — kaj turo go ok: mato!
+[4.4]  ~22 s
+La peono defendas la turon, la kuriero gardas ho sep, kaj la turo mem gardas go sep. FIDE nomis tion „la mato de la turniro“. Sarana finis tria, kun naŭ poentoj kaj duono — same kiel Carlsen.
+
+5. UNU SEKUNDO
+[5.1]  ~23 s
+En la virina turniro la ĉinino Lei Tingjie malvenkis jam en la unua rondo. Sed poste ŝi revenis, kaj en la lasta rondo ŝi renkontis la gvidantinon, Kateryna Lagno. Lagno havis duonan poenton pli, do al ŝi sufiĉis remiso.
+[5.2]  ~25 s
+Lei havis plian turon, sed Lagno obstine defendis sin. Ŝi tiom profundiĝis en la pozicion, ke ŝi forgesis la horloĝon. Kiam ŝi rimarkis tion, restis unu sekundo. Ŝi rapide faris movon — tro malfrue. La tempo finiĝis, kaj Lei Tingjie iĝis mondĉampionino.
+
+6. NIHAL ELĴETAS NAKAMURA
+[6.1]  ~24 s
+Alia surprizo okazis interrete. Hikaru Nakamura kvinfoje gajnis la Speed Chess Championship de Chess.com kaj ĝis nun ĉiam atingis almenaŭ la duonfinalon. Ĉi-jare lin haltigis jam en la kvaronfinalo la hindo Nihal Sarin: dek unu kaj duono kontraŭ naŭ kaj duono.
+[6.2]  ~22 s
+„Mi havis bonegan tagon,“ diris Nihal, „sed ni ne forgesu, ke lia tago estis vere, vere malbona.“ En februaro en Londono li ludos kontraŭ Carlsen, kaj la mondĉampiono Javokhir Sindarov, kiu elĵetis Alireza Firouzja, ludos kontraŭ Denis Lazavik.
+
+7. ŜUŜA KAJ ALIAJ NOVAĴOJ
+[7.1]  ~20 s
+En Ŝuŝa, Azerbajĝano, la memorialon de Vugar Gashimov gajnis la usonano Hans Niemann: dek tri poentoj el dudek. Dua estis la dekkvinjara turko Yağız Kaan Erdoğmuş, kiu en la fulma parto venkis Niemann ambaŭfoje.
+[7.2]  ~15 s
+Kaj jen kiel li atakis en la rapida parto, kontraŭ la hindo Raunak Sadhwani. Nur unu movo de blanko gajnas. Kiu? Haltigu la videon lastan fojon.
+[7.3]  ~25 s
+Turo prenas sur fo kvin! Se la peono prenas la turon, reprenas la kuriero kun ŝako, la reĝo iras en la angulon, kaj post damo go ses ĝi restas sen defendo. Sadhwani ne prenis la turon, sed ankaŭ tio ne savis lin.
+[7.4]  ~17 s
+En Groningen, Nederlando, du ludantoj finis kun po sep poentoj kaj duono el naŭ: Lucas van Foreest kaj Vladimir Hamitevici. Laŭ la kromaj kriterioj la unua estas Van Foreest.
+[7.5]  ~20 s
+Kaj Ĉenajo, la urbo de Pranav, baldaŭ denove estos en la novaĵoj. En marto tie komenciĝos nova monda turneo, la Total Chess Tour: en ĉiu etapo oni ludos rapidigitan klasikan, rapidan kaj fulman ŝakon.
+
+8. ESPERANTE KAJ BALDAŬ
+[8.1]  ~22 s
+Kaj niaj, esperantaj novaĵoj. En Bjalistoko, la naskiĝurbo de Zamenhof, oni ludas la kvardek kvinan Ŝakan Memorialon de Ludoviko Zamenhof, ĝis la tridek unua de decembro. La partiojn de la plej forta grupo vi trovos ĉe Lichess.
+[8.2]  ~11 s
+Pri la rezultoj, kaj ankaŭ pri la mondĉampionado pri fulma ŝako en Istanbulo, ni rakontos en la venonta numero.
+
+9. FINO
+[9.1]  ~26 s
+En nia blogo, ĉe eo punkto chess punkto lipu punkto dev, vi povas mem solvi ĉiujn tri poziciojn rekte sur la tabulo — kaj unu plian. Se la video plaĉis al vi, ŝatu ĝin kaj abonu la kanalon. Feliĉan novan jaron — kaj bonan ŝakludon!
