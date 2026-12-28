@@ -1,4 +1,13 @@
 {
+ "lei.webp": {
+  "alto": 427,
+  "auxtoro": "Eldar Azimov",
+  "commons": "File:Lei Tingjie - Vaishali, Women's Candidates Tournament 2024.jpg",
+  "largxo": 640,
+  "pagxo": "https://commons.wikimedia.org/wiki/File:Lei_Tingjie_-_Vaishali,_Women%27s_Candidates_Tournament_2024.jpg",
+  "permesilo": "CC BY-SA 4.0",
+  "permesilo_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
  "niemann.webp": {
   "alto": 534,
   "auxtoro": "TheBoburshokh",
@@ -16,5 +25,14 @@
   "pagxo": "https://commons.wikimedia.org/wiki/File:NihalSarin23.jpg",
   "permesilo": "CC BY-SA 3.0",
   "permesilo_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "pranav.webp": {
+  "alto": 480,
+  "auxtoro": "Kreymer",
+  "commons": "File:PranavVenkatesh 2022.jpg",
+  "largxo": 640,
+  "pagxo": "https://commons.wikimedia.org/wiki/File:PranavVenkatesh_2022.jpg",
+  "permesilo": "CC BY-SA 4.0",
+  "permesilo_url": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 }
