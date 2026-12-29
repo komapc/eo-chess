@@ -182,7 +182,7 @@ Kaj Ĉenajo, la urbo de Pranav, baldaŭ denove estos en la novaĵoj. En marto ti
 [EKRANO: bildoj/08a-0.png]
 [EKRANO: bildoj/08a-1.png ĉe „ĝis la tridek unua“]
 
-Kaj niaj, esperantaj novaĵoj. En Bjalistoko, la naskiĝurbo de Zamenhof, oni ludas la kvardek kvinan Ŝakan Memorialon de Ludoviko Zamenhof, ĝis la tridek unua de decembro. La partiojn de la plej forta grupo vi trovos ĉe Lichess.
+Kaj niaj, esperantaj novaĵoj. En Bjalistoko, la naskiĝurbo de Zamenhof, oni ludas la kvardek kvinan Ŝakan Memorialon de Ludoviko Zamenhof, ĝis la tridek unua de decembro. Ĝi estas ordinara malferma turniro, ne nur por esperantistoj, sed ĝi konigas la nomon de Zamenhof al la ŝaka mondo. La partiojn de la plej forta grupo vi trovos ĉe Lichess.
 
 [EKRANO: bildoj/08b-0.png]
 
